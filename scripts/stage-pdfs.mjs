@@ -2,11 +2,13 @@
 // Cloudflare. Le Worker interdit /_pdf/* aux visiteurs : ils ne sortent que par l'API. Ne publie que des documents
 // que tu as le droit de diffuser. Sans dossier de PDF, il n'y a rien à faire.
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'web', 'dist');
+const { parse } = createRequire(join(root, 'server', 'package.json'))('yaml');
 if (!existsSync(join(dist, 'index.html'))) { console.error('web/dist est vide : lance « npm run build » avant.'); process.exit(1); }
 
 const envText = existsSync(join(root, '.env')) ? readFileSync(join(root, '.env'), 'utf8') : '';
@@ -20,13 +22,13 @@ const walk = (d) => readdirSync(d).flatMap((n) => { const p = join(d, n); return
 const LIMIT = 24 * 1024 * 1024; // marge sous les 25 Mio de Cloudflare
 
 let count = 0, bytes = 0;
-for (const f of readdirSync(join(root, 'content', 'subjects'))) {
-  const dir = readFileSync(join(root, 'content', 'subjects', f), 'utf8').match(/^sourceDir:\s*"?([^"\n]+?)"?\s*$/m)?.[1];
-  if (!dir || dir === 'null') continue;
+for (const f of readdirSync(join(root, 'content', 'subjects')).filter((n) => n.endsWith('.yaml'))) {
+  // Lu comme le fait le site : « ignore » (fichiers à ne jamais publier) peut tenir sur plusieurs lignes.
+  const subject = parse(readFileSync(join(root, 'content', 'subjects', f), 'utf8'));
+  const dir = subject.sourceDir;
+  if (!dir) continue;
   const base = join(sourcesDir, dir);
-  // « ignore: ["…"] » (sur une ligne) : fichiers à ne jamais publier, comme pour l'indexation (voir schema.ts).
-  const raw = readFileSync(join(root, 'content', 'subjects', f), 'utf8').match(/^ignore:\s*(\[.*\])\s*$/m)?.[1];
-  const skip = (raw ? JSON.parse(raw) : []).map((p) => new RegExp(p, 'i'));
+  const skip = (subject.ignore ?? []).map((p) => new RegExp(p, 'i'));
   if (!existsSync(base)) { console.warn(`· dossier absent : ${dir}`); continue; }
   for (const file of walk(base).filter((p) => p.toLowerCase().endsWith('.pdf') && !skip.some((r) => r.test(relative(base, p).split(sep).join('/'))))) {
     const dest = join(out, dir, relative(base, file));

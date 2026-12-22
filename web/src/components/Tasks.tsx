@@ -3,7 +3,7 @@ import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type R
 import { createPortal } from 'react-dom';
 import type { Task } from '../api';
 import { formulaLines, isCodeLike, mathSourceLines } from '../mathText';
-import { choiceOrder, gradeTask, meanScore, seededShuffle, shuffledOrder, type TaskAnswer } from '../taskGrade';
+import { blankOk, choiceOrder, gradeTask, meanScore, seededShuffle, shuffledOrder, type TaskAnswer } from '../taskGrade';
 import { CodeBar, guessLang } from './CodeBlock';
 import { Icon } from './Icon';
 import { Markdown } from './Markdown';
@@ -171,8 +171,7 @@ function ChoiceBody({ task, state, onAnswer, tid }: Body<'choice'>) {
 function FillBody({ task, state, onAnswer }: Body<'fill'>) {
   const values = state.answer as string[];
   const set = (i: number, v: string) => onAnswer(values.map((x, j) => (j === i ? v : x)));
-  const norm = (s: string) => s.replace(/\s+/g, '');
-  const ok = (i: number) => task.blanks[i]!.answers.some((a) => norm(a) === norm(values[i] ?? ''));
+  const ok = (i: number) => blankOk(task.language, task.blanks[i]!.answers, values[i] ?? '');
   // Ce que copie le bouton : tes réponses du moment (« ___ » pour un trou vide) ; une fois vérifié, les bonnes réponses.
   const filled = () => task.code.replace(/\n$/, '').replace(/\{\{(\d+)\}\}/g, (_, n: string) => {
     const i = Number(n) - 1;

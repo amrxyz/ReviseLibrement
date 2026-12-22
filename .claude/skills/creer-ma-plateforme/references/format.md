@@ -66,7 +66,7 @@ Autres types de questions (mêmes champs `id`, `origin`, `prompt`, `explanation`
 | --- | --- |
 | `multi` | `choices` (3 à 8), `answers: [0, 2]` |
 | `tf` | `answer: true` |
-| `numeric` | `answer: 4.8`, `unit`, `tolerance` ou `relTolerance` facultatifs |
+| `numeric` | `answer: 4.8`, `unit`, `tolerance` ou `relTolerance` facultatifs. Sans tolérance : un entier doit être exact, un décimal est accepté à 1 % près |
 | `cloze` | `prompt` contient `___`, `answers: ["sénat", "le sénat"]` |
 
 ## Exercice
@@ -117,7 +117,7 @@ Mets `trust: non_verifie` si rien n'a contrôlé la solution. `relu` veut dire q
             options: ["Sénat", "Conseil d'État"]     # facultatif : liste déroulante
 ```
 
-`language` : `phrase` (texte ordinaire), `math` (LaTeX écrit à la main), `text` (mis en formule automatiquement), ou un langage de code (`python`, `sql`, `c`…). Chaque trou `{{n}}` apparaît une seule fois, numérotés à partir de 1. La comparaison tient compte de la casse : préfère `options`, ou liste plusieurs écritures dans `answers`.
+`language` : `phrase` (texte ordinaire), `math` (LaTeX écrit à la main), `text` (mis en formule automatiquement), ou un langage de code (`python`, `sql`, `c`…). Chaque trou `{{n}}` apparaît une seule fois, numérotés à partir de 1. Avec `phrase`, la majuscule et l'apostrophe du téléphone sont acceptées ; dans les autres langages la casse compte. Liste les autres écritures possibles dans `answers`.
 
 ## Contrôle blanc
 

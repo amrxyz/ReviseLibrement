@@ -30,8 +30,9 @@ export function Login() {
   /* L'accès est réservé : l'inscription libre est fermée, sauf quand aucun compte n'existe encore (le premier administre). */
   const canRegister = !!cfg.data && (cfg.data.signupMode !== 'closed' || cfg.data.bootstrap);
   useEffect(() => {
-    if (cfg.data && !canRegister && mode === 'register') setMode('login');
-  }, [cfg.data, canRegister, mode]);
+    // Pas pendant la remise du code : le tout premier compte « ferme » l'inscription, l'écran ne doit pas changer sous les yeux.
+    if (cfg.data && !canRegister && mode === 'register' && reveal === null) setMode('login');
+  }, [cfg.data, canRegister, mode, reveal]);
 
   if (!loading && user && reveal === null) return <Navigate to={from} replace />;
 

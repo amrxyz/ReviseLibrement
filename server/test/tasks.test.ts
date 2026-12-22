@@ -29,6 +29,13 @@ describe('tâches interactives : correction', () => {
     assert.equal(normalizeCode('new  Logger ( )'), 'newLogger()');
   });
 
+  it('phrase à trous : majuscule et apostrophe du téléphone acceptées, pas dans du code', () => {
+    const phrase = Task.parse({ id: 'p', type: 'fill', language: 'phrase', prompt: 'Complète', code: '{{1}} vient de {{2}}.', blanks: [{ answers: ['could'] }, { answers: ["l'eau"] }] }) as T<'fill'>;
+    assert.equal(gradeFill(phrase, ['Could', 'l’eau']), 1);
+    assert.equal(gradeFill(phrase, ['can', "l'air"]), 0);
+    assert.equal(gradeFill(fill, ['LOGGER', 'synchronized Logger']), 0.5);
+  });
+
   it('puzzle : chaque ligne bien placée compte', () => {
     assert.equal(gradeOrder(order, ['a', 'b', 'c', 'd']), 1);
     assert.equal(gradeOrder(order, ['a', 'b', 'd', 'c']), 0.5);

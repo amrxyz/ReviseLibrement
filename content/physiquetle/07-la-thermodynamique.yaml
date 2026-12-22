@@ -43,6 +43,7 @@ questions:
     origin: redige
     prompt: 27 °C en kelvins (arrondi) ?
     answer: 300
+    tolerance: 0.2
     unit: K
     explanation: 27 + 273.
   - id: physiquetle.la-thermodynamique.q2

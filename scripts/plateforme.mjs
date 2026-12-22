@@ -1,5 +1,6 @@
 // Prépare le contenu de ta plateforme. Rien n'est effacé : ce qui sort du site est déplacé dans data/corbeille/.
 //
+//   node scripts/plateforme.mjs suivant                               où on en est, et la prochaine chose à faire
 //   node scripts/plateforme.mjs etat
 //   node scripts/plateforme.mjs garder <niveau|matière>... [--oui]     ex. garder 3e 2de   ·   garder maths1re nsi1re
 //   node scripts/plateforme.mjs vider [--oui]                          retire tout le contenu fourni
@@ -7,7 +8,7 @@
 //   node scripts/plateforme.mjs visite                                 après avoir ajouté des cours
 //
 // Sans --oui, « garder » et « vider » montrent seulement ce qu'ils feraient.
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -15,9 +16,9 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const fail = (message) => { console.error(message); process.exit(1); };
 
-let parse;
-try { ({ parse } = createRequire(join(root, 'server', 'package.json'))('yaml')); }
-catch { fail('Dépendances absentes : lance « npm install » d’abord.'); }
+// « suivant » doit répondre même avant « npm install » : la lecture YAML n'est chargée qu'au besoin.
+let parse = null;
+try { ({ parse } = createRequire(join(root, 'server', 'package.json'))('yaml')); } catch { /* dépendances absentes */ }
 
 const content = join(root, 'content');
 const yamlFiles = (dir) => (existsSync(dir) ? readdirSync(dir).filter((n) => n.endsWith('.yaml')).sort() : []);
@@ -143,11 +144,74 @@ function nom(args) {
   console.log(`Site nommé « ${name} ». Refais « npm run build ».`);
 }
 
+const walk = (dir) => (existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)])) : []);
+
+/** Réglage lu comme le serveur le fait : variable d'environnement, puis .env, puis défaut. */
+function reglage(key, def) {
+  if (process.env[key]) return process.env[key];
+  const file = join(root, '.env');
+  const line = existsSync(file) ? new RegExp(`^\\s*${key}\\s*=\\s*(.*?)\\s*$`, 'm').exec(readFileSync(file, 'utf8'))?.[1] : undefined;
+  return line ? line.replace(/^["']|["']$/g, '') : def;
+}
+
+/** Où en est la plateforme, constaté sur le disque et sur le serveur : aucune mémoire à tenir. */
+async function suivant() {
+  const lines = [];
+  let next = null;
+  /** ok = fait ; sinon la première action manquante devient la prochaine étape. */
+  const step = (ok, label, todo) => {
+    lines.push(`${ok ? '✓' : '→'} ${label}`);
+    if (!ok && !next) next = todo;
+  };
+
+  const [major, minor] = process.versions.node.split('.').map(Number);
+  step(major > 22 || (major === 22 && minor >= 18), `Node ${process.versions.node}`, 'Installer Node 22.18 ou plus récent (https://nodejs.org), rouvrir le terminal, relancer.');
+  step(!!parse, parse ? 'Dépendances installées' : 'Dépendances absentes', 'npm install');
+
+  if (parse) {
+    const list = subjects();
+    const chapters = list.reduce((n, s) => n + s.chapters, 0);
+    step(list.length > 0, `${list.length} matière(s), ${chapters} fiche(s)`, 'Aucune matière : copier les cours dans sources/<matière>/, créer content/subjects/<id>.yaml (étape 3 du guide).');
+
+    const sources = resolve(root, reglage('SOURCES_DIR', 'sources'));
+    const folders = existsSync(sources) ? readdirSync(sources, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name) : [];
+    const declared = new Map(list.map((s) => [read(join(content, 'subjects', s.file)).sourceDir, s]).filter(([d]) => d));
+    const orphans = folders.filter((f) => !declared.has(f) && walk(join(sources, f)).length);
+    if (orphans.length) step(false, `Documents sans matière : ${orphans.join(', ')}`, `Créer la matière de chaque dossier (content/subjects/<id>.yaml avec sourceDir: "${orphans[0]}").`);
+    const cache = resolve(root, reglage('CACHE_DIR', 'data/cache'));
+    const unread = [...declared].filter(([d, s]) => folders.includes(d) && !existsSync(join(cache, `${s.id}.json`))).map(([, s]) => s.id);
+    if (unread.length) step(false, `Documents pas encore lus : ${unread.join(', ')}`, 'npm run ingest');
+    const empty = list.filter((s) => !s.chapters).map((s) => s.id);
+    if (empty.length) step(false, `Matières sans fiche : ${empty.join(', ')}`, 'Rédiger les fiches (étape 3 du guide), puis npm run content:check.');
+  }
+
+  const built = join(root, 'web', 'dist', 'index.html');
+  const age = (f) => (existsSync(f) ? statSync(f).mtimeMs : 0);
+  const fresh = age(built) > 0 && ![join(root, 'web', 'index.html'), ...walk(join(root, 'web', 'src'))].some((f) => age(f) > age(built));
+  step(fresh, age(built) ? (fresh ? 'Site construit' : 'Site à reconstruire (il a changé depuis)') : 'Site pas encore construit', 'npm run build');
+
+  const url = `http://127.0.0.1:${reglage('PORT', '4000')}`;
+  let auth = null;
+  try {
+    const r = await fetch(`${url}/api/auth/config`, { signal: AbortSignal.timeout(1500) });
+    auth = r.ok ? await r.json() : null;
+  } catch { /* serveur éteint */ }
+  step(!!auth, auth ? `Site en marche : ${url}` : 'Site éteint', 'npm start   (laisser cette fenêtre ouverte)');
+  if (auth) step(!auth.bootstrap, auth.bootstrap ? 'Aucun compte' : 'Compte administrateur créé', `La personne ouvre ${url} et crée SON compte (le premier devient administrateur).`);
+
+  const notes = join(root, 'data', 'parcours.md');
+  console.log(lines.join('\n'));
+  if (existsSync(notes)) console.log(`\nChoix déjà notés (data/parcours.md) :\n${readFileSync(notes, 'utf8').trim()}`);
+  console.log(`\nProchaine étape : ${next ?? 'la plateforme tourne. Ajouter un cours (étape 3), ou la mettre en ligne (étape 6).'}`);
+}
+
 const [command, ...args] = process.argv.slice(2);
 const apply = args.includes('--oui');
 const targets = args.filter((a) => a !== '--oui');
 
-if (command === 'etat') etat();
+if (command === 'suivant') await suivant();
+else if (!parse) fail('Dépendances absentes : lance « npm install » d’abord.');
+else if (command === 'etat') etat();
 else if (command === 'vider') retirer(new Set(), apply);
 else if (command === 'garder') {
   if (!targets.length) fail('Indique au moins un niveau ou une matière (voir « etat »).');
@@ -157,4 +221,4 @@ else if (command === 'garder') {
   retirer(new Set(list.filter((s) => targets.includes(s.level) || targets.includes(s.id)).map((s) => s.id)), apply);
 } else if (command === 'nom') nom(args);
 else if (command === 'visite') visite();
-else fail('Commandes : etat, garder <niveau|matière>…, vider, nom "<nom>", visite. Détails en tête de scripts/plateforme.mjs.');
+else fail('Commandes : suivant, etat, garder <niveau|matière>…, vider, nom "<nom>", visite. Détails en tête de scripts/plateforme.mjs.');

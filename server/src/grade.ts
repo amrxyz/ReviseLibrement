@@ -39,10 +39,14 @@ export function grade(q: Question, response: unknown): GradeResult {
       return { correct: ok, score: ok ? 1 : 0, expected: q.answer };
     }
     case 'numeric': {
-      const x = parseNumber(response);
+      // « 5 cm » vaut « 5 » quand la question demande des cm.
+      const unit = q.unit?.replace(/\s/g, '').toLowerCase();
+      const typed = typeof response === 'string' ? response.replace(/\s/g, '') : response;
+      const x = parseNumber(unit && typeof typed === 'string' && typed.toLowerCase().endsWith(unit) ? typed.slice(0, -unit.length) : typed);
       if (x === null) return { ...WRONG, expected: q.answer };
       const abs = q.tolerance ?? 0;
-      const rel = q.relTolerance ?? (q.tolerance === undefined ? 0.01 : 0);
+      // Sans tolérance écrite : un entier (année, effectif…) se donne exactement, un décimal à 1 % près (arrondi).
+      const rel = q.relTolerance ?? (q.tolerance === undefined && !Number.isInteger(q.answer) ? 0.01 : 0);
       const tol = Math.max(abs, rel * Math.abs(q.answer), 1e-9);
       const ok = Math.abs(x - q.answer) <= tol;
       return { correct: ok, score: ok ? 1 : 0, expected: q.answer };

@@ -40,6 +40,16 @@ describe('correction des questions', () => {
     assert.equal(grade(zero, 0).correct, true);
   });
 
+  it('numérique : un entier se donne exactement, et l’unité tapée est acceptée', () => {
+    const year: Question = { ...base, type: 'numeric', answer: 1792 };
+    assert.equal(grade(year, '1792').correct, true);
+    assert.equal(grade(year, '1793').correct, false);
+    const length: Question = { ...base, type: 'numeric', answer: 5, unit: 'cm' };
+    assert.equal(grade(length, '5 cm').correct, true);
+    assert.equal(grade(length, '5CM').correct, true);
+    assert.equal(grade(length, '5 m').correct, false);
+  });
+
   it('texte à trous : insensible à la casse et aux accents', () => {
     const q: Question = { ...base, type: 'cloze', answers: ['Hessienne'] };
     assert.equal(grade(q, ' hessiênne ').correct, true);

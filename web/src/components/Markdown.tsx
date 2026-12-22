@@ -73,6 +73,9 @@ function fixMathFence(line: string): string[] {
     const inner = body.slice(2, -2).trim();
     return inner ? [`${fence}$$`, `${indent}${inner}`, `${fence}$$`] : [line];
   }
+  // « $$formule$$ suite de la phrase » : la formule prend son paragraphe, la suite reprend après.
+  const lead = fences === 2 ? /^\$\$(.+?)\$\$\s*(\S.*)$/.exec(body) : null;
+  if (lead) return [`${fence}$$`, `${indent}${lead[1]!.trim()}`, `${fence}$$`, `${indent}${lead[2]}`];
   // Ouverture collée au début du calcul.
   if (body.startsWith('$$')) return [`${fence}$$`, `${indent}${body.slice(2)}`];
   // Fermeture collée à la fin du calcul.

@@ -5,7 +5,7 @@
 /* Formes minimales des tâches (voir `Task` dans api.ts, qui leur est structurellement identique) :
    ce fichier n'importe rien, pour que le serveur de tests puisse le charger tel quel. */
 export interface ChoiceTask { type: 'choice'; choices: string[]; answers: number[] }
-export interface FillTask { type: 'fill'; blanks: { answers: string[]; options?: string[] }[] }
+export interface FillTask { type: 'fill'; language?: string; blanks: { answers: string[]; options?: string[] }[] }
 export interface OrderTask { type: 'order'; items: string[] }
 export interface MatchTask { type: 'match'; pairs: { left: string; right: string }[] }
 export type Task = ChoiceTask | FillTask | OrderTask | MatchTask;
@@ -59,8 +59,20 @@ export function gradeChoice(task: ChoiceTask, picked: number[]): number {
   return Math.max(0, (hits - wrong) / right.size);
 }
 
+/**
+ * Un trou est-il juste ? L'apostrophe typographique des téléphones (’) vaut l'apostrophe droite.
+ * Du code garde sa casse ; une phrase ordinaire (`language: phrase`) accepte la majuscule.
+ */
+export function blankOk(language: string | undefined, answers: readonly string[], value: string): boolean {
+  const norm = (s: string) => {
+    const t = normalizeCode(s.replace(/[’‘]/g, "'"));
+    return language === 'phrase' ? t.toLowerCase() : t;
+  };
+  return answers.some((a) => norm(a) === norm(value));
+}
+
 export function gradeFill(task: FillTask, values: string[]): number {
-  const ok = task.blanks.filter((b, i) => b.answers.some((a) => normalizeCode(a) === normalizeCode(values[i] ?? ''))).length;
+  const ok = task.blanks.filter((b, i) => blankOk(task.language, b.answers, values[i] ?? '')).length;
   return ok / task.blanks.length;
 }
 

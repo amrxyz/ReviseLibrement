@@ -1,6 +1,6 @@
 // Essai de bout en bout contre un Worker lancé (wrangler dev ou déployé) :
 //   node scripts/smoke-worker.mjs http://127.0.0.1:8787 <INVITE_CODE> [--pdf "dossier/fichier.pdf"]
-// Crée un compte jetable, lit du contenu, répond à une carte, vérifie l'isolation et la protection des PDF.
+// Crée un compte jetable, lit du contenu, répond à une question, vérifie l'isolation et la protection des PDF.
 const [base, invite] = process.argv.slice(2);
 const pdf = process.argv.includes('--pdf') ? process.argv[process.argv.indexOf('--pdf') + 1] : null;
 if (!base) { console.error('usage : smoke-worker.mjs <url> <code d\'invitation> [--pdf sujet/fichier.pdf]'); process.exit(2); }
@@ -30,7 +30,7 @@ const username = `smoke${stamp}`.slice(0, 24);
 
 check('santé', (await api('/api/health')).status === 200);
 check('API protégée sans session', (await api('/api/subjects', { jar: false })).status === 401);
-check('PDF refusé sans session', (await api('/api/sources/philo/x.pdf', { jar: false })).status === 401);
+check('PDF refusé sans session', (await api('/api/sources/matiere/x.pdf', { jar: false })).status === 401);
 
 const reg = await api('/api/auth/register', { method: 'POST', body: { username, password: 'Zq9!vTrp4Wm2xLe', inviteCode: invite } });
 const regBody = await reg.json().catch(() => ({}));
@@ -40,18 +40,21 @@ const me = await (await api('/api/auth/me')).json();
 check('session ouverte (cookie)', me.user?.username === username, JSON.stringify(me));
 
 const subjects = await (await api('/api/subjects')).json();
-check('matières chargées', subjects.subjects?.length >= 12, `${subjects.subjects?.length}`);
-const sub = subjects.subjects.find((s) => s.id === 'philo') ?? subjects.subjects[0];
+check('matières chargées', subjects.subjects?.length >= 1, `${subjects.subjects?.length}`);
+const sub = subjects.subjects.find((s) => s.stats.counts.chapters > 0) ?? subjects.subjects[0];
 const detail = await (await api(`/api/subjects/${sub.id}`)).json();
 check('chapitres de la matière', detail.chapters?.length > 0);
 const ch = await (await api(`/api/chapters/${detail.chapters[0].id}`)).json();
-check('chapitre complet', ch.chapter?.sections?.length > 0 && ch.chapter?.cards?.length > 0);
-const search = await (await api('/api/search?q=pythagore')).json();
+check('chapitre complet', ch.chapter?.sections?.length > 0);
+// Un mot du titre du chapitre lu : la recherche vaut pour n'importe quel contenu.
+const word = String(ch.chapter.title).split(/[^\p{L}]+/u).sort((a, b) => b.length - a.length)[0];
+const search = await (await api(`/api/search?q=${encodeURIComponent(word)}`)).json();
 check('recherche plein texte', search.results?.length > 0);
 
-const card = ch.chapter.cards[0];
-const rev = await api('/api/review', { method: 'POST', body: { itemId: card.id, rating: 3 } });
-check('réponse à une carte (écriture en base)', rev.status === 200, `HTTP ${rev.status} ${await rev.text()}`);
+const quiz = await (await api(`/api/quiz/session?subject=${sub.id}`)).json();
+const question = quiz.questions?.[0];
+const rev = await api('/api/quiz/answer', { method: 'POST', body: { questionId: question?.id, response: 0 } });
+check('réponse à une question (écriture en base)', rev.status === 200, `HTTP ${rev.status} ${await rev.text()}`);
 const plan = await api('/api/plan');
 check('plan du jour', plan.status === 200);
 check('classement', (await api('/api/leaderboard')).status === 200);
@@ -70,7 +73,7 @@ if (pdf) {
   const part = await api(url, { headers: { range: 'bytes=0-99' } });
   check('PDF par morceaux (206)', part.status === 206 && (await part.arrayBuffer()).byteLength === 100, `HTTP ${part.status}`);
 }
-check('traversée de dossier refusée', (await api('/api/sources/philo/..%2f..%2fsecret.pdf')).status === 404);
+check('traversée de dossier refusée', (await api(`/api/sources/${sub.id}/..%2f..%2fsecret.pdf`)).status === 404);
 
 const out = await api('/api/auth/logout', { method: 'POST' });
 check('déconnexion', out.status === 200);

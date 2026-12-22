@@ -14,15 +14,29 @@ Plateforme de révision gratuite pour le collège et le lycée : fiches de cours
 
 ## Créer ta plateforme avec tes cours
 
-Le dépôt contient un skill pour [Claude Code](https://claude.com/claude-code) : Claude te demande ce que tu veux (les classes fournies, tes propres cours, ou les deux), rédige les fiches et les exercices, vérifie, lance le site et t'aide à le mettre en ligne.
+Le dépôt contient un guide pour assistant IA : il te pose les questions, rédige les fiches et les exercices à partir de tes cours, vérifie, lance le site et t'aide à le mettre en ligne, **étape par étape**.
 
-**Avec le dépôt cloné** : ouvre le dossier dans Claude Code et demande « crée ma plateforme » (ou tape `/creer-ma-plateforme`).
+**Avec [Claude Code](https://claude.com/claude-code), dépôt cloné** : ouvre le dossier et demande « crée ma plateforme » (ou tape `/creer-ma-plateforme`).
 
-**Sans l'avoir cloné**, installe le plugin, puis demande « crée ma plateforme » :
+**Avec Claude Code, sans rien cloner** : installe le plugin, puis demande « crée ma plateforme ». Dans la discussion (application ou terminal) :
+
+```text
+/plugin marketplace add amrxyz/ReviseLibrement
+/plugin install reviselibre@reviselibre
+```
+
+**Avec un autre assistant** (Codex, Gemini, Cursor, opencode…) qui sait lire des fichiers et lancer des commandes, colle-lui ceci :
+
+```text
+Clone https://github.com/amrxyz/ReviseLibrement.git, lis AGENTS.md et guide-moi pas à pas pour créer ma plateforme de révision.
+```
+
+Avec une simple discussion sans terminal, donne-lui le contenu de [SKILL.md](.claude/skills/creer-ma-plateforme/SKILL.md) : il te dictera les commandes une par une.
+
+Perdu en route ? Cette commande dit où tu en es et quoi faire ensuite :
 
 ```bash
-claude plugin marketplace add amrxyz/ReviseLibrement
-claude plugin install reviselibre@reviselibre
+node scripts/plateforme.mjs suivant
 ```
 
 À la main, les mêmes outils :

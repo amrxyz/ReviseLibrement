@@ -232,6 +232,8 @@ a.ledger__row:hover { background: var(--subject-wash); text-decoration: none; }
 .sources .link-btn:hover { color: var(--blue); text-decoration: underline; }
 .sources td .badge { vertical-align: middle; }
 @container (max-width: 520px) { .sources th, .sources td { padding-inline: 14px; } }
+/* Sur téléphone, un tableau trop large (comptes) défile dans son cadre au lieu d'élargir la page. */
+@media (max-width: 600px) { .sources { display: block; overflow-x: auto; } }
 
 /* ───────── Séance de cartes ───────── */
 .study { display: grid; gap: var(--s-4); }

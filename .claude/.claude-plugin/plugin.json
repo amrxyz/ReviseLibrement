@@ -1,0 +1,8 @@
+{
+  "name": "reviselibre",
+  "version": "0.2.0",
+  "description": "Créer sa propre plateforme de révision avec ses cours, guidé pas à pas.",
+  "author": { "name": "amrxyz" },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "skills": "./skills/"
+}

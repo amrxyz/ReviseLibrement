@@ -76,6 +76,7 @@ questions:
     origin: redige
     prompt: "Carbone 14 : âge approximatif, en années, s'il reste la moitié ?"
     answer: 5730
+    tolerance: 40
     explanation: Une demi-vie.
 exercises:
   - id: physiquetle.la-radioactivite.ex1

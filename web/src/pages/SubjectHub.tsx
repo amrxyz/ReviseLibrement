@@ -50,6 +50,9 @@ export function SubjectShell() {
   // Matière introuvable (hors connexion sans téléchargement, serveur en panne) : les onglets ont besoin de ses données, on l'explique
   // au lieu de laisser un écran blanc. Les pages de contenu (fiche, exercice…) se lisent sans l'enveloppe.
   if (subjectId && q.error && here.startsWith('/matieres/')) {
+    if ((q.error as { status?: number }).status === 404) {
+      return <div className="page page--narrow"><ErrorNote error={q.error} /></div>;
+    }
     return (
       <div className="page page--narrow">
         <Notice tone="amber" icon="cloudOff" title="Cette matière n'est pas disponible pour l'instant">

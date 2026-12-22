@@ -1,8 +1,8 @@
 {
   "name": "reviselibre",
   "description": "Créer sa propre plateforme de révision avec ses cours.",
-  "owner": { "name": "ReviseLibre" },
+  "owner": { "name": "amrxyz" },
   "plugins": [
-    { "name": "reviselibre", "source": "./", "description": "Skill « creer-ma-plateforme » : ta plateforme de révision avec tes cours." }
+    { "name": "reviselibre", "source": "./.claude", "description": "Skill « creer-ma-plateforme » : ta plateforme de révision avec tes cours, pas à pas." }
   ]
 }
