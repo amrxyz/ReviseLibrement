@@ -1,4 +1,6 @@
 import { serve } from '@hono/node-server';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { buildApp } from './app.ts';
 import { purgeExpiredSessions } from './auth/session.ts';
 import { purgeMcp } from './mcp/access.ts';
@@ -33,6 +35,7 @@ const server = serve({ fetch: app.fetch, port: config.port, hostname: config.hos
         : '  inscription fermée : les comptes se créent depuis la page Administration'
   );
   for (const w of configWarnings()) console.warn(`  ⚠ ${w}`);
+  if (!existsSync(join(config.webDist, 'index.html'))) console.warn('  ⚠ Site pas construit : les pages répondront « 404 ». Arrête (Ctrl+C), lance « npm run build », puis « npm start ».');
 });
 
 /**

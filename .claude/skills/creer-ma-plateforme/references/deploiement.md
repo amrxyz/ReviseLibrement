@@ -11,7 +11,7 @@ Choisis avec la personne, du plus simple au plus exposé. Ce qui est « non test
 
 ## Sur le réseau de la maison
 
-Dans `.env` : `HOST=0.0.0.0`, puis redémarrer. L'adresse est `http://<IP de l'ordinateur>:4000`. Le trafic passe en clair : réseau de confiance seulement, et ne redirige jamais ce port depuis la box.
+Dans `.env` : `HOST=0.0.0.0`, puis redémarrer. L'adresse est `http://<IP de l'ordinateur>:4000` : trouve-la toi-même (`ipconfig` sous Windows, ligne « Adresse IPv4 » de la carte Wi-Fi) et donne-lui l'adresse complète à taper sur le téléphone. Windows peut demander d'autoriser Node dans le pare-feu : accepter pour les réseaux **privés** seulement. Le trafic passe en clair : réseau de confiance seulement, et ne redirige jamais ce port depuis la box.
 
 **Crée le compte administrateur avant d'ouvrir le site aux autres** : le premier compte créé est administrateur.
 

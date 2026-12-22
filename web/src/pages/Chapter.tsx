@@ -93,11 +93,18 @@ export function ChapterPage() {
       {!ch.sections.length && !ch.videos.length && ch.exercises.length > 0
         ? <Exercises chapter={ch} />
         : <Fiche chapter={ch} subjectId={subject.id} code={subject.code} />}
-      {/* Fiche d'exo type tirée des annales : la méthode, puis les vrais exercices, à faire avec le sujet d'origine à côté. */}
-      {ch.label === 'Annales' && ch.sections.length > 0 && ch.exercises.length > 0 && (
+      {/* Sous le texte, les exercices de la fiche. Fiche d'exo type tirée des annales : ce sont les vrais exercices,
+          à faire avec le sujet d'origine à côté. */}
+      {(ch.sections.length > 0 || ch.videos.length > 0) && ch.exercises.length > 0 && (
         <section className="annale-exos" aria-labelledby="annale-exos">
-          <h2 id="annale-exos"><Icon name="exam" /> Les {ch.exercises.length} exercices des annales</h2>
-          <p className="muted">Chacun s’ouvre avec le sujet d’origine en PDF sur le côté ; le corrigé reste caché tant que tu ne le demandes pas.</p>
+          {ch.label === 'Annales' ? (
+            <>
+              <h2 id="annale-exos"><Icon name="exam" /> Les {ch.exercises.length} exercices des annales</h2>
+              <p className="muted">Chacun s’ouvre avec le sujet d’origine en PDF sur le côté ; le corrigé reste caché tant que tu ne le demandes pas.</p>
+            </>
+          ) : (
+            <h2 id="annale-exos"><Icon name="exercise" /> Pour t’entraîner</h2>
+          )}
           <Exercises chapter={ch} />
         </section>
       )}

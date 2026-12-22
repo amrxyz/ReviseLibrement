@@ -96,6 +96,23 @@ Sous `exercises:` dans la fiche.
     final: "La réponse en une ligne"
 ```
 
+Les exercices d'une fiche s'affichent en bas de celle-ci (« Pour t'entraîner »).
+
+Deux champs facultatifs :
+
+- `tags: ["entrainement"]` : exercice que tu ajoutes, en plus de ceux du cours ou des TD. Il est rangé dans l'onglet « Exos supp » de la matière.
+- `guide` : la marche à suivre, question par question, qu'on peut afficher pendant l'exercice. 2 à 10 étapes par question, chacune avec `do` (l'action) et, si utile, `check` (ce qu'on doit trouver).
+
+```yaml
+    guide:
+      - q: "1"
+        title: "Classer chaque acte"
+        steps:
+          - do: "Repère qui prend l'acte."
+          - do: "Demande-toi s'il crée, applique ou fait respecter la règle."
+            check: "Voter une loi crée la règle."
+```
+
 Mets `trust: non_verifie` si rien n'a contrôlé la solution. `relu` veut dire qu'une personne l'a relue : ne le mets pas de ta propre initiative.
 
 ### Les quatre tâches qui se corrigent seules

@@ -33,6 +33,8 @@ Clone https://github.com/amrxyz/ReviseLibrement.git, lis AGENTS.md et guide-moi 
 
 Avec une simple discussion sans terminal, donne-lui le contenu de [SKILL.md](.claude/skills/creer-ma-plateforme/SKILL.md) : il te dictera les commandes une par une.
 
+Une fois installé, un double-clic sur `Lancer.bat` (Windows) ou `Lancer.command` (Mac) rallume le site et ouvre le navigateur.
+
 Perdu en route ? Cette commande dit où tu en es et quoi faire ensuite :
 
 ```bash

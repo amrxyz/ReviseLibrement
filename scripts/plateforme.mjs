@@ -1,6 +1,7 @@
 // Prépare le contenu de ta plateforme. Rien n'est effacé : ce qui sort du site est déplacé dans data/corbeille/.
 //
 //   node scripts/plateforme.mjs suivant                               où on en est, et la prochaine chose à faire
+//   node scripts/plateforme.mjs lancer                                construit au besoin, démarre, ouvre le navigateur
 //   node scripts/plateforme.mjs etat
 //   node scripts/plateforme.mjs garder <niveau|matière>... [--oui]     ex. garder 3e 2de   ·   garder maths1re nsi1re
 //   node scripts/plateforme.mjs vider [--oui]                          retire tout le contenu fourni
@@ -9,6 +10,7 @@
 //
 // Sans --oui, « garder » et « vider » montrent seulement ce qu'ils feraient.
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs';
+import { spawn, spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -112,6 +114,18 @@ function retirer(kept, apply) {
   console.log(`Déplacé dans ${relative(root, backup)} (à supprimer toi-même quand tu n’en as plus besoin).`);
 }
 
+/** Nom sous l'icône : 12 caractères au plus, coupés entre deux mots. */
+function shortName(name) {
+  if (name.length <= 12) return name;
+  let out = '';
+  for (const word of name.split(/\s+/).reverse()) {
+    const next = out ? `${word} ${out}` : word;
+    if (next.length > 12) break;
+    out = next;
+  }
+  return out.replace(/^(de|du|des|la|le|les|et|&)\s+/i, '') || name.slice(0, 12);
+}
+
 function nom(args) {
   const options = {};
   const rest = [];
@@ -139,9 +153,11 @@ function nom(args) {
 
   const manifestFile = join(root, 'web', 'public', 'manifest.webmanifest');
   const manifest = JSON.parse(readFileSync(manifestFile, 'utf8'));
-  Object.assign(manifest, { name, description: site.accroche }, manifest.short_name ? { short_name: name.slice(0, 12) } : {});
+  Object.assign(manifest, { name, description: site.accroche }, manifest.short_name ? { short_name: shortName(name) } : {});
   writeFileSync(manifestFile, JSON.stringify(manifest, null, 2) + '\n');
   console.log(`Site nommé « ${name} ». Refais « npm run build ».`);
+  const old = ['accroche', 'intro'].filter((k) => /coll[eè]ge|lyc[eé]e/i.test(site[k]));
+  if (old.length) console.log(`Attention : ${old.map((k) => `--${k}`).join(' et ')} parle(nt) encore du collège et du lycée (« ${site[old[0]]} »). Si le contenu a changé, relance avec ${old.map((k) => `--${k} "…"`).join(' ')}.`);
 }
 
 const walk = (dir) => (existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)])) : []);
@@ -152,6 +168,47 @@ function reglage(key, def) {
   const file = join(root, '.env');
   const line = existsSync(file) ? new RegExp(`^\\s*${key}\\s*=\\s*(.*?)\\s*$`, 'm').exec(readFileSync(file, 'utf8'))?.[1] : undefined;
   return line ? line.replace(/^["']|["']$/g, '') : def;
+}
+
+/** Le site compilé existe-t-il, et est-il plus récent que ses sources ? */
+function construction() {
+  const age = (f) => (existsSync(f) ? statSync(f).mtimeMs : 0);
+  const at = age(join(root, 'web', 'dist', 'index.html'));
+  const sources = [join(root, 'web', 'index.html'), ...walk(join(root, 'web', 'src')), ...walk(join(root, 'web', 'public'))];
+  return { built: at > 0, fresh: at > 0 && !sources.some((f) => age(f) > at) };
+}
+
+/** Le double-clic de la personne (Lancer.bat, Lancer.command) : tout ce qu'il faut pour avoir le site à l'écran. */
+async function lancer() {
+  const run = (command) => {
+    if (spawnSync(command, { cwd: root, stdio: 'inherit', shell: true }).status !== 0) fail(`« ${command} » a échoué : le message est juste au-dessus.`);
+  };
+  const url = `http://127.0.0.1:${reglage('PORT', '4000')}`;
+  const answers = async (path) => {
+    try { return (await fetch(url + path, { signal: AbortSignal.timeout(1500) })).ok; } catch { return false; }
+  };
+  const openBrowser = () => {
+    console.log(`\nTon site : ${url}`);
+    if (process.env.SANS_NAVIGATEUR) return;
+    const command = process.platform === 'win32' ? `start "" "${url}"` : process.platform === 'darwin' ? `open "${url}"` : `xdg-open "${url}"`;
+    spawn(command, { shell: true, stdio: 'ignore' }).on('error', () => {});
+  };
+
+  if (!parse) run('npm install');
+  if (await answers('/api/health')) {
+    if (await answers('/')) { console.log('Le site tourne déjà.'); openBrowser(); return; }
+    fail(`Un serveur tourne déjà sur ${url} sans les pages : ferme sa fenêtre, puis relance.`);
+  }
+  if (!construction().fresh) run('npm run build');
+
+  console.log('Démarrage… Garde cette fenêtre ouverte : la fermer éteint le site.');
+  const server = spawn('npm start', { cwd: root, stdio: 'inherit', shell: true });
+  server.on('exit', (code) => process.exit(code ?? 0));
+  for (let i = 0; i < 120; i++) {
+    await new Promise((done) => setTimeout(done, 500));
+    if (await answers('/')) { openBrowser(); return; }
+  }
+  console.log(`Le site ne répond pas encore : ouvre ${url} dans quelques instants.`);
 }
 
 /** Où en est la plateforme, constaté sur le disque et sur le serveur : aucune mémoire à tenir. */
@@ -167,6 +224,8 @@ async function suivant() {
   const [major, minor] = process.versions.node.split('.').map(Number);
   step(major > 22 || (major === 22 && minor >= 18), `Node ${process.versions.node}`, 'Installer Node 22.18 ou plus récent (https://nodejs.org), rouvrir le terminal, relancer.');
   step(!!parse, parse ? 'Dépendances installées' : 'Dépendances absentes', 'npm install');
+  const chosen = existsSync(join(root, 'data', 'parcours.md')) || JSON.parse(readFileSync(join(root, 'web', 'src', 'site.json'), 'utf8')).nom !== 'ReviseLibre';
+  step(chosen, chosen ? 'Choix de la personne connus' : 'Choix pas encore demandés', 'Étape 2 : demander à la personne ce qu’elle veut, puis le noter dans data/parcours.md.');
 
   if (parse) {
     const list = subjects();
@@ -185,19 +244,22 @@ async function suivant() {
     if (empty.length) step(false, `Matières sans fiche : ${empty.join(', ')}`, 'Rédiger les fiches (étape 3 du guide), puis npm run content:check.');
   }
 
-  const built = join(root, 'web', 'dist', 'index.html');
-  const age = (f) => (existsSync(f) ? statSync(f).mtimeMs : 0);
-  const fresh = age(built) > 0 && ![join(root, 'web', 'index.html'), ...walk(join(root, 'web', 'src'))].some((f) => age(f) > age(built));
-  step(fresh, age(built) ? (fresh ? 'Site construit' : 'Site à reconstruire (il a changé depuis)') : 'Site pas encore construit', 'npm run build');
+  const { built, fresh } = construction();
+  step(fresh, built ? (fresh ? 'Site construit' : 'Site à reconstruire (il a changé depuis)') : 'Site pas encore construit', 'npm run build');
 
   const url = `http://127.0.0.1:${reglage('PORT', '4000')}`;
+  const get = (path) => fetch(url + path, { signal: AbortSignal.timeout(1500) });
   let auth = null;
+  let pages = false;
   try {
-    const r = await fetch(`${url}/api/auth/config`, { signal: AbortSignal.timeout(1500) });
+    const r = await get('/api/auth/config');
     auth = r.ok ? await r.json() : null;
+    // Un serveur lancé avant « npm run build » répond à l'API mais pas aux pages.
+    pages = !!auth && (await get('/')).ok;
   } catch { /* serveur éteint */ }
-  step(!!auth, auth ? `Site en marche : ${url}` : 'Site éteint', 'npm start   (laisser cette fenêtre ouverte)');
-  if (auth) step(!auth.bootstrap, auth.bootstrap ? 'Aucun compte' : 'Compte administrateur créé', `La personne ouvre ${url} et crée SON compte (le premier devient administrateur).`);
+  step(pages, pages ? `Site en marche : ${url}` : auth ? 'Serveur lancé sans les pages (404)' : 'Site éteint',
+    auth ? 'Arrêter le serveur (Ctrl+C), npm run build, puis npm start.' : 'npm start   (laisser cette fenêtre ouverte)');
+  if (pages) step(!auth.bootstrap, auth.bootstrap ? 'Aucun compte' : 'Compte administrateur créé', `La personne ouvre ${url} et crée SON compte (le premier devient administrateur).`);
 
   const notes = join(root, 'data', 'parcours.md');
   console.log(lines.join('\n'));
@@ -210,6 +272,7 @@ const apply = args.includes('--oui');
 const targets = args.filter((a) => a !== '--oui');
 
 if (command === 'suivant') await suivant();
+else if (command === 'lancer') await lancer();
 else if (!parse) fail('Dépendances absentes : lance « npm install » d’abord.');
 else if (command === 'etat') etat();
 else if (command === 'vider') retirer(new Set(), apply);
@@ -221,4 +284,4 @@ else if (command === 'garder') {
   retirer(new Set(list.filter((s) => targets.includes(s.level) || targets.includes(s.id)).map((s) => s.id)), apply);
 } else if (command === 'nom') nom(args);
 else if (command === 'visite') visite();
-else fail('Commandes : suivant, etat, garder <niveau|matière>…, vider, nom "<nom>", visite. Détails en tête de scripts/plateforme.mjs.');
+else fail('Commandes : suivant, lancer, etat, garder <niveau|matière>…, vider, nom "<nom>", visite. Détails en tête de scripts/plateforme.mjs.');
