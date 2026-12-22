@@ -4,6 +4,14 @@ Plateforme de révision gratuite pour le collège et le lycée : fiches de cours
 
 > **Projet indépendant, non officiel.** Les contenus d'exemple ont été écrits par une IA (Claude, d'Anthropic) et **n'ont pas été relus par un enseignant**. Relis-les avant de t'en servir avec des élèves.
 
+![Démonstration : choisir sa classe, ouvrir une matière, lire la fiche, répondre au QCM et faire un exercice corrigé automatiquement](docs/demo.gif)
+
+| Les matières d'une classe | Une fiche de cours |
+| :---: | :---: |
+| ![Les matières de quatrième](docs/captures/matieres.png) | ![La fiche sur le théorème de Pythagore](docs/captures/cours.png) |
+| **Un QCM expliqué** | **Un exercice corrigé tout seul** |
+| ![Une question de QCM avec sa correction](docs/captures/qcm.png) | ![Un exercice à trous noté 100 %](docs/captures/exercice.png) |
+
 ## Créer ta plateforme avec tes cours
 
 Le dépôt contient un skill pour [Claude Code](https://claude.com/claude-code) : Claude te demande ce que tu veux (les classes fournies, tes propres cours, ou les deux), rédige les fiches et les exercices, vérifie, lance le site et t'aide à le mettre en ligne.
