@@ -1,0 +1,66 @@
+id: svt3e.l-information-genetique
+subject: svt3e
+title: L'information génétique
+abstract: Chromosomes, gènes et ADN.
+order: 1
+part: Chapitre 1
+objectives:
+  - Situer l'information génétique.
+sections:
+  - id: ou-est-elle
+    title: Où est-elle ?
+    kind: notion
+    body: |
+      Dans le **noyau** des cellules, sur les **chromosomes**, faits d'**ADN**.
+  - id: les-nombres-a-connaitre
+    title: Les nombres à connaître
+    kind: formule
+    body: |
+      Une cellule humaine (hors cellules reproductrices) contient **23 paires** de chromosomes, soit **46**. La 23e paire détermine le sexe : XX (femme), XY (homme).
+  - id: genes-et-alleles
+    title: Gènes et allèles
+    kind: notion
+    body: |
+      Un **gène** est une portion de chromosome qui porte une information. Un même gène existe en plusieurs versions, les **allèles**.
+questions:
+  - id: svt3e.l-information-genetique.q1
+    type: numeric
+    origin: redige
+    prompt: Combien de chromosomes contient un spermatozoïde humain ?
+    answer: 23
+    explanation: Les cellules reproductrices n'en ont qu'un de chaque paire.
+  - id: svt3e.l-information-genetique.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un allèle ?
+    choices:
+      - Un chromosome entier
+      - Une cellule
+      - Une version d'un gène
+    answer: 2
+    explanation: Les allèles donnent des variations du caractère.
+  - id: svt3e.l-information-genetique.q3
+    type: tf
+    origin: redige
+    prompt: Les chromosomes sont situés dans le noyau.
+    answer: true
+    explanation: Chez les êtres humains, pour l'essentiel.
+exercises:
+  - id: svt3e.l-information-genetique.ex1
+    title: Du grand au petit
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus grand au plus petit.
+        items:
+          - Cellule
+          - Noyau
+          - Chromosome
+          - Gène
+    solution: |
+      Cellule, noyau, chromosome, gène.

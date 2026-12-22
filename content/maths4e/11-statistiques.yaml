@@ -1,0 +1,87 @@
+id: maths4e.statistiques
+subject: maths4e
+title: Statistiques
+abstract: Moyenne pondérée, médiane et étendue.
+order: 11
+part: Chapitre 11
+objectives:
+  - Calculer et interpréter des indicateurs.
+sections:
+  - id: la-moyenne-ponderee
+    title: La moyenne pondérée
+    kind: formule
+    body: |
+      Somme des (valeur × coefficient), divisée par la somme des coefficients.
+  - id: la-mediane
+    title: La médiane
+    kind: formule
+    body: |
+      Valeur qui partage la série **rangée** en deux groupes de même effectif. Avec un nombre pair de valeurs, on prend souvent la moyenne des deux valeurs centrales.
+  - id: l-etendue
+    title: L'étendue
+    kind: formule
+    body: |
+      Plus grande valeur − plus petite.
+  - id: interpreter
+    title: Interpréter
+    kind: methode
+    body: |
+      La médiane est peu sensible à une valeur extrême, contrairement à la moyenne.
+questions:
+  - id: maths4e.statistiques.q1
+    type: numeric
+    origin: redige
+    prompt: Médiane de 3, 9, 5, 12, 7 ?
+    answer: 7
+    explanation: "Rangée : 3, 5, 7, 9, 12."
+  - id: maths4e.statistiques.q2
+    type: numeric
+    origin: redige
+    prompt: Étendue de 8, 15, 11, 4 ?
+    answer: 11
+    explanation: 15 − 4.
+  - id: maths4e.statistiques.q3
+    type: numeric
+    origin: redige
+    prompt: Moyenne de 10 (coefficient 1) et 16 (coefficient 2) ?
+    answer: 14
+    explanation: (10 + 32) ÷ 3.
+  - id: maths4e.statistiques.q4
+    type: tf
+    origin: redige
+    prompt: Il faut ranger les valeurs avant de chercher la médiane.
+    answer: true
+    explanation: Indispensable.
+  - id: maths4e.statistiques.q5
+    type: mcq
+    origin: redige
+    prompt: Quel indicateur change le plus avec une valeur très grande isolée ?
+    choices:
+      - La médiane
+      - L'effectif des autres
+      - La moyenne
+    answer: 2
+    explanation: La médiane résiste mieux.
+exercises:
+  - id: maths4e.statistiques.ex1
+    title: La série
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Notes : 6, 14, 9, 17, 10, 12."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Étendue : {{1}}
+          Médiane : {{2}}
+        blanks:
+          - answers:
+              - "11"
+          - answers:
+              - "11"
+    solution: |
+      Rangées : 6, 9, 10, 12, 14, 17. Étendue $17 - 6 = 11$ ; médiane $(10 + 12) \div 2 = 11$.

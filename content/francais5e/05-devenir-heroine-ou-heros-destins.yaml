@@ -1,0 +1,96 @@
+id: francais5e.devenir-heroine-ou-heros-destins
+subject: francais5e
+title: "Devenir héroïne ou héros : destins romanesques"
+abstract: Le chevalier et la quête dans le roman.
+order: 5
+part: Chapitre 5
+objectives:
+  - Reconnaître les qualités et les épreuves d'un héros.
+sections:
+  - id: le-heros
+    title: Le héros
+    kind: notion
+    body: |
+      Personnage principal, souvent **exceptionnel**, qui grandit à travers des **épreuves**.
+  - id: au-moyen-age
+    title: Au Moyen Âge
+    kind: exemple
+    body: |
+      La *Chanson de Roland* est une épopée (chanson de geste). Au XIIe siècle, **Chrétien de Troyes** écrit des romans de chevalerie : *Yvain*, *Lancelot*, *Perceval*, liés à la cour du roi **Arthur**.
+  - id: l-ideal-chevaleresque
+    title: L'idéal chevaleresque
+    kind: notion
+    body: |
+      **Bravoure**, **loyauté** envers son seigneur, protection des faibles et **courtoisie** envers la dame.
+  - id: la-quete
+    title: La quête
+    kind: methode
+    body: |
+      Un départ, des obstacles (combats, êtres merveilleux), une réussite ou un échec, un héros transformé.
+questions:
+  - id: francais5e.devenir-heroine-ou-heros-destins.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Yvain ou le Chevalier au lion » ?
+    choices:
+      - Molière
+      - Chrétien de Troyes
+      - Victor Hugo
+    answer: 1
+    explanation: Au XIIe siècle.
+  - id: francais5e.devenir-heroine-ou-heros-destins.q2
+    type: mcq
+    origin: redige
+    prompt: À la cour de quel roi servent Lancelot et Perceval ?
+    choices:
+      - Louis XIV
+      - Ulysse
+      - Arthur
+    answer: 2
+    explanation: Les chevaliers de la Table ronde.
+  - id: francais5e.devenir-heroine-ou-heros-destins.q3
+    type: mcq
+    origin: redige
+    prompt: La cérémonie qui fait un chevalier est…
+    choices:
+      - l'adoubement
+      - le sacre
+      - le baptême
+    answer: 0
+    explanation: Il reçoit ses armes.
+  - id: francais5e.devenir-heroine-ou-heros-destins.q4
+    type: tf
+    origin: redige
+    prompt: La courtoisie fait partie de l'idéal chevaleresque.
+    answer: true
+    explanation: Elle règle la conduite envers la dame.
+  - id: francais5e.devenir-heroine-ou-heros-destins.q5
+    type: mcq
+    origin: redige
+    prompt: Un récit qui chante les exploits guerriers d'un héros est…
+    choices:
+      - une fable
+      - une comédie
+      - une épopée
+    answer: 2
+    explanation: Comme la Chanson de Roland.
+exercises:
+  - id: francais5e.devenir-heroine-ou-heros-destins.ex1
+    title: La quête
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Remets les étapes d'une quête dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Un chevalier apprend qu'un royaume est menacé
+          - Il quitte la cour
+          - Il affronte une épreuve dans la forêt
+          - Il délivre le royaume
+          - Il revient, reconnu et changé
+    solution: |
+      Appel, départ, épreuve, victoire, retour.

@@ -1,0 +1,88 @@
+id: maths6e.la-symetrie-axiale
+subject: maths6e
+title: La symétrie axiale
+abstract: Construire le symétrique d'un point par rapport à une droite.
+order: 7
+part: Chapitre 7
+objectives:
+  - Construire une figure symétrique.
+  - Connaître ce que la symétrie conserve.
+sections:
+  - id: l-idee
+    title: L'idée
+    kind: notion
+    body: |
+      Deux figures sont symétriques par rapport à une droite si elles se **superposent par pliage** le long de cette droite.
+  - id: le-symetrique-d-un-point
+    title: Le symétrique d'un point
+    kind: formule
+    body: |
+      A' est le symétrique de A par rapport à (d) si (d) est la **médiatrice** de [AA']. Un point de (d) est son propre symétrique.
+  - id: les-proprietes
+    title: Les propriétés
+    kind: formule
+    body: |
+      La symétrie axiale conserve les **longueurs**, les **angles**, les **aires** et l'**alignement**.
+  - id: les-axes-de-symetrie
+    title: Les axes de symétrie
+    kind: notion
+    body: |
+      Triangle isocèle : 1 ; rectangle : 2 ; triangle équilatéral : 3 ; carré : 4 ; cercle : une infinité.
+questions:
+  - id: maths6e.la-symetrie-axiale.q1
+    type: numeric
+    origin: redige
+    prompt: Combien d'axes de symétrie possède un carré ?
+    answer: 4
+    explanation: Les deux diagonales et les deux médiatrices des côtés.
+  - id: maths6e.la-symetrie-axiale.q2
+    type: numeric
+    origin: redige
+    prompt: Combien d'axes de symétrie possède un rectangle non carré ?
+    answer: 2
+    explanation: Les diagonales n'en sont pas.
+  - id: maths6e.la-symetrie-axiale.q3
+    type: tf
+    origin: redige
+    prompt: La symétrie axiale change les longueurs.
+    answer: false
+    explanation: Elle les conserve.
+  - id: maths6e.la-symetrie-axiale.q4
+    type: mcq
+    origin: redige
+    prompt: Où est le symétrique d'un point situé sur l'axe ?
+    choices:
+      - De l'autre côté de l'axe
+      - À la distance double
+      - Au même endroit
+    answer: 2
+    explanation: Il est sur le pli.
+  - id: maths6e.la-symetrie-axiale.q5
+    type: mcq
+    origin: redige
+    prompt: Le symétrique d'un segment de 4 cm mesure…
+    choices:
+      - 4 cm
+      - 8 cm
+      - 2 cm
+    answer: 0
+    explanation: Les longueurs sont conservées.
+exercises:
+  - id: maths6e.la-symetrie-axiale.ex1
+    title: Construire le symétrique
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Remets dans l'ordre la construction du symétrique de A par rapport à la droite (d) avec l'équerre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Tracer la perpendiculaire à (d) passant par A
+          - Noter I son point d'intersection avec (d)
+          - Mesurer la longueur AI
+          - Placer A' de l'autre côté de I avec IA' = AI
+    solution: |
+      Perpendiculaire, point d'intersection, mesure, report.

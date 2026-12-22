@@ -1,0 +1,98 @@
+id: histgeo5e.des-ressources-limitees-a-gerer
+subject: histgeo5e
+title: Des ressources limitées à gérer
+abstract: Eau, énergie et alimentation.
+order: 9
+part: Chapitre 9
+objectives:
+  - Expliquer pourquoi des ressources sont sous pression.
+  - Définir le développement durable.
+sections:
+  - id: des-ressources
+    title: Des ressources
+    kind: notion
+    body: |
+      L'**eau**, l'**énergie** et les **aliments** sont nécessaires à tous, mais inégalement répartis.
+  - id: des-inegalites
+    title: Des inégalités
+    kind: notion
+    body: |
+      Des centaines de millions de personnes souffrent encore de la faim, alors qu'une partie de la nourriture est gaspillée. L'accès à l'eau potable manque à beaucoup.
+  - id: des-pressions
+    title: Des pressions
+    kind: notion
+    body: |
+      Plus d'habitants et de consommation : pollution, épuisement, conflits d'usage.
+  - id: le-developpement-durable
+    title: Le développement durable
+    kind: formule
+    body: |
+      Répondre aux besoins du présent sans compromettre ceux des **générations futures**, en conciliant économie, social et environnement.
+questions:
+  - id: histgeo5e.des-ressources-limitees-a-gerer.q1
+    type: mcq
+    origin: redige
+    prompt: Le développement durable concilie…
+    choices:
+      - économie, social et environnement
+      - seulement l'économie
+      - seulement la nature
+    answer: 0
+    explanation: Trois piliers.
+  - id: histgeo5e.des-ressources-limitees-a-gerer.q2
+    type: tf
+    origin: redige
+    prompt: Toutes les énergies utilisées aujourd'hui sont renouvelables.
+    answer: false
+    explanation: Les énergies fossiles dominent encore.
+  - id: histgeo5e.des-ressources-limitees-a-gerer.q3
+    type: mcq
+    origin: redige
+    prompt: Une eau potable est…
+    choices:
+      - une eau salée
+      - toute eau de rivière
+      - une eau qu'on peut boire sans danger
+    answer: 2
+    explanation: Elle peut demander un traitement.
+  - id: histgeo5e.des-ressources-limitees-a-gerer.q4
+    type: mcq
+    origin: redige
+    prompt: Le gaspillage alimentaire…
+    choices:
+      - aggrave la pression sur les ressources
+      - n'a aucun effet
+      - produit de l'eau
+    answer: 0
+    explanation: On produit pour rien.
+  - id: histgeo5e.des-ressources-limitees-a-gerer.q5
+    type: mcq
+    origin: redige
+    prompt: Une ressource non renouvelable est par exemple…
+    choices:
+      - le vent
+      - le pétrole
+      - la lumière du Soleil
+    answer: 1
+    explanation: Ses réserves s'épuisent.
+exercises:
+  - id: histgeo5e.des-ressources-limitees-a-gerer.ex1
+    title: Les trois piliers
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque action à un pilier.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Protéger une forêt
+            right: Environnement
+          - left: Donner accès à l'école
+            right: Social
+          - left: Créer des emplois
+            right: Économie
+    solution: |
+      Le développement durable tient les trois ensemble.

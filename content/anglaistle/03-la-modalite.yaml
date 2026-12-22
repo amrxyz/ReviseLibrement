@@ -1,0 +1,115 @@
+id: anglaistle.la-modalite
+subject: anglaistle
+title: La modalité
+abstract: "Nuancer : certitude, obligation, conseil."
+order: 3
+part: Chapitre 3
+objectives:
+  - Choisir le modal qui porte la nuance voulue.
+sections:
+  - id: obligation
+    title: Obligation
+    kind: formule
+    body: |
+      **must** (venant du locuteur), **have to** (venant des circonstances) ; **mustn't** (interdiction) ≠ **don't have to** (pas obligé).
+  - id: conseil
+    title: Conseil
+    kind: formule
+    body: |
+      **should, ought to** ; plus fort : **had better**.
+  - id: probabilite
+    title: Probabilité
+    kind: formule
+    body: |
+      **must, should, may, might, can't**.
+  - id: capacite
+    title: Capacité
+    kind: formule
+    body: |
+      **can, could, be able to, manage to**.
+  - id: would
+    title: Would
+    kind: piege
+    body: |
+      Habitude passée, conditionnel, demande polie.
+questions:
+  - id: anglaistle.la-modalite.q1
+    type: mcq
+    origin: redige
+    prompt: "You ___ smoke here: it's forbidden."
+    choices:
+      - mustn't
+      - don't have to
+      - needn't
+    answer: 0
+    explanation: Interdiction.
+  - id: anglaistle.la-modalite.q2
+    type: mcq
+    origin: redige
+    prompt: "It's optional: you ___ come."
+    choices:
+      - mustn't
+      - don't have to
+      - can't
+    answer: 1
+    explanation: Pas d'obligation.
+  - id: anglaistle.la-modalite.q3
+    type: mcq
+    origin: redige
+    prompt: After hours of work, she ___ to solve it.
+    choices:
+      - could
+      - can
+      - managed
+    answer: 2
+    explanation: Réussite ponctuelle.
+  - id: anglaistle.la-modalite.q4
+    type: tf
+    origin: redige
+    prompt: « Had better » exprime un conseil pressant.
+    answer: true
+    explanation: « You'd better hurry ».
+  - id: anglaistle.la-modalite.q5
+    type: mcq
+    origin: redige
+    prompt: When I was a child, I ___ spend summers there.
+    choices:
+      - will
+      - would
+      - shall
+    answer: 1
+    explanation: Habitude passée.
+exercises:
+  - id: anglaistle.la-modalite.ex1
+    title: Choisir
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Visitors {{1}} touch the paintings.
+          The train is free today: you {{2}} pay.
+          It's late: we'd {{3}} leave.
+        blanks:
+          - answers:
+              - must not
+            options:
+              - must not
+              - don't have to
+              - needn't
+          - answers:
+              - don't have to
+            options:
+              - don't have to
+              - mustn't
+              - can't
+          - answers:
+              - better
+    solution: |
+      must not, don't have to, better.

@@ -1,0 +1,98 @@
+id: emctle.la-citoyennete-active
+subject: emctle
+title: La citoyenneté active
+abstract: S'engager et se présenter.
+order: 6
+part: Chapitre 6
+objectives:
+  - Connaître les voies de l'engagement civique.
+sections:
+  - id: voter
+    title: Voter
+    kind: formule
+    body: |
+      Dès **18 ans**, après inscription sur les listes électorales.
+  - id: etre-candidat
+    title: Être candidat
+    kind: formule
+    body: |
+      Dès 18 ans pour la plupart des élections ; **24 ans** pour le Sénat.
+  - id: s-engager
+    title: S'engager
+    kind: notion
+    body: |
+      Associations, **service civique**, réserve, sapeurs-pompiers volontaires.
+  - id: la-parite
+    title: La parité
+    kind: notion
+    body: |
+      Des lois visent l'égal accès des femmes et des hommes aux mandats.
+  - id: au-quotidien
+    title: Au quotidien
+    kind: notion
+    body: |
+      Juré d'assises, assesseur dans un bureau de vote.
+questions:
+  - id: emctle.la-citoyennete-active.q1
+    type: mcq
+    origin: redige
+    prompt: Quel âge minimal pour être sénateur ?
+    choices:
+      - 18 ans
+      - 35 ans
+      - 24 ans
+    answer: 2
+    explanation: Plus élevé que pour les députés.
+  - id: emctle.la-citoyennete-active.q2
+    type: mcq
+    origin: redige
+    prompt: La parité vise…
+    choices:
+      - l'égal accès des femmes et des hommes aux mandats
+      - un âge maximal
+      - un niveau de revenu
+    answer: 0
+    explanation: Inscrite dans la Constitution.
+  - id: emctle.la-citoyennete-active.q3
+    type: mcq
+    origin: redige
+    prompt: Qui peut être tiré au sort comme juré d'assises ?
+    choices:
+      - Seulement des juges
+      - Des citoyens inscrits sur les listes électorales
+      - Des mineurs
+    answer: 1
+    explanation: Sous conditions d'âge.
+  - id: emctle.la-citoyennete-active.q4
+    type: tf
+    origin: redige
+    prompt: On peut être assesseur dans un bureau de vote.
+    answer: true
+    explanation: Pour aider au scrutin.
+  - id: emctle.la-citoyennete-active.q5
+    type: tf
+    origin: redige
+    prompt: Il faut 35 ans pour voter en France.
+    answer: false
+    explanation: 18 ans.
+exercises:
+  - id: emctle.la-citoyennete-active.ex1
+    title: Les engagements
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Tenir un bureau de vote
+            right: Assesseur
+          - left: Juger aux côtés de magistrats
+            right: Juré
+          - left: Mission d'intérêt général indemnisée
+            right: Service civique
+    solution: |
+      La citoyenneté se pratique.

@@ -1,0 +1,100 @@
+id: emc1re.les-engagements
+subject: emc1re
+title: Les engagements
+abstract: Participer à la vie collective.
+order: 5
+part: Chapitre 5
+objectives:
+  - Identifier des formes d'engagement.
+sections:
+  - id: des-formes-variees
+    title: Des formes variées
+    kind: notion
+    body: |
+      Vote, parti, **syndicat**, **association** (loi de 1901), bénévolat, pétition, manifestation.
+  - id: des-droits
+    title: Des droits
+    kind: formule
+    body: |
+      Liberté d'association, droit syndical, **droit de grève** : des droits reconnus par la Constitution et la loi.
+  - id: pour-les-jeunes
+    title: Pour les jeunes
+    kind: notion
+    body: |
+      Service civique (16-25 ans), sapeurs-pompiers volontaires, conseils de la vie lycéenne.
+  - id: la-defense
+    title: La défense
+    kind: notion
+    body: |
+      La **journée défense et citoyenneté**.
+  - id: s-engager
+    title: S'engager
+    kind: methode
+    body: |
+      Choisir une cause, agir dans le respect de la loi et des autres.
+questions:
+  - id: emc1re.les-engagements.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle loi fonde la liberté d'association ?
+    choices:
+      - La loi de 1905
+      - La loi de 1901
+      - La loi de 2004
+    answer: 1
+    explanation: Association à but non lucratif.
+  - id: emc1re.les-engagements.q2
+    type: mcq
+    origin: redige
+    prompt: Le service civique s'adresse surtout aux…
+    choices:
+      - enfants de moins de 10 ans
+      - retraités uniquement
+      - 16-25 ans
+    answer: 2
+    explanation: Jusqu'à 30 ans en cas de handicap.
+  - id: emc1re.les-engagements.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle instance représente les lycéens dans leur établissement ?
+    choices:
+      - Le conseil de la vie lycéenne
+      - Le conseil municipal
+      - Le Sénat
+    answer: 0
+    explanation: Élus par les élèves.
+  - id: emc1re.les-engagements.q4
+    type: tf
+    origin: redige
+    prompt: Voter est la seule façon de s'engager.
+    answer: false
+    explanation: Il existe de nombreuses formes.
+  - id: emc1re.les-engagements.q5
+    type: tf
+    origin: redige
+    prompt: Le droit de grève est reconnu par le préambule de 1946.
+    answer: true
+    explanation: Il s'exerce dans le cadre des lois.
+exercises:
+  - id: emc1re.les-engagements.ex1
+    title: Les formes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Aider à une banque alimentaire
+            right: Bénévolat
+          - left: Défendre les salariés
+            right: Syndicat
+          - left: Signer un texte adressé aux élus
+            right: Pétition
+          - left: Choisir un député
+            right: Vote
+    solution: |
+      Chacun peut trouver sa forme d'action.

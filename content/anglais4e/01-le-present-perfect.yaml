@@ -1,0 +1,89 @@
+id: anglais4e.le-present-perfect
+subject: anglais4e
+title: Le present perfect
+abstract: Faire le lien entre le passé et le présent.
+order: 1
+part: Chapitre 1
+objectives:
+  - Former et employer le present perfect.
+sections:
+  - id: formation
+    title: Formation
+    kind: formule
+    body: |
+      **have / has + participe passé** : *I have finished. She has gone.*
+  - id: emplois
+    title: Emplois
+    kind: notion
+    body: |
+      Une expérience (*Have you ever been to London?*), un résultat présent (*I've lost my keys*), une action commencée dans le passé et qui continue, avec **for** (durée) ou **since** (point de départ).
+  - id: preterit-ou-present-perfect
+    title: Prétérit ou present perfect ?
+    kind: piege
+    body: |
+      Avec une date ou un moment terminé (*yesterday, in 2020, last week*), on emploie le **prétérit**.
+questions:
+  - id: anglais4e.le-present-perfect.q1
+    type: mcq
+    origin: redige
+    prompt: I have lived here ___ 2020.
+    choices:
+      - since
+      - for
+      - ago
+    answer: 0
+    explanation: "Point de départ : since."
+  - id: anglais4e.le-present-perfect.q2
+    type: mcq
+    origin: redige
+    prompt: We have known him ___ three years.
+    choices:
+      - since
+      - for
+      - during
+    answer: 1
+    explanation: "Durée : for."
+  - id: anglais4e.le-present-perfect.q3
+    type: tf
+    origin: redige
+    prompt: « I have seen him yesterday » est correct.
+    answer: false
+    explanation: "Avec yesterday : « I saw him yesterday »."
+exercises:
+  - id: anglais4e.le-present-perfect.ex1
+    title: Choisis le temps
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          {{1}} you ever eaten sushi?
+          She {{2}} broken her arm.
+          I {{3}} that film last week.
+        blanks:
+          - answers:
+              - Have
+            options:
+              - Have
+              - Did
+              - Has
+          - answers:
+              - has
+            options:
+              - has
+              - have
+              - is
+          - answers:
+              - saw
+            options:
+              - saw
+              - have seen
+              - seen
+    solution: |
+      Have you ever… ; She has broken… ; I saw… last week.

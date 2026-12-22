@@ -1,0 +1,108 @@
+id: maths3e.les-puissances-et-la-notation
+subject: maths3e
+title: Les puissances et la notation scientifique
+abstract: Calculer avec de très grands et très petits nombres.
+order: 7
+part: Chapitre 7
+objectives:
+  - Appliquer les règles de calcul sur les puissances.
+  - Écrire et comparer en notation scientifique.
+sections:
+  - id: regles
+    title: Règles
+    kind: formule
+    body: |
+      $$a^m \times a^n = a^{m+n} \qquad \dfrac{a^m}{a^n} = a^{m-n} \qquad (a^m)^n = a^{mn}$$
+  - id: exposants-negatifs
+    title: Exposants négatifs
+    kind: formule
+    body: |
+      $a^{-n} = \dfrac{1}{a^n}$ pour $a \neq 0$.
+  - id: notation-scientifique
+    title: Notation scientifique
+    kind: formule
+    body: |
+      $a \times 10^n$ avec $1 \leq a < 10$.
+  - id: prefixes
+    title: Préfixes
+    kind: notion
+    body: |
+      kilo $10^3$, méga $10^6$, giga $10^9$, milli $10^{-3}$, micro $10^{-6}$, nano $10^{-9}$.
+  - id: comparer
+    title: Comparer
+    kind: methode
+    body: |
+      On compare d'abord les exposants de 10.
+questions:
+  - id: maths3e.les-puissances-et-la-notation.q1
+    type: mcq
+    origin: redige
+    prompt: 2³ × 2⁴ =
+    choices:
+      - 2¹²
+      - 2⁷
+      - 4⁷
+    answer: 1
+    explanation: On ajoute les exposants.
+  - id: maths3e.les-puissances-et-la-notation.q2
+    type: mcq
+    origin: redige
+    prompt: 10⁵ ÷ 10² =
+    choices:
+      - 10⁷
+      - 10²·⁵
+      - 10³
+    answer: 2
+    explanation: On soustrait.
+  - id: maths3e.les-puissances-et-la-notation.q3
+    type: mcq
+    origin: redige
+    prompt: (3²)³ =
+    choices:
+      - 3⁶
+      - 3⁵
+      - 9⁵
+    answer: 0
+    explanation: On multiplie les exposants.
+  - id: maths3e.les-puissances-et-la-notation.q4
+    type: mcq
+    origin: redige
+    prompt: "Notation scientifique de 520 000 :"
+    choices:
+      - 52 × 10⁴
+      - 5,2 × 10⁵
+      - 0,52 × 10⁶
+    answer: 1
+    explanation: Entre 1 et 10.
+  - id: maths3e.les-puissances-et-la-notation.q5
+    type: mcq
+    origin: redige
+    prompt: Lequel est le plus grand ?
+    choices:
+      - 9 × 10⁵
+      - 5 × 10³
+      - 2 × 10⁶
+    answer: 2
+    explanation: Exposant le plus élevé.
+exercises:
+  - id: maths3e.les-puissances-et-la-notation.ex1
+    title: Le virus et le cheveu
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Un virus mesure 1 × 10⁻⁷ m et un cheveu a un diamètre de 1 × 10⁻⁴ m.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Le cheveu est 10 puissance {{1}} fois plus large, soit {{2}} fois.
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "1000"
+    solution: |
+      $10^{-4} \div 10^{-7} = 10^{3}$.

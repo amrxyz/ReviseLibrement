@@ -1,0 +1,70 @@
+id: hggsp1re.la-democratie
+subject: hggsp1re
+title: La démocratie
+abstract: Démocratie directe et représentative.
+order: 1
+part: Chapitre 1
+objectives:
+  - Comparer deux formes de démocratie.
+sections:
+  - id: athenes
+    title: Athènes
+    kind: notion
+    body: |
+      Au Ve siècle avant notre ère, les citoyens (hommes libres, nés de parents athéniens après la loi de 451) votent eux-mêmes à l'**Ecclésia** : démocratie **directe**. Femmes, métèques et esclaves sont exclus.
+  - id: la-democratie-representative
+    title: La démocratie représentative
+    kind: notion
+    body: |
+      Les citoyens élisent des représentants. Benjamin **Constant** (1819) oppose la liberté des Anciens (participer) à celle des Modernes (jouir de ses droits privés).
+  - id: aujourd-hui
+    title: Aujourd'hui
+    kind: notion
+    body: |
+      Référendums, abstention, démocraties fragiles ou reculs autoritaires.
+questions:
+  - id: hggsp1re.la-democratie.q1
+    type: mcq
+    origin: redige
+    prompt: Qui votait à l'Ecclésia ?
+    choices:
+      - Tous les habitants
+      - Les citoyens athéniens
+      - Les esclaves
+    answer: 1
+    explanation: Une minorité des habitants.
+  - id: hggsp1re.la-democratie.q2
+    type: tf
+    origin: redige
+    prompt: Dans une démocratie représentative, les citoyens votent toutes les lois eux-mêmes.
+    answer: false
+    explanation: Ils élisent des représentants.
+  - id: hggsp1re.la-democratie.q3
+    type: mcq
+    origin: redige
+    prompt: Qui distingue la liberté des Anciens de celle des Modernes ?
+    choices:
+      - Benjamin Constant
+      - Napoléon
+      - Aristote
+    answer: 0
+    explanation: Discours de 1819.
+exercises:
+  - id: hggsp1re.la-democratie.ex1
+    title: Directe ou représentative ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: L'Ecclésia vote la guerre
+            right: Démocratie directe
+          - left: Des députés votent le budget
+            right: Démocratie représentative
+    solution: |
+      Athènes : directe ; Parlement : représentative.

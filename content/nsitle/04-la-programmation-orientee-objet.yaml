@@ -1,0 +1,111 @@
+id: nsitle.la-programmation-orientee-objet
+subject: nsitle
+title: La programmation orientée objet
+abstract: Classes, attributs et méthodes.
+order: 4
+part: Chapitre 4
+objectives:
+  - Écrire une classe simple.
+sections:
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      Une **classe** est un modèle ; un **objet** en est une instance. **Attributs** (données), **méthodes** (fonctions).
+  - id: un-exemple
+    title: Un exemple
+    kind: formule
+    body: |
+      ```python
+      class Compte:
+          def __init__(self, solde):
+              self.solde = solde
+
+          def deposer(self, montant):
+              self.solde += montant
+      ```
+  - id: self
+    title: self
+    kind: formule
+    body: |
+      Désigne l'objet sur lequel la méthode est appelée.
+  - id: l-encapsulation
+    title: L'encapsulation
+    kind: notion
+    body: |
+      On agit sur l'objet par ses méthodes.
+questions:
+  - id: nsitle.la-programmation-orientee-objet.q1
+    type: mcq
+    origin: redige
+    prompt: La méthode appelée à la création d'un objet est…
+    choices:
+      - __main__
+      - start
+      - __init__
+    answer: 2
+    explanation: Le constructeur.
+  - id: nsitle.la-programmation-orientee-objet.q2
+    type: mcq
+    origin: redige
+    prompt: self désigne…
+    choices:
+      - l'objet courant
+      - la classe parente
+      - le module
+    answer: 0
+    explanation: Instance.
+  - id: nsitle.la-programmation-orientee-objet.q3
+    type: mcq
+    origin: redige
+    prompt: Un objet est…
+    choices:
+      - un mot réservé
+      - une instance d'une classe
+      - un fichier
+    answer: 1
+    explanation: Construit à partir du modèle.
+  - id: nsitle.la-programmation-orientee-objet.q4
+    type: tf
+    origin: redige
+    prompt: Deux instances d'une classe peuvent avoir des attributs différents.
+    answer: true
+    explanation: Chacune son état.
+  - id: nsitle.la-programmation-orientee-objet.q5
+    type: numeric
+    origin: redige
+    prompt: "c = Compte(10) puis c.deposer(5) : c.solde vaut ?"
+    answer: 15
+    explanation: 10 + 5.
+exercises:
+  - id: nsitle.la-programmation-orientee-objet.ex1
+    title: La classe
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète la classe.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: python
+        code: |
+          class Point:
+              def {{1}}(self, x):
+                  {{2}}.x = x
+              def decaler(self, d):
+                  self.x {{3}} d
+        blanks:
+          - answers:
+              - __init__
+          - answers:
+              - self
+          - answers:
+              - +=
+            options:
+              - +=
+              - ==
+              - -=
+    solution: |
+      Le constructeur initialise l'attribut ; la méthode le modifie.

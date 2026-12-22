@@ -1,0 +1,102 @@
+id: physiquetle.la-radioactivite
+subject: physiquetle
+title: La radioactivité
+abstract: Désintégrations, loi de décroissance et datation.
+order: 9
+part: Chapitre 9
+objectives:
+  - Écrire une désintégration et utiliser la demi-vie.
+sections:
+  - id: conservation
+    title: Conservation
+    kind: formule
+    body: |
+      Dans une réaction nucléaire, le **nombre de masse** et la **charge** se conservent.
+  - id: les-types
+    title: Les types
+    kind: formule
+    body: |
+      **Alpha** (noyau d'hélium), **bêta moins** (électron), **bêta plus** (positon), émission **gamma**.
+  - id: la-loi
+    title: La loi
+    kind: formule
+    body: |
+      $$N(t) = N_0\,e^{-\lambda t}$$
+  - id: demi-vie-et-activite
+    title: Demi-vie et activité
+    kind: formule
+    body: |
+      $t_{1/2} = \dfrac{\ln 2}{\lambda}$ ; $A = \lambda N$, en becquerels.
+  - id: applications
+    title: Applications
+    kind: notion
+    body: |
+      Datation au carbone 14 (demi-vie d'environ 5 730 ans), imagerie médicale.
+  - id: protection
+    title: Protection
+    kind: piege
+    body: |
+      Distance, écran, durée d'exposition limitée.
+questions:
+  - id: physiquetle.la-radioactivite.q1
+    type: mcq
+    origin: redige
+    prompt: Une particule alpha est…
+    choices:
+      - un noyau d'hélium
+      - un électron
+      - un photon
+    answer: 0
+    explanation: 2 protons, 2 neutrons.
+  - id: physiquetle.la-radioactivite.q2
+    type: mcq
+    origin: redige
+    prompt: L'activité se mesure en…
+    choices:
+      - joules
+      - becquerels
+      - volts
+    answer: 1
+    explanation: Désintégrations par seconde.
+  - id: physiquetle.la-radioactivite.q3
+    type: numeric
+    origin: redige
+    prompt: Après 3 demi-vies, il reste quelle fraction en pourcentage ?
+    answer: 12.5
+    unit: "%"
+    explanation: (1/2)³.
+  - id: physiquetle.la-radioactivite.q4
+    type: tf
+    origin: redige
+    prompt: On ne peut pas prévoir l'instant de désintégration d'un noyau donné.
+    answer: true
+    explanation: Phénomène aléatoire.
+  - id: physiquetle.la-radioactivite.q5
+    type: numeric
+    origin: redige
+    prompt: "Carbone 14 : âge approximatif, en années, s'il reste la moitié ?"
+    answer: 5730
+    explanation: Une demi-vie.
+exercises:
+  - id: physiquetle.la-radioactivite.ex1
+    title: La désintégration alpha
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: L'uranium 238 (Z = 92) émet une particule alpha.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre de masse du noyau fils : {{1}}
+          Numéro atomique du noyau fils : {{2}}
+        blanks:
+          - answers:
+              - "234"
+          - answers:
+              - "90"
+    solution: |
+      $238 - 4 = 234$ et $92 - 2 = 90$ : du thorium.

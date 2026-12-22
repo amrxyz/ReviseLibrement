@@ -1,0 +1,98 @@
+id: philotle.le-travail
+subject: philotle
+title: Le travail
+abstract: Nécessité, aliénation et accomplissement.
+order: 12
+part: Chapitre 12
+objectives:
+  - Montrer l'ambivalence du travail.
+sections:
+  - id: une-peine
+    title: Une peine
+    kind: notion
+    body: |
+      Étymologie souvent rapprochée d'un instrument de contrainte ; chez **Aristote**, le loisir vaut mieux que le travail servile.
+  - id: hegel
+    title: Hegel
+    kind: notion
+    body: |
+      Dans la dialectique du maître et du serviteur, c'est en transformant la nature que le serviteur se forme lui-même.
+  - id: marx
+    title: Marx
+    kind: notion
+    body: |
+      Le travail exprime l'humanité, mais le salariat capitaliste l'**aliène** : l'ouvrier est dépossédé de son produit et de son activité.
+  - id: arendt
+    title: Arendt
+    kind: notion
+    body: |
+      Distinguer le **travail** (nécessités de la vie), l'**œuvre** (objets durables) et l'**action** (politique).
+  - id: ambivalence
+    title: Ambivalence
+    kind: piege
+    body: |
+      Source de contrainte et de reconnaissance.
+questions:
+  - id: philotle.le-travail.q1
+    type: mcq
+    origin: redige
+    prompt: Qui analyse l'aliénation de l'ouvrier ?
+    choices:
+      - Marx
+      - Aristote
+      - Épicure
+    answer: 0
+    explanation: Manuscrits de 1844.
+  - id: philotle.le-travail.q2
+    type: mcq
+    origin: redige
+    prompt: Arendt distingue le travail, l'œuvre et…
+    choices:
+      - le jeu
+      - l'action
+      - le sommeil
+    answer: 1
+    explanation: Condition de l'homme moderne.
+  - id: philotle.le-travail.q3
+    type: mcq
+    origin: redige
+    prompt: Chez Hegel, le serviteur se forme en…
+    choices:
+      - restant oisif
+      - commandant
+      - transformant la matière
+    answer: 2
+    explanation: Le travail éduque.
+  - id: philotle.le-travail.q4
+    type: tf
+    origin: redige
+    prompt: Pour Arendt, le travail répond aux nécessités biologiques.
+    answer: true
+    explanation: Cycle de production et consommation.
+  - id: philotle.le-travail.q5
+    type: tf
+    origin: redige
+    prompt: Pour Marx, tout travail est par essence aliénant.
+    answer: false
+    explanation: C'est son organisation qui l'aliène.
+exercises:
+  - id: philotle.le-travail.ex1
+    title: La distinction d'Arendt
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Préparer le repas qui sera consommé
+            right: Travail
+          - left: Construire un pont qui dure
+            right: Œuvre
+          - left: Débattre dans la cité
+            right: Action
+    solution: |
+      Trois activités humaines.

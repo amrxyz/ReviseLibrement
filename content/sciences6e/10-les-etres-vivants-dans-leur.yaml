@@ -1,0 +1,92 @@
+id: sciences6e.les-etres-vivants-dans-leur
+subject: sciences6e
+title: Les êtres vivants dans leur environnement
+abstract: Qui mange qui, et comment les milieux changent.
+order: 10
+part: Chapitre 10
+objectives:
+  - Lire une chaîne alimentaire.
+  - Relier les êtres vivants aux conditions du milieu.
+sections:
+  - id: le-milieu
+    title: Le milieu
+    kind: notion
+    body: |
+      Lumière, température, humidité et sol influencent les espèces présentes. Le peuplement change avec les **saisons**.
+  - id: la-chaine-alimentaire
+    title: La chaîne alimentaire
+    kind: formule
+    body: |
+      Herbe → lapin → renard. La flèche signifie « **est mangé par** ».
+  - id: les-roles
+    title: Les rôles
+    kind: notion
+    body: |
+      Les **producteurs** (végétaux) fabriquent leur matière grâce à la lumière ; les **consommateurs** mangent d'autres êtres vivants ; les **décomposeurs** (vers, champignons, bactéries) recyclent les restes.
+  - id: l-action-humaine
+    title: L'action humaine
+    kind: notion
+    body: |
+      Elle peut détruire des milieux (pollution, constructions) ou les protéger (réserves, haies).
+questions:
+  - id: sciences6e.les-etres-vivants-dans-leur.q1
+    type: mcq
+    origin: redige
+    prompt: Dans « herbe → lapin », la flèche signifie…
+    choices:
+      - est mangée par
+      - mange
+      - court vers
+    answer: 0
+    explanation: Elle suit la matière.
+  - id: sciences6e.les-etres-vivants-dans-leur.q2
+    type: mcq
+    origin: redige
+    prompt: Qui est un producteur ?
+    choices:
+      - Le renard
+      - L'herbe
+      - Le champignon
+    answer: 1
+    explanation: Elle utilise la lumière.
+  - id: sciences6e.les-etres-vivants-dans-leur.q3
+    type: mcq
+    origin: redige
+    prompt: Qui recycle les feuilles mortes ?
+    choices:
+      - Les producteurs
+      - Les pierres
+      - Les décomposeurs
+    answer: 2
+    explanation: Vers de terre, champignons, bactéries.
+  - id: sciences6e.les-etres-vivants-dans-leur.q4
+    type: tf
+    origin: redige
+    prompt: Si les lapins disparaissent, le renard n'est pas concerné.
+    answer: false
+    explanation: Il perd une nourriture.
+  - id: sciences6e.les-etres-vivants-dans-leur.q5
+    type: tf
+    origin: redige
+    prompt: Les champignons sont des végétaux.
+    answer: false
+    explanation: Ils ne font pas la photosynthèse.
+exercises:
+  - id: sciences6e.les-etres-vivants-dans-leur.ex1
+    title: La chaîne
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets la chaîne dans l'ordre, du producteur au dernier consommateur.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Chêne
+          - Chenille
+          - Mésange
+          - Épervier
+    solution: |
+      La chenille mange les feuilles, la mésange mange la chenille, l'épervier mange la mésange.

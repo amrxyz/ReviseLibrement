@@ -1,0 +1,97 @@
+id: techno3e.l-impact-environnemental-des-objets
+subject: techno3e
+title: L'impact environnemental des objets
+abstract: Le cycle de vie, de l'extraction à la fin de vie.
+order: 5
+part: Chapitre 5
+objectives:
+  - Décrire un cycle de vie et proposer des améliorations.
+sections:
+  - id: le-cycle-de-vie
+    title: Le cycle de vie
+    kind: formule
+    body: |
+      Extraction des matières → fabrication → transport → utilisation → fin de vie.
+  - id: les-impacts
+    title: Les impacts
+    kind: notion
+    body: |
+      Énergie, eau, matières, gaz à effet de serre, déchets.
+  - id: l-ecoconception
+    title: L'écoconception
+    kind: notion
+    body: |
+      Réduire les impacts dès la conception : durable, réparable, recyclable, sobre.
+  - id: l-indice-de-reparabilite
+    title: L'indice de réparabilité
+    kind: notion
+    body: |
+      Affiché en France sur certains appareils.
+  - id: le-numerique
+    title: Le numérique
+    kind: piege
+    body: |
+      La fabrication d'un téléphone pèse lourd dans son impact total.
+questions:
+  - id: techno3e.l-impact-environnemental-des-objets.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle est la première étape du cycle de vie ?
+    choices:
+      - Le recyclage
+      - L'extraction des matières premières
+      - La vente
+    answer: 1
+    explanation: Avant toute fabrication.
+  - id: techno3e.l-impact-environnemental-des-objets.q2
+    type: mcq
+    origin: redige
+    prompt: L'écoconception consiste à…
+    choices:
+      - repeindre en vert
+      - augmenter les déchets
+      - réduire les impacts dès la conception
+    answer: 2
+    explanation: Penser tout le cycle.
+  - id: techno3e.l-impact-environnemental-des-objets.q3
+    type: tf
+    origin: redige
+    prompt: Garder son téléphone plus longtemps réduit son impact.
+    answer: true
+    explanation: On évite une fabrication.
+  - id: techno3e.l-impact-environnemental-des-objets.q4
+    type: mcq
+    origin: redige
+    prompt: Un objet facile à démonter est plus facile à…
+    choices:
+      - jeter seulement
+      - réparer et recycler
+      - alourdir
+    answer: 1
+    explanation: Deux bénéfices.
+  - id: techno3e.l-impact-environnemental-des-objets.q5
+    type: tf
+    origin: redige
+    prompt: Un objet n'a d'impact que pendant son utilisation.
+    answer: false
+    explanation: Tout son cycle compte.
+exercises:
+  - id: techno3e.l-impact-environnemental-des-objets.ex1
+    title: Le cycle de vie
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Extraction des matières
+          - Fabrication
+          - Transport
+          - Utilisation
+          - Recyclage ou élimination
+    solution: |
+      Du début à la fin de vie.

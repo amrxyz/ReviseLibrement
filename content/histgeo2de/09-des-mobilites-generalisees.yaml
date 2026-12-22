@@ -1,0 +1,100 @@
+id: histgeo2de.des-mobilites-generalisees
+subject: histgeo2de
+title: Des mobilités généralisées
+abstract: Migrations et tourisme à l'échelle du monde.
+order: 9
+part: Chapitre 9
+objectives:
+  - Décrire les flux et leurs effets.
+sections:
+  - id: les-migrations
+    title: Les migrations
+    kind: notion
+    body: |
+      Environ 280 millions de migrants internationaux en 2020 ; causes économiques, familiales, politiques, environnementales.
+  - id: les-corridors
+    title: Les corridors
+    kind: notion
+    body: |
+      Mexique–États-Unis, routes méditerranéennes, flux vers les pays du Golfe.
+  - id: les-effets
+    title: Les effets
+    kind: notion
+    body: |
+      **Remises** d'argent vers le pays d'origine, fuite ou circulation des cerveaux.
+  - id: le-tourisme
+    title: Le tourisme
+    kind: notion
+    body: |
+      Plus d'un milliard d'arrivées internationales par an ; emplois, mais aussi pression sur les sites (**surtourisme**).
+  - id: des-frontieres
+    title: Des frontières
+    kind: notion
+    body: |
+      Elles filtrent les personnes selon leur passeport.
+questions:
+  - id: histgeo2de.des-mobilites-generalisees.q1
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on l'argent envoyé par les migrants à leur famille ?
+    choices:
+      - Les remises
+      - Les subventions
+      - Les dividendes
+    answer: 0
+    explanation: Une ressource importante pour certains pays.
+  - id: histgeo2de.des-mobilites-generalisees.q2
+    type: mcq
+    origin: redige
+    prompt: Le surtourisme désigne…
+    choices:
+      - l'absence de visiteurs
+      - une fréquentation trop forte pour un lieu
+      - un tourisme spatial
+    answer: 1
+    explanation: Venise en est un exemple souvent cité.
+  - id: histgeo2de.des-mobilites-generalisees.q3
+    type: tf
+    origin: redige
+    prompt: Tous les passeports ouvrent les mêmes frontières.
+    answer: false
+    explanation: La liberté de circuler est inégale.
+  - id: histgeo2de.des-mobilites-generalisees.q4
+    type: mcq
+    origin: redige
+    prompt: Les pays du Golfe accueillent surtout…
+    choices:
+      - des travailleurs étrangers
+      - des réfugiés de l'Antarctique
+      - personne
+    answer: 0
+    explanation: Une forte part de la population active.
+  - id: histgeo2de.des-mobilites-generalisees.q5
+    type: tf
+    origin: redige
+    prompt: Les mobilités environnementales peuvent être liées à des sécheresses.
+    answer: true
+    explanation: Souvent à l'intérieur d'un même pays.
+exercises:
+  - id: histgeo2de.des-mobilites-generalisees.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Migration
+            right: Changement durable de résidence
+          - left: Tourisme
+            right: Déplacement temporaire de loisirs
+          - left: Fuite des cerveaux
+            right: Départ de personnes très qualifiées
+          - left: Diaspora
+            right: Communauté dispersée hors de son pays
+    solution: |
+      Des mobilités de natures différentes.

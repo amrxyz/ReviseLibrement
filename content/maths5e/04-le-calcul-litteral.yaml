@@ -1,0 +1,101 @@
+id: maths5e.le-calcul-litteral
+subject: maths5e
+title: Le calcul littéral
+abstract: Utiliser des lettres pour désigner des nombres.
+order: 4
+part: Chapitre 4
+objectives:
+  - Écrire une expression avec une lettre.
+  - La calculer pour une valeur donnée.
+sections:
+  - id: une-lettre-pour-un-nombre
+    title: Une lettre pour un nombre
+    kind: notion
+    body: |
+      Une lettre désigne un nombre qui peut changer. Le périmètre d'un carré de côté $c$ est $4c$.
+  - id: les-conventions
+    title: Les conventions
+    kind: formule
+    body: |
+      $3 \times x$ s'écrit $3x$ ; $a \times a$ s'écrit $a^2$ ; $1x$ s'écrit $x$.
+  - id: substituer
+    title: Substituer
+    kind: methode
+    body: |
+      Pour calculer $3x + 2$ quand $x = 5$ : $3 \times 5 + 2 = 17$.
+  - id: reduire-et-factoriser
+    title: Réduire et factoriser
+    kind: formule
+    body: |
+      $2x + 3x = 5x$. $\;3a + 3b = 3(a + b)$.
+  - id: ne-pas-melanger
+    title: Ne pas mélanger
+    kind: piege
+    body: |
+      $2x + 3$ ne vaut pas $5x$.
+questions:
+  - id: maths5e.le-calcul-litteral.q1
+    type: numeric
+    origin: redige
+    prompt: Que vaut 4x − 1 pour x = 3 ?
+    answer: 11
+    explanation: 4 × 3 − 1.
+  - id: maths5e.le-calcul-litteral.q2
+    type: mcq
+    origin: redige
+    prompt: "Réduis : 6a + 2a."
+    choices:
+      - 12a
+      - 8a
+      - 8a²
+    answer: 1
+    explanation: On ajoute les coefficients.
+  - id: maths5e.le-calcul-litteral.q3
+    type: mcq
+    origin: redige
+    prompt: Le double de n s'écrit…
+    choices:
+      - n + 2
+      - n²
+      - 2n
+    answer: 2
+    explanation: 2 × n.
+  - id: maths5e.le-calcul-litteral.q4
+    type: tf
+    origin: redige
+    prompt: 2x + 3 = 5x pour tout x.
+    answer: false
+    explanation: "Faux par exemple pour x = 2 : 7 et 10."
+  - id: maths5e.le-calcul-litteral.q5
+    type: mcq
+    origin: redige
+    prompt: Une expression égale à 5y + 5 est…
+    choices:
+      - 5y × 5
+      - 5(y + 1)
+      - 10y
+    answer: 1
+    explanation: On factorise par 5.
+exercises:
+  - id: maths5e.le-calcul-litteral.ex1
+    title: Le programme de calcul
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Choisis un nombre n, multiplie-le par 3, puis ajoute 4.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Pour n = 2 on obtient {{1}}.
+          Pour n = 7 on obtient {{2}}.
+        blanks:
+          - answers:
+              - "10"
+          - answers:
+              - "25"
+    solution: |
+      L'expression est $3n + 4$ : $3 \times 2 + 4 = 10$ et $3 \times 7 + 4 = 25$.

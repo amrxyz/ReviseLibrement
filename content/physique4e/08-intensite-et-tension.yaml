@@ -1,0 +1,95 @@
+id: physique4e.intensite-et-tension
+subject: physique4e
+title: Intensité et tension
+abstract: Mesurer un circuit et connaître ses lois.
+order: 8
+part: Chapitre 8
+objectives:
+  - Brancher un ampèremètre et un voltmètre.
+  - Utiliser les lois en série et en dérivation.
+sections:
+  - id: deux-grandeurs
+    title: Deux grandeurs
+    kind: notion
+    body: |
+      L'**intensité** $I$, en ampères (A), et la **tension** $U$, en volts (V).
+  - id: mesurer
+    title: Mesurer
+    kind: methode
+    body: |
+      L'**ampèremètre** se branche **en série** ; le **voltmètre**, **en dérivation**.
+  - id: en-serie
+    title: En série
+    kind: formule
+    body: |
+      L'intensité est la **même** partout ; les tensions des récepteurs s'**ajoutent**.
+  - id: en-derivation
+    title: En dérivation
+    kind: formule
+    body: |
+      Les branches ont la **même tension** ; l'intensité principale est la **somme** des intensités des branches.
+questions:
+  - id: physique4e.intensite-et-tension.q1
+    type: mcq
+    origin: redige
+    prompt: Comment branche-t-on un voltmètre ?
+    choices:
+      - En dérivation
+      - En série
+      - Sans contact
+    answer: 0
+    explanation: Aux bornes du dipôle.
+  - id: physique4e.intensite-et-tension.q2
+    type: mcq
+    origin: redige
+    prompt: L'unité de l'intensité est…
+    choices:
+      - le volt
+      - l'ampère
+      - l'ohm
+    answer: 1
+    explanation: Symbole A.
+  - id: physique4e.intensite-et-tension.q3
+    type: numeric
+    origin: redige
+    prompt: "Deux lampes en dérivation : 0,2 A et 0,3 A. Intensité principale en A ?"
+    answer: 0.5
+    unit: A
+    explanation: Somme.
+  - id: physique4e.intensite-et-tension.q4
+    type: numeric
+    origin: redige
+    prompt: Pile de 9 V, deux lampes en série dont l'une a 4 V. Tension de l'autre, en V ?
+    answer: 5
+    unit: V
+    explanation: 9 − 4.
+  - id: physique4e.intensite-et-tension.q5
+    type: tf
+    origin: redige
+    prompt: En série, l'intensité diminue après chaque lampe.
+    answer: false
+    explanation: Elle est la même partout.
+exercises:
+  - id: physique4e.intensite-et-tension.ex1
+    title: Le circuit
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Une pile de 6 V alimente deux lampes identiques en série.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Tension aux bornes de chaque lampe : {{1}} V
+          Si l'intensité sortant de la pile est 0,2 A, celle de la seconde lampe est {{2}} A.
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - 0,2
+              - "0.2"
+    solution: |
+      Les tensions s'ajoutent : $3 + 3 = 6$ ; l'intensité est la même partout.

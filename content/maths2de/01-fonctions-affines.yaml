@@ -1,0 +1,85 @@
+id: maths2de.fonctions-affines
+subject: maths2de
+title: "Les fonctions affines"
+abstract: "Coefficient directeur, ordonnée à l'origine, sens de variation."
+order: 1
+part: "Chapitre 1"
+objectives:
+  - "Reconnaître une fonction affine."
+  - "Déterminer son expression à partir de deux images."
+  - "Donner son sens de variation."
+sections:
+  - id: definition
+    title: "Définition"
+    body: |
+      Une fonction **affine** s'écrit $f(x) = mx + p$. Sa courbe est une droite : $m$ est le **coefficient directeur**, $p$ l'**ordonnée à l'origine** ($f(0) = p$).
+  - id: coefficient
+    title: "Calculer le coefficient directeur"
+    kind: formule
+    body: |
+      Pour deux réels distincts $x_1$ et $x_2$ :
+
+      $$m = \dfrac{f(x_2) - f(x_1)}{x_2 - x_1}$$
+  - id: variations
+    title: "Sens de variation"
+    kind: formule
+    body: |
+      - $m > 0$ : $f$ est **croissante** ;
+      - $m < 0$ : $f$ est **décroissante** ;
+      - $m = 0$ : $f$ est **constante**.
+  - id: retrouver
+    title: "Retrouver f à partir de deux points"
+    kind: methode
+    body: |
+      1. Calculer $m$ avec la formule.
+      2. Remplacer $x$ par $x_1$ dans $f(x) = mx + p$ pour trouver $p$.
+      3. Vérifier avec le second point.
+questions:
+  - id: maths2de.fonctions-affines.q1
+    type: numeric
+    origin: redige
+    prompt: "$f$ est affine avec $f(2) = 7$ et $f(5) = 16$. Que vaut son coefficient directeur ?"
+    answer: 3
+    explanation: "(16 − 7) ÷ (5 − 2) = 3."
+  - id: maths2de.fonctions-affines.q2
+    type: mcq
+    origin: redige
+    prompt: "La fonction $f(x) = 4 - 2x$ est :"
+    choices: ["croissante", "décroissante", "constante"]
+    answer: 1
+    explanation: "Le coefficient directeur est −2, négatif."
+  - id: maths2de.fonctions-affines.q3
+    type: tf
+    origin: redige
+    prompt: "La fonction $f(x) = x^2 + 1$ est affine."
+    answer: false
+    explanation: "Il y a un terme en x² : ce n'est pas de la forme mx + p."
+exercises:
+  - id: maths2de.fonctions-affines.ex1
+    title: "Deux formules d'abonnement"
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 12
+    statement: |
+      Une salle propose la formule A : 30 € d'inscription puis 2 € par séance ; et la formule B : 5 € par séance sans inscription.
+
+      1. Exprime le prix de chaque formule pour $x$ séances.
+      2. À partir de combien de séances la formule A est-elle strictement moins chère ?
+    tasks:
+      - id: expressions
+        type: fill
+        prompt: "Complète."
+        language: text
+        code: |
+          A(x) = {{1}}x + {{2}}
+          B(x) = {{3}}x
+          A est strictement moins chère à partir de {{4}} séances.
+        blanks:
+          - answers: ["2"]
+          - answers: ["30"]
+          - answers: ["5"]
+          - answers: ["11"]
+    solution: |
+      $A(x) = 2x + 30$ et $B(x) = 5x$. $A(x) < B(x) \iff 30 < 3x \iff x > 10$. La formule A est strictement moins chère à partir de **11** séances (à 10, les deux coûtent 50 €).
+    final: "11 séances"

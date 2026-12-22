@@ -1,0 +1,76 @@
+id: philotle.la-liberte
+subject: philotle
+title: La liberté
+abstract: Libre arbitre, déterminisme et autonomie.
+order: 3
+part: Chapitre 3
+objectives:
+  - Distinguer plusieurs sens de la liberté.
+sections:
+  - id: des-distinctions
+    title: Des distinctions
+    kind: notion
+    body: |
+      **Liberté d'action** (ne pas être empêché), **libre arbitre** (pouvoir de choisir), **autonomie** (se donner à soi-même sa loi).
+  - id: des-positions
+    title: Des positions
+    kind: notion
+    body: |
+      **Descartes** fait de la volonté libre un pouvoir très étendu. **Spinoza** juge que les hommes se croient libres parce qu'ils ignorent les causes qui les déterminent. **Rousseau** : l'obéissance à la loi qu'on s'est prescrite est liberté. **Sartre** : l'homme est « condamné à être libre ».
+  - id: au-bac
+    title: Au bac
+    kind: piege
+    body: |
+      La liberté n'est pas seulement « faire ce qu'on veut » : montrer la difficulté.
+questions:
+  - id: philotle.la-liberte.q1
+    type: mcq
+    origin: redige
+    prompt: Selon Spinoza, pourquoi les hommes se croient-ils libres ?
+    choices:
+      - Parce qu'ils sont tout-puissants
+      - Parce qu'ils obéissent à l'État
+      - Parce qu'ils ignorent les causes qui les déterminent
+    answer: 2
+    explanation: La conscience du désir n'est pas la connaissance de sa cause.
+  - id: philotle.la-liberte.q2
+    type: mcq
+    origin: redige
+    prompt: Qui écrit que l'homme est « condamné à être libre » ?
+    choices:
+      - Sartre
+      - Descartes
+      - Épicure
+    answer: 0
+    explanation: L'existentialisme.
+  - id: philotle.la-liberte.q3
+    type: mcq
+    origin: redige
+    prompt: L'autonomie, c'est…
+    choices:
+      - n'avoir aucune règle
+      - se donner à soi-même sa loi
+      - obéir à autrui
+    answer: 1
+    explanation: Auto (soi-même) et nomos (loi).
+exercises:
+  - id: philotle.la-liberte.ex1
+    title: Auteurs et thèses
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Spinoza
+            right: L'illusion du libre arbitre
+          - left: Rousseau
+            right: Obéir à la loi qu'on s'est donnée
+          - left: Sartre
+            right: L'homme est responsable de ce qu'il se fait
+    solution: |
+      Trois repères pour construire une dissertation.

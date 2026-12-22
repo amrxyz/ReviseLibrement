@@ -1,0 +1,100 @@
+id: hlp1re.les-representations-du-monde-decouverte
+subject: hlp1re
+title: "Les représentations du monde : découverte et pluralité des cultures"
+abstract: La rencontre de l'autre à la Renaissance et après.
+order: 4
+part: Chapitre 4
+objectives:
+  - Analyser le regard porté sur d'autres cultures.
+sections:
+  - id: le-choc-de-la-decouverte
+    title: Le choc de la découverte
+    kind: notion
+    body: |
+      À partir de 1492, les Européens découvrent des sociétés inconnues d'eux.
+  - id: la-controverse-de-valladolid
+    title: La controverse de Valladolid
+    kind: notion
+    body: |
+      **1550-1551** : Las Casas défend les Indiens face à Sepúlveda.
+  - id: montaigne
+    title: Montaigne
+    kind: notion
+    body: |
+      Dans « Des cannibales » : « chacun appelle barbarie ce qui n'est pas de son usage ».
+  - id: deux-attitudes
+    title: Deux attitudes
+    kind: formule
+    body: |
+      **Ethnocentrisme** (juger à partir de sa culture) et **relativisme** (replacer les pratiques dans leur contexte).
+  - id: le-regard-eloigne
+    title: Le regard éloigné
+    kind: notion
+    body: |
+      Montesquieu imagine des Persans observant la France.
+questions:
+  - id: hlp1re.les-representations-du-monde-decouverte.q1
+    type: mcq
+    origin: redige
+    prompt: Juger les autres cultures à partir de la sienne, c'est…
+    choices:
+      - le relativisme
+      - l'humanisme
+      - l'ethnocentrisme
+    answer: 2
+    explanation: La sienne sert de norme.
+  - id: hlp1re.les-representations-du-monde-decouverte.q2
+    type: mcq
+    origin: redige
+    prompt: Qui défend les Indiens à Valladolid ?
+    choices:
+      - Las Casas
+      - Sepúlveda
+      - Cortés
+    answer: 0
+    explanation: Religieux dominicain.
+  - id: hlp1re.les-representations-du-monde-decouverte.q3
+    type: mcq
+    origin: redige
+    prompt: Quel essai de Montaigne réfléchit à la « barbarie » ?
+    choices:
+      - De l'amitié
+      - Des cannibales
+      - De l'éducation
+    answer: 1
+    explanation: Il renverse le regard.
+  - id: hlp1re.les-representations-du-monde-decouverte.q4
+    type: tf
+    origin: redige
+    prompt: Les « Lettres persanes » font observer la France par des étrangers fictifs.
+    answer: true
+    explanation: Procédé du regard neuf.
+  - id: hlp1re.les-representations-du-monde-decouverte.q5
+    type: tf
+    origin: redige
+    prompt: Le relativisme interdit tout jugement moral.
+    answer: false
+    explanation: Il invite d'abord à comprendre ; la question du jugement reste débattue.
+exercises:
+  - id: hlp1re.les-representations-du-monde-decouverte.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: "1492"
+            right: Arrivée de Colomb en Amérique
+          - left: "1550"
+            right: Controverse de Valladolid
+          - left: Essais
+            right: Montaigne
+          - left: Lettres persanes
+            right: Montesquieu
+    solution: |
+      Des moments clés du regard sur l'autre.

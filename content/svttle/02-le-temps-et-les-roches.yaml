@@ -1,0 +1,100 @@
+id: svttle.le-temps-et-les-roches
+subject: svttle
+title: Le temps et les roches
+abstract: Dater les événements géologiques.
+order: 2
+part: Chapitre 2
+objectives:
+  - Utiliser les principes de datation relative et absolue.
+sections:
+  - id: datation-relative
+    title: Datation relative
+    kind: formule
+    body: |
+      **Superposition** (le dessous est plus ancien), **recoupement** (ce qui coupe est plus récent), **inclusion** (l'inclus est plus ancien).
+  - id: les-fossiles
+    title: Les fossiles
+    kind: formule
+    body: |
+      Les **fossiles stratigraphiques** (évolution rapide, large répartition) caractérisent une période.
+  - id: datation-absolue
+    title: Datation absolue
+    kind: formule
+    body: |
+      La **radiochronologie** utilise la décroissance d'isotopes radioactifs.
+  - id: fermeture-du-systeme
+    title: Fermeture du système
+    kind: formule
+    body: |
+      L'âge obtenu est celui où le minéral n'échange plus avec l'extérieur.
+  - id: l-echelle
+    title: L'échelle
+    kind: notion
+    body: |
+      Ères, périodes, étages, repérés par des coupures (crises biologiques).
+questions:
+  - id: svttle.le-temps-et-les-roches.q1
+    type: mcq
+    origin: redige
+    prompt: Un filon qui traverse une couche est…
+    choices:
+      - plus récent qu'elle
+      - plus ancien qu'elle
+      - de même âge
+    answer: 0
+    explanation: Principe de recoupement.
+  - id: svttle.le-temps-et-les-roches.q2
+    type: mcq
+    origin: redige
+    prompt: Un galet inclus dans une roche est…
+    choices:
+      - plus récent
+      - plus ancien que la roche qui l'entoure
+      - du même jour
+    answer: 1
+    explanation: Principe d'inclusion.
+  - id: svttle.le-temps-et-les-roches.q3
+    type: mcq
+    origin: redige
+    prompt: Un bon fossile stratigraphique a…
+    choices:
+      - une très longue existence
+      - une répartition locale
+      - une existence courte et une large répartition
+    answer: 2
+    explanation: Il date précisément.
+  - id: svttle.le-temps-et-les-roches.q4
+    type: tf
+    origin: redige
+    prompt: La superposition s'applique sans précaution à des couches renversées.
+    answer: false
+    explanation: Il faut tenir compte des déformations.
+  - id: svttle.le-temps-et-les-roches.q5
+    type: tf
+    origin: redige
+    prompt: La radiochronologie donne un âge absolu.
+    answer: true
+    explanation: En années.
+exercises:
+  - id: svttle.le-temps-et-les-roches.ex1
+    title: Les principes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Couche du dessous plus ancienne
+            right: Superposition
+          - left: Faille plus récente que les couches coupées
+            right: Recoupement
+          - left: Fragment plus ancien que sa gangue
+            right: Inclusion
+          - left: Isotopes radioactifs
+            right: Datation absolue
+    solution: |
+      Relatif puis absolu.

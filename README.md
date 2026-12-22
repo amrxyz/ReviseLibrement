@@ -1,0 +1,98 @@
+# ReviseLibre
+
+Plateforme de révision gratuite pour le collège et le lycée : fiches de cours, QCM, exercices qui se corrigent seuls, contrôles blancs, répétition espacée, planning et suivi de progression. Chacun l'héberge où il veut, pour un usage non commercial.
+
+> **Projet indépendant, non officiel.** Les contenus d'exemple ont été écrits par une IA (Claude, d'Anthropic) et **n'ont pas été relus par un enseignant**. Relis-les avant de t'en servir avec des élèves.
+
+## Créer ta plateforme avec tes cours
+
+Le dépôt contient un skill pour [Claude Code](https://claude.com/claude-code) : Claude te demande ce que tu veux (les classes fournies, tes propres cours, ou les deux), rédige les fiches et les exercices, vérifie, lance le site et t'aide à le mettre en ligne.
+
+**Avec le dépôt cloné** : ouvre le dossier dans Claude Code et demande « crée ma plateforme » (ou tape `/creer-ma-plateforme`).
+
+**Sans l'avoir cloné**, installe le plugin, puis demande « crée ma plateforme » :
+
+```bash
+claude plugin marketplace add amrxyz/ReviseLibrement
+claude plugin install reviselibre@reviselibre
+```
+
+À la main, les mêmes outils :
+
+```bash
+node scripts/plateforme.mjs etat                 # ce que contient le site
+node scripts/plateforme.mjs garder 3e 2de --oui  # ne garder que certaines classes
+node scripts/plateforme.mjs vider --oui          # partir de zéro
+node scripts/plateforme.mjs nom "Mon site"       # le renommer
+```
+
+Ce qui sort du site est déplacé dans `data/corbeille/`. Les cours d'un professeur ou d'un manuel restent pour un usage privé : ne les publie pas, et garde alors ton dépôt privé.
+
+## Démarrer
+
+Il faut Node 22.18 ou plus récent.
+
+```bash
+npm install
+npm run build
+npm start        # http://127.0.0.1:4000
+```
+
+Le premier compte créé devient administrateur. Les inscriptions sont ensuite **fermées** par défaut : voir `.env.example` (`SIGNUP`, `INVITE_CODE`).
+
+| Commande | Rôle |
+| --- | --- |
+| `npm run dev` | développement avec rechargement (http://localhost:5173) |
+| `npm run content:check` | valide les fiches et rejoue les vérifications de calcul |
+| `npm run programmes` | met à jour la liste des programmes officiels |
+| `npm test` / `npm run typecheck` | tests et types |
+
+## Contenu fourni
+
+Soixante-neuf matières, de la 6e à la terminale (voie générale). Chaque matière affiche la liste de ses chapitres ; **les 575 chapitres prévus, de la 6e à la terminale, sont rédigés** (fiche, QCM, exercice par chapitre). Textes non relus par un professeur. Chaque élève choisit sa classe sur l’accueil.
+
+## Ajouter du contenu
+
+```
+content/subjects/<matière>.yaml      nom, classe (level), couleur, coefficient
+content/<matière>/NN-titre.yaml      une fiche : sections, questions, exercices
+content/examens/<nom>.yaml           un contrôle blanc
+server/verify/*.ts                   recalcule les résultats marqués « trust: calcul »
+```
+
+Le plus simple est de copier `content/maths4e/01-pythagore.yaml`. Voir [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Sources et droits
+
+- **Programmes** : `web/public/programmes-officiels.json` vient des jeux de données [programmes](https://data.education.gouv.fr/explore/dataset/fr-en-programmes-enseignement-2nd-degre/) et [compléments](https://data.education.gouv.fr/explore/dataset/fr-en-complements-programmes-second-degre/) du ministère de l'Éducation nationale, sous Licence Ouverte 2.0. Ce sont des liens vers les textes officiels, pas des cours ni des exercices.
+- **Cours et exercices** : il n'existe pas, à notre connaissance, de base officielle d'exercices librement réutilisable. Avant de reprendre une ressource, vérifie sa licence.
+
+| Ressource | Ce qu'on peut en faire (vérifié en décembre 2026) |
+| --- | --- |
+| [Wikiversité](https://fr.wikiversity.org) | textes sous CC BY-SA 4.0 : réutilisables en les créditant, mais ils gardent leur licence |
+| [CoopMaths / MathALÉA](https://coopmaths.fr/www/mentions_legales/) | textes sous CC BY-SA 4.0, logiciel sous AGPL-3.0 |
+| [lelivrescolaire.fr](https://www.lelivrescolaire.fr/informations/conditions-d-utilisation) | une partie seulement est sous licence libre, avec clause non commerciale : à éviter |
+| Sésamath, Vikidia, Éduscol, annales du brevet et du bac | licence non vérifiée ici : ne rien copier sans l'avoir lue |
+
+Une ressource reprise se déclare dans le champ `credits` de la fiche ; il s'affiche en bas de la page.
+
+## Héberger
+
+- **Docker** : `docker compose up -d --build` (configuration non testée).
+- **Cloudflare** (offre gratuite) : remplace `exemple.pages.dev` dans `wrangler.jsonc` et `cloudflare/pages/wrangler.jsonc`, puis `npm run cf:deploy` (non testé sur ce dépôt).
+
+Si des mineurs ouvrent un compte, tu es responsable de leurs données : en France, l'accord d'un parent est nécessaire avant 15 ans. L'application ne demande ni adresse e-mail ni nom réel, mais les pseudos apparaissent au classement.
+
+## Assistante et IA
+
+L'assistante vocale et la connexion à un assistant externe (Claude, ChatGPT, Gemini) sont facultatives. Un service externe reçoit alors le contenu envoyé, et ses conditions d'âge s'appliquent.
+
+## Licences
+
+**Usage non commercial uniquement.** Tout usage commercial demande l'accord écrit d'amrxyz ([ouvre une demande](https://github.com/amrxyz/ReviseLibrement/issues)).
+
+- Code : [PolyForm Noncommercial 1.0.0](LICENSE).
+- Contenus de `content/` : [CC BY-NC-SA 4.0](LICENSE-CONTENU.md).
+- Les programmes officiels (Licence Ouverte 2.0) et les bibliothèques utilisées gardent leurs propres licences.
+
+Le code source est public, mais ce n'est pas une licence « open source » au sens strict, qui autoriserait l'usage commercial.

@@ -1,0 +1,100 @@
+id: svt2de.le-metabolisme-des-cellules
+subject: svt2de
+title: Le métabolisme des cellules
+abstract: Les réactions chimiques qui font vivre la cellule.
+order: 2
+part: Chapitre 2
+objectives:
+  - Distinguer autotrophie et hétérotrophie.
+sections:
+  - id: le-metabolisme
+    title: Le métabolisme
+    kind: formule
+    body: |
+      Ensemble des transformations chimiques d'une cellule, accélérées par des **enzymes**.
+  - id: autotrophes-et-heterotrophes
+    title: Autotrophes et hétérotrophes
+    kind: formule
+    body: |
+      Les **autotrophes** (plantes) fabriquent leur matière à partir de matière minérale (**photosynthèse**) ; les **hétérotrophes** (animaux, champignons) consomment de la matière organique.
+  - id: respiration-et-fermentation
+    title: Respiration et fermentation
+    kind: formule
+    body: |
+      La **respiration** (mitochondries) libère l'énergie avec du dioxygène ; la **fermentation** sans.
+  - id: les-facteurs
+    title: Les facteurs
+    kind: notion
+    body: |
+      Le métabolisme dépend des gènes et des conditions du milieu.
+  - id: mettre-en-evidence
+    title: Mettre en évidence
+    kind: notion
+    body: |
+      Mesure des échanges de gaz (ExAO).
+questions:
+  - id: svt2de.le-metabolisme-des-cellules.q1
+    type: mcq
+    origin: redige
+    prompt: Dans quel organite a lieu la photosynthèse ?
+    choices:
+      - La mitochondrie
+      - Le chloroplaste
+      - Le noyau
+    answer: 1
+    explanation: Il contient la chlorophylle.
+  - id: svt2de.le-metabolisme-des-cellules.q2
+    type: mcq
+    origin: redige
+    prompt: Un champignon est…
+    choices:
+      - autotrophe
+      - minéral
+      - hétérotrophe
+    answer: 2
+    explanation: Il se nourrit de matière organique.
+  - id: svt2de.le-metabolisme-des-cellules.q3
+    type: mcq
+    origin: redige
+    prompt: Quel processus libère de l'énergie sans dioxygène ?
+    choices:
+      - La fermentation
+      - La photosynthèse
+      - La diffusion
+    answer: 0
+    explanation: Comme chez les levures.
+  - id: svt2de.le-metabolisme-des-cellules.q4
+    type: tf
+    origin: redige
+    prompt: Les enzymes accélèrent les réactions métaboliques.
+    answer: true
+    explanation: Ce sont des catalyseurs.
+  - id: svt2de.le-metabolisme-des-cellules.q5
+    type: tf
+    origin: redige
+    prompt: Les plantes ne respirent pas.
+    answer: false
+    explanation: Elles respirent aussi.
+exercises:
+  - id: svt2de.le-metabolisme-des-cellules.ex1
+    title: Qui fait quoi ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Chloroplaste
+            right: Photosynthèse
+          - left: Mitochondrie
+            right: Respiration
+          - left: Levure sans dioxygène
+            right: Fermentation
+          - left: Enzyme
+            right: Catalyse d'une réaction
+    solution: |
+      Les lieux et les acteurs du métabolisme.

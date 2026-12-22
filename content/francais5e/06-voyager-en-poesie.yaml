@@ -1,0 +1,99 @@
+id: francais5e.voyager-en-poesie
+subject: francais5e
+title: Voyager en poésie
+abstract: Des poèmes qui font partir, découvrir et se souvenir.
+order: 6
+part: Chapitre 6
+objectives:
+  - Repérer les sensations et les images d'un poème.
+sections:
+  - id: le-voyage-en-poesie
+    title: Le voyage en poésie
+    kind: notion
+    body: |
+      Il peut être **réel** (une ville, un océan) ou **imaginaire**. Le poème dit ce que le voyageur voit, entend, regrette.
+  - id: des-poemes
+    title: Des poèmes
+    kind: exemple
+    body: |
+      *Heureux qui, comme Ulysse* de **Du Bellay** (*Les Regrets*, 1558) dit le mal du pays. *L'Invitation au voyage* de **Baudelaire** (*Les Fleurs du mal*, 1857) rêve d'un ailleurs harmonieux.
+  - id: lire-le-voyage
+    title: Lire le voyage
+    kind: methode
+    body: |
+      Relever les **cinq sens**, les **noms de lieux**, le **rythme** des vers, les **comparaisons** et **métaphores**.
+  - id: des-formes
+    title: Des formes
+    kind: notion
+    body: |
+      **Sonnet**, vers libres, poème en prose.
+questions:
+  - id: francais5e.voyager-en-poesie.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Heureux qui, comme Ulysse » ?
+    choices:
+      - La Fontaine
+      - Du Bellay
+      - Rimbaud
+    answer: 1
+    explanation: Poète du XVIe siècle.
+  - id: francais5e.voyager-en-poesie.q2
+    type: mcq
+    origin: redige
+    prompt: Dans ce sonnet, le poète exprime surtout…
+    choices:
+      - la joie d'habiter Rome
+      - la peur de la mer
+      - le regret de son pays
+    answer: 2
+    explanation: Il préfère son village aux palais romains.
+  - id: francais5e.voyager-en-poesie.q3
+    type: mcq
+    origin: redige
+    prompt: De quel recueil vient « L'Invitation au voyage » ?
+    choices:
+      - Les Fleurs du mal
+      - Les Contemplations
+      - Les Regrets
+    answer: 0
+    explanation: De Baudelaire.
+  - id: francais5e.voyager-en-poesie.q4
+    type: tf
+    origin: redige
+    prompt: Un poème en vers libres ne respecte pas un nombre fixe de syllabes.
+    answer: true
+    explanation: Ni forcément la rime.
+  - id: francais5e.voyager-en-poesie.q5
+    type: mcq
+    origin: redige
+    prompt: « L'odeur du sel » fait appel à…
+    choices:
+      - l'ouïe
+      - le toucher
+      - l'odorat
+    answer: 2
+    explanation: Une sensation olfactive.
+exercises:
+  - id: francais5e.voyager-en-poesie.ex1
+    title: Les cinq sens
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque expression au sens qu'elle sollicite.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: le cri des mouettes
+            right: Ouïe
+          - left: l'horizon violet
+            right: Vue
+          - left: le sable brûlant
+            right: Toucher
+          - left: le parfum des épices
+            right: Odorat
+    solution: |
+      La poésie du voyage passe par les sensations.

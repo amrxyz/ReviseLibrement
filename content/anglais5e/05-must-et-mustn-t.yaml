@@ -1,0 +1,111 @@
+id: anglais5e.must-et-mustn-t
+subject: anglais5e
+title: Must et mustn't
+abstract: L'obligation et l'interdiction.
+order: 5
+part: Chapitre 5
+objectives:
+  - Exprimer une obligation, une interdiction, une absence d'obligation.
+sections:
+  - id: la-forme
+    title: La forme
+    kind: formule
+    body: |
+      **must / mustn't + base verbale**, identique à toutes les personnes.
+  - id: le-sens
+    title: Le sens
+    kind: notion
+    body: |
+      *You must be quiet* (obligation). *You mustn't run here* (interdiction). *You don't have to come* (ce n'est pas obligatoire).
+  - id: mustn-t-n-est-pas
+    title: Mustn't n'est pas « don't have to »
+    kind: piege
+    body: |
+      *mustn't* interdit ; *don't have to* laisse le choix.
+  - id: le-conseil
+    title: Le conseil
+    kind: notion
+    body: |
+      *You should sleep more* (tu devrais).
+questions:
+  - id: anglais5e.must-et-mustn-t.q1
+    type: mcq
+    origin: redige
+    prompt: "« Tu ne dois pas fumer ici » :"
+    choices:
+      - You mustn't smoke here.
+      - You don't have to smoke here.
+      - You haven't smoke here.
+    answer: 0
+    explanation: Interdiction.
+  - id: anglais5e.must-et-mustn-t.q2
+    type: mcq
+    origin: redige
+    prompt: "It's Sunday: you ___ get up early."
+    choices:
+      - mustn't
+      - don't have to
+      - musts
+    answer: 1
+    explanation: Pas d'obligation.
+  - id: anglais5e.must-et-mustn-t.q3
+    type: mcq
+    origin: redige
+    prompt: She ___ wear a helmet. (obligation)
+    choices:
+      - musts
+      - must to
+      - must
+    answer: 2
+    explanation: Ni -s ni to.
+  - id: anglais5e.must-et-mustn-t.q4
+    type: tf
+    origin: redige
+    prompt: « He musts go » est correct.
+    answer: false
+    explanation: Must est invariable.
+  - id: anglais5e.must-et-mustn-t.q5
+    type: mcq
+    origin: redige
+    prompt: Pour donner un conseil, on emploie…
+    choices:
+      - mustn't
+      - should
+      - can't
+    answer: 1
+    explanation: You should…
+exercises:
+  - id: anglais5e.must-et-mustn-t.ex1
+    title: Le règlement
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          In the library you {{1}} shout.
+          At school you {{2}} be on time.
+          On Saturdays we {{3}} wear a uniform.
+        blanks:
+          - answers:
+              - mustn't
+            options:
+              - mustn't
+              - don't have to
+          - answers:
+              - must
+            options:
+              - must
+              - mustn't
+          - answers:
+              - don't have to
+            options:
+              - don't have to
+              - mustn't
+    solution: |
+      mustn't, must, don't have to.

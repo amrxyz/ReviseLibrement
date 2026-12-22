@@ -1,0 +1,95 @@
+id: techno5e.les-materiaux
+subject: techno5e
+title: Les matériaux
+abstract: Les familles de matériaux et leurs propriétés.
+order: 2
+part: Chapitre 2
+objectives:
+  - Choisir un matériau pour un usage.
+sections:
+  - id: les-familles
+    title: Les familles
+    kind: notion
+    body: |
+      **Métaux**, **plastiques** (polymères), **céramiques et verres**, **matériaux organiques** (bois, coton), **composites** (mélange de matériaux).
+  - id: les-proprietes
+    title: Les propriétés
+    kind: notion
+    body: |
+      Résistance, masse, souplesse, conductivité électrique et thermique, tenue à l'eau, coût, recyclabilité.
+  - id: tester
+    title: Tester
+    kind: methode
+    body: |
+      On compare des échantillons dans les mêmes conditions.
+  - id: l-environnement
+    title: L'environnement
+    kind: notion
+    body: |
+      Extraction, fabrication, transport et fin de vie ont un impact.
+questions:
+  - id: techno5e.les-materiaux.q1
+    type: mcq
+    origin: redige
+    prompt: Lequel est un bon isolant électrique ?
+    choices:
+      - Le plastique
+      - Le cuivre
+      - L'aluminium
+    answer: 0
+    explanation: Les métaux conduisent.
+  - id: techno5e.les-materiaux.q2
+    type: mcq
+    origin: redige
+    prompt: Un composite est…
+    choices:
+      - un métal pur
+      - une association de matériaux
+      - un liquide
+    answer: 1
+    explanation: Comme la fibre de carbone avec résine.
+  - id: techno5e.les-materiaux.q3
+    type: mcq
+    origin: redige
+    prompt: Pour une casserole, on veut un fond qui…
+    choices:
+      - isole de la chaleur
+      - fond facilement
+      - conduit bien la chaleur
+    answer: 2
+    explanation: Souvent un métal.
+  - id: techno5e.les-materiaux.q4
+    type: tf
+    origin: redige
+    prompt: Le bois est un matériau d'origine organique.
+    answer: true
+    explanation: Il vient des arbres.
+  - id: techno5e.les-materiaux.q5
+    type: tf
+    origin: redige
+    prompt: Tous les plastiques se recyclent aussi facilement.
+    answer: false
+    explanation: Cela dépend du type.
+exercises:
+  - id: techno5e.les-materiaux.ex1
+    title: Quelle famille ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Acier
+            right: Métal
+          - left: PVC
+            right: Plastique
+          - left: Porcelaine
+            right: Céramique
+          - left: Coton
+            right: Matériau organique
+    solution: |
+      La famille aide à deviner les propriétés.

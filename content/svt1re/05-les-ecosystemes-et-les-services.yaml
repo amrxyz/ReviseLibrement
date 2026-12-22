@@ -1,0 +1,100 @@
+id: svt1re.les-ecosystemes-et-les-services
+subject: svt1re
+title: Les écosystèmes et les services
+abstract: Interactions, équilibre et bénéfices pour l'humanité.
+order: 5
+part: Chapitre 5
+objectives:
+  - Décrire un écosystème et les services rendus.
+sections:
+  - id: l-ecosysteme
+    title: L'écosystème
+    kind: formule
+    body: |
+      Un **biotope** (milieu) et une **biocénose** (êtres vivants) en interaction.
+  - id: les-interactions
+    title: Les interactions
+    kind: formule
+    body: |
+      Prédation, compétition, parasitisme, **symbiose** (mycorhizes).
+  - id: les-flux
+    title: Les flux
+    kind: formule
+    body: |
+      La matière circule et se recycle (décomposeurs) ; l'énergie se dissipe.
+  - id: la-dynamique
+    title: La dynamique
+    kind: notion
+    body: |
+      Perturbations puis **résilience** ; évolution lente des peuplements.
+  - id: les-services
+    title: Les services
+    kind: notion
+    body: |
+      Approvisionnement, régulation (pollinisation, climat), culture.
+questions:
+  - id: svt1re.les-ecosystemes-et-les-services.q1
+    type: mcq
+    origin: redige
+    prompt: L'association entre un champignon et les racines d'un arbre est…
+    choices:
+      - une mycorhize
+      - une prédation
+      - une érosion
+    answer: 0
+    explanation: Bénéfique aux deux.
+  - id: svt1re.les-ecosystemes-et-les-services.q2
+    type: mcq
+    origin: redige
+    prompt: Les décomposeurs…
+    choices:
+      - produisent la lumière
+      - recyclent la matière organique
+      - empêchent tout cycle
+    answer: 1
+    explanation: Bactéries, champignons.
+  - id: svt1re.les-ecosystemes-et-les-services.q3
+    type: mcq
+    origin: redige
+    prompt: La pollinisation par les insectes est un service…
+    choices:
+      - de transport aérien
+      - sans intérêt
+      - de régulation
+    answer: 2
+    explanation: Essentielle à de nombreuses cultures.
+  - id: svt1re.les-ecosystemes-et-les-services.q4
+    type: tf
+    origin: redige
+    prompt: Le biotope désigne les êtres vivants.
+    answer: false
+    explanation: Il désigne le milieu.
+  - id: svt1re.les-ecosystemes-et-les-services.q5
+    type: tf
+    origin: redige
+    prompt: Un écosystème peut se rétablir après une perturbation.
+    answer: true
+    explanation: Jusqu'à certaines limites.
+exercises:
+  - id: svt1re.les-ecosystemes-et-les-services.ex1
+    title: Les interactions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Le renard mange un campagnol
+            right: Prédation
+          - left: Deux arbres se disputent la lumière
+            right: Compétition
+          - left: La tique sur un chevreuil
+            right: Parasitisme
+          - left: Corail et algue unicellulaire
+            right: Symbiose
+    solution: |
+      Des relations de natures différentes.

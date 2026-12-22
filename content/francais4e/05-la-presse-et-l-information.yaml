@@ -1,0 +1,105 @@
+id: francais4e.la-presse-et-l-information
+subject: francais4e
+title: La presse et l'information
+abstract: Lire un article et repérer comment l'information est construite.
+order: 5
+part: Chapitre 5
+objectives:
+  - Nommer les éléments d'un article.
+  - Distinguer informer et prendre parti.
+sections:
+  - id: les-elements
+    title: Les éléments
+    kind: notion
+    body: |
+      **Titre**, **chapeau** (résumé sous le titre), **corps** de l'article, **illustration** et sa **légende**, signature.
+  - id: les-six-questions
+    title: Les six questions
+    kind: formule
+    body: |
+      Qui ? Quoi ? Où ? Quand ? Comment ? Pourquoi ?
+  - id: les-genres
+    title: Les genres
+    kind: notion
+    body: |
+      La **brève** et le **reportage** informent ; l'**éditorial** et la **chronique** donnent un point de vue.
+  - id: un-texte-celebre
+    title: Un texte célèbre
+    kind: exemple
+    body: |
+      « **J'accuse…!** », lettre ouverte d'**Émile Zola** publiée dans *L'Aurore* le 13 janvier 1898, pour défendre le capitaine Dreyfus.
+  - id: l-angle
+    title: L'angle
+    kind: methode
+    body: |
+      Le journaliste choisit sous quel aspect traiter le sujet.
+questions:
+  - id: francais4e.la-presse-et-l-information.q1
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on le court texte qui résume sous le titre ?
+    choices:
+      - La légende
+      - Le chapeau
+      - La signature
+    answer: 1
+    explanation: Il donne envie de lire.
+  - id: francais4e.la-presse-et-l-information.q2
+    type: mcq
+    origin: redige
+    prompt: Quel genre exprime l'avis du journal ?
+    choices:
+      - La brève
+      - La météo
+      - L'éditorial
+    answer: 2
+    explanation: Il prend position.
+  - id: francais4e.la-presse-et-l-information.q3
+    type: mcq
+    origin: redige
+    prompt: Qui signe « J'accuse…! » ?
+    choices:
+      - Émile Zola
+      - Victor Hugo
+      - Maupassant
+    answer: 0
+    explanation: En 1898.
+  - id: francais4e.la-presse-et-l-information.q4
+    type: tf
+    origin: redige
+    prompt: La légende d'une photo n'influence jamais sa lecture.
+    answer: false
+    explanation: Elle oriente l'interprétation.
+  - id: francais4e.la-presse-et-l-information.q5
+    type: mcq
+    origin: redige
+    prompt: Une brève est…
+    choices:
+      - un long dossier
+      - un poème
+      - un article très court
+    answer: 2
+    explanation: L'essentiel en quelques lignes.
+exercises:
+  - id: francais4e.la-presse-et-l-information.ex1
+    title: Les parties d'un article
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Titre
+            right: Annonce le sujet en gros caractères
+          - left: Chapeau
+            right: Résume l'essentiel avant le corps
+          - left: Légende
+            right: Accompagne une image
+          - left: Signature
+            right: Indique l'auteur
+    solution: |
+      Chaque élément guide le lecteur.

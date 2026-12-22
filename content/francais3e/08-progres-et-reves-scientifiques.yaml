@@ -1,0 +1,99 @@
+id: francais3e.progres-et-reves-scientifiques
+subject: francais3e
+title: Progrès et rêves scientifiques
+abstract: La science dans la fiction, entre espoir et inquiétude.
+order: 8
+part: Chapitre 8
+objectives:
+  - Interroger les promesses et les dangers du progrès.
+sections:
+  - id: la-science-fiction
+    title: La science-fiction
+    kind: notion
+    body: |
+      Elle imagine des sociétés, des machines ou des mondes à partir de possibilités scientifiques, et interroge notre présent.
+  - id: des-uvres
+    title: Des œuvres
+    kind: exemple
+    body: |
+      **Jules Verne**, *Vingt mille lieues sous les mers* (1870) ; **Mary Shelley**, *Frankenstein* (1818) ; **Aldous Huxley**, *Le Meilleur des mondes* (1932) ; **René Barjavel**, *Ravage* (1943) ; **Ray Bradbury**, *Fahrenheit 451* (1953).
+  - id: utopie-et-dystopie
+    title: Utopie et dystopie
+    kind: formule
+    body: |
+      **Utopie** : société idéale imaginée. **Dystopie** (contre-utopie) : société qui tourne au cauchemar.
+  - id: argumenter
+    title: Argumenter
+    kind: methode
+    body: |
+      Peser avantages et risques, donner des exemples, nuancer.
+questions:
+  - id: francais3e.progres-et-reves-scientifiques.q1
+    type: mcq
+    origin: redige
+    prompt: Une société imaginaire qui vire au cauchemar est…
+    choices:
+      - une utopie
+      - une dystopie
+      - une autobiographie
+    answer: 1
+    explanation: Contre-utopie.
+  - id: francais3e.progres-et-reves-scientifiques.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Vingt mille lieues sous les mers » ?
+    choices:
+      - H. G. Wells
+      - Bradbury
+      - Jules Verne
+    answer: 2
+    explanation: Avec le capitaine Nemo.
+  - id: francais3e.progres-et-reves-scientifiques.q3
+    type: mcq
+    origin: redige
+    prompt: Dans « Frankenstein », le savant…
+    choices:
+      - crée un être qui lui échappe
+      - découvre un trésor
+      - voyage sur la Lune
+    answer: 0
+    explanation: La créature pose la question de la responsabilité.
+  - id: francais3e.progres-et-reves-scientifiques.q4
+    type: mcq
+    origin: redige
+    prompt: « Fahrenheit 451 » imagine une société qui…
+    choices:
+      - interdit les machines
+      - brûle les livres
+      - vit sous la mer
+    answer: 1
+    explanation: La lecture y est interdite.
+  - id: francais3e.progres-et-reves-scientifiques.q5
+    type: tf
+    origin: redige
+    prompt: La science-fiction parle aussi du présent de son auteur.
+    answer: true
+    explanation: Elle prolonge des inquiétudes réelles.
+exercises:
+  - id: francais3e.progres-et-reves-scientifiques.ex1
+    title: Œuvres et thèmes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Mary Shelley
+            right: La créature artificielle
+          - left: Jules Verne
+            right: L'exploration des fonds marins
+          - left: Ray Bradbury
+            right: Les livres interdits
+          - left: Aldous Huxley
+            right: La société contrôlée
+    solution: |
+      La fiction explore les conséquences des inventions.

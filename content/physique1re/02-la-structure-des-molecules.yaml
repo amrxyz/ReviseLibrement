@@ -1,0 +1,100 @@
+id: physique1re.la-structure-des-molecules
+subject: physique1re
+title: La structure des molécules
+abstract: Lewis, géométrie et polarité.
+order: 2
+part: Chapitre 2
+objectives:
+  - Établir un schéma de Lewis et prévoir la polarité.
+sections:
+  - id: lewis
+    title: Lewis
+    kind: formule
+    body: |
+      On représente les doublets **liants** et **non liants**.
+  - id: la-geometrie
+    title: La géométrie
+    kind: formule
+    body: |
+      Les doublets se repoussent et s'éloignent au maximum : **tétraédrique** (CH₄), **pyramidale** (NH₃), **coudée** (H₂O), **linéaire** (CO₂).
+  - id: l-electronegativite
+    title: L'électronégativité
+    kind: formule
+    body: |
+      La tendance d'un atome à attirer les électrons d'une liaison : une liaison entre atomes d'électronégativités différentes est **polarisée**.
+  - id: molecule-polaire
+    title: Molécule polaire
+    kind: formule
+    body: |
+      Les charges partielles ne se compensent pas (H₂O) ; dans CO₂ elles se compensent.
+  - id: la-cohesion
+    title: La cohésion
+    kind: notion
+    body: |
+      Interactions de **Van der Waals** et **liaisons hydrogène**.
+questions:
+  - id: physique1re.la-structure-des-molecules.q1
+    type: mcq
+    origin: redige
+    prompt: La molécule d'eau est…
+    choices:
+      - coudée et polaire
+      - linéaire et apolaire
+      - tétraédrique et apolaire
+    answer: 0
+    explanation: Deux doublets non liants sur O.
+  - id: physique1re.la-structure-des-molecules.q2
+    type: mcq
+    origin: redige
+    prompt: La molécule de CO₂ est…
+    choices:
+      - coudée et polaire
+      - linéaire et apolaire
+      - pyramidale
+    answer: 1
+    explanation: Les polarités se compensent.
+  - id: physique1re.la-structure-des-molecules.q3
+    type: numeric
+    origin: redige
+    prompt: "Nombre de doublets non liants sur l'oxygène de H₂O :"
+    answer: 2
+    explanation: Avec deux liaisons.
+  - id: physique1re.la-structure-des-molecules.q4
+    type: tf
+    origin: redige
+    prompt: Le méthane a une géométrie tétraédrique.
+    answer: true
+    explanation: Quatre liaisons C–H.
+  - id: physique1re.la-structure-des-molecules.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle interaction explique la température d'ébullition élevée de l'eau ?
+    choices:
+      - La gravitation
+      - La liaison hydrogène
+      - La force nucléaire
+    answer: 1
+    explanation: Entre molécules voisines.
+exercises:
+  - id: physique1re.la-structure-des-molecules.ex1
+    title: Les formes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: CH₄
+            right: Tétraédrique
+          - left: NH₃
+            right: Pyramidale
+          - left: H₂O
+            right: Coudée
+          - left: CO₂
+            right: Linéaire
+    solution: |
+      La répulsion des doublets fixe la forme.

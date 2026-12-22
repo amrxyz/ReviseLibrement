@@ -1,0 +1,77 @@
+id: histgeo1re.la-metropolisation
+subject: histgeo1re
+title: La métropolisation
+abstract: La concentration des populations et des fonctions dans les grandes villes.
+order: 5
+part: Chapitre 5
+objectives:
+  - Définir la métropolisation et ses effets.
+sections:
+  - id: definition
+    title: Définition
+    kind: notion
+    body: |
+      Concentration des habitants, des activités et des **fonctions de commandement** (économiques, politiques, culturelles) dans les **métropoles**.
+  - id: une-hierarchie
+    title: Une hiérarchie
+    kind: notion
+    body: |
+      Quelques **villes mondiales** (New York, Londres, Paris, Tokyo) dominent les réseaux.
+  - id: des-effets
+    title: Des effets
+    kind: notion
+    body: |
+      Étalement urbain, mobilités quotidiennes, **ségrégation** socio-spatiale, **gentrification** de certains quartiers.
+  - id: le-monde-urbain
+    title: Le monde urbain
+    kind: notion
+    body: |
+      Depuis la fin des années 2000, plus de la moitié de l'humanité vit en ville.
+questions:
+  - id: histgeo1re.la-metropolisation.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que la gentrification ?
+    choices:
+      - La disparition des villes
+      - L'arrivée de populations plus aisées dans un quartier populaire
+      - La construction d'autoroutes
+    answer: 1
+    explanation: Les prix montent et les habitants modestes partent.
+  - id: histgeo1re.la-metropolisation.q2
+    type: tf
+    origin: redige
+    prompt: Plus de la moitié de la population mondiale vit en ville.
+    answer: true
+    explanation: Depuis la fin des années 2000.
+  - id: histgeo1re.la-metropolisation.q3
+    type: mcq
+    origin: redige
+    prompt: Laquelle est une ville mondiale ?
+    choices:
+      - Tokyo
+      - Guéret
+      - Aurillac
+    answer: 0
+    explanation: Elle concentre des fonctions de commandement.
+exercises:
+  - id: histgeo1re.la-metropolisation.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Métropole
+            right: Grande ville qui commande un territoire
+          - left: Étalement urbain
+            right: La ville gagne sur les campagnes
+          - left: Gentrification
+            right: Embourgeoisement d'un quartier
+    solution: |
+      Les trois notions clés du chapitre.

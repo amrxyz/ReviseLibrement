@@ -1,0 +1,93 @@
+id: svt5e.la-digestion
+subject: svt5e
+title: La digestion
+abstract: Des aliments aux nutriments.
+order: 3
+part: Chapitre 3
+objectives:
+  - Suivre le trajet des aliments.
+  - Expliquer l'absorption.
+sections:
+  - id: le-tube-digestif
+    title: Le tube digestif
+    kind: notion
+    body: |
+      Bouche, œsophage, estomac, **intestin grêle**, gros intestin, anus.
+  - id: la-transformation
+    title: La transformation
+    kind: notion
+    body: |
+      Les dents broient ; des **enzymes** découpent les grosses molécules en **nutriments** solubles.
+  - id: l-absorption
+    title: L'absorption
+    kind: notion
+    body: |
+      Dans l'intestin grêle, les nutriments passent dans le **sang** à travers une très grande surface (les villosités), puis alimentent les organes.
+  - id: le-microbiote
+    title: Le microbiote
+    kind: notion
+    body: |
+      Les bactéries de l'intestin participent à la digestion.
+questions:
+  - id: svt5e.la-digestion.q1
+    type: mcq
+    origin: redige
+    prompt: Où les nutriments passent-ils surtout dans le sang ?
+    choices:
+      - Dans l'œsophage
+      - Dans l'intestin grêle
+      - Dans la bouche
+    answer: 1
+    explanation: Sa surface est très grande.
+  - id: svt5e.la-digestion.q2
+    type: mcq
+    origin: redige
+    prompt: Quel est le rôle des enzymes digestives ?
+    choices:
+      - Broyer comme des dents
+      - Transporter l'air
+      - Découper les grosses molécules
+    answer: 2
+    explanation: Une action chimique.
+  - id: svt5e.la-digestion.q3
+    type: tf
+    origin: redige
+    prompt: Les aliments passent par le foie avant d'arriver dans l'estomac.
+    answer: false
+    explanation: Ils vont de l'œsophage à l'estomac.
+  - id: svt5e.la-digestion.q4
+    type: mcq
+    origin: redige
+    prompt: Ce qui n'est pas digéré est…
+    choices:
+      - stocké dans les poumons
+      - éliminé dans les selles
+      - renvoyé dans le sang
+    answer: 1
+    explanation: Après le gros intestin.
+  - id: svt5e.la-digestion.q5
+    type: tf
+    origin: redige
+    prompt: La digestion commence dans la bouche.
+    answer: true
+    explanation: Mastication et salive.
+exercises:
+  - id: svt5e.la-digestion.ex1
+    title: Le trajet
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Bouche
+          - Œsophage
+          - Estomac
+          - Intestin grêle
+          - Gros intestin
+    solution: |
+      C'est le trajet du tube digestif.

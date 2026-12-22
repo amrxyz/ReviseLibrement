@@ -1,0 +1,92 @@
+id: svt4e.le-systeme-nerveux
+subject: svt4e
+title: Le système nerveux
+abstract: De la perception au mouvement.
+order: 2
+part: Chapitre 2
+objectives:
+  - Suivre le trajet d'un message nerveux.
+sections:
+  - id: les-elements
+    title: Les éléments
+    kind: notion
+    body: |
+      Les **organes des sens** (récepteurs), les **nerfs**, la **moelle épinière** et le **cerveau**, les **muscles**.
+  - id: le-trajet
+    title: Le trajet
+    kind: notion
+    body: |
+      Le récepteur envoie un message par un nerf **sensitif** ; les centres nerveux le traitent ; un nerf **moteur** commande le muscle.
+  - id: les-neurones
+    title: Les neurones
+    kind: notion
+    body: |
+      Ces cellules conduisent le message et communiquent par des **synapses**.
+  - id: proteger-son-cerveau
+    title: Protéger son cerveau
+    kind: notion
+    body: |
+      Le manque de **sommeil**, l'alcool et les drogues perturbent les communications ; les bruits forts abîment l'oreille.
+questions:
+  - id: svt4e.le-systeme-nerveux.q1
+    type: mcq
+    origin: redige
+    prompt: Quelles cellules transmettent le message nerveux ?
+    choices:
+      - Les globules rouges
+      - Les cellules de la peau
+      - Les neurones
+    answer: 2
+    explanation: Reliés en réseaux.
+  - id: svt4e.le-systeme-nerveux.q2
+    type: mcq
+    origin: redige
+    prompt: Quel nerf commande un muscle ?
+    choices:
+      - Le nerf moteur
+      - Le nerf sensitif
+      - Le nerf optique
+    answer: 0
+    explanation: Du centre vers le muscle.
+  - id: svt4e.le-systeme-nerveux.q3
+    type: mcq
+    origin: redige
+    prompt: Comment s'appelle la zone de communication entre deux neurones ?
+    choices:
+      - Le noyau
+      - La synapse
+      - La trompe
+    answer: 1
+    explanation: Des molécules y transmettent le message.
+  - id: svt4e.le-systeme-nerveux.q4
+    type: tf
+    origin: redige
+    prompt: Le cerveau reçoit et traite les messages des organes des sens.
+    answer: true
+    explanation: Il les interprète.
+  - id: svt4e.le-systeme-nerveux.q5
+    type: tf
+    origin: redige
+    prompt: Le sommeil n'a aucun effet sur la mémoire.
+    answer: false
+    explanation: Il aide à la consolider.
+exercises:
+  - id: svt4e.le-systeme-nerveux.ex1
+    title: Attraper un ballon
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets le trajet du message dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - L'œil voit le ballon
+          - Un nerf sensitif transmet le message
+          - Le cerveau traite l'information
+          - Un nerf moteur transmet l'ordre
+          - Les muscles du bras se contractent
+    solution: |
+      Récepteur, nerf sensitif, centre nerveux, nerf moteur, muscle.

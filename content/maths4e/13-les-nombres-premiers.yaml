@@ -1,0 +1,94 @@
+id: maths4e.les-nombres-premiers
+subject: maths4e
+title: Les nombres premiers
+abstract: Décomposer un entier en facteurs premiers.
+order: 13
+part: Chapitre 13
+objectives:
+  - Décomposer un nombre.
+  - Simplifier une fraction.
+sections:
+  - id: rappel
+    title: Rappel
+    kind: notion
+    body: |
+      Un nombre premier a exactement deux diviseurs : 1 et lui-même.
+  - id: la-decomposition
+    title: La décomposition
+    kind: formule
+    body: |
+      Tout entier supérieur à 1 s'écrit d'une seule façon (à l'ordre près) comme un produit de nombres premiers : $60 = 2^2 \times 3 \times 5$.
+  - id: trouver-la-decomposition
+    title: Trouver la décomposition
+    kind: methode
+    body: |
+      On divise successivement par 2, 3, 5, 7…
+  - id: simplifier
+    title: Simplifier
+    kind: formule
+    body: |
+      $\dfrac{84}{60} = \dfrac{2^2 \times 3 \times 7}{2^2 \times 3 \times 5} = \dfrac75$.
+questions:
+  - id: maths4e.les-nombres-premiers.q1
+    type: mcq
+    origin: redige
+    prompt: "Décomposition de 36 :"
+    choices:
+      - 4 × 9
+      - 6²
+      - 2² × 3²
+    answer: 2
+    explanation: Les facteurs doivent être premiers.
+  - id: maths4e.les-nombres-premiers.q2
+    type: tf
+    origin: redige
+    prompt: 51 est un nombre premier.
+    answer: false
+    explanation: 51 = 3 × 17.
+  - id: maths4e.les-nombres-premiers.q3
+    type: mcq
+    origin: redige
+    prompt: Lequel est premier ?
+    choices:
+      - "27"
+      - "29"
+      - "33"
+    answer: 1
+    explanation: Ni divisible par 3 ni par un autre.
+  - id: maths4e.les-nombres-premiers.q4
+    type: numeric
+    origin: redige
+    prompt: 2³ × 5 =
+    answer: 40
+    explanation: 8 × 5.
+  - id: maths4e.les-nombres-premiers.q5
+    type: numeric
+    origin: redige
+    prompt: Plus grand facteur premier de 70 ?
+    answer: 7
+    explanation: 70 = 2 × 5 × 7.
+exercises:
+  - id: maths4e.les-nombres-premiers.ex1
+    title: Décomposer
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: On décompose 90.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les exposants.
+        language: phrase
+        code: |
+          90 = 2 × 3 puissance {{1}} × {{2}}
+          La fraction 90 sur 120 se simplifie en {{3}} quarts.
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "5"
+          - answers:
+              - "3"
+    solution: |
+      $90 = 2 \times 3^2 \times 5$ ; $\dfrac{90}{120} = \dfrac34$.

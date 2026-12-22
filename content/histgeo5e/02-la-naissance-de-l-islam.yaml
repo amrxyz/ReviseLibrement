@@ -1,0 +1,100 @@
+id: histgeo5e.la-naissance-de-l-islam
+subject: histgeo5e
+title: La naissance de l'islam
+abstract: Un nouveau monothéisme et un vaste empire.
+order: 2
+part: Chapitre 2
+objectives:
+  - Situer les débuts de l'islam.
+  - Comprendre l'expansion des premiers califats.
+sections:
+  - id: muhammad
+    title: Muhammad
+    kind: notion
+    body: |
+      Selon la tradition musulmane, **Muhammad** (Mahomet), né vers **570** à **La Mecque**, reçoit des révélations. En **622**, il part à **Médine** : c'est l'**hégire**, début du calendrier musulman. Il meurt en **632**.
+  - id: le-coran
+    title: Le Coran
+    kind: notion
+    body: |
+      Livre sacré des musulmans, mis par écrit au VIIe siècle. La pratique repose sur cinq **piliers** : profession de foi, prière, aumône, jeûne du ramadan, pèlerinage.
+  - id: les-califats
+    title: Les califats
+    kind: notion
+    body: |
+      Les **califes**, successeurs, dirigent la communauté. Les **Omeyyades** (capitale **Damas**) puis les **Abbassides** (capitale **Bagdad**, à partir de 750) gouvernent un empire qui s'étend de l'Espagne à l'Asie centrale.
+  - id: un-foyer-de-savoirs
+    title: Un foyer de savoirs
+    kind: notion
+    body: |
+      À Bagdad, on traduit et développe les sciences : mathématiques, médecine, astronomie.
+questions:
+  - id: histgeo5e.la-naissance-de-l-islam.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que l'hégire ?
+    choices:
+      - Le livre sacré
+      - Un pèlerinage
+      - Le départ de Muhammad à Médine en 622
+    answer: 2
+    explanation: Point de départ du calendrier.
+  - id: histgeo5e.la-naissance-de-l-islam.q2
+    type: mcq
+    origin: redige
+    prompt: Comment s'appelle le livre sacré de l'islam ?
+    choices:
+      - Le Coran
+      - La Torah
+      - Les Évangiles
+    answer: 0
+    explanation: Mis par écrit au VIIe siècle.
+  - id: histgeo5e.la-naissance-de-l-islam.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle est la capitale des Abbassides ?
+    choices:
+      - Damas
+      - Bagdad
+      - La Mecque
+    answer: 1
+    explanation: Fondée au VIIIe siècle.
+  - id: histgeo5e.la-naissance-de-l-islam.q4
+    type: tf
+    origin: redige
+    prompt: L'islam est un polythéisme.
+    answer: false
+    explanation: C'est un monothéisme.
+  - id: histgeo5e.la-naissance-de-l-islam.q5
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on les successeurs qui dirigent la communauté ?
+    choices:
+      - Les califes
+      - Les comtes
+      - Les consuls
+    answer: 0
+    explanation: Calife signifie successeur.
+exercises:
+  - id: histgeo5e.la-naissance-de-l-islam.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Hégire
+            right: Départ à Médine
+          - left: Calife
+            right: Successeur à la tête de la communauté
+          - left: Mosquée
+            right: Lieu de prière
+          - left: Ramadan
+            right: Mois de jeûne
+    solution: |
+      Quatre mots essentiels.

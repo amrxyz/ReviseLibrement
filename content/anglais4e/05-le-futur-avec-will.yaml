@@ -1,0 +1,114 @@
+id: anglais4e.le-futur-avec-will
+subject: anglais4e
+title: Le futur avec will
+abstract: Prévoir, promettre, décider sur le moment.
+order: 5
+part: Chapitre 5
+objectives:
+  - Employer will et le distinguer de be going to.
+sections:
+  - id: la-forme
+    title: La forme
+    kind: formule
+    body: |
+      **will + base** (*'ll*) ; négation : **won't**.
+  - id: les-emplois
+    title: Les emplois
+    kind: notion
+    body: |
+      **Prévision** (*People will travel to Mars*), **promesse** (*I will help you*), **décision spontanée** (*The phone is ringing: I'll answer it*).
+  - id: will-ou-going-to
+    title: Will ou going to ?
+    kind: piege
+    body: |
+      *going to* pour un projet déjà décidé : *I'm going to study medicine.*
+  - id: apres-when-et-if
+    title: Après when et if
+    kind: formule
+    body: |
+      Pas de *will* : *When I **arrive**, I will call you.*
+questions:
+  - id: anglais4e.le-futur-avec-will.q1
+    type: mcq
+    origin: redige
+    prompt: « It's cold. » — « I ___ close the window. »
+    choices:
+      - will
+      - am going
+      - would to
+    answer: 0
+    explanation: Décision immédiate.
+  - id: anglais4e.le-futur-avec-will.q2
+    type: mcq
+    origin: redige
+    prompt: Don't worry, I ___ tell anyone.
+    choices:
+      - don't will
+      - won't
+      - willn't
+    answer: 1
+    explanation: Promesse négative.
+  - id: anglais4e.le-futur-avec-will.q3
+    type: mcq
+    origin: redige
+    prompt: When she ___, we will eat.
+    choices:
+      - will arrive
+      - would arrive
+      - arrives
+    answer: 2
+    explanation: Pas de will après when.
+  - id: anglais4e.le-futur-avec-will.q4
+    type: tf
+    origin: redige
+    prompt: « won't » est la contraction de « will not ».
+    answer: true
+    explanation: Forme irrégulière.
+  - id: anglais4e.le-futur-avec-will.q5
+    type: mcq
+    origin: redige
+    prompt: In 2100, cars ___ fly.
+    choices:
+      - probably will to
+      - will probably
+      - are probably
+    answer: 1
+    explanation: Prévision.
+exercises:
+  - id: anglais4e.le-futur-avec-will.ex1
+    title: Promesses
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          I promise I {{1}} be careful.
+          She {{2}} forget.
+          If it rains, we {{3}} inside.
+        blanks:
+          - answers:
+              - will
+            options:
+              - will
+              - would
+              - am
+          - answers:
+              - won't
+            options:
+              - won't
+              - doesn't
+              - isn't
+          - answers:
+              - will stay
+            options:
+              - will stay
+              - stayed
+              - would stay
+    solution: |
+      will, won't, will stay.

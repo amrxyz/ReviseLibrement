@@ -1,0 +1,98 @@
+id: hlptle.histoire-et-violence
+subject: hlptle
+title: Histoire et violence
+abstract: Penser et dire les catastrophes du XXe siècle.
+order: 5
+part: Chapitre 5
+objectives:
+  - Analyser le témoignage et la responsabilité.
+sections:
+  - id: la-violence-de-masse
+    title: La violence de masse
+    kind: notion
+    body: |
+      Guerres mondiales, totalitarismes, génocides.
+  - id: temoigner
+    title: Témoigner
+    kind: notion
+    body: |
+      **Primo Levi**, *Si c'est un homme* : dire l'expérience des camps.
+  - id: arendt
+    title: Arendt
+    kind: notion
+    body: |
+      La « **banalité du mal** » : des crimes immenses commis par des hommes qui renoncent à penser.
+  - id: l-art
+    title: L'art
+    kind: notion
+    body: |
+      Poésie de la Résistance, *Guernica*.
+  - id: dire-l-indicible
+    title: Dire l'indicible
+    kind: piege
+    body: |
+      Le langage est-il à la mesure de l'horreur ?
+questions:
+  - id: hlptle.histoire-et-violence.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Si c'est un homme » ?
+    choices:
+      - Camus
+      - Primo Levi
+      - Sartre
+    answer: 1
+    explanation: Témoignage sur Auschwitz.
+  - id: hlptle.histoire-et-violence.q2
+    type: mcq
+    origin: redige
+    prompt: La « banalité du mal » est une expression de…
+    choices:
+      - Simone Weil
+      - Freud
+      - Hannah Arendt
+    answer: 2
+    explanation: À propos du procès Eichmann.
+  - id: hlptle.histoire-et-violence.q3
+    type: mcq
+    origin: redige
+    prompt: Quel tableau dénonce le bombardement d'une ville basque ?
+    choices:
+      - Guernica
+      - La Joconde
+      - La Liberté guidant le peuple
+    answer: 0
+    explanation: Picasso, 1937.
+  - id: hlptle.histoire-et-violence.q4
+    type: tf
+    origin: redige
+    prompt: Pour Arendt, le mal peut venir d'une absence de réflexion.
+    answer: true
+    explanation: Obéissance sans jugement.
+  - id: hlptle.histoire-et-violence.q5
+    type: tf
+    origin: redige
+    prompt: Le témoignage n'a aucune valeur pour la connaissance du passé.
+    answer: false
+    explanation: Il est une source précieuse, à croiser.
+exercises:
+  - id: hlptle.histoire-et-violence.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Récit d'un survivant
+            right: Témoignage
+          - left: Arendt
+            right: Banalité du mal
+          - left: Guernica
+            right: Art et dénonciation
+    solution: |
+      Penser la violence.

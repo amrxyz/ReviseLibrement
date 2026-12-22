@@ -1,0 +1,126 @@
+/* ───────── L'agent dans l'application : panneau ancré sur le côté, surlignage, doigt qui montre un menu ───────── */
+
+/* Ancrée, l'assistante occupe une colonne à droite sur toute la hauteur ; la page se serre à gauche (comme pour le PDF d'origine). */
+@media (min-width: 1000px) {
+  body.has-agent-dock { --agent-w: 380px; }
+  body.has-agent-dock .app { padding-right: var(--agent-w); }
+  /* Le menu (centré, en haut) et l'îlot d'identité se recentrent sur la zone libre. */
+  body.has-agent-dock .dock { left: calc((100vw - var(--agent-w)) / 2); }
+  body.has-agent-dock .identity { right: calc(var(--agent-w) + 22px); }
+  /* Le bouton micro est inutile : le panneau reste ouvert, sa croix le ferme. */
+  body.has-agent-dock .va-fab { display: none; }
+  .va-panel--dock {
+    top: 0; right: 0; bottom: 0; left: auto;
+    width: var(--agent-w, 380px);
+    height: 100dvh;
+    max-height: none;
+    border-radius: 0;
+    border-width: 0 0 0 1px;
+    animation: panel-slide var(--dur-3) var(--ease-out) both;
+  }
+}
+/* Quand le PDF d'origine s'ouvre, l'assistante repasse en bulle (VoiceAssistant.tsx) : la colonne de droite est à lui. */
+
+/* Surlignage : un contour et un fond doux, numéroté dans le coin pour qu'on puisse en parler (« la formule 2 »). */
+.agent-hl {
+  position: relative;
+  outline: 3px solid color-mix(in oklab, var(--amber, #e0a100) 85%, transparent);
+  outline-offset: 5px;
+  border-radius: var(--r-md);
+  background: color-mix(in oklab, var(--amber, #e0a100) 14%, transparent);
+  animation: agent-pulse 1.6s ease-out 2;
+}
+.agent-hl[data-agent-n]::after {
+  content: attr(data-agent-n);
+  position: absolute;
+  top: -12px; left: -12px;
+  min-width: 24px; height: 24px; padding: 0 6px;
+  display: grid; place-items: center;
+  border-radius: var(--r-pill);
+  background: var(--amber, #e0a100);
+  color: #1c1400;
+  font: 700 var(--t-xs) var(--font-mono, monospace);
+  box-shadow: var(--shadow-pop);
+}
+@keyframes agent-pulse { 0% { outline-offset: 14px; outline-color: transparent; } 40% { outline-offset: 5px; } }
+
+/* Un menu montré du doigt : il bat et s'encadre quelques secondes. */
+.agent-point {
+  position: relative;
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+  border-radius: var(--r-pill);
+  animation: agent-beat 0.9s ease-in-out 5;
+}
+@keyframes agent-beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { .agent-hl, .agent-point { animation: none; } }
+
+/* ───────── Visite guidée : un projecteur sur l'élément montré, une carte qui l'explique ───────── */
+.tour-spot {
+  position: fixed;
+  z-index: 80;
+  pointer-events: none;
+  border-radius: var(--r-lg);
+  outline: 3px solid var(--blue);
+  /* tout le reste de l'écran s'assombrit : l'ombre débordante est découpée par le rectangle de l'élément */
+  box-shadow: 0 0 0 100vmax color-mix(in oklab, black 58%, transparent);
+  transition: top 0.28s var(--ease-out), left 0.28s var(--ease-out), width 0.28s var(--ease-out), height 0.28s var(--ease-out);
+}
+.tour-dim { position: fixed; inset: 0; z-index: 80; pointer-events: none; background: color-mix(in oklab, black 58%, transparent); }
+.tour-card {
+  position: fixed;
+  z-index: 81;
+  width: min(360px, calc(100vw - 24px));
+  padding: 14px 16px;
+  display: grid; gap: 10px;
+  background: var(--glass-strong, var(--sheet));
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-pop);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+  animation: va-in var(--dur-3) var(--ease-out) both;
+}
+/* Sans élément visible, ou sur téléphone : la carte se pose au centre, ou en bas de l'écran. */
+.tour-card--center { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+@media (max-width: 699px) { .tour-card, .tour-card--center { top: auto; left: 12px; right: 12px; bottom: calc(var(--dock-h, 64px) + var(--dock-bottom, 12px) + 16px + env(safe-area-inset-bottom)); width: auto; transform: none; } }
+.tour-card__head { display: flex; align-items: center; gap: 8px; }
+.tour-card__head strong { flex: 1; font-size: var(--t-md); }
+.tour-card__n { font-size: var(--t-xs); padding: 2px 8px; border-radius: var(--r-sm); background: var(--blue-wash); color: var(--blue); }
+.tour-card__text { margin: 0; font-size: var(--t-sm); line-height: 1.5; color: var(--ink); }
+.tour-card__dots { display: flex; gap: 4px; flex-wrap: wrap; }
+.tour-card__dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--glass-edge); }
+.tour-card__dots i.done { background: color-mix(in oklab, var(--blue) 45%, var(--glass-edge)); }
+.tour-card__dots i.on { background: var(--blue); transform: scale(1.3); }
+.tour-card__actions { display: flex; justify-content: space-between; gap: 8px; }
+@media (prefers-reduced-motion: reduce) { .tour-spot { transition: none; } }
+
+/* Leçon guidée : la section lue est cernée d'un trait sur le côté, le reste de la fiche reste lisible. */
+.agent-section { box-shadow: inset 5px 0 0 var(--blue); border-radius: var(--r-md); background: color-mix(in oklab, var(--blue) 5%, transparent); scroll-margin-top: calc(var(--top-inset, 90px) + 12px); }
+
+/* ───────── La lumière qui fait le tour de l'écran : l'agent conseille, félicite ou agit ───────── */
+@property --edge-a { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+.edge { position: fixed; inset: 0; z-index: 90; pointer-events: none; --edge-c: var(--blue); --edge-w: 4px; animation: edge-life 2.8s ease-out both; }
+.edge--warn { --edge-c: var(--amber, #e0a100); }
+.edge--good { --edge-c: var(--green); }
+.edge--act { --edge-c: var(--blue); animation-duration: 1.8s; }
+/* Un bord fin dont seul un arc est éclairé ; l'arc fait un tour complet. La même lumière, floue et plus large, forme le halo. */
+.edge__line, .edge__glow {
+  position: absolute; inset: 0; box-sizing: border-box;
+  padding: var(--edge-w);
+  border-radius: 0;
+  background: conic-gradient(from var(--edge-a), transparent 0 46%, color-mix(in oklab, var(--edge-c) 35%, transparent) 66%, color-mix(in oklab, var(--edge-c) 80%, transparent) 84%, var(--edge-c) 96%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  animation: edge-turn 2.4s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+.edge--act .edge__line, .edge--act .edge__glow { animation-duration: 1.5s; }
+.edge__glow { padding: 18px; filter: blur(16px); opacity: 1; }
+@keyframes edge-turn { from { --edge-a: 0deg; } to { --edge-a: 360deg; } }
+@keyframes edge-life { 0% { opacity: 0; } 8% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; } }
+/* Sans prise en charge de @property, l'arc ne tourne pas : il apparaît et s'éteint, un halo fixe sur tout le bord. */
+@media (prefers-reduced-motion: reduce) {
+  .edge__line, .edge__glow { animation: none; background: var(--edge-c); opacity: 0.5; }
+  .edge { animation-duration: 1.2s; }
+}

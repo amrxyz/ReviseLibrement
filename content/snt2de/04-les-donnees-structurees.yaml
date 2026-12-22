@@ -1,0 +1,100 @@
+id: snt2de.les-donnees-structurees
+subject: snt2de
+title: Les données structurées
+abstract: Tables, descripteurs et métadonnées.
+order: 4
+part: Chapitre 4
+objectives:
+  - Lire une table et filtrer des données.
+sections:
+  - id: la-table
+    title: La table
+    kind: formule
+    body: |
+      Des **lignes** (objets) et des **colonnes** (descripteurs).
+  - id: les-formats
+    title: Les formats
+    kind: formule
+    body: |
+      **CSV** (valeurs séparées), JSON.
+  - id: operations
+    title: Opérations
+    kind: formule
+    body: |
+      **Filtrer**, **trier**, rechercher, calculer.
+  - id: les-metadonnees
+    title: Les métadonnées
+    kind: notion
+    body: |
+      Des données sur les données (date, auteur, lieu d'une photo).
+  - id: l-ouverture-et-la-protection
+    title: L'ouverture et la protection
+    kind: notion
+    body: |
+      **Données ouvertes** ; données personnelles protégées.
+questions:
+  - id: snt2de.les-donnees-structurees.q1
+    type: mcq
+    origin: redige
+    prompt: Dans une table, un descripteur correspond à…
+    choices:
+      - une colonne
+      - une ligne
+      - un fichier entier
+    answer: 0
+    explanation: Par exemple « âge ».
+  - id: snt2de.les-donnees-structurees.q2
+    type: mcq
+    origin: redige
+    prompt: Que signifie CSV ?
+    choices:
+      - Code source vérifié
+      - Valeurs séparées par des virgules
+      - Carte du serveur virtuel
+    answer: 1
+    explanation: Un format texte de tableau.
+  - id: snt2de.les-donnees-structurees.q3
+    type: mcq
+    origin: redige
+    prompt: La date de prise d'une photo est…
+    choices:
+      - un pixel
+      - un protocole
+      - une métadonnée
+    answer: 2
+    explanation: Une information sur le fichier.
+  - id: snt2de.les-donnees-structurees.q4
+    type: tf
+    origin: redige
+    prompt: Trier une table change le nombre de ses lignes.
+    answer: false
+    explanation: Seul l'ordre change.
+  - id: snt2de.les-donnees-structurees.q5
+    type: tf
+    origin: redige
+    prompt: Des métadonnées peuvent révéler un lieu.
+    answer: true
+    explanation: Si la géolocalisation est activée.
+exercises:
+  - id: snt2de.les-donnees-structurees.ex1
+    title: Filtrer
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: "Table des élèves : Léa 16 ans, Tom 15 ans, Ilyes 16 ans, Zoé 15 ans, Max 17 ans."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Lignes obtenues en filtrant « âge = 16 » : {{1}}
+          Premier prénom en triant par âge croissant puis par ordre alphabétique : {{2}}
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - Tom
+    solution: |
+      Léa et Ilyes ont 16 ans ; parmi les élèves de 15 ans, Tom précède Zoé.

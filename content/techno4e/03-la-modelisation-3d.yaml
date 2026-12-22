@@ -1,0 +1,92 @@
+id: techno4e.la-modelisation-3d
+subject: techno4e
+title: La modélisation 3D
+abstract: Dessiner un objet sur ordinateur avant de le fabriquer.
+order: 3
+part: Chapitre 3
+objectives:
+  - Décrire les étapes d'une modélisation.
+sections:
+  - id: la-cao
+    title: La CAO
+    kind: notion
+    body: |
+      La **conception assistée par ordinateur** permet de créer un **modèle** en trois dimensions.
+  - id: les-outils
+    title: Les outils
+    kind: methode
+    body: |
+      Formes de base (cube, cylindre), **esquisse** puis **extrusion**, perçage, assemblage.
+  - id: les-cotes
+    title: Les cotes
+    kind: formule
+    body: |
+      Les dimensions doivent être précises, avec leur unité.
+  - id: fabriquer
+    title: Fabriquer
+    kind: notion
+    body: |
+      Impression 3D (dépôt de matière couche par couche), découpe laser, usinage.
+questions:
+  - id: techno4e.la-modelisation-3d.q1
+    type: mcq
+    origin: redige
+    prompt: Que signifie CAO ?
+    choices:
+      - Calcul automatique obligatoire
+      - Circuit alimenté en ohms
+      - Conception assistée par ordinateur
+    answer: 2
+    explanation: Un logiciel de modélisation.
+  - id: techno4e.la-modelisation-3d.q2
+    type: mcq
+    origin: redige
+    prompt: L'extrusion consiste à…
+    choices:
+      - donner une épaisseur à une forme plane
+      - effacer un objet
+      - imprimer une photo
+    answer: 0
+    explanation: D'une esquisse à un volume.
+  - id: techno4e.la-modelisation-3d.q3
+    type: mcq
+    origin: redige
+    prompt: L'impression 3D fabrique un objet…
+    choices:
+      - en le taillant uniquement
+      - couche par couche
+      - par pliage de papier
+    answer: 1
+    explanation: C'est une fabrication additive.
+  - id: techno4e.la-modelisation-3d.q4
+    type: tf
+    origin: redige
+    prompt: On peut vérifier l'assemblage de pièces sur le modèle avant de les fabriquer.
+    answer: true
+    explanation: Cela évite des erreurs.
+  - id: techno4e.la-modelisation-3d.q5
+    type: tf
+    origin: redige
+    prompt: Les dimensions n'ont pas besoin d'unité.
+    answer: false
+    explanation: 10 mm et 10 cm diffèrent beaucoup.
+exercises:
+  - id: techno4e.la-modelisation-3d.ex1
+    title: De l'idée à l'objet
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Analyser le besoin
+          - Dessiner un croquis
+          - Modéliser en 3D
+          - Fabriquer un prototype
+          - Tester et améliorer
+    solution: |
+      On itère jusqu'à satisfaire le besoin.

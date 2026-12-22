@@ -1,0 +1,97 @@
+id: mathstle.primitives-et-equations-differentielles
+subject: mathstle
+title: Primitives et équations différentielles
+abstract: Remonter de la dérivée à la fonction.
+order: 7
+part: Chapitre 7
+objectives:
+  - Trouver des primitives.
+  - Résoudre y' = ay + b.
+sections:
+  - id: primitive
+    title: Primitive
+    kind: formule
+    body: |
+      $F$ est une primitive de $f$ si $F' = f$ ; deux primitives diffèrent d'une constante.
+  - id: primitives-usuelles
+    title: Primitives usuelles
+    kind: formule
+    body: |
+      $x^n \to \dfrac{x^{n+1}}{n+1}$ ($n \neq -1$) ; $\dfrac1x \to \ln x$ sur $]0;+\infty[$ ; $e^x \to e^x$ ; $u'e^u \to e^u$.
+  - id: y-ay
+    title: y' = ay
+    kind: formule
+    body: |
+      Solutions : $x \mapsto C e^{ax}$.
+  - id: y-ay-b
+    title: y' = ay + b
+    kind: formule
+    body: |
+      Avec $a \neq 0$ : $x \mapsto C e^{ax} - \dfrac{b}{a}$.
+  - id: condition-initiale
+    title: Condition initiale
+    kind: methode
+    body: |
+      Elle fixe la constante $C$.
+questions:
+  - id: mathstle.primitives-et-equations-differentielles.q1
+    type: mcq
+    origin: redige
+    prompt: Une primitive de 2x est…
+    choices:
+      - "2"
+      - x²
+      - x³
+    answer: 1
+    explanation: Sa dérivée est 2x.
+  - id: mathstle.primitives-et-equations-differentielles.q2
+    type: mcq
+    origin: redige
+    prompt: "Solutions de y′ = 3y :"
+    choices:
+      - 3x + C
+      - e^x + 3
+      - C e^(3x)
+    answer: 2
+    explanation: Forme générale.
+  - id: mathstle.primitives-et-equations-differentielles.q3
+    type: numeric
+    origin: redige
+    prompt: Pour y′ = 2y − 6, la solution constante est y =
+    answer: 3
+    explanation: −b/a.
+  - id: mathstle.primitives-et-equations-differentielles.q4
+    type: tf
+    origin: redige
+    prompt: Une fonction continue admet des primitives.
+    answer: true
+    explanation: Théorème fondamental.
+  - id: mathstle.primitives-et-equations-differentielles.q5
+    type: numeric
+    origin: redige
+    prompt: "y′ = y avec y(0) = 5 : y(0) pour C e^x donne C ="
+    answer: 5
+    explanation: e⁰ = 1.
+exercises:
+  - id: mathstle.primitives-et-equations-differentielles.ex1
+    title: Une solution
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: y′ = −2y + 4 avec y(0) = 5.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: "Complète : y(x) = C e^(−2x) + K."
+        language: phrase
+        code: |
+          K = {{1}}
+          C = {{2}}
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "3"
+    solution: |
+      La solution constante vaut $2$ ; $y(0) = C + 2 = 5$.

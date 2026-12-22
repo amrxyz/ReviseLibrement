@@ -1,0 +1,107 @@
+id: physique1re.l-evolution-d-un-systeme
+subject: physique1re
+title: L'évolution d'un système chimique
+abstract: Avancement, réactif limitant et oxydoréduction.
+order: 1
+part: Chapitre 1
+objectives:
+  - Dresser un tableau d'avancement.
+sections:
+  - id: la-quantite-de-matiere
+    title: La quantité de matière
+    kind: formule
+    body: |
+      $n = \dfrac{m}{M}$ ; en solution, $n = C\,V$.
+  - id: l-avancement
+    title: L'avancement
+    kind: formule
+    body: |
+      Noté $x$ (en mol) : il suit la progression de la réaction ; $x_{max}$ est atteint quand un réactif est épuisé.
+  - id: reactif-limitant
+    title: Réactif limitant
+    kind: formule
+    body: |
+      Celui qui donne le plus petit rapport $n_{initial} / \text{coefficient}$.
+  - id: oxydoreduction
+    title: Oxydoréduction
+    kind: formule
+    body: |
+      Transfert d'**électrons** : l'**oxydant** les capte, le **réducteur** les cède.
+  - id: les-titrages
+    title: Les titrages
+    kind: notion
+    body: |
+      Le titrage colorimétrique détermine une quantité inconnue à l'**équivalence**.
+questions:
+  - id: physique1re.l-evolution-d-un-systeme.q1
+    type: numeric
+    origin: redige
+    prompt: "36 g d'eau, M = 18 g/mol : n ="
+    answer: 2
+    unit: mol
+    explanation: 36 ÷ 18.
+  - id: physique1re.l-evolution-d-un-systeme.q2
+    type: mcq
+    origin: redige
+    prompt: Un oxydant est une espèce qui…
+    choices:
+      - cède des électrons
+      - cède des neutrons
+      - capte des électrons
+    answer: 2
+    explanation: Il est réduit.
+  - id: physique1re.l-evolution-d-un-systeme.q3
+    type: mcq
+    origin: redige
+    prompt: À l'équivalence d'un titrage, les réactifs ont été…
+    choices:
+      - introduits dans les proportions stœchiométriques
+      - tous ajoutés en excès
+      - détruits sans réaction
+    answer: 0
+    explanation: Changement de réactif limitant.
+  - id: physique1re.l-evolution-d-un-systeme.q4
+    type: numeric
+    origin: redige
+    prompt: 0,5 L d'une solution à 0,2 mol/L contient combien de moles ?
+    answer: 0.1
+    unit: mol
+    explanation: C × V.
+  - id: physique1re.l-evolution-d-un-systeme.q5
+    type: tf
+    origin: redige
+    prompt: Le réactif limitant est celui qui reste à la fin.
+    answer: false
+    explanation: Il est entièrement consommé.
+exercises:
+  - id: physique1re.l-evolution-d-un-systeme.ex1
+    title: Le limitant
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 10
+    statement: "Réaction : 2 H₂ + O₂ → 2 H₂O. On part de 4 mol de H₂ et 3 mol de O₂."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Réactif limitant : {{1}}
+          Avancement maximal : {{2}} mol
+          O₂ restant : {{3}} mol
+          Eau formée : {{4}} mol
+        blanks:
+          - answers:
+              - H₂
+            options:
+              - H₂
+              - O₂
+          - answers:
+              - "2"
+          - answers:
+              - "1"
+          - answers:
+              - "4"
+    solution: |
+      $4/2 = 2 < 3/1 = 3$ : $x_{max} = 2$.

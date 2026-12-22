@@ -1,0 +1,99 @@
+id: physique2de.l-atome-et-le-tableau
+subject: physique2de
+title: L'atome et le tableau périodique
+abstract: Noyau, électrons et familles.
+order: 2
+part: Chapitre 2
+objectives:
+  - Utiliser la notation d'un noyau.
+  - Établir une configuration électronique.
+sections:
+  - id: le-noyau
+    title: Le noyau
+    kind: formule
+    body: |
+      Noté $^{A}_{Z}X$ : $Z$ protons, $A$ nucléons, donc $A - Z$ neutrons.
+  - id: les-electrons
+    title: Les électrons
+    kind: formule
+    body: |
+      Sous-couches **1s, 2s, 2p, 3s, 3p**. Exemple : $Z = 11$ : $1s^2\,2s^2\,2p^6\,3s^1$.
+  - id: le-tableau
+    title: Le tableau
+    kind: formule
+    body: |
+      Les éléments d'une même **colonne** ont le même nombre d'électrons de valence et des propriétés proches.
+  - id: la-stabilite
+    title: La stabilité
+    kind: formule
+    body: |
+      Les **gaz nobles** ont une couche externe saturée ; les autres tendent à leur ressembler en formant des **ions** ou des **liaisons**.
+  - id: isotopes
+    title: Isotopes
+    kind: notion
+    body: |
+      Même $Z$, $A$ différent.
+questions:
+  - id: physique2de.l-atome-et-le-tableau.q1
+    type: numeric
+    origin: redige
+    prompt: Nombre de neutrons dans ¹⁴C (Z = 6) ?
+    answer: 8
+    explanation: 14 − 6.
+  - id: physique2de.l-atome-et-le-tableau.q2
+    type: numeric
+    origin: redige
+    prompt: Nombre d'électrons de valence de Z = 11 ?
+    answer: 1
+    explanation: La couche 3 en contient un.
+  - id: physique2de.l-atome-et-le-tableau.q3
+    type: mcq
+    origin: redige
+    prompt: Deux isotopes ont…
+    choices:
+      - le même nombre de neutrons
+      - le même nombre de protons
+      - des éléments différents
+    answer: 1
+    explanation: Seul le nombre de neutrons change.
+  - id: physique2de.l-atome-et-le-tableau.q4
+    type: mcq
+    origin: redige
+    prompt: Quel ion forme le magnésium (Z = 12) ?
+    choices:
+      - Mg²⁻
+      - Mg⁺
+      - Mg²⁺
+    answer: 2
+    explanation: Il perd deux électrons.
+  - id: physique2de.l-atome-et-le-tableau.q5
+    type: tf
+    origin: redige
+    prompt: Les gaz nobles sont très peu réactifs.
+    answer: true
+    explanation: Leur couche externe est saturée.
+exercises:
+  - id: physique2de.l-atome-et-le-tableau.ex1
+    title: La configuration
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Atome de chlore, Z = 17.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les exposants.
+        language: phrase
+        code: |
+          1s² 2s² 2p{{1}} 3s² 3p{{2}}
+          Électrons de valence : {{3}}
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - "5"
+          - answers:
+              - "7"
+    solution: |
+      $2 + 2 + 6 + 2 + 5 = 17$ ; la couche 3 compte 7 électrons.

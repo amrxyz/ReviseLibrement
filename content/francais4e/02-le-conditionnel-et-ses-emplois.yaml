@@ -1,0 +1,104 @@
+id: francais4e.le-conditionnel-et-ses-emplois
+subject: francais4e
+title: Le conditionnel et ses emplois
+abstract: "Au-delà de l'hypothèse : politesse, doute et futur dans le passé."
+order: 2
+part: Chapitre 2
+objectives:
+  - Conjuguer au conditionnel présent et passé.
+  - Identifier la valeur d'un conditionnel.
+sections:
+  - id: formation
+    title: Formation
+    kind: formule
+    body: |
+      **Présent** : radical du futur + terminaisons de l'imparfait (*je finirais*). **Passé** : auxiliaire au conditionnel présent + participe passé (*j'aurais fini, je serais parti*).
+  - id: les-valeurs
+    title: Les valeurs
+    kind: notion
+    body: |
+      - **Hypothèse** : *Si j'avais su, je serais venu.*
+      - **Politesse** ou atténuation : *J'aimerais vous parler.*
+      - **Information non confirmée** : *Le voleur serait en fuite.*
+      - **Imaginaire** (jeu) : *Tu serais le roi.*
+      - **Futur dans le passé** : *Il disait qu'il reviendrait.*
+  - id: les-deux-systemes
+    title: Les deux systèmes
+    kind: formule
+    body: |
+      *Si* + imparfait → conditionnel présent. *Si* + plus-que-parfait → conditionnel passé.
+  - id: jamais-apres-si
+    title: Jamais après « si »
+    kind: piege
+    body: |
+      On n'écrit pas *si j'aurais*.
+questions:
+  - id: francais4e.le-conditionnel-et-ses-emplois.q1
+    type: mcq
+    origin: redige
+    prompt: « On apprend que le musée ___ fermé. » (information non confirmée)
+    choices:
+      - serait
+      - sera sûrement
+      - soit
+    answer: 0
+    explanation: Le conditionnel marque la prudence.
+  - id: francais4e.le-conditionnel-et-ses-emplois.q2
+    type: mcq
+    origin: redige
+    prompt: « Il promit qu'il ___. »
+    choices:
+      - viendra
+      - viendrait
+      - vient
+    answer: 1
+    explanation: Futur vu depuis le passé.
+  - id: francais4e.le-conditionnel-et-ses-emplois.q3
+    type: mcq
+    origin: redige
+    prompt: « Si tu m'avais appelé, je ___. »
+    choices:
+      - viendrai
+      - serai venu
+      - serais venu
+    answer: 2
+    explanation: Plus-que-parfait puis conditionnel passé.
+  - id: francais4e.le-conditionnel-et-ses-emplois.q4
+    type: tf
+    origin: redige
+    prompt: « Si j'aurais le temps » est correct.
+    answer: false
+    explanation: On dit « si j'avais le temps ».
+  - id: francais4e.le-conditionnel-et-ses-emplois.q5
+    type: mcq
+    origin: redige
+    prompt: « J'aurais chanté » est au…
+    choices:
+      - futur antérieur
+      - conditionnel passé
+      - plus-que-parfait
+    answer: 1
+    explanation: Auxiliaire au conditionnel présent.
+exercises:
+  - id: francais4e.le-conditionnel-et-ses-emplois.ex1
+    title: Quelle valeur ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe chaque phrase à la valeur du conditionnel.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Pourriez-vous répéter ?
+            right: Politesse
+          - left: Selon le journal, il y aurait dix blessés.
+            right: Information non confirmée
+          - left: Elle savait qu'il pleuvrait.
+            right: Futur dans le passé
+          - left: Avec des ailes, je volerais.
+            right: Hypothèse
+    solution: |
+      Le même temps a plusieurs emplois : le contexte décide.

@@ -1,0 +1,18 @@
+id: physique2de
+name: Physique-chimie 2de
+short: Physique-chimie 2de
+code: PC2
+level: 2de
+order: 408
+color: "#d08a3c"
+summary: Constitution de la matière, mouvements, ondes.
+topics:
+  - Corps purs et mélanges
+  - L'atome et le tableau périodique
+  - La quantité de matière
+  - Les solutions
+  - Transformations physiques, chimiques et nucléaires
+  - Mouvement et vitesse
+  - Forces et principe d'inertie
+  - Les signaux sonores
+  - La lumière

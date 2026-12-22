@@ -1,0 +1,105 @@
+id: philotle.l-art
+subject: philotle
+title: L'art
+abstract: Imiter, créer, faire voir autrement.
+order: 15
+part: Chapitre 15
+objectives:
+  - Interroger la beauté et la fonction de l'art.
+sections:
+  - id: art-et-technique
+    title: Art et technique
+    kind: formule
+    body: |
+      L'artisan suit un plan ; l'artiste crée des règles nouvelles.
+  - id: platon
+    title: Platon
+    kind: notion
+    body: |
+      L'art **imite** des apparences, elles-mêmes copies des Idées.
+  - id: aristote
+    title: Aristote
+    kind: notion
+    body: |
+      L'imitation instruit et la tragédie opère une **catharsis**.
+  - id: kant
+    title: Kant
+    kind: notion
+    body: |
+      Le beau plaît **universellement sans concept**, d'une satisfaction **désintéressée** ; le **génie** donne ses règles à l'art.
+  - id: bergson-et-klee
+    title: Bergson et Klee
+    kind: notion
+    body: |
+      L'artiste nous fait voir ce que nous ne regardions plus ; l'art « rend visible ».
+  - id: gout
+    title: Goût
+    kind: piege
+    body: |
+      « Ceci me plaît » n'est pas « ceci est beau ».
+questions:
+  - id: philotle.l-art.q1
+    type: mcq
+    origin: redige
+    prompt: Qui critique l'art comme imitation d'apparences ?
+    choices:
+      - Platon
+      - Kant
+      - Bergson
+    answer: 0
+    explanation: La République.
+  - id: philotle.l-art.q2
+    type: mcq
+    origin: redige
+    prompt: Pour Kant, le jugement de beau est…
+    choices:
+      - utilitaire
+      - désintéressé
+      - une démonstration
+    answer: 1
+    explanation: Sans intérêt pour l'existence de l'objet.
+  - id: philotle.l-art.q3
+    type: mcq
+    origin: redige
+    prompt: La « catharsis » est une notion d'…
+    choices:
+      - Descartes
+      - Marx
+      - Aristote
+    answer: 2
+    explanation: Purification des passions.
+  - id: philotle.l-art.q4
+    type: tf
+    origin: redige
+    prompt: Chez Kant, le génie applique des règles déjà écrites.
+    answer: false
+    explanation: Il en donne de nouvelles.
+  - id: philotle.l-art.q5
+    type: tf
+    origin: redige
+    prompt: « Agréable » et « beau » sont distingués par Kant.
+    answer: true
+    explanation: L'agréable ne vaut que pour moi.
+exercises:
+  - id: philotle.l-art.ex1
+    title: Les conceptions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Copie d'une copie
+            right: Platon
+          - left: Purification par la tragédie
+            right: Aristote
+          - left: Plaisir désintéressé
+            right: Kant
+          - left: Dévoiler ce qu'on ne voyait plus
+            right: Bergson
+    solution: |
+      L'art entre imitation et révélation.

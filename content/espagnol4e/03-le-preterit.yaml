@@ -1,0 +1,107 @@
+id: espagnol4e.le-preterit
+subject: espagnol4e
+title: Le prétérit
+abstract: Le passé simple espagnol, très utilisé.
+order: 3
+part: Chapitre 3
+objectives:
+  - Conjuguer des verbes réguliers et quelques irréguliers.
+sections:
+  - id: verbes-en-ar
+    title: Verbes en -ar
+    kind: formule
+    body: |
+      -é, -aste, -ó, -amos, -asteis, -aron (*hablé*).
+  - id: verbes-en-er-et-ir
+    title: Verbes en -er et -ir
+    kind: formule
+    body: |
+      -í, -iste, -ió, -imos, -isteis, -ieron (*comí, viví*).
+  - id: ser-et-ir
+    title: Ser et ir
+    kind: notion
+    body: |
+      Même forme : fui, fuiste, fue, fuimos, fuisteis, fueron.
+  - id: autres-irreguliers
+    title: Autres irréguliers
+    kind: notion
+    body: |
+      tener → tuve ; estar → estuve ; hacer → hice, hizo.
+  - id: quand-l-employer
+    title: Quand l'employer
+    kind: methode
+    body: |
+      Une action passée et terminée : *ayer, la semana pasada, en 2020*.
+questions:
+  - id: espagnol4e.le-preterit.q1
+    type: mcq
+    origin: redige
+    prompt: Ayer yo ___ (comer) paella.
+    choices:
+      - como
+      - comí
+      - comeré
+    answer: 1
+    explanation: Action terminée.
+  - id: espagnol4e.le-preterit.q2
+    type: mcq
+    origin: redige
+    prompt: El año pasado ellos ___ (viajar) a Chile.
+    choices:
+      - viajan
+      - viajarán
+      - viajaron
+    answer: 2
+    explanation: Troisième personne du pluriel.
+  - id: espagnol4e.le-preterit.q3
+    type: mcq
+    origin: redige
+    prompt: « fui » peut venir de…
+    choices:
+      - ser ou ir
+      - ver seulement
+      - dar
+    answer: 0
+    explanation: Le contexte tranche.
+  - id: espagnol4e.le-preterit.q4
+    type: tf
+    origin: redige
+    prompt: « Ayer » appelle souvent le prétérit.
+    answer: true
+    explanation: Moment révolu.
+  - id: espagnol4e.le-preterit.q5
+    type: mcq
+    origin: redige
+    prompt: Él ___ (hacer) los deberes.
+    choices:
+      - hació
+      - haci
+      - hizo
+    answer: 2
+    explanation: Irrégulier.
+exercises:
+  - id: espagnol4e.le-preterit.ex1
+    title: Hier
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Ayer {{1}} (hablar, yo) con mi abuela.
+          Ella {{2}} (escribir) una carta.
+          Nosotros {{3}} (ir) al cine.
+        blanks:
+          - answers:
+              - hablé
+          - answers:
+              - escribió
+          - answers:
+              - fuimos
+    solution: |
+      hablé, escribió, fuimos.

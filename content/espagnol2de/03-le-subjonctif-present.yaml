@@ -1,0 +1,111 @@
+id: espagnol2de.le-subjonctif-present
+subject: espagnol2de
+title: Le subjonctif présent
+abstract: Souhaiter, demander, réagir.
+order: 3
+part: Chapitre 3
+objectives:
+  - Former et employer le subjonctif présent.
+sections:
+  - id: formation
+    title: Formation
+    kind: formule
+    body: |
+      Radical de la 1re personne du présent, voyelles inversées : *hable, coma, viva* ; *tenga, haga, diga*.
+  - id: irreguliers
+    title: Irréguliers
+    kind: notion
+    body: |
+      *sea, vaya, haya, sepa, esté, dé*.
+  - id: apres
+    title: Après
+    kind: formule
+    body: |
+      *quiero que, espero que, es importante que, para que, aunque* (hypothèse), *me gusta que*.
+  - id: cuando
+    title: Cuando
+    kind: formule
+    body: |
+      *Cuando tenga tiempo, iré.*
+  - id: indicatif-ou-subjonctif
+    title: Indicatif ou subjonctif
+    kind: piege
+    body: |
+      *Sé que viene* / *Quiero que venga*.
+questions:
+  - id: espagnol2de.le-subjonctif-present.q1
+    type: mcq
+    origin: redige
+    prompt: Es importante que ___ (tú, estudiar).
+    choices:
+      - estudies
+      - estudias
+      - estudiarás
+    answer: 0
+    explanation: Subjonctif.
+  - id: espagnol2de.le-subjonctif-present.q2
+    type: mcq
+    origin: redige
+    prompt: Sé que él ___ razón.
+    choices:
+      - tenga
+      - tiene
+      - tuviera
+    answer: 1
+    explanation: "Certitude : indicatif."
+  - id: espagnol2de.le-subjonctif-present.q3
+    type: mcq
+    origin: redige
+    prompt: Cuando ___ a Madrid, visitaré el Prado.
+    choices:
+      - voy a
+      - iré
+      - vaya
+    answer: 2
+    explanation: Cuando + subjonctif.
+  - id: espagnol2de.le-subjonctif-present.q4
+    type: tf
+    origin: redige
+    prompt: Le subjonctif d'« ir » à la 1re personne est « vaya ».
+    answer: true
+    explanation: Irrégulier.
+  - id: espagnol2de.le-subjonctif-present.q5
+    type: mcq
+    origin: redige
+    prompt: Me alegra que ___ aquí. (ustedes, estar)
+    choices:
+      - están
+      - estén
+      - estarán
+    answer: 1
+    explanation: "Sentiment : subjonctif."
+exercises:
+  - id: espagnol2de.le-subjonctif-present.ex1
+    title: Compléter
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Quiero que {{1}} (venir, tú) a mi fiesta.
+          Ojalá {{2}} sitio.
+          Te lo explico para que lo {{3}} (entender, tú).
+        blanks:
+          - answers:
+              - vengas
+          - answers:
+              - haya
+            options:
+              - haya
+              - hay
+              - habrá
+          - answers:
+              - entiendas
+    solution: |
+      vengas, haya, entiendas.

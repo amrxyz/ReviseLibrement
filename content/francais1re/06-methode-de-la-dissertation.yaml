@@ -1,0 +1,76 @@
+id: francais1re.methode-de-la-dissertation
+subject: francais1re
+title: Méthode de la dissertation
+abstract: Répondre à une question sur une œuvre par une argumentation organisée.
+order: 6
+part: Chapitre 6
+objectives:
+  - Construire un plan de dissertation.
+sections:
+  - id: analyser-le-sujet
+    title: Analyser le sujet
+    kind: methode
+    body: |
+      Définir les mots clés, repérer la thèse ou l'opposition, formuler une **problématique**.
+  - id: plans-possibles
+    title: Plans possibles
+    kind: formule
+    body: |
+      - **Dialectique** : thèse, limites, dépassement.
+      - **Thématique** : plusieurs aspects d'une même réponse.
+  - id: un-argument
+    title: Un argument
+    kind: methode
+    body: |
+      Une idée, expliquée, puis illustrée par un **exemple précis** de l'œuvre ou du parcours, puis reliée au sujet.
+  - id: le-catalogue
+    title: Le catalogue
+    kind: piege
+    body: |
+      Accumuler des exemples sans argument ne répond pas au sujet.
+questions:
+  - id: francais1re.methode-de-la-dissertation.q1
+    type: tf
+    origin: redige
+    prompt: Une dissertation doit s'appuyer sur des exemples précis de l'œuvre.
+    answer: true
+    explanation: C'est indispensable.
+  - id: francais1re.methode-de-la-dissertation.q2
+    type: mcq
+    origin: redige
+    prompt: Que fait la troisième partie d'un plan dialectique ?
+    choices:
+      - Elle répète la première
+      - Elle dépasse l'opposition
+      - Elle résume l'œuvre
+    answer: 1
+    explanation: Elle propose un autre point de vue.
+  - id: francais1re.methode-de-la-dissertation.q3
+    type: mcq
+    origin: redige
+    prompt: Quand formule-t-on la problématique ?
+    choices:
+      - Seulement à la fin
+      - Jamais
+      - Dans l'introduction
+    answer: 2
+    explanation: Avant d'annoncer le plan.
+exercises:
+  - id: francais1re.methode-de-la-dissertation.ex1
+    title: Le paragraphe argumenté
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Énoncer l'idée
+          - L'expliquer
+          - L'illustrer par un exemple précis
+          - Revenir au sujet
+    solution: |
+      Idée, explication, exemple, lien avec le sujet.

@@ -1,0 +1,98 @@
+id: histgeo6e.habiter-un-espace-de-faible
+subject: histgeo6e
+title: Habiter un espace de faible densité
+abstract: Vivre là où les habitants sont peu nombreux.
+order: 10
+part: Chapitre 10
+objectives:
+  - Définir la densité.
+  - Comprendre comment des sociétés habitent des espaces contraignants ou isolés.
+sections:
+  - id: la-densite
+    title: La densité
+    kind: formule
+    body: |
+      $$\text{densité} = \dfrac{\text{nombre d'habitants}}{\text{surface en km}^2}$$
+
+      Elle s'exprime en habitants par km².
+  - id: des-milieux-varies
+    title: Des milieux variés
+    kind: notion
+    body: |
+      **Déserts** chauds ou froids, **hautes montagnes**, grandes **forêts**, certaines **campagnes**.
+  - id: s-adapter
+    title: S'adapter
+    kind: notion
+    body: |
+      Irrigation dans les oasis, nomadisme pastoral, habitat adapté au froid, agriculture, tourisme ou exploitation de ressources.
+  - id: peu-peuple-ne-veut-pas
+    title: Peu peuplé ne veut pas dire vide
+    kind: piege
+    body: |
+      Ces espaces sont habités, aménagés et reliés au reste du monde.
+questions:
+  - id: histgeo6e.habiter-un-espace-de-faible.q1
+    type: numeric
+    origin: redige
+    prompt: 500 habitants vivent sur 100 km². Densité en habitants par km² ?
+    answer: 5
+    explanation: 500 ÷ 100.
+  - id: histgeo6e.habiter-un-espace-de-faible.q2
+    type: mcq
+    origin: redige
+    prompt: Où peut-on cultiver dans un désert chaud ?
+    choices:
+      - Sur les dunes sans eau
+      - Dans une oasis, grâce à l'eau
+      - Nulle part
+    answer: 1
+    explanation: L'irrigation le permet.
+  - id: histgeo6e.habiter-un-espace-de-faible.q3
+    type: mcq
+    origin: redige
+    prompt: Le nomadisme consiste à…
+    choices:
+      - habiter une métropole
+      - rester au même endroit
+      - se déplacer au fil des saisons avec ses troupeaux
+    answer: 2
+    explanation: On suit les pâturages et l'eau.
+  - id: histgeo6e.habiter-un-espace-de-faible.q4
+    type: tf
+    origin: redige
+    prompt: Un espace de faible densité est toujours totalement inhabité.
+    answer: false
+    explanation: Il compte peu d'habitants, mais en compte.
+  - id: histgeo6e.habiter-un-espace-de-faible.q5
+    type: mcq
+    origin: redige
+    prompt: Quel est un espace généralement peu dense ?
+    choices:
+      - La région parisienne
+      - L'Amazonie
+      - La plaine du Gange
+    answer: 1
+    explanation: Une immense forêt.
+exercises:
+  - id: histgeo6e.habiter-un-espace-de-faible.ex1
+    title: Calculer des densités
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: La région A compte 2 000 habitants sur 400 km² ; la région B, 9 000 habitants sur 30 km².
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Densité de A : {{1}} habitants par km²
+          Densité de B : {{2}} habitants par km²
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "300"
+    solution: |
+      $2000 \div 400 = 5$ et $9000 \div 30 = 300$ : A est bien moins dense.

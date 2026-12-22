@@ -1,0 +1,107 @@
+id: anglais5e.les-comparatifs
+subject: anglais5e
+title: Les comparatifs
+abstract: Comparer deux personnes ou deux choses.
+order: 2
+part: Chapitre 2
+objectives:
+  - Former le comparatif de supériorité, d'égalité et d'infériorité.
+sections:
+  - id: adjectifs-courts
+    title: Adjectifs courts
+    kind: formule
+    body: |
+      **adjectif + -er + than** : *Tom is taller than Sam.* Orthographe : *big → bigger*, *happy → happier*.
+  - id: adjectifs-longs
+    title: Adjectifs longs
+    kind: formule
+    body: |
+      **more + adjectif + than** : *This book is more interesting than that one.*
+  - id: egalite-et-inferiorite
+    title: Égalité et infériorité
+    kind: formule
+    body: |
+      *as tall as* (aussi grand que), *less expensive than* (moins cher que).
+  - id: irreguliers
+    title: Irréguliers
+    kind: notion
+    body: |
+      good → **better**, bad → **worse**, far → **farther** ou further.
+  - id: pas-les-deux-a-la
+    title: Pas les deux à la fois
+    kind: piege
+    body: |
+      On ne dit pas *more taller*.
+questions:
+  - id: anglais5e.les-comparatifs.q1
+    type: mcq
+    origin: redige
+    prompt: A lion is ___ than a cat.
+    choices:
+      - more big
+      - bigger
+      - biger
+    answer: 1
+    explanation: Adjectif court, consonne doublée.
+  - id: anglais5e.les-comparatifs.q2
+    type: mcq
+    origin: redige
+    prompt: This film is ___ than the book.
+    choices:
+      - excitinger
+      - most exciting
+      - more exciting
+    answer: 2
+    explanation: Adjectif long.
+  - id: anglais5e.les-comparatifs.q3
+    type: mcq
+    origin: redige
+    prompt: "Comparatif de « good » :"
+    choices:
+      - better
+      - gooder
+      - more good
+    answer: 0
+    explanation: Irrégulier.
+  - id: anglais5e.les-comparatifs.q4
+    type: tf
+    origin: redige
+    prompt: « She is more older than me » est correct.
+    answer: false
+    explanation: On dit « older than me ».
+  - id: anglais5e.les-comparatifs.q5
+    type: mcq
+    origin: redige
+    prompt: "« Aussi rapide que » :"
+    choices:
+      - faster than
+      - so fast that
+      - as fast as
+    answer: 2
+    explanation: Égalité.
+exercises:
+  - id: anglais5e.les-comparatifs.ex1
+    title: Compare
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          An elephant is {{1}} (heavy) than a horse.
+          My bag is {{2}} (expensive) than yours.
+          Today is {{3}} (bad) than yesterday.
+        blanks:
+          - answers:
+              - heavier
+          - answers:
+              - more expensive
+          - answers:
+              - worse
+    solution: |
+      heavier, more expensive, worse.

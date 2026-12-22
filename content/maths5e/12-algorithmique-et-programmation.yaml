@@ -1,0 +1,92 @@
+id: maths5e.algorithmique-et-programmation
+subject: maths5e
+title: Algorithmique et programmation
+abstract: Variables, boucles et conditions avec des blocs.
+order: 12
+part: Chapitre 12
+objectives:
+  - Suivre un programme avec une variable.
+sections:
+  - id: la-variable
+    title: La variable
+    kind: notion
+    body: |
+      C'est une case nommée qui garde une valeur, que le programme peut changer.
+  - id: la-boucle-et-la-condition
+    title: La boucle et la condition
+    kind: formule
+    body: |
+      « **Répéter n fois** » recommence des instructions ; « **si … alors … sinon** » choisit selon une condition.
+  - id: exemple
+    title: Exemple
+    kind: exemple
+    body: |
+      Mettre *total* à 0, puis répéter 4 fois : ajouter 5 à *total*. À la fin, *total* vaut 20.
+  - id: les-polygones
+    title: Les polygones
+    kind: methode
+    body: |
+      Pour un polygone régulier à $n$ côtés, on tourne de $360 \div n$ degrés à chaque coin.
+questions:
+  - id: maths5e.algorithmique-et-programmation.q1
+    type: numeric
+    origin: redige
+    prompt: "total = 0 ; répéter 3 fois : ajouter 7. Valeur finale ?"
+    answer: 21
+    explanation: 3 × 7.
+  - id: maths5e.algorithmique-et-programmation.q2
+    type: numeric
+    origin: redige
+    prompt: De combien de degrés tourne-t-on pour tracer un hexagone régulier ?
+    answer: 60
+    unit: °
+    explanation: 360 ÷ 6.
+  - id: maths5e.algorithmique-et-programmation.q3
+    type: mcq
+    origin: redige
+    prompt: « Si âge < 12 alors tarif 5 sinon tarif 8 ». Tarif à 12 ans ?
+    choices:
+      - "5"
+      - "8"
+      - "0"
+    answer: 1
+    explanation: 12 n'est pas strictement inférieur à 12.
+  - id: maths5e.algorithmique-et-programmation.q4
+    type: tf
+    origin: redige
+    prompt: Une variable garde toujours la même valeur.
+    answer: false
+    explanation: Elle peut changer.
+  - id: maths5e.algorithmique-et-programmation.q5
+    type: mcq
+    origin: redige
+    prompt: Pour éviter de recopier des instructions, on utilise…
+    choices:
+      - une boucle
+      - un commentaire
+      - une couleur
+    answer: 0
+    explanation: « Répéter ».
+exercises:
+  - id: maths5e.algorithmique-et-programmation.ex1
+    title: Suivre le programme
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: "x = 2. Répéter 3 fois : x = x × 2. Puis, si x > 10, enlever 10."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Après la boucle, x = {{1}}
+          À la fin, x = {{2}}
+        blanks:
+          - answers:
+              - "16"
+          - answers:
+              - "6"
+    solution: |
+      2 → 4 → 8 → 16, puis $16 - 10 = 6$.

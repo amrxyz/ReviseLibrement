@@ -1,0 +1,100 @@
+id: hggsptle.l-enjeu-de-la-connaissance
+subject: hggsptle
+title: L'enjeu de la connaissance
+abstract: Produire et diffuser le savoir, un instrument de puissance.
+order: 6
+part: Chapitre 6
+objectives:
+  - Relier savoir, société et puissance.
+sections:
+  - id: la-societe-de-la-connaissance
+    title: La société de la connaissance
+    kind: notion
+    body: |
+      Le savoir devient une ressource économique et politique (notion popularisée par Peter **Drucker**).
+  - id: l-acces
+    title: L'accès
+    kind: notion
+    body: |
+      Alphabétisation, scolarisation des filles, université ; des inégalités persistent.
+  - id: la-communaute-savante
+    title: La communauté savante
+    kind: notion
+    body: |
+      Revues, évaluation par les pairs, coopération ; la radioactivité et **Marie Curie**.
+  - id: le-secret
+    title: Le secret
+    kind: notion
+    body: |
+      Renseignement, espionnage, cyberespace ; la course à l'arme nucléaire.
+  - id: des-rivalites
+    title: Des rivalités
+    kind: notion
+    body: |
+      Course à l'innovation entre grandes puissances.
+questions:
+  - id: hggsptle.l-enjeu-de-la-connaissance.q1
+    type: mcq
+    origin: redige
+    prompt: Qui reçoit deux prix Nobel, en physique puis en chimie ?
+    choices:
+      - Einstein
+      - Pasteur
+      - Marie Curie
+    answer: 2
+    explanation: 1903 et 1911.
+  - id: hggsptle.l-enjeu-de-la-connaissance.q2
+    type: mcq
+    origin: redige
+    prompt: L'évaluation par les pairs consiste à…
+    choices:
+      - faire juger un travail par d'autres chercheurs
+      - voter à la télévision
+      - payer un jury
+    answer: 0
+    explanation: Avant publication.
+  - id: hggsptle.l-enjeu-de-la-connaissance.q3
+    type: mcq
+    origin: redige
+    prompt: Le renseignement vise à…
+    choices:
+      - publier des romans
+      - recueillir des informations utiles à l'action d'un État
+      - vendre des brevets seuls
+    answer: 1
+    explanation: Instrument de puissance.
+  - id: hggsptle.l-enjeu-de-la-connaissance.q4
+    type: tf
+    origin: redige
+    prompt: La connaissance peut être un facteur de puissance.
+    answer: true
+    explanation: Économique et militaire.
+  - id: hggsptle.l-enjeu-de-la-connaissance.q5
+    type: tf
+    origin: redige
+    prompt: L'accès au savoir est égal partout dans le monde.
+    answer: false
+    explanation: De fortes inégalités demeurent.
+exercises:
+  - id: hggsptle.l-enjeu-de-la-connaissance.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Marie Curie
+            right: Recherche sur la radioactivité
+          - left: Projet Manhattan
+            right: Arme nucléaire
+          - left: Alphabétisation
+            right: Diffusion du savoir
+          - left: Cyberespionnage
+            right: Guerre de l'information
+    solution: |
+      Le savoir entre partage et rivalité.

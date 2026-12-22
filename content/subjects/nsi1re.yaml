@@ -1,0 +1,17 @@
+id: nsi1re
+name: Numérique et sciences informatiques 1re (spécialité)
+short: NSI 1re
+code: NS1
+level: 1re
+order: 513
+color: "#2e8b9a"
+summary: Représentation des données, algorithmique, Python.
+topics:
+  - "Représenter les entiers : binaire et hexadécimal"
+  - Représenter les réels et le texte
+  - Les types construits en Python
+  - Le traitement de données en tables
+  - Le Web et les interactions
+  - Architectures et systèmes d'exploitation
+  - Les réseaux
+  - Les algorithmes de tri et la recherche

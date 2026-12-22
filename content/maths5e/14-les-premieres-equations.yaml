@@ -1,0 +1,93 @@
+id: maths5e.les-premieres-equations
+subject: maths5e
+title: Les premières équations
+abstract: Trouver le nombre inconnu dans a + x = b et a × x = b.
+order: 14
+part: Chapitre 14
+objectives:
+  - Résoudre une équation simple.
+  - Vérifier une solution.
+sections:
+  - id: une-equation
+    title: Une équation
+    kind: notion
+    body: |
+      C'est une égalité contenant une inconnue. La **résoudre**, c'est trouver les valeurs qui la rendent vraie.
+  - id: type-a-x-b
+    title: Type a + x = b
+    kind: formule
+    body: |
+      On soustrait $a$ : $x = b - a$. Exemple : $7 + x = 12$ donne $x = 5$.
+  - id: type-a-x-b
+    title: Type a × x = b
+    kind: formule
+    body: |
+      Si $a$ n'est pas nul, on divise par $a$ : $x = b \div a$. Exemple : $4x = 28$ donne $x = 7$.
+  - id: verifier
+    title: Vérifier
+    kind: methode
+    body: |
+      On remplace $x$ par la valeur trouvée : $4 \times 7 = 28$.
+  - id: vraie-parfois-toujours-jamais
+    title: Vraie parfois, toujours, jamais
+    kind: notion
+    body: |
+      $x + 2 = 5$ est vraie pour une seule valeur ; $2x = x + x$ est toujours vraie ; $x = x + 1$ ne l'est jamais.
+questions:
+  - id: maths5e.les-premieres-equations.q1
+    type: numeric
+    origin: redige
+    prompt: "Résous : x + 9 = 15."
+    answer: 6
+    explanation: 15 − 9.
+  - id: maths5e.les-premieres-equations.q2
+    type: numeric
+    origin: redige
+    prompt: "Résous : 3x = 24."
+    answer: 8
+    explanation: 24 ÷ 3.
+  - id: maths5e.les-premieres-equations.q3
+    type: tf
+    origin: redige
+    prompt: x = 4 est solution de 5x = 20.
+    answer: true
+    explanation: 5 × 4 = 20.
+  - id: maths5e.les-premieres-equations.q4
+    type: mcq
+    origin: redige
+    prompt: L'égalité x + x = 2x est…
+    choices:
+      - vraie seulement pour x = 1
+      - jamais vraie
+      - toujours vraie
+    answer: 2
+    explanation: C'est une réduction.
+  - id: maths5e.les-premieres-equations.q5
+    type: numeric
+    origin: redige
+    prompt: "Résous : 12 + x = 7."
+    answer: -5
+    explanation: 7 − 12.
+exercises:
+  - id: maths5e.les-premieres-equations.ex1
+    title: Deux problèmes
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Six places de cinéma coûtent 42 €. Et après avoir ajouté 8 € à sa tirelire, Sam a 23 €.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Prix d'une place : {{1}} €
+          Somme de départ dans la tirelire : {{2}} €
+        blanks:
+          - answers:
+              - "7"
+          - answers:
+              - "15"
+    solution: |
+      $6x = 42$ donne $x = 7$ ; $x + 8 = 23$ donne $x = 15$.

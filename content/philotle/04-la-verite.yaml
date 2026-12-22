@@ -1,0 +1,105 @@
+id: philotle.la-verite
+subject: philotle
+title: La vérité
+abstract: Ce qui distingue savoir et opinion.
+order: 4
+part: Chapitre 4
+objectives:
+  - Définir la vérité et ses critères.
+sections:
+  - id: une-definition-classique
+    title: Une définition classique
+    kind: formule
+    body: |
+      La **correspondance** entre ce que l'on dit et ce qui est.
+  - id: opinion-et-savoir
+    title: Opinion et savoir
+    kind: notion
+    body: |
+      **Platon** : l'opinion, même juste, n'est pas la science, qui rend raison de ce qu'elle affirme.
+  - id: des-criteres
+    title: Des critères
+    kind: formule
+    body: |
+      L'**évidence** (Descartes), la **cohérence** logique, la **vérification** par l'expérience.
+  - id: refutabilite
+    title: Réfutabilité
+    kind: notion
+    body: |
+      **Popper** : une théorie scientifique doit pouvoir être contredite par les faits.
+  - id: le-soupcon
+    title: Le soupçon
+    kind: notion
+    body: |
+      **Nietzsche** interroge la valeur de la vérité ; le **relativisme** la dit dépendante du point de vue.
+  - id: reel-et-vrai
+    title: Réel et vrai
+    kind: piege
+    body: |
+      La vérité qualifie un discours, pas une chose.
+questions:
+  - id: philotle.la-verite.q1
+    type: mcq
+    origin: redige
+    prompt: La vérité qualifie d'abord…
+    choices:
+      - un objet matériel
+      - un jugement ou un énoncé
+      - une couleur
+    answer: 1
+    explanation: Une table n'est ni vraie ni fausse.
+  - id: philotle.la-verite.q2
+    type: mcq
+    origin: redige
+    prompt: Pour Popper, une théorie scientifique doit être…
+    choices:
+      - indiscutable
+      - ancienne
+      - réfutable
+    answer: 2
+    explanation: Sinon elle n'apprend rien sur le monde.
+  - id: philotle.la-verite.q3
+    type: mcq
+    origin: redige
+    prompt: Qui fait de l'évidence un critère du vrai ?
+    choices:
+      - Descartes
+      - Nietzsche
+      - Sartre
+    answer: 0
+    explanation: Idées claires et distinctes.
+  - id: philotle.la-verite.q4
+    type: tf
+    origin: redige
+    prompt: Une opinion vraie est déjà une science pour Platon.
+    answer: false
+    explanation: Il manque la justification.
+  - id: philotle.la-verite.q5
+    type: tf
+    origin: redige
+    prompt: Un raisonnement cohérent peut partir de prémisses fausses.
+    answer: true
+    explanation: La validité ne garantit pas la vérité.
+exercises:
+  - id: philotle.la-verite.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Croire sans savoir pourquoi
+            right: Opinion
+          - left: Accord avec les faits
+            right: Correspondance
+          - left: Absence de contradiction
+            right: Cohérence
+          - left: Affirmer le faux en le sachant
+            right: Mensonge
+    solution: |
+      Des notions voisines à distinguer.

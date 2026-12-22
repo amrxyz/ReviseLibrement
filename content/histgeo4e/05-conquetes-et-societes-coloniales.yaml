@@ -1,0 +1,99 @@
+id: histgeo4e.conquetes-et-societes-coloniales
+subject: histgeo4e
+title: Conquêtes et sociétés coloniales
+abstract: L'expansion des empires européens au XIXe siècle.
+order: 5
+part: Chapitre 5
+objectives:
+  - Décrire les conquêtes et la vie dans les colonies.
+sections:
+  - id: les-conquetes
+    title: Les conquêtes
+    kind: notion
+    body: |
+      La France conquiert l'**Algérie** à partir de **1830**, puis une partie de l'Afrique et l'Indochine. La **conférence de Berlin** (1884-1885) fixe des règles au partage de l'Afrique.
+  - id: les-justifications
+    title: Les justifications
+    kind: notion
+    body: |
+      Intérêts économiques, puissance, et prétendue « mission civilisatrice » défendue par **Jules Ferry**, contestée notamment par **Clemenceau**.
+  - id: la-societe-coloniale
+    title: La société coloniale
+    kind: notion
+    body: |
+      Elle est **inégalitaire** : les colonisés sont privés de la plupart des droits (régime de l'**indigénat**), subissent le travail forcé et la confiscation de terres.
+  - id: des-resistances
+    title: Des résistances
+    kind: notion
+    body: |
+      Comme celle d'**Abd el-Kader** en Algérie.
+questions:
+  - id: histgeo4e.conquetes-et-societes-coloniales.q1
+    type: mcq
+    origin: redige
+    prompt: Quand commence la conquête de l'Algérie ?
+    choices:
+      - "1830"
+      - "1789"
+      - "1914"
+    answer: 0
+    explanation: Sous Charles X.
+  - id: histgeo4e.conquetes-et-societes-coloniales.q2
+    type: mcq
+    origin: redige
+    prompt: Qui mène une résistance en Algérie ?
+    choices:
+      - Jules Ferry
+      - Abd el-Kader
+      - Schœlcher
+    answer: 1
+    explanation: Il combat pendant plus de dix ans.
+  - id: histgeo4e.conquetes-et-societes-coloniales.q3
+    type: mcq
+    origin: redige
+    prompt: La conférence de Berlin concerne surtout…
+    choices:
+      - la paix de 1918
+      - l'Union européenne
+      - le partage de l'Afrique
+    answer: 2
+    explanation: 1884-1885.
+  - id: histgeo4e.conquetes-et-societes-coloniales.q4
+    type: tf
+    origin: redige
+    prompt: Les colonisés avaient les mêmes droits que les citoyens français.
+    answer: false
+    explanation: La société coloniale est profondément inégalitaire.
+  - id: histgeo4e.conquetes-et-societes-coloniales.q5
+    type: mcq
+    origin: redige
+    prompt: Qui défend la colonisation à la Chambre et se heurte à Clemenceau ?
+    choices:
+      - Victor Hugo
+      - Jules Ferry
+      - Robespierre
+    answer: 1
+    explanation: Débat de 1885.
+exercises:
+  - id: histgeo4e.conquetes-et-societes-coloniales.ex1
+    title: La société coloniale
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Colon
+            right: Européen installé dans la colonie
+          - left: Métropole
+            right: Pays qui possède les colonies
+          - left: Indigénat
+            right: Régime répressif imposé aux colonisés
+          - left: Protectorat
+            right: Territoire qui garde son souverain sous contrôle étranger
+    solution: |
+      Un vocabulaire pour comprendre la domination coloniale.

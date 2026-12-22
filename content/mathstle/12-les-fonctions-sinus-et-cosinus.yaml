@@ -1,0 +1,100 @@
+id: mathstle.les-fonctions-sinus-et-cosinus
+subject: mathstle
+title: Les fonctions sinus et cosinus
+abstract: Dérivées, variations et équations.
+order: 12
+part: Chapitre 12
+objectives:
+  - Étudier une fonction trigonométrique.
+sections:
+  - id: derivees
+    title: Dérivées
+    kind: formule
+    body: |
+      $$\sin' = \cos \qquad \cos' = -\sin$$
+  - id: composees
+    title: Composées
+    kind: formule
+    body: |
+      $(\sin(ax+b))' = a\cos(ax+b)$ ; $(\cos(ax+b))' = -a\sin(ax+b)$.
+  - id: variations
+    title: Variations
+    kind: formule
+    body: |
+      Sur $[0;\pi]$, cosinus décroît de 1 à −1. Sinus croît sur $[-\frac\pi2;\frac\pi2]$.
+  - id: equations
+    title: Équations
+    kind: formule
+    body: |
+      $\cos x = \cos a \iff x = \pm a + 2k\pi$ ; $\sin x = \sin a \iff x = a + 2k\pi$ ou $x = \pi - a + 2k\pi$.
+  - id: reduire-l-etude
+    title: Réduire l'étude
+    kind: methode
+    body: |
+      Utiliser la **périodicité** et la **parité**.
+questions:
+  - id: mathstle.les-fonctions-sinus-et-cosinus.q1
+    type: mcq
+    origin: redige
+    prompt: "Dérivée de cos x :"
+    choices:
+      - sin x
+      - −sin x
+      - cos x
+    answer: 1
+    explanation: Attention au signe.
+  - id: mathstle.les-fonctions-sinus-et-cosinus.q2
+    type: mcq
+    origin: redige
+    prompt: "Dérivée de sin(2x) :"
+    choices:
+      - cos(2x)
+      - −2cos(2x)
+      - 2cos(2x)
+    answer: 2
+    explanation: a cos(ax + b).
+  - id: mathstle.les-fonctions-sinus-et-cosinus.q3
+    type: mcq
+    origin: redige
+    prompt: Sur [0 ; π], la fonction cosinus est…
+    choices:
+      - décroissante
+      - croissante
+      - constante
+    answer: 0
+    explanation: De 1 à −1.
+  - id: mathstle.les-fonctions-sinus-et-cosinus.q4
+    type: tf
+    origin: redige
+    prompt: sin(π − x) = sin x.
+    answer: true
+    explanation: Symétrie sur le cercle.
+  - id: mathstle.les-fonctions-sinus-et-cosinus.q5
+    type: numeric
+    origin: redige
+    prompt: "Nombre de solutions de cos x = 1 sur [0 ; 2π] :"
+    answer: 2
+    explanation: 0 et 2π.
+exercises:
+  - id: mathstle.les-fonctions-sinus-et-cosinus.ex1
+    title: Une dérivée
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: f(x) = 3 sin(2x).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          f′(x) = {{1}} cos(2x)
+          f′(0) = {{2}}
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - "6"
+    solution: |
+      $3 \times 2 = 6$ et $\cos 0 = 1$.

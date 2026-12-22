@@ -1,0 +1,110 @@
+id: espagnol3e.le-subjonctif-present
+subject: espagnol3e
+title: Le subjonctif présent
+abstract: Souhait, demande et doute.
+order: 3
+part: Chapitre 3
+objectives:
+  - Former et employer le subjonctif présent.
+sections:
+  - id: la-formation
+    title: La formation
+    kind: formule
+    body: |
+      On part de la 1re personne du présent et l'on **inverse les voyelles** : -ar → **e** (*hable*), -er et -ir → **a** (*coma, viva*). *tengo → tenga*.
+  - id: irreguliers
+    title: Irréguliers
+    kind: notion
+    body: |
+      *sea* (ser), *vaya* (ir), *haya* (haber), *sepa* (saber), *esté* (estar), *dé* (dar).
+  - id: les-emplois
+    title: Les emplois
+    kind: formule
+    body: |
+      Après *quiero que, espero que, es necesario que, para que, ojalá*.
+  - id: cuando-futur
+    title: Cuando + futur
+    kind: formule
+    body: |
+      *Cuando **sea** mayor, viajaré* (et non *cuando seré*).
+questions:
+  - id: espagnol3e.le-subjonctif-present.q1
+    type: mcq
+    origin: redige
+    prompt: Quiero que tú ___ (venir).
+    choices:
+      - vengas
+      - vienes
+      - vendrás
+    answer: 0
+    explanation: Subjonctif après quiero que.
+  - id: espagnol3e.le-subjonctif-present.q2
+    type: mcq
+    origin: redige
+    prompt: Espero que ___ buen tiempo. (hacer)
+    choices:
+      - hace
+      - haga
+      - hará
+    answer: 1
+    explanation: Souhait.
+  - id: espagnol3e.le-subjonctif-present.q3
+    type: mcq
+    origin: redige
+    prompt: Cuando ___ mayor, seré médica.
+    choices:
+      - seré
+      - soy
+      - sea
+    answer: 2
+    explanation: Cuando + subjonctif pour le futur.
+  - id: espagnol3e.le-subjonctif-present.q4
+    type: tf
+    origin: redige
+    prompt: Le subjonctif de « hablar » (yo) est « hable ».
+    answer: true
+    explanation: Voyelle inversée.
+  - id: espagnol3e.le-subjonctif-present.q5
+    type: mcq
+    origin: redige
+    prompt: Es necesario que nosotros ___ (ir).
+    choices:
+      - vamos
+      - vayamos
+      - iremos
+    answer: 1
+    explanation: Irrégulier.
+exercises:
+  - id: espagnol3e.le-subjonctif-present.ex1
+    title: Au subjonctif
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Ojalá {{1}} sol mañana.
+          Te llamo para que {{2}} (saber, tú) la verdad.
+          No creo que {{3}} fácil.
+        blanks:
+          - answers:
+              - haga
+            options:
+              - haga
+              - hace
+              - hará
+          - answers:
+              - sepas
+          - answers:
+              - sea
+            options:
+              - sea
+              - es
+              - será
+    solution: |
+      haga, sepas, sea.

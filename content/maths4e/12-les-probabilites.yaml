@@ -1,0 +1,95 @@
+id: maths4e.les-probabilites
+subject: maths4e
+title: Les probabilités
+abstract: Événement contraire et issues à deux épreuves.
+order: 12
+part: Chapitre 12
+objectives:
+  - Calculer des probabilités, y compris à deux épreuves.
+sections:
+  - id: rappels
+    title: Rappels
+    kind: formule
+    body: |
+      $0 \leq P \leq 1$ ; en équiprobabilité, favorables sur possibles.
+  - id: evenements
+    title: Événements
+    kind: formule
+    body: |
+      Deux événements **incompatibles** ne peuvent pas se produire en même temps. $P(\text{non } A) = 1 - P(A)$.
+  - id: deux-epreuves
+    title: Deux épreuves
+    kind: methode
+    body: |
+      On liste les issues dans un **tableau à double entrée** ou un **arbre**. Deux dés : 36 couples.
+  - id: des-sommes-inegales
+    title: Des sommes inégales
+    kind: piege
+    body: |
+      Avec deux dés, la somme 7 est plus probable que la somme 2.
+questions:
+  - id: maths4e.les-probabilites.q1
+    type: numeric
+    origin: redige
+    prompt: Nombre d'issues possibles avec deux dés à 6 faces ?
+    answer: 36
+    explanation: 6 × 6.
+  - id: maths4e.les-probabilites.q2
+    type: mcq
+    origin: redige
+    prompt: "Probabilité d'obtenir une somme égale à 2 :"
+    choices:
+      - 1/12
+      - 2/36
+      - 1/36
+    answer: 2
+    explanation: Seul (1 ; 1).
+  - id: maths4e.les-probabilites.q3
+    type: mcq
+    origin: redige
+    prompt: P(A) = 0,35. P(non A) =
+    choices:
+      - 0,65
+      - 0,35
+      - 1,35
+    answer: 0
+    explanation: 1 − 0,35.
+  - id: maths4e.les-probabilites.q4
+    type: tf
+    origin: redige
+    prompt: Deux événements incompatibles peuvent se réaliser ensemble.
+    answer: false
+    explanation: C'est le contraire.
+  - id: maths4e.les-probabilites.q5
+    type: mcq
+    origin: redige
+    prompt: "Probabilité d'une somme égale à 7 :"
+    choices:
+      - 1/36
+      - 7/36
+      - 6/36
+    answer: 2
+    explanation: Six couples.
+exercises:
+  - id: maths4e.les-probabilites.ex1
+    title: Deux pièces
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: On lance deux pièces équilibrées.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète en pourcentage.
+        language: phrase
+        code: |
+          Deux fois pile : {{1}} %
+          Au moins une fois pile : {{2}} %
+        blanks:
+          - answers:
+              - "25"
+          - answers:
+              - "75"
+    solution: |
+      Issues : PP, PF, FP, FF. Une sur quatre, puis trois sur quatre.

@@ -1,0 +1,15 @@
+id: hggsptle
+name: Histoire-géo, géopolitique et sciences politiques Tle (spécialité)
+short: HGGSP Tle
+code: GSPT
+level: Tle
+order: 614
+color: "#a8524a"
+summary: Guerre et paix, patrimoine, environnement.
+topics:
+  - De nouveaux espaces de conquête
+  - Faire la guerre, faire la paix
+  - Histoire et mémoires
+  - Identifier, protéger et valoriser le patrimoine
+  - L'environnement, entre exploitation et protection
+  - L'enjeu de la connaissance

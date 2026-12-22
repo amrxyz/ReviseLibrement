@@ -1,0 +1,94 @@
+id: svt5e.les-microbes-et-l-hygiene
+subject: svt5e
+title: Les microbes et l'hygiène
+abstract: Micro-organismes utiles ou dangereux.
+order: 8
+part: Chapitre 8
+objectives:
+  - Distinguer bactéries et virus.
+  - Comprendre hygiène, antibiotiques et vaccins.
+sections:
+  - id: des-micro-organismes
+    title: Des micro-organismes
+    kind: notion
+    body: |
+      **Bactéries**, **virus**, **champignons** microscopiques. La plupart sont inoffensifs ou utiles (microbiote).
+  - id: l-infection
+    title: L'infection
+    kind: notion
+    body: |
+      Certains pénètrent dans le corps et s'y multiplient.
+  - id: les-moyens-d-agir
+    title: Les moyens d'agir
+    kind: formule
+    body: |
+      L'**hygiène** (se laver les mains) limite la transmission. L'**antiseptique** agit sur la peau. L'**antibiotique** agit sur les **bactéries**, pas sur les virus. La **vaccination** prépare les défenses à l'avance.
+  - id: l-antibioresistance
+    title: L'antibiorésistance
+    kind: piege
+    body: |
+      Un mauvais usage des antibiotiques favorise des bactéries résistantes.
+questions:
+  - id: svt5e.les-microbes-et-l-hygiene.q1
+    type: mcq
+    origin: redige
+    prompt: Les antibiotiques sont efficaces contre…
+    choices:
+      - les bactéries
+      - les virus
+      - la fatigue
+    answer: 0
+    explanation: Pas contre un rhume viral.
+  - id: svt5e.les-microbes-et-l-hygiene.q2
+    type: mcq
+    origin: redige
+    prompt: Quel geste simple limite le plus la transmission par les mains ?
+    choices:
+      - Boire du soda
+      - Se laver les mains au savon
+      - Porter des gants sales
+    answer: 1
+    explanation: Avant de manger, après les toilettes.
+  - id: svt5e.les-microbes-et-l-hygiene.q3
+    type: tf
+    origin: redige
+    prompt: Tous les microbes sont dangereux.
+    answer: false
+    explanation: Beaucoup sont utiles.
+  - id: svt5e.les-microbes-et-l-hygiene.q4
+    type: tf
+    origin: redige
+    prompt: Un vaccin prépare le système immunitaire avant la rencontre avec le microbe.
+    answer: true
+    explanation: C'est de la prévention.
+  - id: svt5e.les-microbes-et-l-hygiene.q5
+    type: mcq
+    origin: redige
+    prompt: Arrêter un antibiotique trop tôt ou en prendre sans besoin favorise…
+    choices:
+      - des virus gentils
+      - des bactéries résistantes
+      - la digestion
+    answer: 1
+    explanation: On suit la prescription.
+exercises:
+  - id: svt5e.les-microbes-et-l-hygiene.ex1
+    title: Quel moyen ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Plaie à nettoyer
+            right: Antiseptique
+          - left: Angine bactérienne
+            right: Antibiotique prescrit
+          - left: Protection à l'avance contre la rougeole
+            right: Vaccin
+    solution: |
+      Chaque moyen a son usage.

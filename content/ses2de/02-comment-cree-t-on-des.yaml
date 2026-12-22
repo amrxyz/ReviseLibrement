@@ -1,0 +1,103 @@
+id: ses2de.comment-cree-t-on-des
+subject: ses2de
+title: Comment crée-t-on des richesses
+abstract: La production, la valeur ajoutée et la croissance.
+order: 2
+part: Chapitre 2
+objectives:
+  - Calculer une valeur ajoutée.
+sections:
+  - id: produire
+    title: Produire
+    kind: formule
+    body: |
+      Combiner **travail** et **capital** (et des consommations intermédiaires) pour créer des biens et services.
+  - id: les-producteurs
+    title: Les producteurs
+    kind: notion
+    body: |
+      Entreprises (marchand), administrations et associations (souvent non marchand).
+  - id: la-valeur-ajoutee
+    title: La valeur ajoutée
+    kind: formule
+    body: |
+      $$VA = \text{chiffre d'affaires} - \text{consommations intermédiaires}$$
+  - id: le-pib
+    title: Le PIB
+    kind: formule
+    body: |
+      Somme des valeurs ajoutées (plus les impôts nets sur les produits). La **croissance** est sa hausse en volume.
+  - id: les-limites
+    title: Les limites
+    kind: notion
+    body: |
+      Il ignore le travail domestique, les inégalités, les dégâts environnementaux.
+questions:
+  - id: ses2de.comment-cree-t-on-des.q1
+    type: numeric
+    origin: redige
+    prompt: "Chiffre d'affaires 1 000 €, consommations intermédiaires 400 € : valeur ajoutée ?"
+    answer: 600
+    unit: €
+    explanation: 1 000 − 400.
+  - id: ses2de.comment-cree-t-on-des.q2
+    type: mcq
+    origin: redige
+    prompt: La farine utilisée par un boulanger est…
+    choices:
+      - une consommation intermédiaire
+      - du capital fixe
+      - un salaire
+    answer: 0
+    explanation: Détruite dans la production.
+  - id: ses2de.comment-cree-t-on-des.q3
+    type: mcq
+    origin: redige
+    prompt: Le four du boulanger est…
+    choices:
+      - une consommation intermédiaire
+      - du capital
+      - du travail
+    answer: 1
+    explanation: Il sert plusieurs années.
+  - id: ses2de.comment-cree-t-on-des.q4
+    type: tf
+    origin: redige
+    prompt: Le PIB mesure aussi le bien-être de façon complète.
+    answer: false
+    explanation: Il a des limites.
+  - id: ses2de.comment-cree-t-on-des.q5
+    type: mcq
+    origin: redige
+    prompt: La croissance économique est…
+    choices:
+      - la hausse du PIB en volume
+      - la hausse des prix
+      - la hausse de la population
+    answer: 0
+    explanation: Hors effet des prix.
+exercises:
+  - id: ses2de.comment-cree-t-on-des.ex1
+    title: La boulangerie
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Une boulangerie vend pour 8 000 € de pain. Elle achète 2 500 € de farine et d'énergie et verse 3 000 € de salaires.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Valeur ajoutée : {{1}} €
+          Reste après salaires : {{2}} €
+        blanks:
+          - answers:
+              - "5500"
+              - 5 500
+          - answers:
+              - "2500"
+              - 2 500
+    solution: |
+      $8000 - 2500 = 5500$ puis $5500 - 3000 = 2500$.

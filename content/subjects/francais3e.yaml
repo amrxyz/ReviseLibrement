@@ -1,0 +1,17 @@
+id: francais3e
+name: Français 3e
+short: Français 3e
+code: FR3
+level: 3e
+order: 300
+color: "#b478be"
+summary: "Préparer le brevet : langue, lecture, écriture."
+topics:
+  - Les figures de style
+  - La subordination circonstancielle
+  - Le discours direct et indirect
+  - Se raconter, se représenter
+  - Dénoncer les travers de la société
+  - "Agir dans la cité : la poésie engagée"
+  - Visions poétiques du monde
+  - Progrès et rêves scientifiques

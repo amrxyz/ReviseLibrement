@@ -1,0 +1,102 @@
+id: emc2de.la-lutte-contre-les-discriminations
+subject: emc2de
+title: La lutte contre les discriminations
+abstract: Droit, institutions et engagement.
+order: 3
+part: Chapitre 3
+objectives:
+  - Identifier une discrimination et les recours.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Traiter défavorablement une personne selon un **critère interdit** (origine, sexe, handicap, âge, religion, orientation sexuelle…) dans un domaine prévu par la loi (emploi, logement, services…).
+  - id: la-sanction
+    title: La sanction
+    kind: formule
+    body: |
+      C'est un **délit** puni par le Code pénal.
+  - id: les-recours
+    title: Les recours
+    kind: notion
+    body: |
+      Le **Défenseur des droits**, la justice, des associations.
+  - id: la-preuve
+    title: La preuve
+    kind: notion
+    body: |
+      Des méthodes comme le **testing**.
+  - id: prejuge-stereotype-discrimination
+    title: Préjugé, stéréotype, discrimination
+    kind: piege
+    body: |
+      La discrimination est un **acte**.
+questions:
+  - id: emc2de.la-lutte-contre-les-discriminations.q1
+    type: mcq
+    origin: redige
+    prompt: Qui peut-on saisir en cas de discrimination ?
+    choices:
+      - Le Défenseur des droits
+      - La Banque de France
+      - La météo nationale
+    answer: 0
+    explanation: Autorité indépendante.
+  - id: emc2de.la-lutte-contre-les-discriminations.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un testing ?
+    choices:
+      - Un examen scolaire
+      - Comparer les réponses à des candidatures qui diffèrent sur un critère
+      - Un sondage d'opinion
+    answer: 1
+    explanation: Il met en évidence un traitement inégal.
+  - id: emc2de.la-lutte-contre-les-discriminations.q3
+    type: mcq
+    origin: redige
+    prompt: Refuser un logement à cause de l'origine est…
+    choices:
+      - une liberté du propriétaire
+      - une simple opinion
+      - un délit
+    answer: 2
+    explanation: Puni par la loi.
+  - id: emc2de.la-lutte-contre-les-discriminations.q4
+    type: tf
+    origin: redige
+    prompt: Un préjugé est déjà un acte de discrimination.
+    answer: false
+    explanation: Il peut y conduire.
+  - id: emc2de.la-lutte-contre-les-discriminations.q5
+    type: mcq
+    origin: redige
+    prompt: Le handicap est un critère de discrimination interdit.
+    choices:
+      - Non
+      - Oui
+      - Seulement à l'école
+    answer: 1
+    explanation: Il figure dans la loi.
+exercises:
+  - id: emc2de.la-lutte-contre-les-discriminations.ex1
+    title: Distinguer
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: « Les jeunes sont tous paresseux »
+            right: Stéréotype
+          - left: Se méfier d'un voisin sans le connaître
+            right: Préjugé
+          - left: Écarter un CV à cause d'un nom
+            right: Discrimination
+    solution: |
+      De l'idée à l'acte.

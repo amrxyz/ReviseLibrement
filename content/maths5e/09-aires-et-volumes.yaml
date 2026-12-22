@@ -1,0 +1,91 @@
+id: maths5e.aires-et-volumes
+subject: maths5e
+title: Aires et volumes
+abstract: Parallélogramme, triangle, disque, prisme et cylindre.
+order: 9
+part: Chapitre 9
+objectives:
+  - Calculer des aires usuelles.
+  - Calculer le volume d'un prisme droit ou d'un cylindre.
+sections:
+  - id: aires
+    title: Aires
+    kind: formule
+    body: |
+      Parallélogramme : $b \times h$. Triangle : $\dfrac{b \times h}{2}$. Disque : $\pi r^2$.
+  - id: volumes
+    title: Volumes
+    kind: formule
+    body: |
+      Pavé droit : $L \times l \times h$. Prisme droit et cylindre : **aire de la base × hauteur**.
+  - id: les-unites
+    title: Les unités
+    kind: piege
+    body: |
+      $1\ L = 1\ dm^3 = 1000\ cm^3$.
+  - id: la-hauteur
+    title: La hauteur
+    kind: methode
+    body: |
+      La hauteur est **perpendiculaire** à la base ; ce n'est pas le côté penché.
+questions:
+  - id: maths5e.aires-et-volumes.q1
+    type: numeric
+    origin: redige
+    prompt: Aire d'un triangle de base 10 cm et de hauteur 4 cm (cm²) ?
+    answer: 20
+    unit: cm²
+    explanation: 10 × 4 ÷ 2.
+  - id: maths5e.aires-et-volumes.q2
+    type: numeric
+    origin: redige
+    prompt: Volume d'un pavé 5 × 4 × 3 cm (cm³) ?
+    answer: 60
+    unit: cm³
+    explanation: Produit des trois dimensions.
+  - id: maths5e.aires-et-volumes.q3
+    type: mcq
+    origin: redige
+    prompt: L'aire d'un disque de rayon r est…
+    choices:
+      - 2 × π × r
+      - π × r²
+      - π × r
+    answer: 1
+    explanation: La longueur du cercle est 2πr.
+  - id: maths5e.aires-et-volumes.q4
+    type: tf
+    origin: redige
+    prompt: 1 litre correspond à 1 dm³.
+    answer: true
+    explanation: Soit 1000 cm³.
+  - id: maths5e.aires-et-volumes.q5
+    type: numeric
+    origin: redige
+    prompt: Aire d'un parallélogramme de base 7 cm et de hauteur 3 cm (cm²) ?
+    answer: 21
+    unit: cm²
+    explanation: 7 × 3.
+exercises:
+  - id: maths5e.aires-et-volumes.ex1
+    title: L'aquarium
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Un aquarium en forme de pavé mesure 50 cm sur 30 cm, avec une hauteur d'eau de 20 cm.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Volume d'eau : {{1}} cm³
+          Soit {{2}} litres.
+        blanks:
+          - answers:
+              - "30000"
+          - answers:
+              - "30"
+    solution: |
+      $50 \times 30 \times 20 = 30\,000$ cm³ = 30 dm³ = 30 L.

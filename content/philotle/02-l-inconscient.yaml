@@ -1,0 +1,98 @@
+id: philotle.l-inconscient
+subject: philotle
+title: L'inconscient
+abstract: Ce qui agit en nous sans que nous le sachions.
+order: 2
+part: Chapitre 2
+objectives:
+  - Exposer l'hypothèse freudienne et une critique.
+sections:
+  - id: avant-freud
+    title: Avant Freud
+    kind: notion
+    body: |
+      **Leibniz** : des « petites perceptions » dont nous n'avons pas conscience.
+  - id: freud
+    title: Freud
+    kind: notion
+    body: |
+      Un inconscient psychique, dynamique : le **refoulement** écarte des désirs qui reviennent par les **rêves**, les lapsus, les actes manqués, les symptômes.
+  - id: les-instances
+    title: Les instances
+    kind: formule
+    body: |
+      **Ça** (pulsions), **surmoi** (interdits intériorisés), **moi** (arbitre).
+  - id: les-critiques
+    title: Les critiques
+    kind: notion
+    body: |
+      **Sartre** : la « mauvaise foi » suffit à expliquer qu'on se cache la vérité ; **Alain** refuse de faire de l'inconscient un autre moi ; **Popper** juge la psychanalyse non réfutable.
+  - id: problematiser
+    title: Problématiser
+    kind: methode
+    body: |
+      Si l'inconscient existe, suis-je encore responsable ?
+questions:
+  - id: philotle.l-inconscient.q1
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on le rejet d'un désir hors de la conscience ?
+    choices:
+      - L'intentionnalité
+      - La catharsis
+      - Le refoulement
+    answer: 2
+    explanation: Mécanisme central chez Freud.
+  - id: philotle.l-inconscient.q2
+    type: mcq
+    origin: redige
+    prompt: Selon Freud, la « voie royale » vers l'inconscient est…
+    choices:
+      - l'interprétation des rêves
+      - la démonstration mathématique
+      - la perception
+    answer: 0
+    explanation: Le rêve accomplit un désir.
+  - id: philotle.l-inconscient.q3
+    type: mcq
+    origin: redige
+    prompt: L'instance des interdits intériorisés est…
+    choices:
+      - le ça
+      - le surmoi
+      - la mémoire
+    answer: 1
+    explanation: Héritage de l'éducation.
+  - id: philotle.l-inconscient.q4
+    type: tf
+    origin: redige
+    prompt: Sartre accepte sans réserve l'idée d'un inconscient.
+    answer: false
+    explanation: Il lui oppose la mauvaise foi.
+  - id: philotle.l-inconscient.q5
+    type: tf
+    origin: redige
+    prompt: Un lapsus peut, pour Freud, révéler un désir refoulé.
+    answer: true
+    explanation: Acte manqué.
+exercises:
+  - id: philotle.l-inconscient.ex1
+    title: Les instances
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Envie immédiate et sans règle
+            right: Ça
+          - left: « Tu ne dois pas » intériorisé
+            right: Surmoi
+          - left: Compromis avec la réalité
+            right: Moi
+    solution: |
+      La seconde topique de Freud.

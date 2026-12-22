@@ -1,0 +1,92 @@
+id: maths5e.les-triangles
+subject: maths5e
+title: Les triangles
+abstract: Construire un triangle, l'inégalité triangulaire et les droites remarquables.
+order: 6
+part: Chapitre 6
+objectives:
+  - Savoir si un triangle est constructible.
+  - Utiliser la somme des angles.
+sections:
+  - id: l-inegalite-triangulaire
+    title: L'inégalité triangulaire
+    kind: formule
+    body: |
+      Dans un triangle, chaque côté est **plus court** que la somme des deux autres. Pour vérifier, on compare le plus long côté à la somme des deux autres.
+  - id: les-angles
+    title: Les angles
+    kind: formule
+    body: |
+      La somme des angles vaut **180°**.
+  - id: triangles-particuliers
+    title: Triangles particuliers
+    kind: notion
+    body: |
+      **Isocèle** : deux côtés égaux et deux angles égaux. **Équilatéral** : trois côtés égaux, angles de 60°. **Rectangle** : un angle droit.
+  - id: mediatrices-et-hauteurs
+    title: Médiatrices et hauteurs
+    kind: notion
+    body: |
+      Les trois **médiatrices** se coupent au centre du **cercle circonscrit**. Une **hauteur** passe par un sommet et est perpendiculaire au côté opposé.
+questions:
+  - id: maths5e.les-triangles.q1
+    type: mcq
+    origin: redige
+    prompt: Peut-on construire un triangle de côtés 3, 4 et 8 cm ?
+    choices:
+      - Oui
+      - Non
+      - Oui, s'il est rectangle
+    answer: 1
+    explanation: 8 > 3 + 4.
+  - id: maths5e.les-triangles.q2
+    type: numeric
+    origin: redige
+    prompt: "Angles de 90° et 35° : combien mesure le troisième, en degrés ?"
+    answer: 55
+    unit: °
+    explanation: 180 − 125.
+  - id: maths5e.les-triangles.q3
+    type: numeric
+    origin: redige
+    prompt: Chaque angle d'un triangle équilatéral mesure, en degrés…
+    answer: 60
+    unit: °
+    explanation: 180 ÷ 3.
+  - id: maths5e.les-triangles.q4
+    type: tf
+    origin: redige
+    prompt: Un triangle peut avoir deux angles droits.
+    answer: false
+    explanation: La somme dépasserait 180°.
+  - id: maths5e.les-triangles.q5
+    type: mcq
+    origin: redige
+    prompt: Le centre du cercle circonscrit est le point de concours des…
+    choices:
+      - hauteurs
+      - côtés
+      - médiatrices
+    answer: 2
+    explanation: Il est à égale distance des trois sommets.
+exercises:
+  - id: maths5e.les-triangles.ex1
+    title: Constructible ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe chaque trio de longueurs (en cm) à sa conclusion.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: 5 ; 6 ; 7
+            right: Triangle constructible
+          - left: 2 ; 3 ; 9
+            right: Impossible
+          - left: 4 ; 4 ; 8
+            right: Triangle aplati
+    solution: |
+      On compare le plus grand côté à la somme des deux autres : plus petit, constructible ; égal, aplati ; plus grand, impossible.

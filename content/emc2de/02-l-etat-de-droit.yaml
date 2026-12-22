@@ -1,0 +1,70 @@
+id: emc2de.l-etat-de-droit
+subject: emc2de
+title: L'État de droit
+abstract: Un État où les pouvoirs publics eux-mêmes sont soumis à la loi.
+order: 2
+part: Chapitre 2
+objectives:
+  - Définir l'État de droit.
+sections:
+  - id: definition
+    title: Définition
+    kind: notion
+    body: |
+      Tous, y compris les gouvernants, sont soumis au **droit**, sous le contrôle de juges **indépendants**.
+  - id: la-hierarchie-des-normes
+    title: La hiérarchie des normes
+    kind: formule
+    body: |
+      Constitution, puis traités et droit européen, puis lois, puis règlements. Une norme inférieure doit respecter les normes supérieures.
+  - id: la-separation-des-pouvoirs
+    title: La séparation des pouvoirs
+    kind: notion
+    body: |
+      Législatif, exécutif et judiciaire, pensée notamment par **Montesquieu**.
+questions:
+  - id: emc2de.l-etat-de-droit.q1
+    type: mcq
+    origin: redige
+    prompt: Quel texte est au sommet de la hiérarchie des normes en droit français ?
+    choices:
+      - La Constitution
+      - Le décret
+      - La loi ordinaire
+    answer: 0
+    explanation: Le Conseil constitutionnel vérifie la conformité des lois.
+  - id: emc2de.l-etat-de-droit.q2
+    type: mcq
+    origin: redige
+    prompt: Qui vérifie qu'une loi respecte la Constitution ?
+    choices:
+      - Le maire
+      - Le Conseil constitutionnel
+      - La Cour des comptes
+    answer: 1
+    explanation: C'est son rôle.
+  - id: emc2de.l-etat-de-droit.q3
+    type: tf
+    origin: redige
+    prompt: Dans un État de droit, le gouvernement est au-dessus des lois.
+    answer: false
+    explanation: Il y est soumis.
+exercises:
+  - id: emc2de.l-etat-de-droit.ex1
+    title: La hiérarchie des normes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Range du plus haut au plus bas.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Constitution
+          - Traités internationaux
+          - Lois
+          - Décrets et arrêtés
+    solution: |
+      Constitution, traités, lois, règlements.

@@ -1,0 +1,103 @@
+id: francais6e.rencontrer-des-monstres
+subject: francais6e
+title: Rencontrer des monstres
+abstract: Ce que les monstres des récits nous apprennent sur l'humain.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire un personnage monstrueux et les émotions qu'il provoque.
+  - Comprendre la visée d'un conte ou d'un récit.
+sections:
+  - id: qu-est-ce-qu-un
+    title: Qu'est-ce qu'un monstre ?
+    kind: notion
+    body: |
+      Un être **hors norme** par son apparence, sa taille ou sa conduite. Le mot vient du latin *monstrum*, un signe extraordinaire, un prodige. Il peut faire **peur**, mais aussi inspirer la **pitié**.
+  - id: des-monstres-celebres
+    title: Des monstres célèbres
+    kind: exemple
+    body: |
+      - Le cyclope **Polyphème**, qu'Ulysse aveugle dans l'*Odyssée*.
+      - L'**ogre** du *Petit Poucet* de Charles Perrault.
+      - La **Bête** de *La Belle et la Bête* (Mme Leprince de Beaumont, 1756).
+      - Le **Minotaure**, enfermé dans le Labyrinthe et tué par Thésée.
+  - id: decrire-la-peur
+    title: Décrire la peur
+    kind: methode
+    body: |
+      Repérer le **champ lexical** (*griffes, crocs, gueule*), les **comparaisons** (*haut comme une montagne*) et les **hyperboles**.
+  - id: la-lecon
+    title: La leçon
+    kind: notion
+    body: |
+      L'apparence peut tromper : la Bête a bon cœur. Inversement, un être d'allure ordinaire peut agir de façon monstrueuse.
+questions:
+  - id: francais6e.rencontrer-des-monstres.q1
+    type: mcq
+    origin: redige
+    prompt: Qui est Polyphème ?
+    choices:
+      - Un cyclope
+      - Un ogre de Perrault
+      - Un dragon
+    answer: 0
+    explanation: Fils de Poséidon, dans l'Odyssée.
+  - id: francais6e.rencontrer-des-monstres.q2
+    type: mcq
+    origin: redige
+    prompt: Qui tue le Minotaure ?
+    choices:
+      - Ulysse
+      - Thésée
+      - Persée
+    answer: 1
+    explanation: Il retrouve son chemin grâce au fil d'Ariane.
+  - id: francais6e.rencontrer-des-monstres.q3
+    type: mcq
+    origin: redige
+    prompt: Dans quel conte un ogre veut-il dévorer sept frères ?
+    choices:
+      - Cendrillon
+      - Le Chat botté
+      - Le Petit Poucet
+    answer: 2
+    explanation: Le Petit Poucet sauve ses frères par la ruse.
+  - id: francais6e.rencontrer-des-monstres.q4
+    type: tf
+    origin: redige
+    prompt: Dans La Belle et la Bête, l'apparence de la Bête dit toute sa nature.
+    answer: false
+    explanation: Sous son apparence effrayante, elle est bonne.
+  - id: francais6e.rencontrer-des-monstres.q5
+    type: mcq
+    origin: redige
+    prompt: « Il était haut comme une tour » est…
+    choices:
+      - une métaphore
+      - une comparaison
+      - une personnification
+    answer: 1
+    explanation: L'outil « comme » la signale.
+exercises:
+  - id: francais6e.rencontrer-des-monstres.ex1
+    title: Monstres et héros
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque monstre à celui ou celle qui l'affronte.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Polyphème
+            right: Ulysse
+          - left: Minotaure
+            right: Thésée
+          - left: Ogre aux bottes de sept lieues
+            right: Le Petit Poucet
+          - left: Méduse
+            right: Persée
+    solution: |
+      Ulysse aveugle Polyphème, Thésée tue le Minotaure, Poucet trompe l'ogre, Persée tranche la tête de Méduse.

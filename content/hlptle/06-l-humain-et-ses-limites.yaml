@@ -1,0 +1,98 @@
+id: hlptle.l-humain-et-ses-limites
+subject: hlptle
+title: L'humain et ses limites
+abstract: Jusqu'où transformer l'humain ?
+order: 6
+part: Chapitre 6
+objectives:
+  - Argumenter sur les frontières de l'humain.
+sections:
+  - id: la-fragilite
+    title: La fragilité
+    kind: notion
+    body: |
+      **Pascal** : l'homme est un roseau, mais un roseau pensant.
+  - id: la-fiction
+    title: La fiction
+    kind: notion
+    body: |
+      *Frankenstein* de **Mary Shelley** (1818) interroge la création d'un être.
+  - id: les-techniques
+    title: Les techniques
+    kind: notion
+    body: |
+      Génétique, neurosciences, intelligence artificielle ; le **transhumanisme** veut augmenter l'humain.
+  - id: la-bioethique
+    title: La bioéthique
+    kind: formule
+    body: |
+      Consentement, dignité, non-marchandisation du corps.
+  - id: peser
+    title: Peser
+    kind: methode
+    body: |
+      Réparer ou augmenter ? Qui y aura accès ?
+questions:
+  - id: hlptle.l-humain-et-ses-limites.q1
+    type: mcq
+    origin: redige
+    prompt: « L'homme n'est qu'un roseau, mais c'est un roseau pensant » est de…
+    choices:
+      - Montaigne
+      - Nietzsche
+      - Pascal
+    answer: 2
+    explanation: Les Pensées.
+  - id: hlptle.l-humain-et-ses-limites.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Frankenstein » ?
+    choices:
+      - Mary Shelley
+      - Jane Austen
+      - Jules Verne
+    answer: 0
+    explanation: "1818."
+  - id: hlptle.l-humain-et-ses-limites.q3
+    type: mcq
+    origin: redige
+    prompt: Le transhumanisme vise à…
+    choices:
+      - interdire la médecine
+      - augmenter les capacités humaines par la technique
+      - revenir à la préhistoire
+    answer: 1
+    explanation: Courant controversé.
+  - id: hlptle.l-humain-et-ses-limites.q4
+    type: tf
+    origin: redige
+    prompt: La bioéthique exige le consentement du patient.
+    answer: true
+    explanation: Principe fondamental.
+  - id: hlptle.l-humain-et-ses-limites.q5
+    type: tf
+    origin: redige
+    prompt: En France, le corps humain peut être librement vendu.
+    answer: false
+    explanation: Principe de non-patrimonialité.
+exercises:
+  - id: hlptle.l-humain-et-ses-limites.ex1
+    title: Réparer ou augmenter
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Prothèse rendant la marche
+            right: Réparation
+          - left: Implant donnant une mémoire surhumaine
+            right: Augmentation
+          - left: Accord éclairé avant un soin
+            right: Consentement
+    solution: |
+      Des distinctions utiles au débat.

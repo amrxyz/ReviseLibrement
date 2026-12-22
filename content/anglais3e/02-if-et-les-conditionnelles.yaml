@@ -1,0 +1,111 @@
+id: anglais3e.if-et-les-conditionnelles
+subject: anglais3e
+title: If et les conditionnelles
+abstract: Trois façons de dire « si ».
+order: 2
+part: Chapitre 2
+objectives:
+  - Employer les trois conditionnelles.
+sections:
+  - id: type-0-une-verite-generale
+    title: "Type 0 : une vérité générale"
+    kind: formule
+    body: |
+      **If + présent, présent** : *If you heat ice, it melts.*
+  - id: type-1-une-condition-possible
+    title: "Type 1 : une condition possible"
+    kind: formule
+    body: |
+      **If + présent, will + base** : *If it rains, I will stay at home.*
+  - id: type-2-une-hypothese
+    title: "Type 2 : une hypothèse"
+    kind: formule
+    body: |
+      **If + prétérit, would + base** : *If I had a dog, I would walk it every day.*
+  - id: were
+    title: Were
+    kind: notion
+    body: |
+      On dit souvent *If I were you…*
+  - id: jamais-will-apres-if
+    title: Jamais will après if
+    kind: piege
+    body: |
+      *If it **rains*** et non *if it will rain*.
+questions:
+  - id: anglais3e.if-et-les-conditionnelles.q1
+    type: mcq
+    origin: redige
+    prompt: If it ___ tomorrow, we will cancel the match.
+    choices:
+      - will rain
+      - rained
+      - rains
+    answer: 2
+    explanation: "Type 1 : présent après if."
+  - id: anglais3e.if-et-les-conditionnelles.q2
+    type: mcq
+    origin: redige
+    prompt: If I ___ rich, I would travel.
+    choices:
+      - were
+      - am
+      - will be
+    answer: 0
+    explanation: "Type 2 : prétérit."
+  - id: anglais3e.if-et-les-conditionnelles.q3
+    type: mcq
+    origin: redige
+    prompt: If you heat water to 100 °C, it ___.
+    choices:
+      - would boil
+      - boils
+      - boiled
+    answer: 1
+    explanation: Vérité générale.
+  - id: anglais3e.if-et-les-conditionnelles.q4
+    type: tf
+    origin: redige
+    prompt: « If I will see him, I tell him » est correct.
+    answer: false
+    explanation: If I see him, I will tell him.
+  - id: anglais3e.if-et-les-conditionnelles.q5
+    type: mcq
+    origin: redige
+    prompt: "« À ta place, je partirais » :"
+    choices:
+      - If I were you, I would leave.
+      - If I am you, I leave.
+      - If I was you, I will leave.
+    answer: 0
+    explanation: Conseil au type 2.
+exercises:
+  - id: anglais3e.if-et-les-conditionnelles.ex1
+    title: Conditions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          If she {{1}} (study), she will pass.
+          If we {{2}} (have) more time, we would visit the museum.
+          If he calls, I {{3}}.
+        blanks:
+          - answers:
+              - studies
+          - answers:
+              - had
+          - answers:
+              - will answer
+            options:
+              - will answer
+              - answered
+              - would answer
+    solution: |
+      studies, had, will answer.

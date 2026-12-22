@@ -1,0 +1,102 @@
+id: mathstle.continuite
+subject: mathstle
+title: Continuité
+abstract: Le théorème des valeurs intermédiaires.
+order: 4
+part: Chapitre 4
+objectives:
+  - Prouver l'existence et l'unicité d'une solution.
+sections:
+  - id: continuite
+    title: Continuité
+    kind: formule
+    body: |
+      Une courbe sans saut. Toute fonction **dérivable** est continue.
+  - id: valeurs-intermediaires
+    title: Valeurs intermédiaires
+    kind: formule
+    body: |
+      Si $f$ est continue sur $[a;b]$ et $k$ entre $f(a)$ et $f(b)$, l'équation $f(x) = k$ a **au moins** une solution.
+  - id: unicite
+    title: Unicité
+    kind: formule
+    body: |
+      Si de plus $f$ est **strictement monotone**, la solution est **unique**.
+  - id: la-dichotomie
+    title: La dichotomie
+    kind: methode
+    body: |
+      Couper l'intervalle en deux et garder la moitié où le signe change.
+  - id: suites
+    title: Suites
+    kind: notion
+    body: |
+      Si $u_{n+1} = f(u_n)$ converge vers $\ell$ et $f$ est continue, $f(\ell) = \ell$.
+questions:
+  - id: mathstle.continuite.q1
+    type: mcq
+    origin: redige
+    prompt: Le théorème des valeurs intermédiaires exige que f soit…
+    choices:
+      - continue
+      - paire
+      - un polynôme
+    answer: 0
+    explanation: Sinon elle peut « sauter » la valeur.
+  - id: mathstle.continuite.q2
+    type: mcq
+    origin: redige
+    prompt: La stricte monotonie ajoute…
+    choices:
+      - la dérivabilité
+      - l'unicité de la solution
+      - la positivité
+    answer: 1
+    explanation: Une seule valeur.
+  - id: mathstle.continuite.q3
+    type: tf
+    origin: redige
+    prompt: Toute fonction continue est dérivable.
+    answer: false
+    explanation: La valeur absolue en 0.
+  - id: mathstle.continuite.q4
+    type: tf
+    origin: redige
+    prompt: Toute fonction dérivable est continue.
+    answer: true
+    explanation: Propriété du cours.
+  - id: mathstle.continuite.q5
+    type: numeric
+    origin: redige
+    prompt: Par dichotomie sur [0 ; 8], longueur de l'intervalle après 3 étapes ?
+    answer: 1
+    explanation: 8 ÷ 2³.
+exercises:
+  - id: mathstle.continuite.ex1
+    title: Encadrer
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 10
+    statement: f(x) = x³ + x − 3, strictement croissante.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          f(1) = {{1}}
+          f(2) = {{2}}
+          La solution de f(x) = 0 est entre {{3}} et {{4}}.
+        blanks:
+          - answers:
+              - "-1"
+              - −1
+          - answers:
+              - "7"
+          - answers:
+              - "1"
+          - answers:
+              - "2"
+    solution: |
+      $f$ est continue, strictement croissante et change de signe entre 1 et 2.

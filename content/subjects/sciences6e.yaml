@@ -1,0 +1,19 @@
+id: sciences6e
+name: Sciences et technologie 6e
+short: Sciences 6e
+code: ST6
+level: 6e
+order: 6
+color: "#4f9d69"
+summary: Matière, vivant, Terre et objets techniques.
+topics:
+  - Les états de la matière et les mélanges
+  - Le mouvement
+  - L'énergie
+  - Classer le vivant
+  - Développement et reproduction des êtres vivants
+  - L'alimentation
+  - La Terre dans le système solaire
+  - Les objets techniques
+  - Les signaux et l'information
+  - Les êtres vivants dans leur environnement

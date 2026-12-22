@@ -1,0 +1,69 @@
+id: physique1re.l-energie-mecanique
+subject: physique1re
+title: L'énergie mécanique
+abstract: Énergie cinétique, potentielle et conservation.
+order: 6
+part: Chapitre 6
+objectives:
+  - Utiliser la conservation de l'énergie mécanique.
+sections:
+  - id: les-energies
+    title: Les énergies
+    kind: formule
+    body: |
+      $$E_c = \dfrac12 m v^2 \qquad E_{pp} = m g z \qquad E_m = E_c + E_{pp}$$
+  - id: conservation
+    title: Conservation
+    kind: formule
+    body: |
+      Sans frottements, $E_m$ se conserve. Avec frottements, elle diminue.
+  - id: chute-libre-sans-vitesse-initiale
+    title: Chute libre sans vitesse initiale
+    kind: methode
+    body: |
+      $mgh = \dfrac12 mv^2$, donc $v = \sqrt{2gh}$.
+questions:
+  - id: physique1re.l-energie-mecanique.q1
+    type: numeric
+    origin: redige
+    prompt: Énergie cinétique d'un objet de 2 kg à 3 m/s (en J) ?
+    answer: 9
+    unit: J
+    explanation: ½ × 2 × 9 = 9.
+  - id: physique1re.l-energie-mecanique.q2
+    type: tf
+    origin: redige
+    prompt: Avec des frottements, l'énergie mécanique se conserve.
+    answer: false
+    explanation: Une partie est dissipée.
+  - id: physique1re.l-energie-mecanique.q3
+    type: mcq
+    origin: redige
+    prompt: L'unité d'énergie est…
+    choices:
+      - le joule
+      - le newton
+      - le watt
+    answer: 0
+    explanation: Le watt est une puissance.
+exercises:
+  - id: physique1re.l-energie-mecanique.ex1
+    title: La chute
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Une balle est lâchée d'une hauteur de 5 m, sans frottements (g = 9,81 m/s²).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          vitesse au sol ≈ {{1}} m/s
+        blanks:
+          - answers:
+              - 9,9
+              - "9.9"
+    solution: |
+      $v = \sqrt{2 \times 9{,}81 \times 5} \approx 9{,}9$ m/s.

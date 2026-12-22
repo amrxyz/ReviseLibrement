@@ -1,0 +1,85 @@
+id: maths4e.triangles-egaux-et-semblables
+subject: maths4e
+title: Triangles égaux et semblables
+abstract: Reconnaître des triangles superposables ou de même forme.
+order: 8
+part: Chapitre 8
+objectives:
+  - Utiliser les cas d'égalité.
+  - Calculer une longueur avec des triangles semblables.
+sections:
+  - id: triangles-egaux
+    title: Triangles égaux
+    kind: notion
+    body: |
+      Superposables. Il suffit que : les **trois côtés** soient égaux deux à deux ; ou **deux côtés et l'angle compris** ; ou **un côté et les deux angles adjacents**.
+  - id: triangles-semblables
+    title: Triangles semblables
+    kind: notion
+    body: |
+      Ils ont les **mêmes angles** : leurs côtés homologues sont **proportionnels**. Deux paires d'angles égaux suffisent.
+  - id: le-rapport
+    title: Le rapport
+    kind: formule
+    body: |
+      Si le rapport d'agrandissement est $k$, les longueurs sont multipliées par $k$ (et les aires par $k^2$).
+questions:
+  - id: maths4e.triangles-egaux-et-semblables.q1
+    type: tf
+    origin: redige
+    prompt: Trois angles égaux suffisent à dire que deux triangles sont égaux.
+    answer: false
+    explanation: Ils sont semblables, pas forcément de même taille.
+  - id: maths4e.triangles-egaux-et-semblables.q2
+    type: numeric
+    origin: redige
+    prompt: Deux triangles semblables ont un rapport 3. Un côté de 4 cm devient, en cm…
+    answer: 12
+    unit: cm
+    explanation: 4 × 3.
+  - id: maths4e.triangles-egaux-et-semblables.q3
+    type: mcq
+    origin: redige
+    prompt: Si les trois côtés sont égaux deux à deux, les triangles sont…
+    choices:
+      - seulement semblables par hasard
+      - égaux
+      - différents
+    answer: 1
+    explanation: Premier cas d'égalité.
+  - id: maths4e.triangles-egaux-et-semblables.q4
+    type: numeric
+    origin: redige
+    prompt: Deux angles d'un triangle semblable valent 50° et 60°. Le troisième, en degrés ?
+    answer: 70
+    unit: °
+    explanation: 180 − 110.
+  - id: maths4e.triangles-egaux-et-semblables.q5
+    type: tf
+    origin: redige
+    prompt: Des triangles égaux sont aussi semblables.
+    answer: true
+    explanation: Avec un rapport 1.
+exercises:
+  - id: maths4e.triangles-egaux-et-semblables.ex1
+    title: L'ombre
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: Un bâton de 1 m fait une ombre de 1,5 m. Au même moment, un arbre fait une ombre de 12 m.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Rapport entre les ombres : {{1}}
+          Hauteur de l'arbre : {{2}} m
+        blanks:
+          - answers:
+              - "8"
+          - answers:
+              - "8"
+    solution: |
+      $12 \div 1{,}5 = 8$ ; l'arbre mesure $1 \times 8 = 8$ m.

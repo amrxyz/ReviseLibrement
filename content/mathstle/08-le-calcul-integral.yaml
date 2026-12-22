@@ -1,0 +1,100 @@
+id: mathstle.le-calcul-integral
+subject: mathstle
+title: Le calcul intégral
+abstract: Aires, propriétés et intégration par parties.
+order: 8
+part: Chapitre 8
+objectives:
+  - Calculer une intégrale.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Pour $f$ continue et positive, $\int_a^b f$ est l'**aire** sous la courbe.
+  - id: calcul
+    title: Calcul
+    kind: formule
+    body: |
+      $$\int_a^b f(x)\,dx = F(b) - F(a)$$
+  - id: proprietes
+    title: Propriétés
+    kind: formule
+    body: |
+      Linéarité, relation de Chasles, positivité.
+  - id: valeur-moyenne
+    title: Valeur moyenne
+    kind: formule
+    body: |
+      $$\mu = \dfrac{1}{b-a}\int_a^b f(x)\,dx$$
+  - id: integration-par-parties
+    title: Intégration par parties
+    kind: formule
+    body: |
+      $$\int_a^b u'v = [uv]_a^b - \int_a^b uv'$$
+  - id: le-signe
+    title: Le signe
+    kind: piege
+    body: |
+      Une intégrale peut être négative si la fonction l'est.
+questions:
+  - id: mathstle.le-calcul-integral.q1
+    type: numeric
+    origin: redige
+    prompt: ∫ de 0 à 2 de 3x² dx =
+    answer: 8
+    explanation: x³ entre 0 et 2.
+  - id: mathstle.le-calcul-integral.q2
+    type: numeric
+    origin: redige
+    prompt: ∫ de 1 à 3 de 2 dx =
+    answer: 4
+    explanation: Un rectangle 2 × 2.
+  - id: mathstle.le-calcul-integral.q3
+    type: mcq
+    origin: redige
+    prompt: La relation de Chasles permet…
+    choices:
+      - de découper l'intervalle d'intégration
+      - de dériver un produit
+      - de calculer une limite
+    answer: 0
+    explanation: ∫ab + ∫bc = ∫ac.
+  - id: mathstle.le-calcul-integral.q4
+    type: tf
+    origin: redige
+    prompt: Si f ≥ 0 et a < b, l'intégrale de a à b est positive.
+    answer: true
+    explanation: Positivité.
+  - id: mathstle.le-calcul-integral.q5
+    type: numeric
+    origin: redige
+    prompt: Valeur moyenne de f(x) = x sur [0 ; 10] ?
+    answer: 5
+    explanation: (1/10) × 50.
+exercises:
+  - id: mathstle.le-calcul-integral.ex1
+    title: Une aire
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: f(x) = x² + 1 sur [0 ; 3].
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Une primitive : F(x) = x³/{{1}} + x
+          ∫ de 0 à 3 de f = {{2}}
+          Valeur moyenne : {{3}}
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "12"
+          - answers:
+              - "4"
+    solution: |
+      $F(3) - F(0) = 9 + 3 = 12$, puis $12/3$.

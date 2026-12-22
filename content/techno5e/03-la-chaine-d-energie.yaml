@@ -1,0 +1,91 @@
+id: techno5e.la-chaine-d-energie
+subject: techno5e
+title: La chaîne d'énergie
+abstract: D'où vient l'énergie d'un objet et ce qu'elle devient.
+order: 3
+part: Chapitre 3
+objectives:
+  - Décrire les fonctions de la chaîne d'énergie.
+sections:
+  - id: les-quatre-fonctions
+    title: Les quatre fonctions
+    kind: formule
+    body: |
+      **Alimenter** (pile, secteur), **distribuer** (interrupteur, relais), **convertir** (moteur, lampe), **transmettre** (engrenages, courroie).
+  - id: la-trottinette-electrique
+    title: La trottinette électrique
+    kind: exemple
+    body: |
+      Batterie, contrôleur, moteur, roue.
+  - id: les-pertes
+    title: Les pertes
+    kind: notion
+    body: |
+      Une partie de l'énergie se dissipe en chaleur.
+  - id: convertir-ou-transmettre
+    title: Convertir ou transmettre
+    kind: piege
+    body: |
+      Le moteur change la forme d'énergie ; l'engrenage transporte le mouvement.
+questions:
+  - id: techno5e.la-chaine-d-energie.q1
+    type: mcq
+    origin: redige
+    prompt: Quel élément convertit l'électricité en mouvement ?
+    choices:
+      - L'interrupteur
+      - Le moteur
+      - La batterie
+    answer: 1
+    explanation: Fonction convertir.
+  - id: techno5e.la-chaine-d-energie.q2
+    type: mcq
+    origin: redige
+    prompt: La batterie assure la fonction…
+    choices:
+      - transmettre
+      - acquérir
+      - alimenter
+    answer: 2
+    explanation: Elle fournit l'énergie.
+  - id: techno5e.la-chaine-d-energie.q3
+    type: mcq
+    origin: redige
+    prompt: Une courroie sert à…
+    choices:
+      - transmettre le mouvement
+      - stocker l'électricité
+      - mesurer la température
+    answer: 0
+    explanation: D'une poulie à une autre.
+  - id: techno5e.la-chaine-d-energie.q4
+    type: tf
+    origin: redige
+    prompt: L'interrupteur permet de distribuer l'énergie.
+    answer: true
+    explanation: Il la laisse passer ou non.
+  - id: techno5e.la-chaine-d-energie.q5
+    type: tf
+    origin: redige
+    prompt: Un moteur transforme toute l'énergie en mouvement.
+    answer: false
+    explanation: Il chauffe aussi.
+exercises:
+  - id: techno5e.la-chaine-d-energie.ex1
+    title: La chaîne du vélo électrique
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets les fonctions dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - La batterie alimente
+          - Le contrôleur distribue
+          - Le moteur convertit
+          - La roue reçoit le mouvement
+    solution: |
+      Alimenter, distribuer, convertir, transmettre.

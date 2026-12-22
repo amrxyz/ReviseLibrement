@@ -1,0 +1,104 @@
+id: hggsp1re.les-frontieres
+subject: hggsp1re
+title: Les frontières
+abstract: Tracer, franchir, contester.
+order: 3
+part: Chapitre 3
+objectives:
+  - Expliquer les fonctions d'une frontière.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Une limite entre des souverainetés, fruit d'une construction historique ; elle peut être terrestre ou maritime.
+  - id: des-traces
+    title: Des tracés
+    kind: notion
+    body: |
+      Le **limes** romain ; le partage de l'Afrique à la suite de la **conférence de Berlin** (1884-1885) ; la ligne entre les deux Corées (1953).
+  - id: les-frontieres-maritimes
+    title: Les frontières maritimes
+    kind: formule
+    body: |
+      Convention de **Montego Bay** (1982) : mer territoriale (12 milles), **zone économique exclusive** (200 milles).
+  - id: l-union-europeenne
+    title: L'Union européenne
+    kind: notion
+    body: |
+      **Espace Schengen** : libre circulation intérieure et frontière extérieure commune.
+  - id: les-tensions
+    title: Les tensions
+    kind: notion
+    body: |
+      Murs, contestations, mais aussi coopérations transfrontalières.
+questions:
+  - id: hggsp1re.les-frontieres.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle convention de 1982 fixe le droit de la mer ?
+    choices:
+      - Schengen
+      - Montego Bay
+      - Versailles
+    answer: 1
+    explanation: Elle définit la ZEE.
+  - id: hggsp1re.les-frontieres.q2
+    type: mcq
+    origin: redige
+    prompt: Jusqu'à combien de milles s'étend en principe la zone économique exclusive ?
+    choices:
+      - "12"
+      - 2 000
+      - "200"
+    answer: 2
+    explanation: La mer territoriale va jusqu'à 12.
+  - id: hggsp1re.les-frontieres.q3
+    type: mcq
+    origin: redige
+    prompt: L'espace Schengen permet…
+    choices:
+      - de circuler sans contrôle systématique aux frontières intérieures
+      - de supprimer les États
+      - d'abolir les douanes mondiales
+    answer: 0
+    explanation: Des contrôles peuvent être rétablis temporairement.
+  - id: hggsp1re.les-frontieres.q4
+    type: tf
+    origin: redige
+    prompt: Une frontière est une construction politique, même lorsqu'elle suit un fleuve.
+    answer: true
+    explanation: Le choix reste humain.
+  - id: hggsp1re.les-frontieres.q5
+    type: mcq
+    origin: redige
+    prompt: Quel dispositif romain marquait la limite de l'Empire ?
+    choices:
+      - Le forum
+      - L'agora
+      - Le limes
+    answer: 2
+    explanation: Fortifications et routes.
+exercises:
+  - id: hggsp1re.les-frontieres.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Limes
+            right: Empire romain
+          - left: Conférence de Berlin
+            right: Partage de l'Afrique
+          - left: Ligne de démarcation de 1953
+            right: Corée
+          - left: Schengen
+            right: Union européenne
+    solution: |
+      Des frontières de natures différentes.

@@ -1,0 +1,79 @@
+id: espagnoltle.la-concordance-des-temps
+subject: espagnoltle
+title: La concordance des temps
+abstract: Le temps du verbe principal commande celui de la subordonnée au subjonctif.
+order: 1
+part: Chapitre 1
+objectives:
+  - Appliquer la concordance.
+sections:
+  - id: la-regle
+    title: La règle
+    kind: formule
+    body: |
+      - Principale au **présent** ou au futur → subjonctif **présent** : *Quiero que vengas.*
+      - Principale au **passé** ou au conditionnel → subjonctif **imparfait** : *Quería que vinieras.*
+  - id: former-le-subjonctif-imparfait
+    title: Former le subjonctif imparfait
+    kind: methode
+    body: |
+      On part de la 3e personne du pluriel du prétérit et on remplace **-ron** par **-ra** : vinieron → viniera.
+questions:
+  - id: espagnoltle.la-concordance-des-temps.q1
+    type: mcq
+    origin: redige
+    prompt: Quiero que tú ___ (venir).
+    choices:
+      - vinieras
+      - vengas
+      - vienes
+    answer: 1
+    explanation: Principale au présent.
+  - id: espagnoltle.la-concordance-des-temps.q2
+    type: mcq
+    origin: redige
+    prompt: Quería que tú ___ (venir).
+    choices:
+      - vengas
+      - vendrás
+      - vinieras
+    answer: 2
+    explanation: Principale au passé.
+  - id: espagnoltle.la-concordance-des-temps.q3
+    type: mcq
+    origin: redige
+    prompt: "Subjonctif imparfait de « hablar », 1re personne :"
+    choices:
+      - hablara
+      - hable
+      - hablaba
+    answer: 0
+    explanation: hablaron → hablara.
+exercises:
+  - id: espagnoltle.la-concordance-des-temps.ex1
+    title: La concordance
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Me pide que {{1}} (estudiar, yo).
+          Me pidió que {{2}} (estudiar, yo).
+          Sería mejor que {{3}} (salir, tú).
+        blanks:
+          - answers:
+              - estudie
+          - answers:
+              - estudiara
+              - estudiase
+          - answers:
+              - salieras
+              - salieses
+    solution: |
+      estudie ; estudiara ; salieras.

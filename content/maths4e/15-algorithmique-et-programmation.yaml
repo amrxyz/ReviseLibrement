@@ -1,0 +1,91 @@
+id: maths4e.algorithmique-et-programmation
+subject: maths4e
+title: Algorithmique et programmation
+abstract: Variables, conditions, boucles et blocs personnalisés.
+order: 15
+part: Chapitre 15
+objectives:
+  - Écrire et lire un programme avec des blocs.
+sections:
+  - id: les-variables
+    title: Les variables
+    kind: notion
+    body: |
+      Elles mémorisent des valeurs : saisie de l'utilisateur, compteur, résultat.
+  - id: les-structures
+    title: Les structures
+    kind: formule
+    body: |
+      Séquence, **si / sinon**, **répéter n fois**, **répéter jusqu'à**.
+  - id: decomposer
+    title: Décomposer
+    kind: notion
+    body: |
+      Un **bloc personnalisé** regroupe des instructions réutilisables.
+  - id: deviner-un-nombre
+    title: Deviner un nombre
+    kind: exemple
+    body: |
+      Répéter jusqu'à ce que la réponse soit égale au secret : dire « plus grand » ou « plus petit ».
+questions:
+  - id: maths4e.algorithmique-et-programmation.q1
+    type: numeric
+    origin: redige
+    prompt: "s = 0 ; pour les nombres 1, 2, 3, 4 : ajouter le nombre à s. Valeur ?"
+    answer: 10
+    explanation: 1 + 2 + 3 + 4.
+  - id: maths4e.algorithmique-et-programmation.q2
+    type: mcq
+    origin: redige
+    prompt: « Répéter jusqu'à x > 100 » s'arrête quand…
+    choices:
+      - x dépasse 100
+      - x vaut 0
+      - après 100 fois forcément
+    answer: 0
+    explanation: La condition devient vraie.
+  - id: maths4e.algorithmique-et-programmation.q3
+    type: tf
+    origin: redige
+    prompt: Un bloc personnalisé évite de répéter du code.
+    answer: true
+    explanation: On l'appelle par son nom.
+  - id: maths4e.algorithmique-et-programmation.q4
+    type: numeric
+    origin: redige
+    prompt: "x = 1 ; répéter jusqu'à x > 20 : x = x × 3. Valeur finale ?"
+    answer: 27
+    explanation: 3, 9, 27.
+  - id: maths4e.algorithmique-et-programmation.q5
+    type: mcq
+    origin: redige
+    prompt: Pour un triangle équilatéral, l'angle de rotation est…
+    choices:
+      - 120°
+      - 60°
+      - 90°
+    answer: 0
+    explanation: 360 ÷ 3.
+exercises:
+  - id: maths4e.algorithmique-et-programmation.ex1
+    title: Suivre
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: "n = 5 ; r = 1. Pour i de 1 à n : r = r × i."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Après i = 3, r = {{1}}
+          Valeur finale de r : {{2}}
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - "120"
+    solution: |
+      $1 \times 2 \times 3 = 6$, puis $\times 4 \times 5 = 120$.

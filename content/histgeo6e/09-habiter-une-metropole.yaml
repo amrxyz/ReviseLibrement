@@ -1,0 +1,97 @@
+id: histgeo6e.habiter-une-metropole
+subject: histgeo6e
+title: Habiter une métropole
+abstract: Vivre dans une très grande ville, ici et ailleurs.
+order: 9
+part: Chapitre 9
+objectives:
+  - Décrire les paysages et les mobilités d'une métropole.
+sections:
+  - id: la-metropole
+    title: La métropole
+    kind: notion
+    body: |
+      Grande ville qui concentre la population, les emplois et les fonctions de **commandement**. Exemples : Paris, Lagos, Tokyo, São Paulo.
+  - id: ses-espaces
+    title: Ses espaces
+    kind: notion
+    body: |
+      Un **centre** (souvent avec un quartier d'affaires aux tours), des quartiers résidentiels, des **banlieues** qui s'étalent. Dans certaines métropoles, des **bidonvilles**.
+  - id: les-mobilites
+    title: Les mobilités
+    kind: notion
+    body: |
+      Beaucoup d'habitants font chaque jour le trajet domicile-travail (**mobilités pendulaires**) : métro, bus, voiture.
+  - id: des-defis
+    title: Des défis
+    kind: notion
+    body: |
+      Logement, transports, pollution, inégalités. La **ville durable** cherche à y répondre.
+questions:
+  - id: histgeo6e.habiter-une-metropole.q1
+    type: mcq
+    origin: redige
+    prompt: Que sont les mobilités pendulaires ?
+    choices:
+      - Les vacances
+      - Les trajets quotidiens entre domicile et travail
+      - Les migrations définitives
+    answer: 1
+    explanation: Un aller-retour régulier.
+  - id: histgeo6e.habiter-une-metropole.q2
+    type: mcq
+    origin: redige
+    prompt: Laquelle est une métropole d'Afrique ?
+    choices:
+      - Lyon
+      - Osaka
+      - Lagos
+    answer: 2
+    explanation: Au Nigeria.
+  - id: histgeo6e.habiter-une-metropole.q3
+    type: tf
+    origin: redige
+    prompt: Toutes les métropoles sont des capitales politiques.
+    answer: false
+    explanation: São Paulo n'est pas la capitale du Brésil.
+  - id: histgeo6e.habiter-une-metropole.q4
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un bidonville ?
+    choices:
+      - Un quartier d'affaires
+      - Un quartier d'habitat précaire
+      - Un port
+    answer: 1
+    explanation: Souvent sans eau courante ni égouts suffisants.
+  - id: histgeo6e.habiter-une-metropole.q5
+    type: mcq
+    origin: redige
+    prompt: L'étalement urbain signifie que…
+    choices:
+      - la ville rétrécit
+      - les tours montent seulement
+      - la ville gagne sur les campagnes
+    answer: 2
+    explanation: Les banlieues s'étendent.
+exercises:
+  - id: histgeo6e.habiter-une-metropole.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Quartier d'affaires
+            right: Tours de bureaux
+          - left: Banlieue
+            right: Espace urbain autour de la ville-centre
+          - left: Mobilité pendulaire
+            right: Trajet quotidien
+    solution: |
+      Trois mots pour décrire une métropole.

@@ -1,0 +1,73 @@
+id: physique3e.la-gravitation-et-le-poids
+subject: physique3e
+title: La gravitation et le poids
+abstract: Distinguer masse et poids.
+order: 5
+part: Chapitre 5
+objectives:
+  - Calculer un poids.
+sections:
+  - id: la-gravitation
+    title: La gravitation
+    kind: notion
+    body: |
+      Deux objets qui ont une masse **s'attirent**. C'est elle qui maintient la Lune autour de la Terre.
+  - id: le-poids
+    title: Le poids
+    kind: formule
+    body: |
+      $$P = m \times g$$
+
+      $P$ en newtons (N), $m$ en kilogrammes (kg), $g \approx 9{,}8$ N/kg sur Terre et environ $1{,}6$ N/kg sur la Lune.
+  - id: masse-et-poids
+    title: Masse et poids
+    kind: piege
+    body: |
+      La **masse** (kg) ne change pas d'un astre à l'autre ; le **poids** (N) si.
+questions:
+  - id: physique3e.la-gravitation-et-le-poids.q1
+    type: mcq
+    origin: redige
+    prompt: L'unité du poids est…
+    choices:
+      - le kilogramme
+      - le newton
+      - le joule
+    answer: 1
+    explanation: Le poids est une force.
+  - id: physique3e.la-gravitation-et-le-poids.q2
+    type: tf
+    origin: redige
+    prompt: La masse d'un astronaute change quand il va sur la Lune.
+    answer: false
+    explanation: Seul son poids change.
+  - id: physique3e.la-gravitation-et-le-poids.q3
+    type: numeric
+    origin: redige
+    prompt: Poids sur Terre d'un objet de 10 kg, avec g = 9,8 N/kg (en N) ?
+    answer: 98
+    unit: N
+    explanation: 10 × 9,8 = 98.
+exercises:
+  - id: physique3e.la-gravitation-et-le-poids.ex1
+    title: L'astronaute
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Un astronaute a une masse de 80 kg. Calcule son poids sur la Terre (g = 9,8 N/kg) et sur la Lune (g = 1,6 N/kg).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Poids sur Terre : {{1}} N
+          Poids sur la Lune : {{2}} N
+        blanks:
+          - answers:
+              - "784"
+          - answers:
+              - "128"
+    solution: |
+      $80 \times 9{,}8 = 784$ N et $80 \times 1{,}6 = 128$ N.

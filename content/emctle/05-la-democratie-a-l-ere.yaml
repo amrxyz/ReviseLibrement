@@ -1,0 +1,75 @@
+id: emctle.la-democratie-a-l-ere
+subject: emctle
+title: La démocratie à l'ère du numérique
+abstract: Information, désinformation et données personnelles.
+order: 5
+part: Chapitre 5
+objectives:
+  - Vérifier une information.
+sections:
+  - id: des-possibilites
+    title: Des possibilités
+    kind: notion
+    body: |
+      Le numérique élargit l'accès à l'information et la prise de parole.
+  - id: des-risques
+    title: Des risques
+    kind: notion
+    body: |
+      **Désinformation**, **bulles de filtres**, harcèlement, surveillance.
+  - id: des-protections
+    title: Des protections
+    kind: notion
+    body: |
+      Le **RGPD** (appliqué depuis 2018) protège les données ; la **CNIL** veille en France.
+  - id: verifier
+    title: Vérifier
+    kind: methode
+    body: |
+      Qui publie ? Quand ? D'autres sources fiables le disent-elles ? L'image est-elle détournée ?
+questions:
+  - id: emctle.la-democratie-a-l-ere.q1
+    type: mcq
+    origin: redige
+    prompt: Que protège le RGPD ?
+    choices:
+      - Les marques
+      - Les données personnelles
+      - Les frontières
+    answer: 1
+    explanation: Règlement européen.
+  - id: emctle.la-democratie-a-l-ere.q2
+    type: mcq
+    origin: redige
+    prompt: Quel organisme veille aux données en France ?
+    choices:
+      - L'INSEE
+      - La Cour des comptes
+      - La CNIL
+    answer: 2
+    explanation: Commission nationale de l'informatique et des libertés.
+  - id: emctle.la-democratie-a-l-ere.q3
+    type: tf
+    origin: redige
+    prompt: Une information très partagée est forcément vraie.
+    answer: false
+    explanation: La viralité ne prouve rien.
+exercises:
+  - id: emctle.la-democratie-a-l-ere.ex1
+    title: Vérifier avant de partager
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Remets les réflexes dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Identifier l'auteur et la date
+          - Chercher la source d'origine
+          - Recouper avec d'autres sources fiables
+          - Décider de partager ou non
+    solution: |
+      Identifier, remonter à la source, recouper, décider.

@@ -1,0 +1,95 @@
+id: emc4e.la-defense-nationale
+subject: emc4e
+title: La Défense nationale
+abstract: Protéger le pays et ses habitants.
+order: 4
+part: Chapitre 4
+objectives:
+  - Connaître les armées et le parcours citoyen.
+sections:
+  - id: les-missions
+    title: Les missions
+    kind: notion
+    body: |
+      Protéger le territoire et la population, participer à la paix, porter secours.
+  - id: les-forces
+    title: Les forces
+    kind: notion
+    body: |
+      Armée de **terre**, **marine**, armée de **l'air et de l'espace**, et **gendarmerie**. Le **président de la République** est le chef des armées.
+  - id: une-armee-de-metier
+    title: Une armée de métier
+    kind: notion
+    body: |
+      Le service militaire obligatoire a été suspendu en 1997.
+  - id: le-parcours-citoyen
+    title: Le parcours citoyen
+    kind: notion
+    body: |
+      Enseignement de défense au collège et au lycée, **recensement** à 16 ans, puis une journée obligatoire consacrée à la défense et à la citoyenneté.
+  - id: la-cooperation
+    title: La coopération
+    kind: notion
+    body: |
+      ONU, Union européenne, OTAN.
+questions:
+  - id: emc4e.la-defense-nationale.q1
+    type: mcq
+    origin: redige
+    prompt: Qui est le chef des armées ?
+    choices:
+      - Le maire
+      - Le président de la République
+      - Le préfet
+    answer: 1
+    explanation: Article 15 de la Constitution.
+  - id: emc4e.la-defense-nationale.q2
+    type: numeric
+    origin: redige
+    prompt: À quel âge se fait le recensement citoyen ?
+    answer: 16
+    explanation: À la mairie ou en ligne.
+  - id: emc4e.la-defense-nationale.q3
+    type: tf
+    origin: redige
+    prompt: Le service militaire obligatoire existe toujours sous la même forme qu'en 1990.
+    answer: false
+    explanation: Il est suspendu depuis 1997.
+  - id: emc4e.la-defense-nationale.q4
+    type: mcq
+    origin: redige
+    prompt: Laquelle est une mission des armées ?
+    choices:
+      - Voter les lois
+      - Porter secours après une catastrophe
+      - Rendre la justice civile
+    answer: 1
+    explanation: Elles aident aussi les populations.
+  - id: emc4e.la-defense-nationale.q5
+    type: mcq
+    origin: redige
+    prompt: Des soldats sous casque bleu agissent pour…
+    choices:
+      - la mairie
+      - une entreprise
+      - l'ONU
+    answer: 2
+    explanation: Maintien de la paix.
+exercises:
+  - id: emc4e.la-defense-nationale.ex1
+    title: Le parcours
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Enseignement de la défense au collège
+          - Recensement à 16 ans
+          - Journée défense et citoyenneté
+    solution: |
+      Un parcours en trois temps.

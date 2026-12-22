@@ -1,0 +1,96 @@
+id: hggsptle.de-nouveaux-espaces-de-conquete
+subject: hggsptle
+title: De nouveaux espaces de conquête
+abstract: L'espace et les océans.
+order: 1
+part: Chapitre 1
+objectives:
+  - Analyser les rivalités et coopérations.
+sections:
+  - id: l-espace
+    title: L'espace
+    kind: notion
+    body: |
+      **Spoutnik** (1957), premier homme sur la Lune (**1969**) ; Station spatiale internationale ; nouveaux acteurs publics et privés, Chine, Inde.
+  - id: le-traite-de-l-espace
+    title: Le traité de l'espace
+    kind: formule
+    body: |
+      **1967** : pas d'appropriation nationale des corps célestes, pas d'armes de destruction massive en orbite.
+  - id: les-oceans
+    title: Les océans
+    kind: notion
+    body: |
+      Ressources, routes, fonds marins ; affirmation navale et revendications de **ZEE**.
+  - id: des-enjeux
+    title: Des enjeux
+    kind: notion
+    body: |
+      Satellites (communication, renseignement, navigation), débris.
+  - id: la-cooperation
+    title: La coopération
+    kind: notion
+    body: |
+      Traité de 2023 sur la biodiversité en haute mer.
+questions:
+  - id: hggsptle.de-nouveaux-espaces-de-conquete.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année l'homme marche-t-il sur la Lune ?
+    choices:
+      - "1957"
+      - "1969"
+      - "1981"
+    answer: 1
+    explanation: Mission Apollo 11.
+  - id: hggsptle.de-nouveaux-espaces-de-conquete.q2
+    type: mcq
+    origin: redige
+    prompt: Quel est le premier satellite artificiel ?
+    choices:
+      - Galileo
+      - Hubble
+      - Spoutnik
+    answer: 2
+    explanation: Lancé par l'URSS en 1957.
+  - id: hggsptle.de-nouveaux-espaces-de-conquete.q3
+    type: mcq
+    origin: redige
+    prompt: Le traité de 1967 interdit…
+    choices:
+      - l'appropriation nationale des corps célestes
+      - tout satellite
+      - toute exploration
+    answer: 0
+    explanation: Espace pour tous.
+  - id: hggsptle.de-nouveaux-espaces-de-conquete.q4
+    type: tf
+    origin: redige
+    prompt: Des entreprises privées lancent aujourd'hui des fusées.
+    answer: true
+    explanation: Nouveaux acteurs.
+  - id: hggsptle.de-nouveaux-espaces-de-conquete.q5
+    type: tf
+    origin: redige
+    prompt: Les débris spatiaux ne présentent aucun risque.
+    answer: false
+    explanation: Risque de collisions.
+exercises:
+  - id: hggsptle.de-nouveaux-espaces-de-conquete.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Spoutnik
+          - Premiers pas sur la Lune
+          - Convention de Montego Bay
+          - Premier équipage permanent de la Station spatiale internationale
+    solution: |
+      1957, 1969, 1982, 2000.

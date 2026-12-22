@@ -1,0 +1,107 @@
+id: espagnol3e.l-imperatif
+subject: espagnol3e
+title: L'impératif
+abstract: Donner un ordre, un conseil, une interdiction.
+order: 2
+part: Chapitre 2
+objectives:
+  - Former l'impératif affirmatif et négatif.
+sections:
+  - id: affirmatif-tu
+    title: Affirmatif (tú)
+    kind: formule
+    body: |
+      Comme la 3e personne du présent : *habla, come, escribe*.
+  - id: irreguliers-tu
+    title: Irréguliers (tú)
+    kind: notion
+    body: |
+      *di* (decir), *haz* (hacer), *ve* (ir), *pon* (poner), *sal* (salir), *sé* (ser), *ten* (tener), *ven* (venir).
+  - id: affirmatif-vosotros
+    title: Affirmatif (vosotros)
+    kind: formule
+    body: |
+      On remplace le -r par -d : *hablad, comed*.
+  - id: negatif
+    title: Négatif
+    kind: formule
+    body: |
+      **no + subjonctif présent** : *no hables, no comas*.
+  - id: les-pronoms
+    title: Les pronoms
+    kind: piege
+    body: |
+      À l'affirmatif, ils se collent au verbe (*dime*) ; au négatif, ils se placent devant (*no me digas*).
+questions:
+  - id: espagnol3e.l-imperatif.q1
+    type: mcq
+    origin: redige
+    prompt: "« Parle ! » (tú) :"
+    choices:
+      - ¡Hablas!
+      - ¡Habla!
+      - ¡Hable tú!
+    answer: 1
+    explanation: Comme « él habla ».
+  - id: espagnol3e.l-imperatif.q2
+    type: mcq
+    origin: redige
+    prompt: "« Viens ici » :"
+    choices:
+      - Viene aquí.
+      - Venga tú aquí.
+      - Ven aquí.
+    answer: 2
+    explanation: Irrégulier.
+  - id: espagnol3e.l-imperatif.q3
+    type: mcq
+    origin: redige
+    prompt: "« Ne mange pas » (tú) :"
+    choices:
+      - No comas.
+      - No come.
+      - No comes tú.
+    answer: 0
+    explanation: Subjonctif.
+  - id: espagnol3e.l-imperatif.q4
+    type: mcq
+    origin: redige
+    prompt: "« Dis-moi » :"
+    choices:
+      - Me di.
+      - Dime.
+      - Dígame tú.
+    answer: 1
+    explanation: Pronom collé.
+  - id: espagnol3e.l-imperatif.q5
+    type: tf
+    origin: redige
+    prompt: À l'impératif négatif, on emploie le subjonctif.
+    answer: true
+    explanation: No hables.
+exercises:
+  - id: espagnol3e.l-imperatif.ex1
+    title: Des ordres
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète à l'impératif (tú).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          {{1}} (hacer) los deberes.
+          {{2}} (poner) la mesa.
+          No {{3}} (hablar) tan alto.
+        blanks:
+          - answers:
+              - Haz
+          - answers:
+              - Pon
+          - answers:
+              - hables
+    solution: |
+      Haz, pon, no hables.

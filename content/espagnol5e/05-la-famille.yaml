@@ -1,0 +1,99 @@
+id: espagnol5e.la-famille
+subject: espagnol5e
+title: La famille
+abstract: Parler de sa famille.
+order: 5
+part: Chapitre 5
+objectives:
+  - Nommer les membres de la famille et utiliser les possessifs.
+sections:
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *el padre, la madre, el hermano, la hermana, el abuelo, la abuela, el tío, la tía, el primo, la prima.*
+  - id: les-possessifs
+    title: Les possessifs
+    kind: formule
+    body: |
+      *mi, tu, su* (singulier) ; *mis, tus, sus* (pluriel).
+  - id: pluriels
+    title: Pluriels
+    kind: notion
+    body: |
+      *los padres* désigne les parents ; *los abuelos*, les grands-parents.
+  - id: decrire
+    title: Décrire
+    kind: exemple
+    body: |
+      *Mi hermana es alta y tiene el pelo negro.*
+questions:
+  - id: espagnol5e.la-famille.q1
+    type: mcq
+    origin: redige
+    prompt: Qui est « el abuelo » ?
+    choices:
+      - le grand-père
+      - l'oncle
+      - le cousin
+    answer: 0
+    explanation: "Abuela : grand-mère."
+  - id: espagnol5e.la-famille.q2
+    type: mcq
+    origin: redige
+    prompt: « Los padres » signifie…
+    choices:
+      - les pères seulement toujours
+      - les parents
+      - les grands-parents
+    answer: 1
+    explanation: Le père et la mère.
+  - id: espagnol5e.la-famille.q3
+    type: mcq
+    origin: redige
+    prompt: "« Mes cousins » :"
+    choices:
+      - mi primos
+      - sus tíos
+      - mis primos
+    answer: 2
+    explanation: "Pluriel : mis."
+  - id: espagnol5e.la-famille.q4
+    type: tf
+    origin: redige
+    prompt: « La tía » signifie la tante.
+    answer: true
+    explanation: Et el tío, l'oncle.
+  - id: espagnol5e.la-famille.q5
+    type: mcq
+    origin: redige
+    prompt: El hermano de mi madre es mi…
+    choices:
+      - primo
+      - tío
+      - abuelo
+    answer: 1
+    explanation: Oncle.
+exercises:
+  - id: espagnol5e.la-famille.ex1
+    title: La famille d'Ana
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: la hermana
+            right: la sœur
+          - left: el primo
+            right: le cousin
+          - left: la abuela
+            right: la grand-mère
+          - left: el tío
+            right: l'oncle
+    solution: |
+      Quatre mots de la famille.

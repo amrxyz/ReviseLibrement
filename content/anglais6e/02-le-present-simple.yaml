@@ -1,0 +1,121 @@
+id: anglais6e.le-present-simple
+subject: anglais6e
+title: Le présent simple
+abstract: Les habitudes, les goûts et les vérités générales.
+order: 2
+part: Chapitre 2
+objectives:
+  - Former le présent simple à toutes les personnes.
+sections:
+  - id: affirmation
+    title: Affirmation
+    kind: formule
+    body: |
+      Base verbale : *I play, you play, we play, they play*. À la **3e personne du singulier**, on ajoute **-s** : *he plays, she likes*. Après -s, -sh, -ch, -x, -o : **-es** (*he watches, she goes*).
+  - id: negation
+    title: Négation
+    kind: formule
+    body: |
+      **don't** / **doesn't** + base : *I don't like tea. He doesn't like tea.*
+  - id: question
+    title: Question
+    kind: formule
+    body: |
+      **Do** / **Does** + sujet + base : *Do you play? Does she play?*
+  - id: les-adverbes-de-frequence
+    title: Les adverbes de fréquence
+    kind: notion
+    body: |
+      *always, usually, often, sometimes, never* : ils se placent avant le verbe (*I often read*), mais après *be* (*I am always late*).
+questions:
+  - id: anglais6e.le-present-simple.q1
+    type: mcq
+    origin: redige
+    prompt: He ___ football on Saturdays.
+    choices:
+      - play
+      - plays
+      - playing
+    answer: 1
+    explanation: "3e personne : -s."
+  - id: anglais6e.le-present-simple.q2
+    type: mcq
+    origin: redige
+    prompt: ___ your sister like music?
+    choices:
+      - Do
+      - Is
+      - Does
+    answer: 2
+    explanation: Question à la 3e personne.
+  - id: anglais6e.le-present-simple.q3
+    type: mcq
+    origin: redige
+    prompt: They ___ live in London.
+    choices:
+      - don't
+      - doesn't
+      - aren't
+    answer: 0
+    explanation: Sujet pluriel.
+  - id: anglais6e.le-present-simple.q4
+    type: tf
+    origin: redige
+    prompt: « She doesn't likes fish » est correct.
+    answer: false
+    explanation: Après doesn't, base verbale.
+  - id: anglais6e.le-present-simple.q5
+    type: mcq
+    origin: redige
+    prompt: "« go » à la 3e personne du singulier :"
+    choices:
+      - gos
+      - gois
+      - goes
+    answer: 2
+    explanation: On ajoute -es après -o.
+exercises:
+  - id: anglais6e.le-present-simple.ex1
+    title: Habitudes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          My father {{1}} in a bank.
+          I {{2}} drink coffee.
+          {{3}} you play chess?
+          She {{4}} TV in the evening.
+        blanks:
+          - answers:
+              - works
+            options:
+              - work
+              - works
+              - working
+          - answers:
+              - don't
+            options:
+              - don't
+              - doesn't
+              - isn't
+          - answers:
+              - Do
+            options:
+              - Do
+              - Does
+              - Are
+          - answers:
+              - watches
+            options:
+              - watch
+              - watches
+              - watchs
+    solution: |
+      works ; don't ; Do ; watches.

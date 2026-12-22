@@ -1,0 +1,96 @@
+id: histgeo3e.independances-et-nouveaux-etats
+subject: histgeo3e
+title: Indépendances et nouveaux États
+abstract: La fin des empires coloniaux.
+order: 5
+part: Chapitre 5
+objectives:
+  - Décrire les décolonisations.
+sections:
+  - id: le-contexte
+    title: Le contexte
+    kind: notion
+    body: |
+      Après 1945, les peuples colonisés réclament leur **indépendance** ; l'ONU, les États-Unis et l'URSS critiquent le colonialisme.
+  - id: l-asie
+    title: L'Asie
+    kind: notion
+    body: |
+      L'**Inde** devient indépendante en **1947** (Gandhi, non-violence), avec la partition avec le Pakistan. L'Indochine : guerre de 1946 à **1954** (Diên Biên Phu).
+  - id: l-afrique
+    title: L'Afrique
+    kind: notion
+    body: |
+      La guerre d'**Algérie** (**1954-1962**) se termine par les **accords d'Évian**. La plupart des colonies françaises d'Afrique subsaharienne deviennent indépendantes en **1960**.
+  - id: le-tiers-monde
+    title: Le tiers-monde
+    kind: notion
+    body: |
+      Les nouveaux États se réunissent à **Bandung** (1955).
+questions:
+  - id: histgeo3e.independances-et-nouveaux-etats.q1
+    type: mcq
+    origin: redige
+    prompt: Quand l'Inde devient-elle indépendante ?
+    choices:
+      - "1962"
+      - "1918"
+      - "1947"
+    answer: 2
+    explanation: La même année que le Pakistan.
+  - id: histgeo3e.independances-et-nouveaux-etats.q2
+    type: mcq
+    origin: redige
+    prompt: Quels accords mettent fin à la guerre d'Algérie ?
+    choices:
+      - Les accords d'Évian
+      - Les accords de Munich
+      - Le traité de Rome
+    answer: 0
+    explanation: En mars 1962.
+  - id: histgeo3e.independances-et-nouveaux-etats.q3
+    type: mcq
+    origin: redige
+    prompt: Qui prône la non-violence en Inde ?
+    choices:
+      - Ho Chi Minh
+      - Gandhi
+      - Nasser
+    answer: 1
+    explanation: Figure de l'indépendance.
+  - id: histgeo3e.independances-et-nouveaux-etats.q4
+    type: tf
+    origin: redige
+    prompt: La bataille de Diên Biên Phu a lieu en 1954.
+    answer: true
+    explanation: Défaite française.
+  - id: histgeo3e.independances-et-nouveaux-etats.q5
+    type: mcq
+    origin: redige
+    prompt: La conférence de Bandung réunit surtout…
+    choices:
+      - des pays d'Asie et d'Afrique
+      - les pays d'Europe
+      - les États-Unis et l'URSS
+    answer: 0
+    explanation: En 1955.
+exercises:
+  - id: histgeo3e.independances-et-nouveaux-etats.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Indépendance de l'Inde
+          - Défaite de Diên Biên Phu
+          - Conférence de Bandung
+          - Indépendance de nombreux pays d'Afrique subsaharienne
+          - Indépendance de l'Algérie
+    solution: |
+      1947, 1954, 1955, 1960, 1962.

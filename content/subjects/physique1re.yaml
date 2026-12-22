@@ -1,0 +1,17 @@
+id: physique1re
+name: Physique-chimie 1re (spécialité)
+short: Physique-chimie 1re
+code: PC1
+level: 1re
+order: 508
+color: "#d08a3c"
+summary: Réactions, interactions, énergie et ondes.
+topics:
+  - L'évolution d'un système chimique
+  - La structure des molécules
+  - La chimie organique
+  - Interactions et champs
+  - Mouvement et interactions
+  - L'énergie mécanique
+  - Ondes mécaniques
+  - "La lumière : images et couleurs"

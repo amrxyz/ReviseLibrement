@@ -1,0 +1,89 @@
+id: enscitle.une-histoire-du-vivant
+subject: enscitle
+title: Une histoire du vivant
+abstract: Biodiversité, évolution et lignée humaine.
+order: 3
+part: Chapitre 3
+objectives:
+  - Utiliser le modèle de Hardy-Weinberg.
+sections:
+  - id: la-biodiversite
+    title: La biodiversité
+    kind: formule
+    body: |
+      On l'estime par **échantillonnage** (capture-recapture).
+  - id: hardy-weinberg
+    title: Hardy-Weinberg
+    kind: formule
+    body: |
+      Sans mutation, sélection, migration ni dérive, les fréquences alléliques restent stables ; génotypes : $p^2$, $2pq$, $q^2$.
+  - id: les-ecarts
+    title: Les écarts
+    kind: formule
+    body: |
+      Ils signalent l'action de forces évolutives.
+  - id: la-lignee-humaine
+    title: La lignée humaine
+    kind: notion
+    body: |
+      Les humains partagent un ancêtre commun récent avec les chimpanzés ; *Homo sapiens* apparaît en Afrique il y a environ 300 000 ans.
+  - id: une-idee-fausse
+    title: Une idée fausse
+    kind: piege
+    body: |
+      L'humain ne « descend pas du chimpanzé ».
+questions:
+  - id: enscitle.une-histoire-du-vivant.q1
+    type: mcq
+    origin: redige
+    prompt: La méthode capture-marquage-recapture sert à…
+    choices:
+      - estimer l'effectif d'une population
+      - dater une roche
+      - mesurer un son
+    answer: 0
+    explanation: Proportionnalité.
+  - id: enscitle.une-histoire-du-vivant.q2
+    type: numeric
+    origin: redige
+    prompt: "p = 0,6 : q ="
+    answer: 0.4
+    explanation: p + q = 1.
+  - id: enscitle.une-histoire-du-vivant.q3
+    type: numeric
+    origin: redige
+    prompt: "q = 0,3 : fréquence attendue des homozygotes q²?"
+    answer: 0.09
+    explanation: 0,3 × 0,3.
+  - id: enscitle.une-histoire-du-vivant.q4
+    type: tf
+    origin: redige
+    prompt: L'être humain descend du chimpanzé actuel.
+    answer: false
+    explanation: Ils ont un ancêtre commun.
+  - id: enscitle.une-histoire-du-vivant.q5
+    type: tf
+    origin: redige
+    prompt: Une petite population s'écarte plus facilement du modèle.
+    answer: true
+    explanation: Dérive génétique.
+exercises:
+  - id: enscitle.une-histoire-du-vivant.ex1
+    title: Les poissons
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On marque 50 poissons. Plus tard, on en capture 40, dont 10 marqués.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Effectif estimé : {{1}}
+        blanks:
+          - answers:
+              - "200"
+    solution: |
+      $50 / N = 10 / 40$, donc $N = 200$.

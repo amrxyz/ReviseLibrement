@@ -1,0 +1,103 @@
+id: physique3e.acides-et-bases
+subject: physique3e
+title: Acides et bases
+abstract: Le pH et les précautions.
+order: 2
+part: Chapitre 2
+objectives:
+  - Utiliser le pH.
+  - Connaître la réaction de l'acide chlorhydrique avec le fer.
+sections:
+  - id: le-ph
+    title: Le pH
+    kind: formule
+    body: |
+      De 0 à 14 : **acide** si pH < 7, **neutre** si pH = 7, **basique** si pH > 7.
+  - id: les-ions-responsables
+    title: Les ions responsables
+    kind: formule
+    body: |
+      Une solution acide contient plus d'ions **H⁺** que d'ions **HO⁻** ; une solution basique, l'inverse.
+  - id: la-dilution
+    title: La dilution
+    kind: notion
+    body: |
+      Diluer rapproche le pH de 7.
+  - id: un-metal
+    title: Un métal
+    kind: exemple
+    body: |
+      Acide chlorhydrique + fer → dihydrogène + ions fer(II). Le dihydrogène détone en présence d'une flamme.
+  - id: securite
+    title: Sécurité
+    kind: piege
+    body: |
+      Lunettes, gants ; on verse l'**acide dans l'eau**, jamais l'inverse.
+questions:
+  - id: physique3e.acides-et-bases.q1
+    type: mcq
+    origin: redige
+    prompt: Une solution de pH 3 est…
+    choices:
+      - neutre
+      - basique
+      - acide
+    answer: 2
+    explanation: Inférieur à 7.
+  - id: physique3e.acides-et-bases.q2
+    type: mcq
+    origin: redige
+    prompt: L'eau pure a un pH d'environ…
+    choices:
+      - "7"
+      - "0"
+      - "14"
+    answer: 0
+    explanation: Neutre.
+  - id: physique3e.acides-et-bases.q3
+    type: mcq
+    origin: redige
+    prompt: Quel gaz se dégage quand l'acide chlorhydrique attaque le fer ?
+    choices:
+      - Le dioxygène
+      - Le dihydrogène
+      - L'azote
+    answer: 1
+    explanation: Il détone à la flamme.
+  - id: physique3e.acides-et-bases.q4
+    type: tf
+    origin: redige
+    prompt: En diluant un acide, son pH augmente vers 7.
+    answer: true
+    explanation: Il devient moins acide.
+  - id: physique3e.acides-et-bases.q5
+    type: mcq
+    origin: redige
+    prompt: Une solution basique contient surtout un excès d'ions…
+    choices:
+      - HO⁻
+      - H⁺
+      - Na⁺
+    answer: 0
+    explanation: Ions hydroxyde.
+exercises:
+  - id: physique3e.acides-et-bases.ex1
+    title: Acide ou base ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Jus de citron, pH 2
+            right: Acide
+          - left: Eau pure, pH 7
+            right: Neutre
+          - left: Déboucheur de canalisation, pH 13
+            right: Basique
+    solution: |
+      On compare le pH à 7.

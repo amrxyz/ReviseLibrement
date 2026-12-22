@@ -1,0 +1,111 @@
+id: espagnoltle.les-tournures-d-insistance
+subject: espagnoltle
+title: Les tournures d'insistance
+abstract: Mettre en relief.
+order: 3
+part: Chapitre 3
+objectives:
+  - Construire des phrases emphatiques.
+sections:
+  - id: ser-relative
+    title: Ser + relative
+    kind: formule
+    body: |
+      *Es él quien lo dice. Fue en Madrid donde nos conocimos. Fue entonces cuando lo entendí.*
+  - id: accord
+    title: Accord
+    kind: formule
+    body: |
+      *ser* s'accorde avec le sujet et se met au temps du récit : *Soy yo quien paga. Fueron ellos quienes ganaron.*
+  - id: lo-que
+    title: Lo que
+    kind: formule
+    body: |
+      *Lo que me gusta es su acento.*
+  - id: lo-adjectif
+    title: Lo + adjectif
+    kind: formule
+    body: |
+      *Lo importante es participar.*
+  - id: lo-que
+    title: Lo… que
+    kind: formule
+    body: |
+      *No sabes lo cansada que estoy.*
+questions:
+  - id: espagnoltle.les-tournures-d-insistance.q1
+    type: mcq
+    origin: redige
+    prompt: ___ yo quien tiene que decidir.
+    choices:
+      - Es
+      - Está
+      - Soy
+    answer: 2
+    explanation: Accord avec « yo ».
+  - id: espagnoltle.les-tournures-d-insistance.q2
+    type: mcq
+    origin: redige
+    prompt: Fue en esta casa ___ nací.
+    choices:
+      - donde
+      - cuando
+      - quien
+    answer: 0
+    explanation: Un lieu.
+  - id: espagnoltle.les-tournures-d-insistance.q3
+    type: mcq
+    origin: redige
+    prompt: Fueron mis padres ___ me lo contaron.
+    choices:
+      - quien
+      - quienes
+      - donde
+    answer: 1
+    explanation: Pluriel.
+  - id: espagnoltle.les-tournures-d-insistance.q4
+    type: tf
+    origin: redige
+    prompt: « Lo bueno » signifie « ce qui est bien ».
+    answer: true
+    explanation: Lo + adjectif.
+  - id: espagnoltle.les-tournures-d-insistance.q5
+    type: mcq
+    origin: redige
+    prompt: "« Ce dont j'ai besoin, c'est de temps » :"
+    choices:
+      - Lo que necesito es tiempo.
+      - El que necesito es tiempo.
+      - Que necesito es de tiempo.
+    answer: 0
+    explanation: Lo que.
+exercises:
+  - id: espagnoltle.les-tournures-d-insistance.ex1
+    title: Insister
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 9
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Fue en 1992 {{1}} se celebraron los Juegos de Barcelona.
+          {{2}} difícil es empezar.
+          Eres tú {{3}} tiene razón.
+        blanks:
+          - answers:
+              - cuando
+          - answers:
+              - Lo
+            options:
+              - Lo
+              - El
+              - La
+          - answers:
+              - quien
+    solution: |
+      cuando, Lo, quien.

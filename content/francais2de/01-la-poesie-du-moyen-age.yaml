@@ -1,0 +1,105 @@
+id: francais2de.la-poesie-du-moyen-age
+subject: francais2de
+title: La poésie du Moyen Âge au XVIIIe siècle
+abstract: "Des troubadours aux Lumières : formes, mouvements et grands noms."
+order: 1
+part: Chapitre 1
+objectives:
+  - Situer les principaux mouvements poétiques.
+  - Analyser un vers et une forme fixe.
+sections:
+  - id: les-grandes-etapes
+    title: Les grandes étapes
+    kind: notion
+    body: |
+      **Moyen Âge** : poésie lyrique des troubadours et des trouvères, **Rutebeuf**, **Villon** (*Ballade des pendus*). **Renaissance** : la **Pléiade** (Ronsard, Du Bellay), Louise Labé. **XVIIe siècle** : baroque puis classicisme (La Fontaine, Boileau). **XVIIIe siècle** : **André Chénier**.
+  - id: le-vers
+    title: Le vers
+    kind: formule
+    body: |
+      On compte les syllabes : **octosyllabe** (8), **décasyllabe** (10), **alexandrin** (12), coupé par la **césure**. Le *e* muet se prononce devant une consonne, pas devant une voyelle ni en fin de vers.
+  - id: les-formes-fixes
+    title: Les formes fixes
+    kind: formule
+    body: |
+      **Sonnet** : deux quatrains et deux tercets. **Ballade** : trois strophes et un envoi, avec un refrain.
+  - id: les-rimes
+    title: Les rimes
+    kind: formule
+    body: |
+      Plates (AABB), croisées (ABAB), embrassées (ABBA).
+  - id: analyser
+    title: Analyser
+    kind: methode
+    body: |
+      Relier toujours la forme (rythme, sonorités, images) au sens.
+questions:
+  - id: francais2de.la-poesie-du-moyen-age.q1
+    type: mcq
+    origin: redige
+    prompt: Combien de syllabes compte un alexandrin ?
+    choices:
+      - "10"
+      - "8"
+      - "12"
+    answer: 2
+    explanation: Souvent 6 + 6.
+  - id: francais2de.la-poesie-du-moyen-age.q2
+    type: mcq
+    origin: redige
+    prompt: Quel poète appartient à la Pléiade ?
+    choices:
+      - Du Bellay
+      - Villon
+      - Chénier
+    answer: 0
+    explanation: Avec Ronsard.
+  - id: francais2de.la-poesie-du-moyen-age.q3
+    type: mcq
+    origin: redige
+    prompt: Un sonnet se compose de…
+    choices:
+      - trois quatrains
+      - deux quatrains et deux tercets
+      - quatre tercets
+    answer: 1
+    explanation: Quatorze vers.
+  - id: francais2de.la-poesie-du-moyen-age.q4
+    type: tf
+    origin: redige
+    prompt: Le schéma ABBA désigne des rimes embrassées.
+    answer: true
+    explanation: Les B sont entourées par les A.
+  - id: francais2de.la-poesie-du-moyen-age.q5
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit la « Ballade des pendus » ?
+    choices:
+      - Villon
+      - Ronsard
+      - La Fontaine
+    answer: 0
+    explanation: Au XVe siècle.
+exercises:
+  - id: francais2de.la-poesie-du-moyen-age.ex1
+    title: Les rimes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: AABB
+            right: Rimes plates
+          - left: ABAB
+            right: Rimes croisées
+          - left: ABBA
+            right: Rimes embrassées
+          - left: 12 syllabes
+            right: Alexandrin
+    solution: |
+      Le vocabulaire de base de la versification.

@@ -1,0 +1,70 @@
+id: histgeotle.la-bipolarisation-du-monde
+subject: histgeotle
+title: La bipolarisation du monde
+abstract: La guerre froide de 1947 à 1991.
+order: 3
+part: Chapitre 3
+objectives:
+  - Situer les grandes crises de la guerre froide.
+sections:
+  - id: deux-blocs
+    title: Deux blocs
+    kind: notion
+    body: |
+      **1947** : doctrine Truman et plan Marshall ; l'URSS répond avec le Kominform. **1949** : création de l'OTAN. **1955** : pacte de Varsovie.
+  - id: les-crises
+    title: Les crises
+    kind: notion
+    body: |
+      Blocus de Berlin (1948-1949), guerre de Corée (1950-1953), mur de Berlin (1961), crise de Cuba (1962), guerre du Vietnam.
+  - id: la-fin
+    title: La fin
+    kind: notion
+    body: |
+      Chute du mur (**9 novembre 1989**), disparition de l'URSS (**décembre 1991**).
+questions:
+  - id: histgeotle.la-bipolarisation-du-monde.q1
+    type: mcq
+    origin: redige
+    prompt: Quand le mur de Berlin est-il construit ?
+    choices:
+      - "1948"
+      - "1961"
+      - "1975"
+    answer: 1
+    explanation: En août 1961.
+  - id: histgeotle.la-bipolarisation-du-monde.q2
+    type: mcq
+    origin: redige
+    prompt: Quelle crise fait craindre une guerre nucléaire en 1962 ?
+    choices:
+      - Le blocus de Berlin
+      - La guerre de Corée
+      - La crise de Cuba
+    answer: 2
+    explanation: Des missiles soviétiques installés à Cuba.
+  - id: histgeotle.la-bipolarisation-du-monde.q3
+    type: tf
+    origin: redige
+    prompt: L'URSS disparaît en 1991.
+    answer: true
+    explanation: En décembre.
+exercises:
+  - id: histgeotle.la-bipolarisation-du-monde.ex1
+    title: La chronologie
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Doctrine Truman
+          - Guerre de Corée
+          - Crise de Cuba
+          - Chute du mur de Berlin
+    solution: |
+      1947, 1950, 1962, 1989.

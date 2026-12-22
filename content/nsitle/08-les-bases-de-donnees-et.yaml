@@ -1,0 +1,111 @@
+id: nsitle.les-bases-de-donnees-et
+subject: nsitle
+title: Les bases de données et SQL
+abstract: Modèle relationnel et requêtes.
+order: 8
+part: Chapitre 8
+objectives:
+  - Écrire des requêtes simples.
+sections:
+  - id: le-modele
+    title: Le modèle
+    kind: formule
+    body: |
+      Des **tables** (relations) ; **clé primaire** (identifiant unique), **clé étrangère** (référence).
+  - id: lire
+    title: Lire
+    kind: formule
+    body: |
+      ```sql
+      SELECT nom FROM eleve WHERE age >= 17 ORDER BY nom;
+      ```
+  - id: joindre
+    title: Joindre
+    kind: formule
+    body: |
+      ```sql
+      SELECT e.nom, c.libelle
+      FROM eleve AS e
+      JOIN classe AS c ON e.classe_id = c.id;
+      ```
+  - id: modifier
+    title: Modifier
+    kind: formule
+    body: |
+      `INSERT INTO`, `UPDATE ... SET`, `DELETE FROM`.
+  - id: le-sgbd
+    title: Le SGBD
+    kind: notion
+    body: |
+      Il gère la persistance, les accès concurrents et la sécurité.
+questions:
+  - id: nsitle.les-bases-de-donnees-et.q1
+    type: mcq
+    origin: redige
+    prompt: Une clé primaire…
+    choices:
+      - peut se répéter
+      - identifie chaque ligne de façon unique
+      - est toujours un texte
+    answer: 1
+    explanation: Pas de doublon.
+  - id: nsitle.les-bases-de-donnees-et.q2
+    type: mcq
+    origin: redige
+    prompt: Quel mot-clé filtre les lignes ?
+    choices:
+      - ORDER BY
+      - JOIN
+      - WHERE
+    answer: 2
+    explanation: Condition.
+  - id: nsitle.les-bases-de-donnees-et.q3
+    type: mcq
+    origin: redige
+    prompt: Pour relier deux tables, on utilise…
+    choices:
+      - JOIN
+      - DELETE
+      - COUNT
+    answer: 0
+    explanation: Jointure.
+  - id: nsitle.les-bases-de-donnees-et.q4
+    type: tf
+    origin: redige
+    prompt: DELETE FROM eleve sans WHERE efface toutes les lignes.
+    answer: true
+    explanation: Prudence.
+  - id: nsitle.les-bases-de-donnees-et.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle fonction compte les lignes ?
+    choices:
+      - SUM
+      - MAX
+      - COUNT
+    answer: 2
+    explanation: COUNT(*).
+exercises:
+  - id: nsitle.les-bases-de-donnees-et.ex1
+    title: La requête
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: On veut le nom des élèves de 18 ans, par ordre alphabétique.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète la requête.
+        language: phrase
+        code: |
+          SELECT nom {{1}} eleve {{2}} age = 18 {{3}} nom;
+        blanks:
+          - answers:
+              - FROM
+          - answers:
+              - WHERE
+          - answers:
+              - ORDER BY
+    solution: |
+      Sélection, source, filtre, tri.

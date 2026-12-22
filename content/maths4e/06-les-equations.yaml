@@ -1,0 +1,91 @@
+id: maths4e.les-equations
+subject: maths4e
+title: Les équations
+abstract: Résoudre une équation du premier degré.
+order: 6
+part: Chapitre 6
+objectives:
+  - Résoudre ax + b = cx + d.
+  - Mettre un problème en équation.
+sections:
+  - id: les-regles
+    title: Les règles
+    kind: formule
+    body: |
+      On peut **ajouter ou soustraire** un même nombre aux deux membres, et les **multiplier ou diviser** par un même nombre non nul.
+  - id: la-methode
+    title: La méthode
+    kind: methode
+    body: |
+      1. Regrouper les $x$ d'un côté.
+      2. Regrouper les nombres de l'autre.
+      3. Diviser.
+      4. Vérifier.
+  - id: exemple
+    title: Exemple
+    kind: exemple
+    body: |
+      $5x + 2 = 3x + 10$ donne $2x = 8$, donc $x = 4$.
+  - id: mettre-en-equation
+    title: Mettre en équation
+    kind: methode
+    body: |
+      Choisir l'inconnue, écrire l'égalité, résoudre, répondre par une phrase.
+questions:
+  - id: maths4e.les-equations.q1
+    type: numeric
+    origin: redige
+    prompt: Résous 2x + 5 = 17.
+    answer: 6
+    explanation: 2x = 12.
+  - id: maths4e.les-equations.q2
+    type: numeric
+    origin: redige
+    prompt: Résous 7x − 4 = 3x + 8.
+    answer: 3
+    explanation: 4x = 12.
+  - id: maths4e.les-equations.q3
+    type: tf
+    origin: redige
+    prompt: x = 2 est solution de 3x + 1 = 7.
+    answer: true
+    explanation: 3 × 2 + 1 = 7.
+  - id: maths4e.les-equations.q4
+    type: numeric
+    origin: redige
+    prompt: Résous x ÷ 4 = 9.
+    answer: 36
+    explanation: 9 × 4.
+  - id: maths4e.les-equations.q5
+    type: mcq
+    origin: redige
+    prompt: « Le triple d'un nombre augmenté de 2 vaut 20 » s'écrit…
+    choices:
+      - 3(x + 2) = 20
+      - 3x + 2 = 20
+      - x + 5 = 20
+    answer: 1
+    explanation: D'abord le triple, puis on ajoute.
+exercises:
+  - id: maths4e.les-equations.ex1
+    title: Les deux offres
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Un club propose : 6 € la séance, ou 20 € d'adhésion puis 2 € la séance."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Les deux offres coûtent pareil pour {{1}} séances.
+          Ce prix commun est de {{2}} €.
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "30"
+    solution: |
+      $6x = 2x + 20$ donne $x = 5$, et $6 \times 5 = 30$ €.

@@ -1,0 +1,98 @@
+id: hggsptle.identifier-proteger-et-valoriser-le
+subject: hggsptle
+title: Identifier, protéger et valoriser le patrimoine
+abstract: Un héritage à enjeux.
+order: 4
+part: Chapitre 4
+objectives:
+  - Analyser les usages du patrimoine.
+sections:
+  - id: la-notion
+    title: La notion
+    kind: notion
+    body: |
+      Du monument historique à un patrimoine culturel, **naturel** et **immatériel**.
+  - id: l-unesco
+    title: L'UNESCO
+    kind: formule
+    body: |
+      Convention du patrimoine mondial (**1972**) ; patrimoine culturel immatériel (**2003**).
+  - id: en-france
+    title: En France
+    kind: notion
+    body: |
+      Le service des monuments historiques naît au XIXe siècle ; Versailles, Journées du patrimoine.
+  - id: des-usages
+    title: Des usages
+    kind: notion
+    body: |
+      Identité, tourisme, diplomatie, développement local.
+  - id: des-menaces
+    title: Des menaces
+    kind: notion
+    body: |
+      Guerres, destructions volontaires (mausolées de **Tombouctou**, 2012), surfréquentation, climat.
+questions:
+  - id: hggsptle.identifier-proteger-et-valoriser-le.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la convention du patrimoine mondial est-elle adoptée ?
+    choices:
+      - "1945"
+      - "1972"
+      - "2003"
+    answer: 1
+    explanation: UNESCO.
+  - id: hggsptle.identifier-proteger-et-valoriser-le.q2
+    type: mcq
+    origin: redige
+    prompt: Le patrimoine immatériel comprend…
+    choices:
+      - seulement des châteaux
+      - des actions en bourse
+      - des savoir-faire, des traditions, des arts vivants
+    answer: 2
+    explanation: Convention de 2003.
+  - id: hggsptle.identifier-proteger-et-valoriser-le.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle ville malienne a subi des destructions de mausolées en 2012 ?
+    choices:
+      - Tombouctou
+      - Dakar
+      - Le Caire
+    answer: 0
+    explanation: Crime jugé par la CPI.
+  - id: hggsptle.identifier-proteger-et-valoriser-le.q4
+    type: tf
+    origin: redige
+    prompt: L'inscription au patrimoine mondial peut attirer beaucoup de touristes.
+    answer: true
+    explanation: Atout et risque.
+  - id: hggsptle.identifier-proteger-et-valoriser-le.q5
+    type: tf
+    origin: redige
+    prompt: Le patrimoine est fixé une fois pour toutes.
+    answer: false
+    explanation: Chaque époque choisit ce qu'elle transmet.
+exercises:
+  - id: hggsptle.identifier-proteger-et-valoriser-le.ex1
+    title: Les catégories
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Cathédrale
+            right: Patrimoine matériel culturel
+          - left: Grand récif corallien
+            right: Patrimoine naturel
+          - left: Un chant traditionnel
+            right: Patrimoine immatériel
+    solution: |
+      Trois formes d'héritage.

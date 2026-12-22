@@ -1,0 +1,103 @@
+id: philotle.la-raison
+subject: philotle
+title: La raison
+abstract: La faculté de juger, de raisonner et de se conduire.
+order: 9
+part: Chapitre 9
+objectives:
+  - Situer les pouvoirs et les limites de la raison.
+sections:
+  - id: deux-usages
+    title: Deux usages
+    kind: formule
+    body: |
+      **Théorique** (connaître) et **pratique** (agir).
+  - id: descartes
+    title: Descartes
+    kind: notion
+    body: |
+      Le bon sens, ou raison, est la chose du monde la mieux partagée ; il faut une **méthode** pour bien l'appliquer.
+  - id: rationalisme-et-empirisme
+    title: Rationalisme et empirisme
+    kind: formule
+    body: |
+      Les rationalistes accordent à la raison des principes propres ; les empiristes (**Hume**) font venir les idées de l'expérience.
+  - id: kant
+    title: Kant
+    kind: notion
+    body: |
+      La raison a des **limites** : elle ne peut prouver ni Dieu ni l'immortalité.
+  - id: pascal
+    title: Pascal
+    kind: notion
+    body: |
+      « Le cœur a ses raisons que la raison ne connaît point. »
+  - id: raisonnable-et-rationnel
+    title: Raisonnable et rationnel
+    kind: piege
+    body: |
+      Un calcul peut être rationnel sans être raisonnable.
+questions:
+  - id: philotle.la-raison.q1
+    type: mcq
+    origin: redige
+    prompt: Qui affirme que le bon sens est la chose la mieux partagée ?
+    choices:
+      - Descartes
+      - Hume
+      - Nietzsche
+    answer: 0
+    explanation: Début du Discours de la méthode.
+  - id: philotle.la-raison.q2
+    type: mcq
+    origin: redige
+    prompt: Un empiriste soutient que la connaissance vient surtout…
+    choices:
+      - d'idées innées
+      - de l'expérience
+      - de la révélation
+    answer: 1
+    explanation: Locke, Hume.
+  - id: philotle.la-raison.q3
+    type: mcq
+    origin: redige
+    prompt: « Le cœur a ses raisons » est de…
+    choices:
+      - Kant
+      - Spinoza
+      - Pascal
+    answer: 2
+    explanation: Les Pensées.
+  - id: philotle.la-raison.q4
+    type: tf
+    origin: redige
+    prompt: Pour Kant, la raison peut tout démontrer, y compris l'existence de Dieu.
+    answer: false
+    explanation: Il en fixe les limites.
+  - id: philotle.la-raison.q5
+    type: tf
+    origin: redige
+    prompt: Une déduction conclut nécessairement à partir de ses prémisses.
+    answer: true
+    explanation: Si elle est valide.
+exercises:
+  - id: philotle.la-raison.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Du général au particulier
+            right: Déduction
+          - left: Du particulier au général
+            right: Induction
+          - left: Connaissance immédiate
+            right: Intuition
+    solution: |
+      Trois opérations de l'esprit.

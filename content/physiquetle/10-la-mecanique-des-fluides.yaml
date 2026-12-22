@@ -1,0 +1,98 @@
+id: physiquetle.la-mecanique-des-fluides
+subject: physiquetle
+title: La mécanique des fluides
+abstract: Poussée d'Archimède, débit et Bernoulli.
+order: 10
+part: Chapitre 10
+objectives:
+  - Appliquer la conservation du débit.
+sections:
+  - id: poussee-d-archimede
+    title: Poussée d'Archimède
+    kind: formule
+    body: |
+      Verticale, vers le haut, égale au poids du fluide déplacé : $\Pi = \rho_{fluide}\,V\,g$.
+  - id: debit-volumique
+    title: Débit volumique
+    kind: formule
+    body: |
+      $D = S\,v$, constant pour un fluide incompressible en régime permanent.
+  - id: bernoulli
+    title: Bernoulli
+    kind: formule
+    body: |
+      $$P + \dfrac12\rho v^2 + \rho g z = \text{constante}$$ le long d'une ligne de courant, sans frottement.
+  - id: effet-venturi
+    title: Effet Venturi
+    kind: notion
+    body: |
+      Là où la section se resserre, la vitesse augmente et la pression diminue.
+  - id: les-hypotheses
+    title: Les hypothèses
+    kind: piege
+    body: |
+      Fluide parfait, incompressible, régime permanent.
+questions:
+  - id: physiquetle.la-mecanique-des-fluides.q1
+    type: mcq
+    origin: redige
+    prompt: La poussée d'Archimède est égale au poids…
+    choices:
+      - de l'objet entier
+      - du fluide déplacé
+      - du récipient
+    answer: 1
+    explanation: Principe d'Archimède.
+  - id: physiquetle.la-mecanique-des-fluides.q2
+    type: mcq
+    origin: redige
+    prompt: Si la section d'un tuyau est divisée par 2, la vitesse est…
+    choices:
+      - divisée par 2
+      - inchangée
+      - multipliée par 2
+    answer: 2
+    explanation: Débit constant.
+  - id: physiquetle.la-mecanique-des-fluides.q3
+    type: mcq
+    origin: redige
+    prompt: Dans un rétrécissement, la pression d'un fluide parfait horizontal…
+    choices:
+      - diminue
+      - augmente
+      - reste égale
+    answer: 0
+    explanation: Bernoulli.
+  - id: physiquetle.la-mecanique-des-fluides.q4
+    type: numeric
+    origin: redige
+    prompt: "S = 0,02 m² et v = 3 m/s : débit en m³/s ?"
+    answer: 0.06
+    unit: m³/s
+    explanation: S × v.
+  - id: physiquetle.la-mecanique-des-fluides.q5
+    type: tf
+    origin: redige
+    prompt: Un objet flotte si la poussée peut équilibrer son poids avant qu'il soit totalement immergé.
+    answer: true
+    explanation: Masse volumique moindre.
+exercises:
+  - id: physiquetle.la-mecanique-des-fluides.ex1
+    title: Le tuyau
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: L'eau circule à 2 m/s dans une section de 12 cm², puis passe dans une section de 4 cm².
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nouvelle vitesse : {{1}} m/s
+        blanks:
+          - answers:
+              - "6"
+    solution: |
+      $12 \times 2 = 4 \times v$.

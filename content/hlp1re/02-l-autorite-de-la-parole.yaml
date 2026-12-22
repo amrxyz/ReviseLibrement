@@ -1,0 +1,104 @@
+id: hlp1re.l-autorite-de-la-parole
+subject: hlp1re
+title: L'autorité de la parole
+abstract: Qui peut parler avec autorité, et pourquoi ?
+order: 2
+part: Chapitre 2
+objectives:
+  - Analyser les sources de l'autorité d'une parole.
+sections:
+  - id: trois-sources
+    title: Trois sources
+    kind: formule
+    body: |
+      La parole **sacrée** (dieux, prophètes), la parole du **pouvoir** (roi, juge), la parole du **savoir** (maître, expert).
+  - id: l-antiquite
+    title: L'Antiquité
+    kind: notion
+    body: |
+      Oracles (la Pythie de Delphes), poètes inspirés par les Muses, orateurs à l'assemblée.
+  - id: la-parole-performative
+    title: La parole performative
+    kind: formule
+    body: |
+      Certaines paroles **font** ce qu'elles disent : « Je vous déclare unis » (**J. L. Austin**).
+  - id: le-maitre-et-le-disciple
+    title: Le maître et le disciple
+    kind: notion
+    body: |
+      **Socrate** interroge plus qu'il n'affirme.
+  - id: questionner
+    title: Questionner
+    kind: methode
+    body: |
+      D'où vient l'autorité : de la personne, de la fonction ou des arguments ?
+questions:
+  - id: hlp1re.l-autorite-de-la-parole.q1
+    type: mcq
+    origin: redige
+    prompt: « La séance est ouverte », dit par le président, est…
+    choices:
+      - une parole performative
+      - une simple description
+      - une question
+    answer: 0
+    explanation: Dire, c'est faire.
+  - id: hlp1re.l-autorite-de-la-parole.q2
+    type: mcq
+    origin: redige
+    prompt: Quel philosophe a étudié les actes de langage dans « Quand dire, c'est faire » ?
+    choices:
+      - Platon
+      - Austin
+      - Descartes
+    answer: 1
+    explanation: Philosophie du langage.
+  - id: hlp1re.l-autorite-de-la-parole.q3
+    type: mcq
+    origin: redige
+    prompt: Qui prononce les oracles à Delphes ?
+    choices:
+      - Le sophiste
+      - Le tribun
+      - La Pythie
+    answer: 2
+    explanation: Prêtresse d'Apollon.
+  - id: hlp1re.l-autorite-de-la-parole.q4
+    type: tf
+    origin: redige
+    prompt: L'autorité d'une parole dépend souvent du statut de celui qui parle.
+    answer: true
+    explanation: Et de la reconnaissance des auditeurs.
+  - id: hlp1re.l-autorite-de-la-parole.q5
+    type: mcq
+    origin: redige
+    prompt: La méthode de Socrate consiste surtout à…
+    choices:
+      - dicter des lois
+      - interroger son interlocuteur
+      - chanter des hymnes
+    answer: 1
+    explanation: La maïeutique.
+exercises:
+  - id: hlp1re.l-autorite-de-la-parole.ex1
+    title: Les autorités
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Un juge qui prononce un verdict
+            right: Autorité de la fonction
+          - left: Une prophétesse
+            right: Autorité sacrée
+          - left: Une médecin qui explique un diagnostic
+            right: Autorité du savoir
+          - left: Une démonstration rigoureuse
+            right: Autorité des arguments
+    solution: |
+      Plusieurs fondements possibles.

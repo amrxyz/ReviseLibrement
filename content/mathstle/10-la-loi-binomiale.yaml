@@ -1,0 +1,98 @@
+id: mathstle.la-loi-binomiale
+subject: mathstle
+title: La loi binomiale
+abstract: Répéter des épreuves indépendantes.
+order: 10
+part: Chapitre 10
+objectives:
+  - Reconnaître un schéma de Bernoulli et calculer.
+sections:
+  - id: le-schema
+    title: Le schéma
+    kind: formule
+    body: |
+      $n$ épreuves **identiques et indépendantes**, à deux issues, de probabilité de succès $p$ ; $X$ compte les succès.
+  - id: la-loi
+    title: La loi
+    kind: formule
+    body: |
+      $$P(X = k) = \dbinom{n}{k} p^k (1-p)^{n-k}$$
+  - id: parametres
+    title: Paramètres
+    kind: formule
+    body: |
+      $E(X) = np$, $V(X) = np(1-p)$.
+  - id: au-moins-un
+    title: Au moins un
+    kind: methode
+    body: |
+      $P(X \geq 1) = 1 - (1-p)^n$.
+  - id: les-conditions
+    title: Les conditions
+    kind: piege
+    body: |
+      Sans indépendance (tirage sans remise dans un petit lot), pas de loi binomiale.
+questions:
+  - id: mathstle.la-loi-binomiale.q1
+    type: numeric
+    origin: redige
+    prompt: "n = 100, p = 0,3 : E(X) ="
+    answer: 30
+    explanation: np.
+  - id: mathstle.la-loi-binomiale.q2
+    type: numeric
+    origin: redige
+    prompt: "n = 100, p = 0,5 : V(X) ="
+    answer: 25
+    explanation: 100 × 0,5 × 0,5.
+  - id: mathstle.la-loi-binomiale.q3
+    type: numeric
+    origin: redige
+    prompt: "Deux lancers d'une pièce : P(exactement un pile) ="
+    answer: 0.5
+    explanation: 2 × 0,5 × 0,5.
+  - id: mathstle.la-loi-binomiale.q4
+    type: mcq
+    origin: redige
+    prompt: La probabilité d'au moins un succès vaut…
+    choices:
+      - np
+      - 1 − (1 − p)ⁿ
+      - pⁿ
+    answer: 1
+    explanation: Événement contraire.
+  - id: mathstle.la-loi-binomiale.q5
+    type: tf
+    origin: redige
+    prompt: Les épreuves doivent être indépendantes.
+    answer: true
+    explanation: Condition du schéma.
+exercises:
+  - id: mathstle.la-loi-binomiale.ex1
+    title: Trois essais
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 10
+    statement: On lance 3 fois un tir réussi avec la probabilité 0,8, de façon indépendante.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          P(X = 3) = {{1}}
+          P(X = 0) = {{2}}
+          E(X) = {{3}}
+        blanks:
+          - answers:
+              - 0,512
+              - "0.512"
+          - answers:
+              - 0,008
+              - "0.008"
+          - answers:
+              - 2,4
+              - "2.4"
+    solution: |
+      $0{,}8^3$, $0{,}2^3$ et $3 \times 0{,}8$.

@@ -1,0 +1,95 @@
+id: mathstle.combinatoire-et-denombrement
+subject: mathstle
+title: Combinatoire et dénombrement
+abstract: Listes, permutations et combinaisons.
+order: 1
+part: Chapitre 1
+objectives:
+  - Choisir le bon outil de dénombrement.
+sections:
+  - id: listes
+    title: Listes
+    kind: formule
+    body: |
+      Le nombre de $k$-uplets d'un ensemble à $n$ éléments est $n^k$.
+  - id: sans-repetition
+    title: Sans répétition
+    kind: formule
+    body: |
+      Arrangements : $\dfrac{n!}{(n-k)!}$ ; permutations : $n!$.
+  - id: combinaisons
+    title: Combinaisons
+    kind: formule
+    body: |
+      $$\dbinom{n}{k} = \dfrac{n!}{k!\,(n-k)!}$$ Parties à $k$ éléments : l'ordre ne compte pas.
+  - id: proprietes
+    title: Propriétés
+    kind: formule
+    body: |
+      $\dbinom{n}{k} = \dbinom{n}{n-k}$ et $\dbinom{n}{k} = \dbinom{n-1}{k-1} + \dbinom{n-1}{k}$ (triangle de Pascal). Il y a $2^n$ parties.
+  - id: la-question-a-poser
+    title: La question à poser
+    kind: methode
+    body: |
+      L'ordre compte-t-il ? Les répétitions sont-elles possibles ?
+questions:
+  - id: mathstle.combinatoire-et-denombrement.q1
+    type: numeric
+    origin: redige
+    prompt: 5! =
+    answer: 120
+    explanation: 5 × 4 × 3 × 2 × 1.
+  - id: mathstle.combinatoire-et-denombrement.q2
+    type: numeric
+    origin: redige
+    prompt: Nombre de codes de 4 chiffres (répétitions permises) ?
+    answer: 10000
+    explanation: 10⁴.
+  - id: mathstle.combinatoire-et-denombrement.q3
+    type: numeric
+    origin: redige
+    prompt: Nombre de façons de choisir 2 élèves parmi 6 ?
+    answer: 15
+    explanation: 6 × 5 ÷ 2.
+  - id: mathstle.combinatoire-et-denombrement.q4
+    type: mcq
+    origin: redige
+    prompt: Pour un podium (or, argent, bronze), l'ordre…
+    choices:
+      - compte
+      - ne compte pas
+      - n'a pas de sens
+    answer: 0
+    explanation: Arrangement.
+  - id: mathstle.combinatoire-et-denombrement.q5
+    type: numeric
+    origin: redige
+    prompt: Nombre de parties d'un ensemble à 3 éléments ?
+    answer: 8
+    explanation: 2³.
+exercises:
+  - id: mathstle.combinatoire-et-denombrement.ex1
+    title: Le comité
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: Une classe compte 8 volontaires.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre de façons d'élire un président puis un trésorier : {{1}}
+          Nombre de binômes (sans rôle) : {{2}}
+          Nombre de groupes de 6 : {{3}}
+        blanks:
+          - answers:
+              - "56"
+          - answers:
+              - "28"
+          - answers:
+              - "28"
+    solution: |
+      $8 \times 7 = 56$ ; $\binom{8}{2} = 28$ ; $\binom{8}{6} = \binom{8}{2}$.

@@ -1,0 +1,97 @@
+id: maths6e.les-quatre-operations
+subject: maths6e
+title: Les quatre opérations
+abstract: Additionner, soustraire, multiplier et diviser, avec des entiers et des décimaux.
+order: 3
+part: Chapitre 3
+objectives:
+  - Effectuer une division euclidienne.
+  - Choisir l'opération qui résout un problème.
+sections:
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: notion
+    body: |
+      **Somme** (addition), **différence** (soustraction), **produit** (multiplication), **quotient** (division). Les nombres ajoutés sont les **termes**, les nombres multipliés les **facteurs**.
+  - id: la-division-euclidienne
+    title: La division euclidienne
+    kind: formule
+    body: |
+      $$\text{dividende} = \text{diviseur} \times \text{quotient} + \text{reste}$$
+
+      avec un reste **strictement inférieur** au diviseur. Exemple : $47 = 5 \times 9 + 2$.
+  - id: criteres-de-divisibilite
+    title: Critères de divisibilité
+    kind: notion
+    body: |
+      Un entier est divisible par **2** s'il se termine par 0, 2, 4, 6 ou 8 ; par **5** s'il se termine par 0 ou 5 ; par **10** s'il se termine par 0.
+  - id: poser-une-addition-de-decimaux
+    title: Poser une addition de décimaux
+    kind: methode
+    body: |
+      On **aligne les virgules** : 12,5 + 3,75 = 16,25.
+  - id: l-ordre-des-calculs
+    title: L'ordre des calculs
+    kind: formule
+    body: |
+      On calcule d'abord les parenthèses, puis les multiplications et divisions, puis les additions et soustractions : $3 + 4 \times 5 = 23$.
+questions:
+  - id: maths6e.les-quatre-operations.q1
+    type: numeric
+    origin: redige
+    prompt: Quel est le reste de la division euclidienne de 59 par 7 ?
+    answer: 3
+    explanation: 59 = 7 × 8 + 3.
+  - id: maths6e.les-quatre-operations.q2
+    type: numeric
+    origin: redige
+    prompt: Calcule 12,5 + 3,75.
+    answer: 16.25
+    explanation: On aligne les virgules.
+  - id: maths6e.les-quatre-operations.q3
+    type: numeric
+    origin: redige
+    prompt: Calcule 2 + 6 × 3.
+    answer: 20
+    explanation: La multiplication d'abord.
+  - id: maths6e.les-quatre-operations.q4
+    type: mcq
+    origin: redige
+    prompt: Le résultat d'une multiplication s'appelle…
+    choices:
+      - un produit
+      - une somme
+      - un quotient
+    answer: 0
+    explanation: Produit.
+  - id: maths6e.les-quatre-operations.q5
+    type: tf
+    origin: redige
+    prompt: 135 est divisible par 5.
+    answer: true
+    explanation: Il se termine par 5.
+exercises:
+  - id: maths6e.les-quatre-operations.ex1
+    title: Les cars du collège
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On transporte 184 élèves dans des cars de 52 places. Combien de cars faut-il réserver ?
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          184 = 52 × {{1}} + {{2}}
+          Il faut donc {{3}} cars.
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "28"
+          - answers:
+              - "4"
+    solution: |
+      $184 = 52 \times 3 + 28$. Trois cars ne suffisent pas : il reste 28 élèves, donc il en faut 4.

@@ -1,0 +1,94 @@
+id: maths6e.la-proportionnalite
+subject: maths6e
+title: La proportionnalité
+abstract: Reconnaître des grandeurs proportionnelles et passer par l'unité.
+order: 4
+part: Chapitre 4
+objectives:
+  - Résoudre un problème par le retour à l'unité.
+  - Appliquer un pourcentage simple.
+sections:
+  - id: definition
+    title: Définition
+    kind: notion
+    body: |
+      Deux grandeurs sont **proportionnelles** si, quand l'une est multipliée par un nombre, l'autre est multipliée par le même nombre.
+  - id: le-retour-a-l-unite
+    title: Le retour à l'unité
+    kind: methode
+    body: |
+      3 cahiers coûtent 4,50 €. Un cahier coûte $4{,}50 \div 3 = 1{,}50$ €, donc 7 cahiers coûtent $7 \times 1{,}50 = 10{,}50$ €.
+  - id: les-pourcentages
+    title: Les pourcentages
+    kind: formule
+    body: |
+      $50\ \%$ = la moitié ; $25\ \%$ = le quart ; $10\ \%$ = le dixième. $20\ \%$ de 45 = $2 \times 4{,}5 = 9$.
+  - id: l-echelle
+    title: L'échelle
+    kind: notion
+    body: |
+      Sur une carte où 1 cm représente 5 km, 3 cm représentent 15 km.
+  - id: tout-n-est-pas-proportionnel
+    title: Tout n'est pas proportionnel
+    kind: piege
+    body: |
+      La taille d'une personne n'est pas proportionnelle à son âge.
+questions:
+  - id: maths6e.la-proportionnalite.q1
+    type: numeric
+    origin: redige
+    prompt: 4 croissants coûtent 4,80 €. Combien coûtent 10 croissants, en euros ?
+    answer: 12
+    unit: €
+    explanation: "Un croissant : 1,20 €."
+  - id: maths6e.la-proportionnalite.q2
+    type: numeric
+    origin: redige
+    prompt: Combien font 25 % de 60 ?
+    answer: 15
+    explanation: Le quart de 60.
+  - id: maths6e.la-proportionnalite.q3
+    type: mcq
+    origin: redige
+    prompt: 1 cm représente 2 km. Que représentent 6 cm ?
+    choices:
+      - 12 km
+      - 8 km
+      - 3 km
+    answer: 0
+    explanation: 6 × 2.
+  - id: maths6e.la-proportionnalite.q4
+    type: tf
+    origin: redige
+    prompt: La taille d'un enfant est proportionnelle à son âge.
+    answer: false
+    explanation: À 20 ans on n'est pas deux fois plus grand qu'à 10.
+  - id: maths6e.la-proportionnalite.q5
+    type: numeric
+    origin: redige
+    prompt: Combien font 10 % de 340 ?
+    answer: 34
+    explanation: Le dixième.
+exercises:
+  - id: maths6e.la-proportionnalite.ex1
+    title: La recette
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Pour 4 personnes, il faut 300 g de farine. On cuisine pour 10 personnes.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Pour 1 personne : {{1}} g
+          Pour 10 personnes : {{2}} g
+        blanks:
+          - answers:
+              - "75"
+          - answers:
+              - "750"
+    solution: |
+      $300 \div 4 = 75$ g, puis $75 \times 10 = 750$ g.

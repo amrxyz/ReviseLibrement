@@ -1,0 +1,141 @@
+/* Page « Connecter une IA » : des blocs de code à lire et à copier.
+   Rien n'y prend la couleur d'une matière : c'est une page de réglage, pas une
+   fiche. Les blocs de code défilent horizontalement au lieu d'élargir la page
+   (un chemin Windows est long). */
+
+.connect__totals { margin-top: 0; }
+
+.connect__note { display: flex; gap: 8px; margin: var(--s-3) 0 0; font-size: var(--t-sm); }
+.connect__note .icon { flex: none; width: 15px; height: 15px; margin-top: 2px; color: var(--ink-3); }
+
+/* ───────── Un bloc de code, avec son bouton de copie ───────── */
+.connect__field { margin-bottom: var(--s-4); }
+.connect__label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.connect__code { display: flex; align-items: flex-start; gap: var(--s-2); min-width: 0; }
+.connect__code pre {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 12px 14px;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: var(--t-xs);
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-md);
+  tab-size: 2;
+}
+.connect__code pre code { font: inherit; color: inherit; white-space: pre; }
+.connect__copy { flex: none; }
+.connect__code + .hint { display: block; margin-top: 6px; font-size: var(--t-sm); color: var(--ink-3); }
+
+/* ───────── Une étape par client ───────── */
+.connect__steps { display: grid; gap: var(--s-5); margin: 0; padding: 0; list-style: none; counter-reset: ai-step; }
+/* `min-width: 0` : sans lui, une piste de grille refuse de descendre sous la largeur
+   maximale de son contenu, et un bloc de code élargit toute la page. */
+.connect__step { position: relative; min-width: 0; padding-left: var(--s-5); }
+.connect__step::before {
+  counter-increment: ai-step;
+  content: counter(ai-step);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  font-family: var(--font-mono);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  color: var(--blue);
+  background: var(--blue-wash);
+  border-radius: var(--r-pill);
+}
+.connect__step-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.connect__step .hint { margin: 2px 0 8px; font-size: var(--t-sm); color: var(--ink-3); }
+
+/* ───────── Le catalogue d'outils ───────── */
+.connect__tools { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.connect__tools li { display: grid; min-width: 0; }
+.connect__tool-name { font-size: var(--t-sm); font-weight: 700; }
+.connect__tools .muted { font-size: var(--t-sm); }
+
+/* ───────── Les packs : une ligne par pack, l'action à droite ───────── */
+.connect__packs { display: grid; gap: var(--s-2); margin: 0; padding: 0; list-style: none; }
+.connect__pack {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 10px 12px;
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-md);
+}
+.connect__pack-main { display: grid; flex: 1 1 200px; min-width: 0; }
+.connect__pack-main strong { font-size: var(--t-base); font-weight: 650; }
+.connect__pack-main .faint { font-size: var(--t-xs); }
+.connect__pack-size { flex: none; font-size: var(--t-xs); white-space: nowrap; }
+
+/* Fenêtre étroite : le bouton de copie passe sous son bloc. */
+@media (max-width: 520px) {
+  .connect__code { flex-direction: column; align-items: stretch; }
+  .connect__copy { align-self: flex-start; }
+}
+
+/* ───────── Brancher son IA en ligne ───────── */
+.connect__online { display: grid; gap: var(--s-3); }
+.connect__howto { display: grid; gap: var(--s-2); margin: var(--s-2) 0; }
+.connect__how { padding: var(--s-3) var(--s-4); background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.connect__how > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.connect__how > summary::-webkit-details-marker { display: none; }
+.connect__how > summary::before { content: '›'; display: inline-block; width: 1em; color: var(--ink-3); transition: transform var(--dur-2, .15s) var(--ease-out, ease); }
+.connect__how[open] > summary::before { transform: rotate(90deg); }
+.connect__how ol { margin: var(--s-2) 0 0; padding-left: 1.3em; display: grid; gap: 6px; }
+.connect__how .hint { margin: var(--s-2) 0 0; font-size: var(--t-sm); color: var(--ink-3); }
+.connect__how .connect__code { margin-top: var(--s-2); }
+.connect__sub { margin: var(--s-4) 0 0; font-size: var(--t-md); }
+.connect__form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--s-3); margin: var(--s-2) 0; }
+.connect__form .field { display: grid; gap: 4px; min-width: 0; font-size: var(--t-sm); }
+.connect__form .field:first-child { flex: 1 1 220px; }
+.connect__access { display: grid; gap: var(--s-2); margin: 0; padding: 0; list-style: none; }
+.connect__access li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); padding: var(--s-2) var(--s-3); background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.connect__access-main { display: grid; min-width: 0; flex: 1 1 220px; }
+.connect__access-main .faint { font-size: var(--t-xs); }
+
+/* Page « Autoriser une IA » */
+.consent__who { display: grid; gap: var(--s-2); margin: 0 0 var(--s-3); }
+.consent__who > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px var(--s-3); }
+.consent__who dt { flex: 0 0 9.5rem; color: var(--ink-3); font-size: var(--t-sm); }
+.consent__who dd { margin: 0; min-width: 0; overflow-wrap: anywhere; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.consent__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--s-4); margin: var(--s-4) 0; }
+.consent__grid h2 { margin: 0 0 var(--s-2); font-size: var(--t-md); }
+.consent__list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.consent__list li { display: flex; gap: 8px; align-items: flex-start; line-height: 1.4; }
+.consent__list .icon { flex: none; width: 16px; height: 16px; margin-top: 3px; }
+.consent__list--yes .icon { color: var(--green); }
+.consent__list--no .icon { color: var(--red); }
+.consent__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-4); }
+
+/* Les trois assistants : le geste le plus court pour chacun */
+.assist__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--s-3); margin: var(--s-2) 0; }
+.assist { display: grid; align-content: start; gap: var(--s-2); min-width: 0; padding: var(--s-4); background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.assist__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 10px; }
+.assist__head h3 { margin: 0; font-size: var(--t-md); }
+.assist .muted { margin: 0; font-size: var(--t-sm); }
+.assist .btn { justify-content: center; white-space: normal; text-align: center; }
+.assist .select { width: 100%; }
+.assist__note { margin: var(--s-1) 0 0; min-height: 3.2em; font-size: var(--t-sm); line-height: 1.4; color: var(--ink-2); }
+.assist__why { display: flex; gap: 8px; font-size: var(--t-sm); }
+.assist__why .icon { flex: none; width: 15px; height: 15px; margin-top: 2px; color: var(--ink-3); }

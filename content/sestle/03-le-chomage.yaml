@@ -1,0 +1,103 @@
+id: sestle.le-chomage
+subject: sestle
+title: Le chômage
+abstract: Mesure, causes et politiques.
+order: 3
+part: Chapitre 3
+objectives:
+  - Distinguer chômage conjoncturel et structurel.
+sections:
+  - id: mesurer
+    title: Mesurer
+    kind: formule
+    body: |
+      Au sens du **BIT** : sans emploi, disponible et en recherche active. Taux = chômeurs / population active.
+  - id: des-frontieres-floues
+    title: Des frontières floues
+    kind: notion
+    body: |
+      Sous-emploi et **halo** autour du chômage.
+  - id: conjoncturel
+    title: Conjoncturel
+    kind: formule
+    body: |
+      Lié à une **demande** insuffisante : relance budgétaire ou monétaire.
+  - id: structurel
+    title: Structurel
+    kind: formule
+    body: |
+      Inadéquation des qualifications, coût du travail, institutions, frictions de recherche.
+  - id: les-politiques
+    title: Les politiques
+    kind: notion
+    body: |
+      Formation, allègements de cotisations, accompagnement, soutien à la demande.
+questions:
+  - id: sestle.le-chomage.q1
+    type: mcq
+    origin: redige
+    prompt: Selon le BIT, un chômeur doit être…
+    choices:
+      - sans emploi, disponible et en recherche active
+      - inscrit à l'université
+      - à la retraite
+    answer: 0
+    explanation: Trois critères.
+  - id: sestle.le-chomage.q2
+    type: mcq
+    origin: redige
+    prompt: Le chômage lié à une demande trop faible est…
+    choices:
+      - structurel
+      - conjoncturel
+      - frictionnel
+    answer: 1
+    explanation: Approche keynésienne.
+  - id: sestle.le-chomage.q3
+    type: mcq
+    origin: redige
+    prompt: Le décalage entre compétences offertes et demandées est un problème…
+    choices:
+      - de change
+      - de douane
+      - d'appariement
+    answer: 2
+    explanation: La formation peut y répondre.
+  - id: sestle.le-chomage.q4
+    type: tf
+    origin: redige
+    prompt: Une relance vise surtout le chômage conjoncturel.
+    answer: true
+    explanation: Elle soutient la demande.
+  - id: sestle.le-chomage.q5
+    type: tf
+    origin: redige
+    prompt: Toute personne sans emploi est comptée comme chômeuse.
+    answer: false
+    explanation: Il faut chercher et être disponible.
+exercises:
+  - id: sestle.le-chomage.ex1
+    title: Les taux
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Population en âge de travailler : 1 000. Actifs occupés : 690. Chômeurs : 60."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Population active : {{1}}
+          Taux de chômage : {{2}} %
+          Taux d'emploi : {{3}} %
+        blanks:
+          - answers:
+              - "750"
+          - answers:
+              - "8"
+          - answers:
+              - "69"
+    solution: |
+      $690 + 60 = 750$ ; $60/750$ ; $690/1000$.

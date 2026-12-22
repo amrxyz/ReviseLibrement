@@ -1,0 +1,93 @@
+id: svt4e.les-risques-naturels
+subject: svt4e
+title: Les risques naturels
+abstract: Aléas, enjeux et prévention.
+order: 6
+part: Chapitre 6
+objectives:
+  - Évaluer un risque et proposer une prévention.
+sections:
+  - id: les-notions
+    title: Les notions
+    kind: formule
+    body: |
+      **Aléa** : le phénomène possible. **Enjeux** : ce qui peut être touché. **Risque** : un aléa en présence d'enjeux.
+  - id: des-aleas
+    title: Des aléas
+    kind: notion
+    body: |
+      Séismes, éruptions, inondations, tempêtes, glissements de terrain.
+  - id: prevoir-et-prevenir
+    title: Prévoir et prévenir
+    kind: notion
+    body: |
+      Surveillance, cartes de risques, règles de construction, information, exercices.
+  - id: limites
+    title: Limites
+    kind: notion
+    body: |
+      Certains phénomènes se prévoient (une crue), d'autres non (la date d'un séisme).
+questions:
+  - id: svt4e.les-risques-naturels.q1
+    type: mcq
+    origin: redige
+    prompt: Un séisme dans un désert inhabité présente…
+    choices:
+      - un risque maximal
+      - aucun aléa
+      - un risque très faible
+    answer: 2
+    explanation: Il y a peu d'enjeux.
+  - id: svt4e.les-risques-naturels.q2
+    type: mcq
+    origin: redige
+    prompt: Quel aménagement réduit les dégâts d'un séisme ?
+    choices:
+      - Des constructions parasismiques
+      - Des bâtiments plus fragiles
+      - Des digues
+    answer: 0
+    explanation: Adaptées aux secousses.
+  - id: svt4e.les-risques-naturels.q3
+    type: tf
+    origin: redige
+    prompt: On peut prévoir la date exacte d'un séisme.
+    answer: false
+    explanation: Seulement les zones exposées.
+  - id: svt4e.les-risques-naturels.q4
+    type: mcq
+    origin: redige
+    prompt: La surveillance d'un volcan mesure notamment…
+    choices:
+      - la couleur des maisons
+      - la population
+      - les petits séismes et les gaz
+    answer: 2
+    explanation: Des signes avant-coureurs.
+  - id: svt4e.les-risques-naturels.q5
+    type: tf
+    origin: redige
+    prompt: Construire en zone inondable augmente les enjeux.
+    answer: true
+    explanation: Donc le risque.
+exercises:
+  - id: svt4e.les-risques-naturels.ex1
+    title: Aléa, enjeu ou prévention ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Une crue
+            right: Aléa
+          - left: Des maisons au bord de la rivière
+            right: Enjeu
+          - left: Un plan d'évacuation
+            right: Prévention
+    solution: |
+      On agit surtout sur les enjeux et la préparation.

@@ -1,0 +1,12 @@
+id: par
+name: "Parcours de test"
+short: "Par"
+code: PAR
+color: "#4477aa"
+coef: 3
+threshold: 6
+control: ET
+exam: E
+sourceDir: "par"
+summary: "Fixture des tests automatiques."
+level: "3e"

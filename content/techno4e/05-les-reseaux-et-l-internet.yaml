@@ -1,0 +1,97 @@
+id: techno4e.les-reseaux-et-l-internet
+subject: techno4e
+title: Les réseaux et l'internet
+abstract: Adresses, noms et protocoles.
+order: 5
+part: Chapitre 5
+objectives:
+  - Expliquer comment une page arrive jusqu'à l'écran.
+sections:
+  - id: le-reseau
+    title: Le réseau
+    kind: notion
+    body: |
+      Des machines reliées qui échangent des données selon des **protocoles** (règles communes), notamment **TCP/IP**.
+  - id: adresse-et-nom
+    title: Adresse et nom
+    kind: notion
+    body: |
+      Chaque machine a une **adresse IP**. Le **DNS** traduit un nom de site en adresse IP.
+  - id: le-routage
+    title: Le routage
+    kind: notion
+    body: |
+      Les **routeurs** choisissent le chemin des **paquets**.
+  - id: le-web
+    title: Le Web
+    kind: notion
+    body: |
+      Un service d'internet qui utilise **HTTP** ou **HTTPS**.
+  - id: le-cloud
+    title: Le cloud
+    kind: notion
+    body: |
+      Des données stockées sur des serveurs distants.
+questions:
+  - id: techno4e.les-reseaux-et-l-internet.q1
+    type: mcq
+    origin: redige
+    prompt: À quoi sert le DNS ?
+    choices:
+      - À charger la batterie
+      - À dessiner des pages
+      - À trouver l'adresse IP correspondant à un nom
+    answer: 2
+    explanation: Comme un annuaire.
+  - id: techno4e.les-reseaux-et-l-internet.q2
+    type: mcq
+    origin: redige
+    prompt: Qui choisit le chemin des paquets ?
+    choices:
+      - Les routeurs
+      - Les claviers
+      - Les écrans
+    answer: 0
+    explanation: D'un réseau à l'autre.
+  - id: techno4e.les-reseaux-et-l-internet.q3
+    type: tf
+    origin: redige
+    prompt: Les données du « cloud » sont stockées sur des machines réelles.
+    answer: true
+    explanation: Dans des centres de données.
+  - id: techno4e.les-reseaux-et-l-internet.q4
+    type: mcq
+    origin: redige
+    prompt: Un protocole est…
+    choices:
+      - un câble
+      - un virus
+      - un ensemble de règles de communication
+    answer: 2
+    explanation: Les machines se comprennent.
+  - id: techno4e.les-reseaux-et-l-internet.q5
+    type: tf
+    origin: redige
+    prompt: Tous les paquets d'un message suivent forcément le même chemin.
+    answer: false
+    explanation: Ils peuvent passer par des routes différentes.
+exercises:
+  - id: techno4e.les-reseaux-et-l-internet.ex1
+    title: Afficher un site
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - On saisit le nom du site
+          - Le DNS donne l'adresse IP
+          - Le navigateur envoie la requête au serveur
+          - Le serveur renvoie la page par paquets
+          - Le navigateur l'affiche
+    solution: |
+      Nom, adresse, requête, réponse, affichage.

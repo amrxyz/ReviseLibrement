@@ -1,0 +1,108 @@
+id: espagnoltle.enjeux-et-formes-de-la
+subject: espagnoltle
+title: Enjeux et formes de la communication
+abstract: Informer, convaincre, créer.
+order: 8
+part: Chapitre 8
+objectives:
+  - Analyser un message en espagnol.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Presse, publicité, discours, réseaux, pluralité des langues.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *el titular, el anuncio, la prensa, difundir, el mensaje, la censura, la libertad de expresión*.
+  - id: rapporter
+    title: Rapporter
+    kind: formule
+    body: |
+      *El periodista afirma que… / Según el artículo…*
+  - id: style-indirect-au-passe
+    title: Style indirect au passé
+    kind: formule
+    body: |
+      *Dijo que vendría. Me pidió que escuchara.*
+  - id: des-langues
+    title: Des langues
+    kind: notion
+    body: |
+      L'espagnol est parlé par des centaines de millions de personnes.
+questions:
+  - id: espagnoltle.enjeux-et-formes-de-la.q1
+    type: mcq
+    origin: redige
+    prompt: "« Un gros titre » :"
+    choices:
+      - un título universitario
+      - un titulado
+      - un titular
+    answer: 2
+    explanation: De la presse.
+  - id: espagnoltle.enjeux-et-formes-de-la.q2
+    type: mcq
+    origin: redige
+    prompt: "« Une publicité » :"
+    choices:
+      - un anuncio
+      - una advertencia
+      - un aviso legal
+    answer: 0
+    explanation: Aussi « publicidad ».
+  - id: espagnoltle.enjeux-et-formes-de-la.q3
+    type: mcq
+    origin: redige
+    prompt: "Dijo: « Vendré ». → Dijo que ___."
+    choices:
+      - vendrá siempre
+      - vendría
+      - venga
+    answer: 1
+    explanation: Futur → conditionnel.
+  - id: espagnoltle.enjeux-et-formes-de-la.q4
+    type: tf
+    origin: redige
+    prompt: « Según » signifie « selon ».
+    answer: true
+    explanation: Según el autor.
+  - id: espagnoltle.enjeux-et-formes-de-la.q5
+    type: mcq
+    origin: redige
+    prompt: Me pidió que le ___. (escuchar, yo)
+    choices:
+      - escuchara
+      - escucho
+      - escuche ayer
+    answer: 0
+    explanation: Ordre rapporté au passé.
+exercises:
+  - id: espagnoltle.enjeux-et-formes-de-la.ex1
+    title: Rapporter
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          « Estoy cansado. » → Dijo que {{1}} cansado.
+          « Llamaré mañana. » → Prometió que {{2}} al día siguiente.
+          « Ven. » → Me pidió que {{3}}.
+        blanks:
+          - answers:
+              - estaba
+          - answers:
+              - llamaría
+          - answers:
+              - fuera
+              - viniera
+    solution: |
+      estaba, llamaría, fuera ou viniera selon le point de vue.

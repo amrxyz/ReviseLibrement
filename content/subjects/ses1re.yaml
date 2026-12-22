@@ -1,0 +1,17 @@
+id: ses1re
+name: Sciences économiques et sociales 1re (spécialité)
+short: SES 1re
+code: SES1
+level: 1re
+order: 510
+color: "#9a6fb0"
+summary: Marchés, monnaie, socialisation et action politique.
+topics:
+  - Le marché concurrentiel
+  - Les défaillances du marché
+  - La monnaie et le financement
+  - La socialisation
+  - Le lien social
+  - La déviance
+  - L'opinion publique
+  - Le vote

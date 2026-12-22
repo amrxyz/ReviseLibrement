@@ -1,0 +1,95 @@
+id: svt5e.meteo-et-climat
+subject: svt5e
+title: Météo et climat
+abstract: Le temps qu'il fait et le climat d'une région.
+order: 5
+part: Chapitre 5
+objectives:
+  - Distinguer météo et climat.
+sections:
+  - id: deux-echelles
+    title: Deux échelles
+    kind: notion
+    body: |
+      La **météo** décrit le temps à un moment donné. Le **climat** résume le temps observé sur une longue période, d'au moins **30 ans**.
+  - id: les-mesures
+    title: Les mesures
+    kind: notion
+    body: |
+      Température (thermomètre), pluie (pluviomètre), vent (anémomètre), pression (baromètre).
+  - id: l-effet-de-serre
+    title: L'effet de serre
+    kind: notion
+    body: |
+      Des gaz retiennent une partie de la chaleur émise par la Terre. Il est naturel, mais les activités humaines le **renforcent**.
+  - id: un-hiver-froid
+    title: Un hiver froid
+    kind: piege
+    body: |
+      Il ne contredit pas le réchauffement du climat.
+questions:
+  - id: svt5e.meteo-et-climat.q1
+    type: mcq
+    origin: redige
+    prompt: Que mesure un pluviomètre ?
+    choices:
+      - La vitesse du vent
+      - La pression
+      - La quantité de pluie
+    answer: 2
+    explanation: En millimètres.
+  - id: svt5e.meteo-et-climat.q2
+    type: mcq
+    origin: redige
+    prompt: Le climat se définit sur…
+    choices:
+      - des dizaines d'années
+      - une journée
+      - une heure
+    answer: 0
+    explanation: Au moins 30 ans.
+  - id: svt5e.meteo-et-climat.q3
+    type: tf
+    origin: redige
+    prompt: Sans aucun effet de serre, la Terre serait beaucoup plus froide.
+    answer: true
+    explanation: Il rend la planète habitable.
+  - id: svt5e.meteo-et-climat.q4
+    type: tf
+    origin: redige
+    prompt: Une journée froide prouve que le climat ne se réchauffe pas.
+    answer: false
+    explanation: Météo et climat diffèrent.
+  - id: svt5e.meteo-et-climat.q5
+    type: mcq
+    origin: redige
+    prompt: Quel appareil mesure la vitesse du vent ?
+    choices:
+      - L'anémomètre
+      - Le baromètre
+      - Le pluviomètre
+    answer: 0
+    explanation: Il tourne avec le vent.
+exercises:
+  - id: svt5e.meteo-et-climat.ex1
+    title: Les instruments
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Thermomètre
+            right: Température
+          - left: Baromètre
+            right: Pression
+          - left: Anémomètre
+            right: Vent
+          - left: Pluviomètre
+            right: Pluie
+    solution: |
+      Chaque grandeur a son instrument.

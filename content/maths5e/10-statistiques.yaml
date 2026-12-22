@@ -1,0 +1,93 @@
+id: maths5e.statistiques
+subject: maths5e
+title: Statistiques
+abstract: Effectifs, fréquences et moyenne.
+order: 10
+part: Chapitre 10
+objectives:
+  - Calculer une fréquence et une moyenne.
+sections:
+  - id: effectif-et-frequence
+    title: Effectif et fréquence
+    kind: formule
+    body: |
+      $$\text{fréquence} = \dfrac{\text{effectif}}{\text{effectif total}}$$
+
+      Elle s'écrit en fraction, en décimal ou en pourcentage.
+  - id: la-moyenne
+    title: La moyenne
+    kind: formule
+    body: |
+      C'est la **somme des valeurs** divisée par leur **nombre**.
+  - id: la-moyenne-ponderee
+    title: La moyenne pondérée
+    kind: notion
+    body: |
+      Quand des valeurs se répètent, on multiplie chacune par son effectif.
+  - id: une-moyenne-ne-dit-pas
+    title: Une moyenne ne dit pas tout
+    kind: piege
+    body: |
+      Deux classes de même moyenne peuvent avoir des notes très différentes.
+questions:
+  - id: maths5e.statistiques.q1
+    type: numeric
+    origin: redige
+    prompt: Moyenne de 8, 12 et 16 ?
+    answer: 12
+    explanation: 36 ÷ 3.
+  - id: maths5e.statistiques.q2
+    type: numeric
+    origin: redige
+    prompt: "5 élèves sur 20 portent des lunettes : fréquence en % ?"
+    answer: 25
+    unit: "%"
+    explanation: 5 ÷ 20 = 0,25.
+  - id: maths5e.statistiques.q3
+    type: tf
+    origin: redige
+    prompt: La somme des fréquences, en pourcentage, vaut 100 %.
+    answer: true
+    explanation: Tout l'effectif est réparti.
+  - id: maths5e.statistiques.q4
+    type: tf
+    origin: redige
+    prompt: La moyenne est toujours l'une des valeurs de la série.
+    answer: false
+    explanation: La moyenne de 1 et 2 est 1,5.
+  - id: maths5e.statistiques.q5
+    type: mcq
+    origin: redige
+    prompt: La fréquence se calcule en divisant…
+    choices:
+      - le total par l'effectif
+      - la moyenne par 2
+      - l'effectif par l'effectif total
+    answer: 2
+    explanation: Une part du tout.
+exercises:
+  - id: maths5e.statistiques.ex1
+    title: La moyenne des notes
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: "Notes : 9, 11, 14, 14, 12."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Somme : {{1}}
+          Moyenne : {{2}}
+          Fréquence de la note 14, en pourcentage : {{3}} %
+        blanks:
+          - answers:
+              - "60"
+          - answers:
+              - "12"
+          - answers:
+              - "40"
+    solution: |
+      $9 + 11 + 14 + 14 + 12 = 60$ ; $60 \div 5 = 12$ ; deux notes sur cinq, soit $40\ \%$.

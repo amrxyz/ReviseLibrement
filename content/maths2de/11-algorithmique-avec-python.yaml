@@ -1,0 +1,110 @@
+id: maths2de.algorithmique-avec-python
+subject: maths2de
+title: Algorithmique avec Python
+abstract: Variables, conditions, boucles et fonctions.
+order: 11
+part: Chapitre 11
+objectives:
+  - Lire et écrire une fonction simple.
+sections:
+  - id: les-bases
+    title: Les bases
+    kind: formule
+    body: |
+      ```python
+      x = 5
+      if x > 3:
+          y = 2 * x
+      else:
+          y = 0
+      ```
+  - id: les-boucles
+    title: Les boucles
+    kind: formule
+    body: |
+      `for i in range(5)` parcourt 0, 1, 2, 3, 4. `while` répète tant qu'une condition est vraie.
+  - id: les-fonctions
+    title: Les fonctions
+    kind: formule
+    body: |
+      ```python
+      def carre(x):
+          return x * x
+      ```
+  - id: suivre
+    title: Suivre
+    kind: methode
+    body: |
+      Faire un tableau des valeurs, tour après tour.
+  - id: les-operateurs
+    title: Les opérateurs
+    kind: piege
+    body: |
+      `=` affecte ; `==` compare ; `**` est la puissance.
+questions:
+  - id: maths2de.algorithmique-avec-python.q1
+    type: mcq
+    origin: redige
+    prompt: Que renvoie carre(4) si la fonction renvoie x * x ?
+    choices:
+      - "8"
+      - "4"
+      - "16"
+    answer: 2
+    explanation: 4 × 4.
+  - id: maths2de.algorithmique-avec-python.q2
+    type: mcq
+    origin: redige
+    prompt: range(3) produit…
+    choices:
+      - 0, 1, 2
+      - 1, 2, 3
+      - 0, 1, 2, 3
+    answer: 0
+    explanation: Commence à 0, s'arrête avant 3.
+  - id: maths2de.algorithmique-avec-python.q3
+    type: mcq
+    origin: redige
+    prompt: Quel opérateur teste une égalité ?
+    choices:
+      - =
+      - ==
+      - "**"
+    answer: 1
+    explanation: Le simple = affecte.
+  - id: maths2de.algorithmique-avec-python.q4
+    type: numeric
+    origin: redige
+    prompt: "s = 0 puis for i in range(4): s = s + i. Valeur de s ?"
+    answer: 6
+    explanation: 0 + 1 + 2 + 3.
+  - id: maths2de.algorithmique-avec-python.q5
+    type: tf
+    origin: redige
+    prompt: Une boucle while s'arrête quand sa condition devient fausse.
+    answer: true
+    explanation: Sinon elle continue.
+exercises:
+  - id: maths2de.algorithmique-avec-python.ex1
+    title: Le seuil
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: On part de u = 100 et l'on multiplie u par 2 tant que u < 1000, en comptant les tours dans n.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Valeur finale de u : {{1}}
+          Valeur de n : {{2}}
+        blanks:
+          - answers:
+              - "1600"
+              - 1 600
+          - answers:
+              - "4"
+    solution: |
+      200, 400, 800, 1600 : quatre tours.

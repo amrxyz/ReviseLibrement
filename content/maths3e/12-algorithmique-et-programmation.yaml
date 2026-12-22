@@ -1,0 +1,91 @@
+id: maths3e.algorithmique-et-programmation
+subject: maths3e
+title: Algorithmique et programmation
+abstract: Scripts avec variables, boucles et fonctions.
+order: 12
+part: Chapitre 12
+objectives:
+  - Comprendre et corriger un script.
+sections:
+  - id: les-elements
+    title: Les éléments
+    kind: notion
+    body: |
+      Variables, entrée et affichage, **si / sinon**, boucles **répéter** et **jusqu'à**, blocs avec paramètres.
+  - id: lire-un-script
+    title: Lire un script
+    kind: methode
+    body: |
+      Faire un **tableau de suivi** des variables, ligne par ligne.
+  - id: les-dessins
+    title: Les dessins
+    kind: notion
+    body: |
+      La somme des angles de rotation d'un polygone régulier fait 360°.
+  - id: au-brevet
+    title: Au brevet
+    kind: exemple
+    body: |
+      Un exercice demande souvent de prévoir le résultat d'un programme de calcul.
+questions:
+  - id: maths3e.algorithmique-et-programmation.q1
+    type: numeric
+    origin: redige
+    prompt: x = 3 ; x = x × x ; x = x − 4. Résultat ?
+    answer: 5
+    explanation: 9 − 4.
+  - id: maths3e.algorithmique-et-programmation.q2
+    type: mcq
+    origin: redige
+    prompt: Pour un pentagone régulier, l'angle de rotation est…
+    choices:
+      - 108°
+      - 72°
+      - 60°
+    answer: 1
+    explanation: 360 ÷ 5.
+  - id: maths3e.algorithmique-et-programmation.q3
+    type: numeric
+    origin: redige
+    prompt: Somme des entiers de 1 à 5 calculée par une boucle ?
+    answer: 15
+    explanation: 1 + 2 + 3 + 4 + 5.
+  - id: maths3e.algorithmique-et-programmation.q4
+    type: tf
+    origin: redige
+    prompt: Dans « y = x + 1 », la valeur de x change.
+    answer: false
+    explanation: Seul y est modifié.
+  - id: maths3e.algorithmique-et-programmation.q5
+    type: mcq
+    origin: redige
+    prompt: Pour tester la parité de n, on regarde…
+    choices:
+      - le signe de n
+      - le reste de n divisé par 2
+      - sa première lettre
+    answer: 1
+    explanation: "Reste 0 : pair."
+exercises:
+  - id: maths3e.algorithmique-et-programmation.ex1
+    title: Programme de calcul
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: Choisir un nombre, ajouter 3, élever au carré, puis soustraire le carré du nombre de départ.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Avec 2, on obtient {{1}}.
+          Avec x, on obtient 6x + {{2}}.
+        blanks:
+          - answers:
+              - "21"
+          - answers:
+              - "9"
+    solution: |
+      $(x+3)^2 - x^2 = 6x + 9$ ; pour 2 : $25 - 4 = 21$.

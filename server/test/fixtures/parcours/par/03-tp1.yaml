@@ -1,0 +1,14 @@
+id: par.tp1
+subject: par
+title: "TP1 — Sujet à lire"
+order: 3
+part: "TP1"
+kind: tp
+abstract: "Un sujet sans exercice à cocher."
+sections:
+  - id: sujet
+    title: "Le sujet"
+    body: "Lire le sujet."
+    origin: td
+    src:
+      - { file: "a.pdf", page: 1 }

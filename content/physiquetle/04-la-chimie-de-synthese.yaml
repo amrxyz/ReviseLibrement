@@ -1,0 +1,106 @@
+id: physiquetle.la-chimie-de-synthese
+subject: physiquetle
+title: La chimie de synthèse
+abstract: Stratégie, sélectivité et optimisation.
+order: 4
+part: Chapitre 4
+objectives:
+  - Proposer comment améliorer une synthèse.
+sections:
+  - id: la-strategie
+    title: La stratégie
+    kind: formule
+    body: |
+      Choisir réactifs et conditions pour obtenir le produit voulu avec un bon **rendement**.
+  - id: ameliorer-le-rendement
+    title: Améliorer le rendement
+    kind: formule
+    body: |
+      Introduire un réactif en **excès** ou **éliminer** un produit.
+  - id: accelerer
+    title: Accélérer
+    kind: formule
+    body: |
+      Chauffer, catalyser.
+  - id: selectivite
+    title: Sélectivité
+    kind: notion
+    body: |
+      Un réactif peut ne transformer qu'un des groupes d'une molécule ; sinon, on utilise un **groupe protecteur**.
+  - id: l-electrolyse
+    title: L'électrolyse
+    kind: formule
+    body: |
+      Un courant impose une transformation **non spontanée**.
+  - id: la-chimie-verte
+    title: La chimie verte
+    kind: notion
+    body: |
+      Moins de déchets, solvants moins dangereux, économie d'atomes.
+questions:
+  - id: physiquetle.la-chimie-de-synthese.q1
+    type: mcq
+    origin: redige
+    prompt: Pour augmenter le rendement d'un équilibre, on peut…
+    choices:
+      - ajouter un catalyseur seulement
+      - éliminer un produit au fur et à mesure
+      - refroidir toujours
+    answer: 1
+    explanation: Le système compense.
+  - id: physiquetle.la-chimie-de-synthese.q2
+    type: mcq
+    origin: redige
+    prompt: Un catalyseur améliore…
+    choices:
+      - le rendement seul
+      - la masse molaire
+      - la vitesse, pas le rendement à l'équilibre
+    answer: 2
+    explanation: Il ne déplace pas l'équilibre.
+  - id: physiquetle.la-chimie-de-synthese.q3
+    type: mcq
+    origin: redige
+    prompt: L'électrolyse est une transformation…
+    choices:
+      - forcée par un générateur
+      - spontanée
+      - nucléaire
+    answer: 0
+    explanation: Sens inverse du spontané.
+  - id: physiquetle.la-chimie-de-synthese.q4
+    type: tf
+    origin: redige
+    prompt: Un groupe protecteur est retiré après la réaction.
+    answer: true
+    explanation: Protection temporaire.
+  - id: physiquetle.la-chimie-de-synthese.q5
+    type: numeric
+    origin: redige
+    prompt: Rendement si l'on obtient 0,18 mol sur 0,24 mol possibles, en % ?
+    answer: 75
+    unit: "%"
+    explanation: 0,18 ÷ 0,24.
+exercises:
+  - id: physiquetle.la-chimie-de-synthese.ex1
+    title: Les leviers
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Ajouter un réactif en excès
+            right: Augmenter le rendement
+          - left: Ajouter un catalyseur
+            right: Accélérer
+          - left: Masquer un groupe fragile
+            right: Protection
+          - left: Imposer un courant
+            right: Électrolyse
+    solution: |
+      Les outils de la synthèse.

@@ -1,0 +1,103 @@
+id: enscitle.science-climat-et-societe
+subject: enscitle
+title: Science, climat et société
+abstract: Bilan d'énergie, carbone et scénarios.
+order: 1
+part: Chapitre 1
+objectives:
+  - Relier émissions, effet de serre et réponses.
+sections:
+  - id: l-effet-de-serre
+    title: L'effet de serre
+    kind: formule
+    body: |
+      Des gaz (vapeur d'eau, CO₂, méthane) retiennent une partie du rayonnement infrarouge.
+  - id: le-forcage
+    title: Le forçage
+    kind: formule
+    body: |
+      Une hausse des gaz à effet de serre déséquilibre le **bilan radiatif** : la Terre se réchauffe.
+  - id: les-retroactions
+    title: Les rétroactions
+    kind: formule
+    body: |
+      Fonte des glaces (albédo), vapeur d'eau.
+  - id: le-cycle-du-carbone
+    title: Le cycle du carbone
+    kind: formule
+    body: |
+      Océans et végétation absorbent une partie de nos émissions ; le reste s'accumule.
+  - id: les-modeles
+    title: Les modèles
+    kind: notion
+    body: |
+      Ils explorent des **scénarios**, pas une prédiction unique.
+  - id: agir
+    title: Agir
+    kind: notion
+    body: |
+      **Atténuation** et **adaptation**.
+questions:
+  - id: enscitle.science-climat-et-societe.q1
+    type: mcq
+    origin: redige
+    prompt: Quel gaz est le principal responsable du réchauffement lié à l'être humain ?
+    choices:
+      - Le diazote
+      - L'argon
+      - Le dioxyde de carbone
+    answer: 2
+    explanation: Combustion des fossiles.
+  - id: enscitle.science-climat-et-societe.q2
+    type: mcq
+    origin: redige
+    prompt: Réduire les émissions relève de…
+    choices:
+      - l'atténuation
+      - l'adaptation
+      - la météorologie
+    answer: 0
+    explanation: Agir sur la cause.
+  - id: enscitle.science-climat-et-societe.q3
+    type: mcq
+    origin: redige
+    prompt: Construire des digues contre la montée des eaux relève de…
+    choices:
+      - l'atténuation
+      - l'adaptation
+      - la photosynthèse
+    answer: 1
+    explanation: Agir sur les effets.
+  - id: enscitle.science-climat-et-societe.q4
+    type: tf
+    origin: redige
+    prompt: Les océans absorbent une partie du CO₂ émis.
+    answer: true
+    explanation: Ce qui les acidifie.
+  - id: enscitle.science-climat-et-societe.q5
+    type: tf
+    origin: redige
+    prompt: Météo et climat désignent la même chose.
+    answer: false
+    explanation: Le climat se mesure sur des décennies.
+exercises:
+  - id: enscitle.science-climat-et-societe.ex1
+    title: Atténuer ou adapter
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Isoler les bâtiments pour consommer moins
+            right: Atténuation
+          - left: Planter des arbres contre la chaleur en ville
+            right: Adaptation
+          - left: Une rétroaction par la fonte de la banquise
+            right: Amplification
+    solution: |
+      Deux stratégies complémentaires.

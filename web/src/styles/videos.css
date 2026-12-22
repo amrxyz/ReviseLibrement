@@ -1,0 +1,94 @@
+/* Vidéos « Pour comprendre » : une carte par lien, miniature visible, lecture sur place.
+   Le cadre du bloc (.videos), son titre (.videos__title) et sa phrase d'explication
+   (.videos__hint) restent définis dans reader.css, avec les autres blocs de fiche :
+   cette feuille ne pose que la grille et les cartes. */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--s-4);
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.video-grid > li { display: flex; min-width: 0; }
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-lg);
+  transition: background-color var(--dur-1), border-color var(--dur-1),
+    transform var(--dur-1) var(--ease-out), box-shadow var(--dur-1) var(--ease-out);
+}
+.video-card:hover {
+  background: var(--glass-strong);
+  border-color: var(--rule-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--glow);
+}
+
+/* La vignette garde toujours le même rapport 16/9 : cliquer sur « lire » ne doit pas
+   faire bouger la page sous le curseur. */
+.video-card__thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--glass-well);
+  border-bottom: 1px solid var(--glass-edge);
+}
+.video-card__thumb--play {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+}
+.video-card__thumb--play img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.video-card__thumb--play:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+/* Une playlist n'a pas de miniature : la pastille se pose seule, centrée. */
+.video-card__thumb--list { display: grid; place-items: center; }
+
+.video-card__disc { position: absolute; inset: 0; display: grid; place-items: center; }
+.video-card__thumb--list .video-card__disc { position: static; }
+.video-card__disc .icon {
+  box-sizing: border-box;
+  width: 46px;
+  height: 46px;
+  padding: 12px;
+  color: var(--on-blue);
+  background: color-mix(in oklab, var(--blue) 92%, transparent);
+  border-radius: var(--r-pill);
+  box-shadow: 0 12px 26px -14px oklch(0.2 0.06 265 / 0.75); /* même famille d'ombres que --shadow-pop */
+  transition: transform var(--dur-2) var(--ease-spring);
+}
+.video-card__thumb--play:hover .video-card__disc .icon { transform: scale(1.08); }
+
+.video-card__embed { width: 100%; height: 100%; border: 0; }
+
+.video-card__body {
+  display: grid;
+  flex: 1;
+  gap: 7px;
+  align-content: start;
+  padding: 14px 16px 16px;
+}
+.video-card__title { margin: 0; font-size: var(--t-base); font-weight: 650; line-height: 1.35; color: var(--ink); }
+.video-card__meta { margin: 0; font-family: var(--font-mono); font-size: var(--t-xs); color: var(--ink-3); }
+.video-card__why { font-size: var(--t-sm); color: var(--ink-2); }
+.video-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: var(--t-sm);
+  color: var(--blue);
+  text-decoration: none;
+}
+.video-card__link:hover { text-decoration: underline; }
+.video-card__link .icon { width: 14px; height: 14px; }

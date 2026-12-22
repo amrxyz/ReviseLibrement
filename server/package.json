@@ -1,0 +1,37 @@
+{
+  "name": "@revise/server",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --watch-path=src --watch-path=../content src/index.ts",
+    "start": "node src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "typecheck:worker": "tsc --noEmit -p tsconfig.worker.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "page": "node tools/page.ts",
+    "ingest": "node tools/ingest.ts",
+    "content:check": "node tools/check-content.ts",
+    "journal": "node tools/journal.ts",
+    "content:audit": "node tools/audit-content.ts",
+    "videos:check": "node tools/videos.ts",
+    "mcp": "node tools/mcp.ts",
+    "bridge": "node tools/agent-bridge.ts",
+    "db:backup": "node tools/backup.ts",
+    "user:create": "node tools/user.ts create",
+    "user:reset": "node tools/user.ts reset"
+  },
+  "dependencies": {
+    "@block65/webcrypto-web-push": "^2.0.0",
+    "@hono/node-server": "^1.13.0",
+    "hono": "^4.6.0",
+    "pdfjs-dist": "^4.10.38",
+    "ts-fsrs": "^4.5.0",
+    "yaml": "^2.6.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0"
+  }
+}

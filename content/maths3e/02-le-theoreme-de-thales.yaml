@@ -1,0 +1,96 @@
+id: maths3e.le-theoreme-de-thales
+subject: maths3e
+title: Le théorème de Thalès
+abstract: Calculer des longueurs et prouver un parallélisme.
+order: 2
+part: Chapitre 2
+objectives:
+  - Appliquer le théorème de Thalès.
+  - Utiliser sa réciproque.
+sections:
+  - id: le-theoreme
+    title: Le théorème
+    kind: formule
+    body: |
+      Les droites (BM) et (CN) sont sécantes en A. Si (MN) est parallèle à (BC), alors
+      $$\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$$
+  - id: deux-configurations
+    title: Deux configurations
+    kind: notion
+    body: |
+      Triangles **emboîtés** ou configuration en **papillon**.
+  - id: la-reciproque
+    title: La réciproque
+    kind: formule
+    body: |
+      Si $\dfrac{AM}{AB} = \dfrac{AN}{AC}$ et si les points sont alignés dans le même ordre, alors les droites (MN) et (BC) sont parallèles.
+  - id: la-contraposee
+    title: La contraposée
+    kind: piege
+    body: |
+      Si les rapports sont différents, les droites ne sont pas parallèles.
+  - id: rediger
+    title: Rédiger
+    kind: methode
+    body: |
+      Citer les droites sécantes, le parallélisme, écrire les rapports, calculer.
+questions:
+  - id: maths3e.le-theoreme-de-thales.q1
+    type: tf
+    origin: redige
+    prompt: Il faut des droites parallèles pour appliquer le théorème de Thalès.
+    answer: true
+    explanation: C'est une hypothèse.
+  - id: maths3e.le-theoreme-de-thales.q2
+    type: numeric
+    origin: redige
+    prompt: AM = 3, AB = 9, BC = 12 et (MN) parallèle à (BC). Que vaut MN ?
+    answer: 4
+    explanation: 3/9 = MN/12.
+  - id: maths3e.le-theoreme-de-thales.q3
+    type: mcq
+    origin: redige
+    prompt: La réciproque sert à…
+    choices:
+      - montrer que des droites sont parallèles
+      - calculer un angle droit
+      - tracer un cercle
+    answer: 0
+    explanation: À partir de l'égalité des rapports.
+  - id: maths3e.le-theoreme-de-thales.q4
+    type: numeric
+    origin: redige
+    prompt: AM/AB = 0,5 et AC = 14. Que vaut AN ?
+    answer: 7
+    explanation: 0,5 × 14.
+  - id: maths3e.le-theoreme-de-thales.q5
+    type: tf
+    origin: redige
+    prompt: Si les rapports sont différents, les droites sont quand même parallèles.
+    answer: false
+    explanation: Elles ne le sont pas.
+exercises:
+  - id: maths3e.le-theoreme-de-thales.ex1
+    title: Calcul de longueurs
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: (MN) est parallèle à (BC), avec AM = 4, AB = 10, AN = 6 et MN = 5.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          AC = {{1}}
+          BC = {{2}}
+        blanks:
+          - answers:
+              - "15"
+          - answers:
+              - 12,5
+              - "12.5"
+              - 12,50
+    solution: |
+      $\dfrac{4}{10} = \dfrac{6}{AC}$ donne $AC = 15$ ; $\dfrac{4}{10} = \dfrac{5}{BC}$ donne $BC = 12{,}5$.

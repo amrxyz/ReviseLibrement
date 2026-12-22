@@ -1,0 +1,95 @@
+id: svt5e.nutrition-des-plantes
+subject: svt5e
+title: Nutrition des plantes
+abstract: La photosynthèse et l'absorption de l'eau.
+order: 2
+part: Chapitre 2
+objectives:
+  - Expliquer ce dont une plante a besoin pour fabriquer sa matière.
+sections:
+  - id: ce-qu-elle-preleve
+    title: Ce qu'elle prélève
+    kind: notion
+    body: |
+      Par les **racines** (poils absorbants) : eau et sels minéraux. Par les **feuilles** (stomates) : dioxyde de carbone.
+  - id: la-photosynthese
+    title: La photosynthèse
+    kind: formule
+    body: |
+      À la **lumière**, les parties vertes fabriquent de la **matière organique** (sucres, amidon) à partir d'eau et de dioxyde de carbone, et rejettent du **dioxygène**.
+  - id: la-chlorophylle
+    title: La chlorophylle
+    kind: notion
+    body: |
+      Ce pigment vert, dans les **chloroplastes**, capte la lumière.
+  - id: mettre-en-evidence
+    title: Mettre en évidence
+    kind: methode
+    body: |
+      L'**eau iodée** devient bleu-noir en présence d'amidon.
+questions:
+  - id: svt5e.nutrition-des-plantes.q1
+    type: mcq
+    origin: redige
+    prompt: Quel gaz la plante prélève-t-elle pour la photosynthèse ?
+    choices:
+      - Le dioxygène
+      - L'azote
+      - Le dioxyde de carbone
+    answer: 2
+    explanation: Et elle rejette du dioxygène.
+  - id: svt5e.nutrition-des-plantes.q2
+    type: mcq
+    origin: redige
+    prompt: Par où l'eau entre-t-elle surtout ?
+    choices:
+      - Par les poils absorbants des racines
+      - Par les fleurs
+      - Par les fruits
+    answer: 0
+    explanation: Ils augmentent la surface d'échange.
+  - id: svt5e.nutrition-des-plantes.q3
+    type: tf
+    origin: redige
+    prompt: La photosynthèse se fait dans l'obscurité.
+    answer: false
+    explanation: Elle a besoin de lumière.
+  - id: svt5e.nutrition-des-plantes.q4
+    type: mcq
+    origin: redige
+    prompt: L'eau iodée permet de repérer…
+    choices:
+      - le calcaire
+      - le sel
+      - l'amidon
+    answer: 2
+    explanation: Elle vire au bleu-noir.
+  - id: svt5e.nutrition-des-plantes.q5
+    type: tf
+    origin: redige
+    prompt: Une plante respire aussi.
+    answer: true
+    explanation: Jour et nuit.
+exercises:
+  - id: svt5e.nutrition-des-plantes.ex1
+    title: Entrées et sorties
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Eau et sels minéraux
+            right: Absorbés par les racines
+          - left: Dioxyde de carbone
+            right: Prélevé par les feuilles
+          - left: Dioxygène
+            right: Rejeté à la lumière
+          - left: Amidon
+            right: Matière fabriquée et stockée
+    solution: |
+      La plante produit sa propre matière organique.

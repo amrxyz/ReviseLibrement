@@ -1,0 +1,104 @@
+id: svt1re.variation-genetique-et-sante
+subject: svt1re
+title: Variation génétique et santé
+abstract: Maladies génétiques et cancers.
+order: 6
+part: Chapitre 6
+objectives:
+  - Raisonner sur une transmission et des facteurs de risque.
+sections:
+  - id: les-maladies-monogeniques
+    title: Les maladies monogéniques
+    kind: formule
+    body: |
+      Liées à un gène, comme la **mucoviscidose** (récessive, gène CFTR).
+  - id: recessif
+    title: Récessif
+    kind: formule
+    body: |
+      Il faut **deux** allèles mutés pour être malade ; un porteur sain en a un.
+  - id: les-maladies-plurifactorielles
+    title: Les maladies plurifactorielles
+    kind: formule
+    body: |
+      Plusieurs gènes et l'environnement (diabète de type 2).
+  - id: les-cancers
+    title: Les cancers
+    kind: formule
+    body: |
+      Des mutations s'accumulent dans des cellules somatiques qui prolifèrent.
+  - id: la-prevention
+    title: La prévention
+    kind: notion
+    body: |
+      Ne pas fumer, se protéger des UV, vaccination contre certains virus (HPV), dépistage.
+questions:
+  - id: svt1re.variation-genetique-et-sante.q1
+    type: mcq
+    origin: redige
+    prompt: Une maladie récessive apparaît chez une personne portant…
+    choices:
+      - un seul allèle muté
+      - aucun allèle muté
+      - deux allèles mutés
+    answer: 2
+    explanation: Un sur chaque chromosome homologue.
+  - id: svt1re.variation-genetique-et-sante.q2
+    type: numeric
+    origin: redige
+    prompt: "Deux parents porteurs sains : probabilité en % qu'un enfant soit atteint ?"
+    answer: 25
+    unit: "%"
+    explanation: Un cas sur quatre.
+  - id: svt1re.variation-genetique-et-sante.q3
+    type: mcq
+    origin: redige
+    prompt: La mucoviscidose est liée au gène…
+    choices:
+      - de l'insuline
+      - CFTR
+      - de la mélanine
+    answer: 1
+    explanation: Protéine canal au chlorure.
+  - id: svt1re.variation-genetique-et-sante.q4
+    type: tf
+    origin: redige
+    prompt: Le diabète de type 2 dépend à la fois de gènes et du mode de vie.
+    answer: true
+    explanation: Plurifactoriel.
+  - id: svt1re.variation-genetique-et-sante.q5
+    type: mcq
+    origin: redige
+    prompt: Quel vaccin prévient des cancers du col de l'utérus ?
+    choices:
+      - Celui contre les papillomavirus
+      - Celui contre le tétanos
+      - Celui contre la grippe
+    answer: 0
+    explanation: HPV.
+exercises:
+  - id: svt1re.variation-genetique-et-sante.ex1
+    title: L'échiquier
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: Deux parents porteurs sains (N/m × N/m).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète en pourcentage.
+        language: phrase
+        code: |
+          Enfant atteint (m/m) : {{1}} %
+          Porteur sain (N/m) : {{2}} %
+          Ni atteint ni porteur (N/N) : {{3}} %
+        blanks:
+          - answers:
+              - "25"
+          - answers:
+              - "50"
+          - answers:
+              - "25"
+    solution: |
+      Les quatre combinaisons N/N, N/m, m/N, m/m sont équiprobables.

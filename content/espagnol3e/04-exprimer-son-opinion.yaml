@@ -1,0 +1,99 @@
+id: espagnol3e.exprimer-son-opinion
+subject: espagnol3e
+title: Exprimer son opinion
+abstract: Donner et nuancer un avis.
+order: 4
+part: Chapitre 4
+objectives:
+  - Argumenter en espagnol.
+sections:
+  - id: les-formules
+    title: Les formules
+    kind: formule
+    body: |
+      *En mi opinión, … / Creo que… / Pienso que… / A mi parecer, … / Me parece que…*
+  - id: indicatif-ou-subjonctif
+    title: Indicatif ou subjonctif
+    kind: formule
+    body: |
+      *Creo que **es** útil* ; *No creo que **sea** útil*.
+  - id: connecteurs
+    title: Connecteurs
+    kind: formule
+    body: |
+      *primero, además, sin embargo, en cambio, por eso, para concluir*.
+  - id: d-accord
+    title: D'accord
+    kind: formule
+    body: |
+      *Estoy de acuerdo* ; *No estoy de acuerdo*.
+questions:
+  - id: espagnol3e.exprimer-son-opinion.q1
+    type: mcq
+    origin: redige
+    prompt: "« Je suis d'accord » :"
+    choices:
+      - Soy de acuerdo.
+      - Tengo acuerdo.
+      - Estoy de acuerdo.
+    answer: 2
+    explanation: Avec estar.
+  - id: espagnol3e.exprimer-son-opinion.q2
+    type: mcq
+    origin: redige
+    prompt: "« Cependant » :"
+    choices:
+      - Sin embargo
+      - Además
+      - Por eso
+    answer: 0
+    explanation: Opposition.
+  - id: espagnol3e.exprimer-son-opinion.q3
+    type: mcq
+    origin: redige
+    prompt: No creo que ___ verdad.
+    choices:
+      - es
+      - sea
+      - será
+    answer: 1
+    explanation: "Négation : subjonctif."
+  - id: espagnol3e.exprimer-son-opinion.q4
+    type: mcq
+    origin: redige
+    prompt: "« De plus » :"
+    choices:
+      - En cambio
+      - Aunque
+      - Además
+    answer: 2
+    explanation: Ajouter un argument.
+  - id: espagnol3e.exprimer-son-opinion.q5
+    type: tf
+    origin: redige
+    prompt: « Creo que » affirmatif est suivi de l'indicatif.
+    answer: true
+    explanation: Creo que tienes razón.
+exercises:
+  - id: espagnol3e.exprimer-son-opinion.ex1
+    title: Les connecteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: además
+            right: de plus
+          - left: sin embargo
+            right: cependant
+          - left: por eso
+            right: c'est pourquoi
+          - left: en cambio
+            right: en revanche
+    solution: |
+      Quatre connecteurs utiles.

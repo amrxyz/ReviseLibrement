@@ -1,0 +1,107 @@
+id: nsi1re.representer-les-reels-et-le
+subject: nsi1re
+title: Représenter les réels et le texte
+abstract: Flottants et encodages.
+order: 2
+part: Chapitre 2
+objectives:
+  - Expliquer les limites des flottants et le rôle d'un encodage.
+sections:
+  - id: les-flottants
+    title: Les flottants
+    kind: formule
+    body: |
+      Les réels sont approchés en binaire : en Python, `0.1 + 0.2 == 0.3` vaut `False`.
+  - id: comparer
+    title: Comparer
+    kind: methode
+    body: |
+      On teste `abs(a - b) < 1e-9` plutôt que `a == b`.
+  - id: le-texte
+    title: Le texte
+    kind: formule
+    body: |
+      **ASCII** code 128 caractères sur 7 bits ; **Unicode** attribue un numéro à tous les caractères ; **UTF-8** l'encode sur 1 à 4 octets.
+  - id: python
+    title: Python
+    kind: formule
+    body: |
+      `ord('A')` vaut 65 ; `chr(65)` vaut `'A'`.
+  - id: les-booleens
+    title: Les booléens
+    kind: formule
+    body: |
+      `and`, `or`, `not` ; évaluation **paresseuse**.
+questions:
+  - id: nsi1re.representer-les-reels-et-le.q1
+    type: mcq
+    origin: redige
+    prompt: Que vaut 0.1 + 0.2 == 0.3 en Python ?
+    choices:
+      - "False"
+      - "True"
+      - "0"
+    answer: 0
+    explanation: Erreurs d'arrondi binaire.
+  - id: nsi1re.representer-les-reels-et-le.q2
+    type: mcq
+    origin: redige
+    prompt: Que renvoie ord('A') ?
+    choices:
+      - "'A'"
+      - "65"
+      - "97"
+    answer: 1
+    explanation: 97 pour le « a » minuscule.
+  - id: nsi1re.representer-les-reels-et-le.q3
+    type: mcq
+    origin: redige
+    prompt: UTF-8 code un caractère sur…
+    choices:
+      - toujours 1 octet
+      - toujours 8 octets
+      - 1 à 4 octets
+    answer: 2
+    explanation: Taille variable.
+  - id: nsi1re.representer-les-reels-et-le.q4
+    type: tf
+    origin: redige
+    prompt: ASCII permet d'écrire tous les alphabets du monde.
+    answer: false
+    explanation: 128 caractères seulement.
+  - id: nsi1re.representer-les-reels-et-le.q5
+    type: mcq
+    origin: redige
+    prompt: Que vaut True and not True ?
+    choices:
+      - "True"
+      - "False"
+      - None
+    answer: 1
+    explanation: not True vaut False.
+exercises:
+  - id: nsi1re.representer-les-reels-et-le.ex1
+    title: Les codes
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Sachant que ord('A') vaut 65.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          chr(66) vaut {{1}}
+          ord('D') vaut {{2}}
+          chr(ord('A') + 25) vaut {{3}}
+        blanks:
+          - answers:
+              - B
+          - answers:
+              - "68"
+          - answers:
+              - Z
+    solution: |
+      Les majuscules se suivent de 65 à 90.

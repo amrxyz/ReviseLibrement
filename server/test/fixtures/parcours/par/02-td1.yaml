@@ -1,0 +1,38 @@
+id: par.td1
+subject: par
+title: "TD1 — Premiers exercices"
+order: 2
+part: "TD1"
+kind: td
+abstract: "Deux exercices du prof et un d'entraînement."
+exercises:
+  - id: par.td1.ex1
+    title: "Exercice 1"
+    statement: "Calculer $1+1$."
+    hints: ["Additionner."]
+    solution: "$1+1=2$."
+    final: "2"
+    origin: td
+    trust: relu
+    src: [{ file: "a.pdf", page: 1 }]
+    needs:
+      - { chapter: par.cm1, section: theoreme }
+  - id: par.td1.ex2
+    title: "Exercice 2"
+    statement: "Calculer $2+2$."
+    hints: ["Additionner."]
+    solution: "$2+2=4$."
+    final: "4"
+    origin: td
+    trust: relu
+    src: [{ file: "a.pdf", page: 1 }]
+  - id: par.td1.ent1
+    title: "Entraînement — une somme"
+    statement: "Calculer $2+3$."
+    hints: ["Additionner."]
+    solution: "$2+3=5$."
+    final: "5"
+    origin: redige
+    trust: non_verifie
+    src: [{ file: "a.pdf", page: 1 }]
+    tags: [entrainement]

@@ -1,0 +1,92 @@
+id: physique5e.le-son
+subject: physique5e
+title: Le son
+abstract: Une vibration qui se propage.
+order: 5
+part: Chapitre 5
+objectives:
+  - Décrire la production et la propagation d'un son.
+sections:
+  - id: la-vibration
+    title: La vibration
+    kind: notion
+    body: |
+      Un son naît d'un objet qui **vibre** (corde, membrane, cordes vocales).
+  - id: la-propagation
+    title: La propagation
+    kind: formule
+    body: |
+      Il a besoin d'un **milieu matériel** (air, eau, solide) ; pas de son dans le vide. Dans l'air, environ **340 m/s**.
+  - id: grave-et-aigu
+    title: Grave et aigu
+    kind: notion
+    body: |
+      La **fréquence**, en **hertz** (Hz), dit combien de vibrations par seconde. L'oreille humaine entend environ de **20 à 20 000 Hz**.
+  - id: proteger-ses-oreilles
+    title: Protéger ses oreilles
+    kind: piege
+    body: |
+      Le niveau sonore se mesure en **décibels** (dB) ; une exposition prolongée au-delà d'environ 80 dB est dangereuse.
+questions:
+  - id: physique5e.le-son.q1
+    type: tf
+    origin: redige
+    prompt: Le son se propage dans le vide.
+    answer: false
+    explanation: Il n'y a pas de matière à faire vibrer.
+  - id: physique5e.le-son.q2
+    type: mcq
+    origin: redige
+    prompt: L'unité de la fréquence est…
+    choices:
+      - le décibel
+      - le hertz
+      - le mètre
+    answer: 1
+    explanation: Le décibel mesure le niveau sonore.
+  - id: physique5e.le-son.q3
+    type: mcq
+    origin: redige
+    prompt: Un son aigu a une fréquence…
+    choices:
+      - faible
+      - nulle
+      - élevée
+    answer: 2
+    explanation: Beaucoup de vibrations par seconde.
+  - id: physique5e.le-son.q4
+    type: numeric
+    origin: redige
+    prompt: À 340 m/s, quelle distance le son parcourt-il en 3 s, en m ?
+    answer: 1020
+    unit: m
+    explanation: 340 × 3.
+  - id: physique5e.le-son.q5
+    type: tf
+    origin: redige
+    prompt: Des ultrasons sont inaudibles pour l'oreille humaine.
+    answer: true
+    explanation: Au-dessus de 20 000 Hz.
+exercises:
+  - id: physique5e.le-son.ex1
+    title: L'orage
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: On entend le tonnerre 6 s après avoir vu l'éclair. Le son va à 340 m/s.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Distance de l'orage : {{1}} m
+          Soit environ {{2}} km.
+        blanks:
+          - answers:
+              - "2040"
+          - answers:
+              - "2"
+    solution: |
+      La lumière arrive presque instantanément ; $340 \times 6 = 2040$ m.

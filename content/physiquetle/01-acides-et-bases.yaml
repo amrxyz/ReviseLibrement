@@ -1,0 +1,72 @@
+id: physiquetle.acides-et-bases
+subject: physiquetle
+title: Acides et bases
+abstract: pH, couples acide-base et réaction.
+order: 1
+part: Chapitre 1
+objectives:
+  - Calculer un pH.
+sections:
+  - id: definitions-de-br-nsted
+    title: Définitions de Brønsted
+    kind: notion
+    body: |
+      Un **acide** cède un proton H⁺ ; une **base** en capte un.
+  - id: le-ph
+    title: Le pH
+    kind: formule
+    body: |
+      $$pH = -\log\dfrac{[H_3O^+]}{c^\circ} \qquad [H_3O^+] = c^\circ \times 10^{-pH}$$
+
+      avec $c^\circ = 1$ mol/L, pour une solution diluée.
+  - id: acide-fort-acide-faible
+    title: Acide fort, acide faible
+    kind: formule
+    body: |
+      Un acide **fort** réagit totalement avec l'eau ; un acide **faible** partiellement. Constante d'acidité : $K_A = \dfrac{[A^-][H_3O^+]}{[AH]c^\circ}$.
+questions:
+  - id: physiquetle.acides-et-bases.q1
+    type: numeric
+    origin: redige
+    prompt: pH d'une solution où [H3O+] = 0,01 mol/L ?
+    answer: 2
+    explanation: −log(10⁻²) = 2.
+  - id: physiquetle.acides-et-bases.q2
+    type: mcq
+    origin: redige
+    prompt: Selon Brønsted, une base…
+    choices:
+      - capte un proton
+      - cède un proton
+      - cède un électron
+    answer: 0
+    explanation: Définition.
+  - id: physiquetle.acides-et-bases.q3
+    type: tf
+    origin: redige
+    prompt: Quand le pH augmente, la concentration en ions oxonium diminue.
+    answer: true
+    explanation: Le pH varie en sens inverse.
+exercises:
+  - id: physiquetle.acides-et-bases.ex1
+    title: La dilution
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 7
+    statement: Une solution d'acide fort a une concentration de 1,0 × 10⁻² mol/L. On la dilue 10 fois.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          pH initial : {{1}}
+          pH après dilution : {{2}}
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "3"
+    solution: |
+      pH = −log(10⁻²) = 2 puis −log(10⁻³) = 3.

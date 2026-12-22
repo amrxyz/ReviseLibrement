@@ -1,0 +1,115 @@
+id: anglais2de.vivre-entre-generations
+subject: anglais2de
+title: Vivre entre générations
+abstract: Transmission, mémoire et différences d'âge.
+order: 6
+part: Chapitre 6
+objectives:
+  - Comparer les modes de vie de plusieurs générations.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Ce que les générations se transmettent, ce qui les oppose, comment elles vivent ensemble.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *grandparents, elderly people, teenagers, household, to bring up, to look after, generation gap, legacy*.
+  - id: used-to
+    title: Used to
+    kind: formule
+    body: |
+      **used to + base** : une habitude révolue : *My grandfather used to walk to school.*
+  - id: used-to-ou-be-used
+    title: Used to ou be used to
+    kind: piege
+    body: |
+      *be used to + -ing* : être habitué à.
+  - id: comparer
+    title: Comparer
+    kind: methode
+    body: |
+      *nowadays, in the past, whereas*.
+questions:
+  - id: anglais2de.vivre-entre-generations.q1
+    type: mcq
+    origin: redige
+    prompt: "« Le fossé des générations » :"
+    choices:
+      - the generation gap
+      - the age hole
+      - the gap year
+    answer: 0
+    explanation: "Gap year : année de césure."
+  - id: anglais2de.vivre-entre-generations.q2
+    type: mcq
+    origin: redige
+    prompt: My grandmother ___ work on a farm when she was young.
+    choices:
+      - is used to
+      - used to
+      - use to
+    answer: 1
+    explanation: Habitude passée.
+  - id: anglais2de.vivre-entre-generations.q3
+    type: mcq
+    origin: redige
+    prompt: I'm used to ___ up early.
+    choices:
+      - get
+      - got
+      - getting
+    answer: 2
+    explanation: be used to + -ing.
+  - id: anglais2de.vivre-entre-generations.q4
+    type: tf
+    origin: redige
+    prompt: « To look after someone » signifie s'occuper de quelqu'un.
+    answer: true
+    explanation: Prendre soin.
+  - id: anglais2de.vivre-entre-generations.q5
+    type: mcq
+    origin: redige
+    prompt: "« Élever un enfant » :"
+    choices:
+      - to lift a child only
+      - to bring up a child
+      - to grow up a child
+    answer: 1
+    explanation: "Grow up : grandir."
+exercises:
+  - id: anglais2de.vivre-entre-generations.ex1
+    title: Autrefois
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          People {{1}} write letters.
+          I {{2}} sharing my room.
+          She was brought {{3}} by her grandparents.
+        blanks:
+          - answers:
+              - used to
+            options:
+              - used to
+              - are used to
+              - use to
+          - answers:
+              - am not used to
+            options:
+              - am not used to
+              - didn't used
+              - not used to
+          - answers:
+              - up
+    solution: |
+      used to, am not used to, up.

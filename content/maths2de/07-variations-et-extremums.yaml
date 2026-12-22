@@ -1,0 +1,111 @@
+id: maths2de.variations-et-extremums
+subject: maths2de
+title: Variations et extremums
+abstract: Tableaux de variations et de signes.
+order: 7
+part: Chapitre 7
+objectives:
+  - Lire les variations d'une fonction.
+  - Dresser un tableau de signes d'un produit.
+sections:
+  - id: croissance
+    title: Croissance
+    kind: formule
+    body: |
+      $f$ est **croissante** sur un intervalle si $a < b$ entraîne $f(a) \leq f(b)$ ; **décroissante** si l'ordre s'inverse.
+  - id: extremums
+    title: Extremums
+    kind: formule
+    body: |
+      **Maximum** : la plus grande valeur atteinte ; **minimum** : la plus petite.
+  - id: signe-d-une-fonction-affine
+    title: Signe d'une fonction affine
+    kind: formule
+    body: |
+      $ax + b$ s'annule en $-\dfrac{b}{a}$ ; après cette valeur, il a le signe de $a$.
+  - id: signe-d-un-produit
+    title: Signe d'un produit
+    kind: methode
+    body: |
+      Étudier chaque facteur, puis appliquer la règle des signes dans un tableau.
+  - id: quotient
+    title: Quotient
+    kind: notion
+    body: |
+      Le dénominateur ne doit pas s'annuler : valeur interdite (double barre).
+questions:
+  - id: maths2de.variations-et-extremums.q1
+    type: mcq
+    origin: redige
+    prompt: f(x) = (x − 2)(x + 3) s'annule pour…
+    choices:
+      - −2 et 3
+      - 2 et 3
+      - 2 et −3
+    answer: 2
+    explanation: Chaque facteur.
+  - id: maths2de.variations-et-extremums.q2
+    type: mcq
+    origin: redige
+    prompt: Sur ]−3 ; 2[, le produit (x − 2)(x + 3) est…
+    choices:
+      - négatif
+      - positif
+      - nul
+    answer: 0
+    explanation: "En x = 0 : −6."
+  - id: maths2de.variations-et-extremums.q3
+    type: tf
+    origin: redige
+    prompt: Si f est croissante sur [0 ; 5], alors f(1) ≤ f(4).
+    answer: true
+    explanation: Par définition.
+  - id: maths2de.variations-et-extremums.q4
+    type: mcq
+    origin: redige
+    prompt: La valeur interdite de (x + 1)/(x − 6) est…
+    choices:
+      - −1
+      - "0"
+      - "6"
+    answer: 2
+    explanation: Le dénominateur s'annule.
+  - id: maths2de.variations-et-extremums.q5
+    type: mcq
+    origin: redige
+    prompt: Le signe de −2x + 4 pour x > 2 est…
+    choices:
+      - négatif
+      - positif
+      - nul
+    answer: 0
+    explanation: Signe de a après la racine.
+exercises:
+  - id: maths2de.variations-et-extremums.ex1
+    title: Inéquation produit
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 9
+    statement: On résout (2x − 6)(x + 1) ≤ 0.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Les valeurs qui annulent sont {{1}} et {{2}}.
+          L'ensemble des solutions est [ {{3}} ; {{4}} ].
+        blanks:
+          - answers:
+              - "-1"
+              - −1
+          - answers:
+              - "3"
+          - answers:
+              - "-1"
+              - −1
+          - answers:
+              - "3"
+    solution: |
+      Le produit est négatif ou nul entre les racines, car le coefficient de $x^2$ est positif.

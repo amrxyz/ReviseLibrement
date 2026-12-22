@@ -1,0 +1,72 @@
+id: emc1re.la-fraternite-et-la-solidarite
+subject: emc1re
+title: La fraternité et la solidarité
+abstract: Du principe à la protection sociale.
+order: 3
+part: Chapitre 3
+objectives:
+  - Expliquer comment la solidarité est organisée.
+sections:
+  - id: un-principe
+    title: Un principe
+    kind: notion
+    body: |
+      La **fraternité** figure dans la devise ; le Conseil constitutionnel lui a reconnu une valeur constitutionnelle en **2018**.
+  - id: la-securite-sociale
+    title: La Sécurité sociale
+    kind: notion
+    body: |
+      Créée en **1945**, financée surtout par des cotisations et des impôts : maladie, retraite, famille, accidents du travail, autonomie.
+  - id: d-autres-formes
+    title: D'autres formes
+    kind: notion
+    body: |
+      Associations, bénévolat, dons.
+questions:
+  - id: emc1re.la-fraternite-et-la-solidarite.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la Sécurité sociale est-elle créée ?
+    choices:
+      - "1945"
+      - "1905"
+      - "1981"
+    answer: 0
+    explanation: Après la Seconde Guerre mondiale.
+  - id: emc1re.la-fraternite-et-la-solidarite.q2
+    type: tf
+    origin: redige
+    prompt: La fraternité a une valeur constitutionnelle reconnue.
+    answer: true
+    explanation: Décision de 2018.
+  - id: emc1re.la-fraternite-et-la-solidarite.q3
+    type: mcq
+    origin: redige
+    prompt: Laquelle est une forme de solidarité privée ?
+    choices:
+      - L'impôt
+      - La cotisation obligatoire
+      - Le bénévolat
+    answer: 2
+    explanation: Elle repose sur un engagement libre.
+exercises:
+  - id: emc1re.la-fraternite-et-la-solidarite.ex1
+    title: Les branches
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Associe le risque et la branche.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Une hospitalisation
+            right: Maladie
+          - left: L'arrêt définitif du travail à un âge avancé
+            right: Retraite
+          - left: La naissance d'un enfant (allocations)
+            right: Famille
+    solution: |
+      Maladie, retraite, famille.

@@ -1,0 +1,95 @@
+id: francais4e.la-voix-active-et-la
+subject: francais4e
+title: La voix active et la voix passive
+abstract: Qui fait l'action, qui la subit.
+order: 11
+part: Chapitre 11
+objectives:
+  - Passer d'une voix à l'autre.
+sections:
+  - id: voix-active
+    title: Voix active
+    kind: formule
+    body: |
+      Le sujet **fait** l'action : *Le chien poursuit le chat.*
+  - id: voix-passive
+    title: Voix passive
+    kind: formule
+    body: |
+      Le sujet **subit** l'action : *Le chat est poursuivi par le chien.* **être** + participe passé ; le complément d'agent est souvent introduit par **par**.
+  - id: transformer
+    title: Transformer
+    kind: methode
+    body: |
+      Le COD devient sujet ; **être** prend le temps du verbe actif ; le sujet devient complément d'agent.
+  - id: passe-compose-ou-passif
+    title: Passé composé ou passif ?
+    kind: piege
+    body: |
+      *Il est parti* n'est pas un passif : *partir* n'a pas de COD.
+questions:
+  - id: francais4e.la-voix-active-et-la.q1
+    type: mcq
+    origin: redige
+    prompt: "La voix passive de « Le vent emporte les feuilles » :"
+    choices:
+      - Les feuilles sont emportées par le vent.
+      - Les feuilles ont emporté le vent.
+      - Le vent est emporté.
+    answer: 0
+    explanation: "Présent : sont emportées."
+  - id: francais4e.la-voix-active-et-la.q2
+    type: mcq
+    origin: redige
+    prompt: Dans « La pièce fut jouée par des élèves », « par des élèves » est…
+    choices:
+      - le sujet
+      - le complément d'agent
+      - le COD
+    answer: 1
+    explanation: Il désigne qui fait l'action.
+  - id: francais4e.la-voix-active-et-la.q3
+    type: tf
+    origin: redige
+    prompt: « Elle est venue » est à la voix passive.
+    answer: false
+    explanation: C'est un passé composé actif.
+  - id: francais4e.la-voix-active-et-la.q4
+    type: mcq
+    origin: redige
+    prompt: « Un prix sera remis » est à quel temps ?
+    choices:
+      - Futur à la voix passive
+      - Présent
+      - Passé composé
+    answer: 0
+    explanation: « sera » + participe passé.
+  - id: francais4e.la-voix-active-et-la.q5
+    type: tf
+    origin: redige
+    prompt: Seuls les verbes qui acceptent un COD peuvent en principe se mettre au passif.
+    answer: true
+    explanation: Il faut un complément à transformer en sujet.
+exercises:
+  - id: francais4e.la-voix-active-et-la.ex1
+    title: Au passif
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Actif : « Les élèves préparent l'exposition. » Passif : L'exposition {{1}} par les élèves.
+          Actif : « Le jury a choisi mon dessin. » Passif : Mon dessin {{2}} par le jury.
+        blanks:
+          - answers:
+              - est préparée
+          - answers:
+              - a été choisi
+    solution: |
+      est préparée ; a été choisi.

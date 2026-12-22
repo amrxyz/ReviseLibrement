@@ -1,0 +1,90 @@
+id: maths4e.la-translation
+subject: maths4e
+title: La translation
+abstract: Faire glisser une figure.
+order: 9
+part: Chapitre 9
+objectives:
+  - Construire l'image d'un point par une translation.
+sections:
+  - id: l-idee
+    title: L'idée
+    kind: notion
+    body: |
+      La translation qui transforme A en B fait **glisser** chaque point dans la même **direction**, le même **sens** et de la même **longueur**.
+  - id: le-parallelogramme
+    title: Le parallélogramme
+    kind: formule
+    body: |
+      $M'$ est l'image de $M$ si $ABM'M$ est un parallélogramme (éventuellement aplati).
+  - id: les-conservations
+    title: Les conservations
+    kind: formule
+    body: |
+      Longueurs, angles, aires, parallélisme : la figure n'est ni retournée ni tournée.
+  - id: les-frises
+    title: Les frises
+    kind: notion
+    body: |
+      Répéter une translation produit des frises et des pavages.
+questions:
+  - id: maths4e.la-translation.q1
+    type: tf
+    origin: redige
+    prompt: Une translation conserve les longueurs.
+    answer: true
+    explanation: Et les angles.
+  - id: maths4e.la-translation.q2
+    type: tf
+    origin: redige
+    prompt: Une translation fait tourner la figure.
+    answer: false
+    explanation: Elle la fait seulement glisser.
+  - id: maths4e.la-translation.q3
+    type: mcq
+    origin: redige
+    prompt: Si M' est l'image de M par la translation de A vers B, alors…
+    choices:
+      - MM' = 2 × AB
+      - M' = A
+      - MM' = AB
+    answer: 2
+    explanation: Même longueur de déplacement.
+  - id: maths4e.la-translation.q4
+    type: numeric
+    origin: redige
+    prompt: AB = 5 cm. Distance entre un point et son image, en cm ?
+    answer: 5
+    unit: cm
+    explanation: Égale à AB.
+  - id: maths4e.la-translation.q5
+    type: mcq
+    origin: redige
+    prompt: L'image d'une droite par une translation est…
+    choices:
+      - une droite perpendiculaire
+      - une droite parallèle
+      - un cercle
+    answer: 1
+    explanation: La direction est conservée.
+exercises:
+  - id: maths4e.la-translation.ex1
+    title: Construire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: On construit au compas l'image M' de M par la translation de A vers B.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie chaque tracé à la mesure qu'il utilise.
+        pairs:
+          - left: Arc de centre M
+            right: Rayon égal à AB
+          - left: Arc de centre B
+            right: Rayon égal à AM
+          - left: Point M'
+            right: Intersection des deux arcs qui forme le parallélogramme ABM'M
+    solution: |
+      On construit le quatrième sommet du parallélogramme.

@@ -1,0 +1,101 @@
+id: histgeotle.fragilites-des-democraties-et-totalitarismes
+subject: histgeotle
+title: Fragilités des démocraties et totalitarismes
+abstract: L'entre-deux-guerres.
+order: 1
+part: Chapitre 1
+objectives:
+  - Caractériser les régimes totalitaires.
+sections:
+  - id: la-crise
+    title: La crise
+    kind: notion
+    body: |
+      Le krach de **1929** ouvre une crise mondiale : chômage, misère, contestation des démocraties.
+  - id: le-totalitarisme
+    title: Le totalitarisme
+    kind: formule
+    body: |
+      Parti unique, idéologie officielle, chef tout-puissant, propagande, terreur, volonté de contrôler toute la société.
+  - id: trois-regimes
+    title: Trois régimes
+    kind: notion
+    body: |
+      **Italie fasciste** (Mussolini, 1922), **URSS** de Staline (collectivisation, Grande Terreur, Goulag), **Allemagne nazie** (Hitler chancelier en **1933**, lois de Nuremberg en 1935).
+  - id: les-democraties
+    title: Les démocraties
+    kind: notion
+    body: |
+      **New Deal** de Roosevelt ; **Front populaire** en France (1936).
+  - id: la-marche-a-la-guerre
+    title: La marche à la guerre
+    kind: notion
+    body: |
+      Guerre d'Espagne (1936-1939), accords de **Munich** (1938).
+questions:
+  - id: histgeotle.fragilites-des-democraties-et-totalitarismes.q1
+    type: mcq
+    origin: redige
+    prompt: Quand Hitler devient-il chancelier ?
+    choices:
+      - En 1929
+      - En 1933
+      - En 1939
+    answer: 1
+    explanation: Janvier 1933.
+  - id: histgeotle.fragilites-des-democraties-et-totalitarismes.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que le Goulag ?
+    choices:
+      - Un parti italien
+      - Un plan économique américain
+      - Le système des camps soviétiques
+    answer: 2
+    explanation: Camps de travail forcé.
+  - id: histgeotle.fragilites-des-democraties-et-totalitarismes.q3
+    type: mcq
+    origin: redige
+    prompt: Quel gouvernement français accorde les congés payés en 1936 ?
+    choices:
+      - Le Front populaire
+      - Le régime de Vichy
+      - La Restauration
+    answer: 0
+    explanation: Accords de Matignon.
+  - id: histgeotle.fragilites-des-democraties-et-totalitarismes.q4
+    type: tf
+    origin: redige
+    prompt: Les lois de Nuremberg excluent les Juifs de la citoyenneté allemande.
+    answer: true
+    explanation: "1935."
+  - id: histgeotle.fragilites-des-democraties-et-totalitarismes.q5
+    type: mcq
+    origin: redige
+    prompt: Que symbolisent les accords de Munich ?
+    choices:
+      - La fondation de l'ONU
+      - La fin de la guerre d'Espagne
+      - Des concessions à Hitler pour éviter la guerre
+    answer: 2
+    explanation: Les Sudètes sont cédés.
+exercises:
+  - id: histgeotle.fragilites-des-democraties-et-totalitarismes.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Arrivée de Mussolini au pouvoir
+          - Krach de Wall Street
+          - Hitler chancelier
+          - Front populaire
+          - Accords de Munich
+    solution: |
+      1922, 1929, 1933, 1936, 1938.

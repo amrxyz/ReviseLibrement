@@ -1,0 +1,100 @@
+id: histgeo6e.premiers-etats-premieres-ecritures
+subject: histgeo6e
+title: Premiers États, premières écritures
+abstract: En Mésopotamie et en Égypte, des rois, des villes et l'invention de l'écriture.
+order: 3
+part: Chapitre 3
+objectives:
+  - Situer la Mésopotamie et l'Égypte.
+  - Expliquer à quoi servait l'écriture.
+sections:
+  - id: des-fleuves
+    title: Des fleuves
+    kind: notion
+    body: |
+      La **Mésopotamie** (« entre les fleuves » : le Tigre et l'Euphrate) et l'**Égypte** (le Nil) développent une agriculture irriguée.
+  - id: les-premiers-etats
+    title: Les premiers États
+    kind: notion
+    body: |
+      Vers la fin du IVe millénaire avant notre ère apparaissent des **cités-États** (Uruk, Our) au pays de **Sumer**, et un royaume unifié en Égypte, gouverné par le **pharaon**. Un État a un pouvoir, des lois, des impôts, une armée.
+  - id: l-ecriture
+    title: L'écriture
+    kind: notion
+    body: |
+      Vers **3300-3200 avant notre ère** : le **cunéiforme** (signes en forme de coins, sur argile) en Mésopotamie et les **hiéroglyphes** en Égypte. Elle sert d'abord à **compter** et gérer, puis à écrire des lois, des prières, des récits.
+  - id: le-code-d-hammurabi
+    title: Le code d'Hammurabi
+    kind: exemple
+    body: |
+      Vers 1750 avant notre ère, le roi de Babylone fait graver un recueil de lois.
+questions:
+  - id: histgeo6e.premiers-etats-premieres-ecritures.q1
+    type: mcq
+    origin: redige
+    prompt: Quels fleuves traversent la Mésopotamie ?
+    choices:
+      - Le Tigre et l'Euphrate
+      - Le Nil et le Congo
+      - La Seine et la Loire
+    answer: 0
+    explanation: D'où son nom.
+  - id: histgeo6e.premiers-etats-premieres-ecritures.q2
+    type: mcq
+    origin: redige
+    prompt: Comment s'appelle l'écriture de Mésopotamie ?
+    choices:
+      - Les hiéroglyphes
+      - Le cunéiforme
+      - L'alphabet latin
+    answer: 1
+    explanation: Des signes en forme de coins.
+  - id: histgeo6e.premiers-etats-premieres-ecritures.q3
+    type: mcq
+    origin: redige
+    prompt: Qui gouverne l'Égypte ?
+    choices:
+      - Le consul
+      - L'archonte
+      - Le pharaon
+    answer: 2
+    explanation: Il est considéré comme un intermédiaire avec les dieux.
+  - id: histgeo6e.premiers-etats-premieres-ecritures.q4
+    type: tf
+    origin: redige
+    prompt: L'écriture a d'abord servi surtout à gérer des biens.
+    answer: true
+    explanation: Des comptes de grain et de bétail.
+  - id: histgeo6e.premiers-etats-premieres-ecritures.q5
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on ceux dont le métier est d'écrire ?
+    choices:
+      - Les légionnaires
+      - Les scribes
+      - Les prophètes
+    answer: 1
+    explanation: Leur formation est longue.
+exercises:
+  - id: histgeo6e.premiers-etats-premieres-ecritures.ex1
+    title: Mésopotamie ou Égypte ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Hiéroglyphes
+            right: Égypte
+          - left: Cunéiforme
+            right: Mésopotamie
+          - left: Pharaon
+            right: Pouvoir royal au bord du Nil
+          - left: Uruk
+            right: Cité de Sumer
+    solution: |
+      Deux civilisations de fleuves, deux écritures.

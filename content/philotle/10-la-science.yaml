@@ -1,0 +1,96 @@
+id: philotle.la-science
+subject: philotle
+title: La science
+abstract: Démontrer, expérimenter, réfuter.
+order: 10
+part: Chapitre 10
+objectives:
+  - Distinguer les méthodes scientifiques.
+sections:
+  - id: deux-types
+    title: Deux types
+    kind: formule
+    body: |
+      Sciences **formelles** (démonstration : mathématiques, logique) et sciences **expérimentales** (hypothèse testée).
+  - id: la-methode-experimentale
+    title: La méthode expérimentale
+    kind: notion
+    body: |
+      **Claude Bernard** : observation, hypothèse, expérience, conclusion.
+  - id: bachelard
+    title: Bachelard
+    kind: notion
+    body: |
+      La science se construit contre des **obstacles**, dont l'opinion : elle rompt avec l'évidence première.
+  - id: popper-et-kuhn
+    title: Popper et Kuhn
+    kind: notion
+    body: |
+      La **réfutabilité** pour l'un ; des **paradigmes** qui se succèdent par révolutions pour l'autre.
+  - id: science-et-verite
+    title: Science et vérité
+    kind: piege
+    body: |
+      Une théorie est provisoire, ce qui ne la rend pas arbitraire.
+questions:
+  - id: philotle.la-science.q1
+    type: mcq
+    origin: redige
+    prompt: Qui parle d'« obstacle épistémologique » ?
+    choices:
+      - Bernard
+      - Aristote
+      - Bachelard
+    answer: 2
+    explanation: La Formation de l'esprit scientifique.
+  - id: philotle.la-science.q2
+    type: mcq
+    origin: redige
+    prompt: Les mathématiques procèdent surtout par…
+    choices:
+      - démonstration
+      - sondage
+      - observation au microscope
+    answer: 0
+    explanation: Science formelle.
+  - id: philotle.la-science.q3
+    type: mcq
+    origin: redige
+    prompt: Kuhn appelle « paradigme »…
+    choices:
+      - une erreur de calcul
+      - un cadre partagé par les savants d'une époque
+      - un appareil
+    answer: 1
+    explanation: Il change lors des révolutions.
+  - id: philotle.la-science.q4
+    type: tf
+    origin: redige
+    prompt: Une théorie réfutable est pour cela même fausse.
+    answer: false
+    explanation: Elle peut être testée et résister.
+  - id: philotle.la-science.q5
+    type: tf
+    origin: redige
+    prompt: L'expérience sert à mettre une hypothèse à l'épreuve.
+    answer: true
+    explanation: Méthode expérimentale.
+exercises:
+  - id: philotle.la-science.ex1
+    title: La démarche
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: La méthode expérimentale classique.
+        items:
+          - Observer un phénomène
+          - Formuler une hypothèse
+          - Réaliser une expérience qui la teste
+          - Conclure en conservant ou rejetant l'hypothèse
+    solution: |
+      Une boucle que l'on peut reprendre.

@@ -1,0 +1,101 @@
+id: physiquetle.ondes-et-signaux
+subject: physiquetle
+title: Ondes et signaux
+abstract: Diffraction, interférences, Doppler et niveau sonore.
+order: 8
+part: Chapitre 8
+objectives:
+  - Exploiter les phénomènes ondulatoires.
+sections:
+  - id: diffraction
+    title: Diffraction
+    kind: formule
+    body: |
+      Une ouverture de taille $a$ étale l'onde : $\theta \approx \dfrac{\lambda}{a}$.
+  - id: interferences
+    title: Interférences
+    kind: formule
+    body: |
+      Constructives si la différence de marche vaut $k\lambda$ ; destructives si elle vaut $(k+\frac12)\lambda$.
+  - id: effet-doppler
+    title: Effet Doppler
+    kind: formule
+    body: |
+      La fréquence perçue augmente quand la source se rapproche.
+  - id: niveau-sonore
+    title: Niveau sonore
+    kind: formule
+    body: |
+      $$L = 10\log\dfrac{I}{I_0}$$ avec $I_0 = 10^{-12}$ W/m².
+  - id: attenuation
+    title: Atténuation
+    kind: notion
+    body: |
+      Géométrique (distance) ou par absorption.
+questions:
+  - id: physiquetle.ondes-et-signaux.q1
+    type: mcq
+    origin: redige
+    prompt: Une ambulance qui s'approche semble émettre un son…
+    choices:
+      - plus grave
+      - identique
+      - plus aigu
+    answer: 2
+    explanation: Effet Doppler.
+  - id: physiquetle.ondes-et-signaux.q2
+    type: numeric
+    origin: redige
+    prompt: "Deux sources identiques : le niveau sonore augmente d'environ combien de dB ?"
+    answer: 3
+    unit: dB
+    explanation: 10 log 2.
+  - id: physiquetle.ondes-et-signaux.q3
+    type: mcq
+    origin: redige
+    prompt: La diffraction est plus marquée quand l'ouverture est…
+    choices:
+      - immense
+      - petite devant ou comparable à la longueur d'onde
+      - absente
+    answer: 1
+    explanation: θ ≈ λ/a.
+  - id: physiquetle.ondes-et-signaux.q4
+    type: tf
+    origin: redige
+    prompt: Multiplier l'intensité par 10 ajoute 10 dB.
+    answer: true
+    explanation: Échelle logarithmique.
+  - id: physiquetle.ondes-et-signaux.q5
+    type: mcq
+    origin: redige
+    prompt: Une différence de marche de λ/2 donne des interférences…
+    choices:
+      - destructives
+      - constructives
+      - aucune onde
+    answer: 0
+    explanation: Opposition de phase.
+exercises:
+  - id: physiquetle.ondes-et-signaux.ex1
+    title: Les décibels
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: I = 10⁻⁶ W/m² et I₀ = 10⁻¹² W/m².
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Niveau sonore : {{1}} dB
+          Avec une intensité 100 fois plus grande : {{2}} dB
+        blanks:
+          - answers:
+              - "60"
+          - answers:
+              - "80"
+    solution: |
+      $10\log(10^6) = 60$, puis $+20$ dB.

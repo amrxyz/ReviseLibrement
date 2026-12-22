@@ -1,0 +1,93 @@
+/* ───────── Deep Focus : bouton, minuteur et panneau ─────────
+   Aucune animation en boucle (voir la règle de performance) : le temps change une fois par seconde, c'est tout. */
+
+/* Le bouton : dans l'îlot du haut (ordinateur) ou la barre de titre (téléphone). */
+.dfocus-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 14px 6px 11px;
+  font: inherit;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+  box-shadow: var(--shadow-island);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+  cursor: pointer;
+  transition: background var(--dur-2), color var(--dur-2), border-color var(--dur-2);
+}
+.dfocus-trigger:hover { background: var(--glass-strong); }
+.dfocus-trigger .icon { width: 20px; height: 20px; flex: none; color: var(--blue); }
+.dfocus-trigger__time { font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+/* Pendant une séance, la couleur dit où l'on en est : bleu = on travaille, vert = on souffle. */
+.dfocus-trigger.is-work { border-color: color-mix(in oklab, var(--blue) 45%, var(--glass-edge)); }
+.dfocus-trigger.is-break, .dfocus-trigger.is-long { border-color: color-mix(in oklab, var(--green) 50%, var(--glass-edge)); }
+.dfocus-trigger.is-break .icon, .dfocus-trigger.is-long .icon { color: var(--green); }
+.dfocus-trigger.is-paused { opacity: 0.8; }
+
+/* Ordinateur : le bouton est dans l'îlot (.identity) ; sur la barre de titre mobile, il est caché. */
+.dfocus-trigger--top { display: none; }
+@media (min-width: 1000px) and (max-width: 1239px) {
+  .identity .dfocus-trigger { padding: 6px 11px; }
+  .identity .dfocus-trigger__label { display: none; }
+}
+@media (max-width: 999px) {
+  .identity .dfocus-trigger { display: none; }
+  .dfocus-trigger--top {
+    display: inline-flex;
+    pointer-events: auto;
+    min-height: 34px;
+    padding: 0 12px 0 9px;
+    gap: 6px;
+    box-shadow: 0 1px 0 var(--glass-line) inset, 0 8px 20px -14px oklch(0.2 0.05 265 / 0.7);
+  }
+  .dfocus-trigger--top .icon { width: 18px; height: 18px; }
+  .dfocus-trigger--top .dfocus-trigger__label { display: none; }
+  .topbar__side--end { justify-content: flex-end; }
+}
+
+/* Le panneau, sous le bouton. */
+.dfocus {
+  top: calc(74px + env(safe-area-inset-top));
+  right: 22px;
+  width: min(330px, calc(100vw - 28px));
+  display: grid;
+  gap: var(--s-3);
+  max-height: calc(100dvh - 90px - env(safe-area-inset-top));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+@media (min-width: 1000px) and (max-width: 1399px) { .dfocus { top: calc(var(--dock-h) + 24px + env(safe-area-inset-top)); } }
+@media (min-width: 1000px) { body.has-source-panel .dfocus { right: calc(var(--source-w) + 22px); } }
+@media (max-width: 999px) {
+  .dfocus { top: calc(54px + env(safe-area-inset-top)); right: 10px; }
+}
+.dfocus__head { display: flex; align-items: center; justify-content: space-between; }
+.dfocus__head .panel__title { margin: 0; }
+.dfocus__close { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; color: var(--ink-3); background: transparent; border: 0; border-radius: var(--r-pill); cursor: pointer; }
+.dfocus__close:hover { color: var(--ink); background: var(--glass-well); }
+.dfocus__text, .dfocus__hint { margin: 0; font-size: var(--t-sm); line-height: 1.5; }
+.dfocus__hint { font-size: var(--t-xs); }
+.dfocus__presets { width: 100%; }
+.dfocus__presets button { flex: 1; }
+.dfocus__go { width: 100%; justify-content: center; min-height: 46px; }
+
+.dfocus__phase { margin: 0; font-size: var(--t-sm); font-weight: 650; text-align: center; color: var(--blue); }
+.dfocus.is-break .dfocus__phase, .dfocus.is-long .dfocus__phase { color: var(--green); }
+.dfocus__clock { margin: 0; text-align: center; font-size: 3.1rem; line-height: 1; font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.dfocus__bar { height: 6px; border-radius: var(--r-pill); background: var(--glass-well); overflow: hidden; }
+.dfocus__bar > i { display: block; height: 100%; background: var(--blue); border-radius: inherit; }
+.dfocus.is-break .dfocus__bar > i, .dfocus.is-long .dfocus__bar > i { background: var(--green); }
+.dfocus__rounds { display: flex; justify-content: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.dfocus__rounds li { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--rule-strong); }
+.dfocus__rounds li.is-done { background: var(--blue); border-color: var(--blue); }
+.dfocus__rounds li.is-current { border-color: var(--blue); box-shadow: 0 0 0 3px color-mix(in oklab, var(--blue) 22%, transparent); }
+.dfocus__actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.dfocus__actions .btn--primary { flex: 1 1 100%; justify-content: center; min-height: 44px; }
+.dfocus__actions .btn { flex: 1 1 auto; justify-content: center; }
+.dfocus__sound { display: flex; align-items: center; gap: 10px; font-size: var(--t-xs); color: var(--ink-2); cursor: pointer; }
+.dfocus__sound input { width: 16px; height: 16px; accent-color: var(--blue); }

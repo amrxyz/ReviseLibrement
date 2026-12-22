@@ -1,0 +1,109 @@
+id: francais1re.la-grammaire-a-l-oral
+subject: francais1re
+title: La grammaire à l'oral
+abstract: La question de grammaire de l'épreuve orale.
+order: 5
+part: Chapitre 5
+objectives:
+  - Analyser une phrase complexe, une négation, une interrogation.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: notion
+    body: |
+      À l'oral, après l'explication linéaire, une question de grammaire porte sur une phrase du texte.
+  - id: les-subordonnees
+    title: Les subordonnées
+    kind: formule
+    body: |
+      Repérer le verbe conjugué de chaque proposition, le mot subordonnant, puis donner **nature et fonction**.
+  - id: la-negation
+    title: La négation
+    kind: formule
+    body: |
+      **Totale** (*ne… pas*) ou **partielle** (*ne… jamais, rien, personne*). *Ne… que* est **restrictif**.
+  - id: l-interrogation
+    title: L'interrogation
+    kind: formule
+    body: |
+      **Totale** (réponse oui / non) ou **partielle** (mot interrogatif). **Directe** ou **indirecte**.
+  - id: repondre
+    title: Répondre
+    kind: methode
+    body: |
+      Nommer, délimiter, justifier par une manipulation (remplacement, suppression, déplacement).
+  - id: que
+    title: Que
+    kind: piege
+    body: |
+      Pronom relatif (il reprend un nom) ou conjonction (il ne reprend rien).
+questions:
+  - id: francais1re.la-grammaire-a-l-oral.q1
+    type: mcq
+    origin: redige
+    prompt: "« Il ne lit que des romans » : la tournure est…"
+    choices:
+      - restrictive
+      - négative totale
+      - interrogative
+    answer: 0
+    explanation: Elle signifie « seulement ».
+  - id: francais1re.la-grammaire-a-l-oral.q2
+    type: mcq
+    origin: redige
+    prompt: « Viendras-tu ? » est une interrogation…
+    choices:
+      - partielle et indirecte
+      - totale et directe
+      - partielle et directe
+    answer: 1
+    explanation: Réponse par oui ou non.
+  - id: francais1re.la-grammaire-a-l-oral.q3
+    type: mcq
+    origin: redige
+    prompt: "« Personne n'est venu » : la négation est…"
+    choices:
+      - totale
+      - restrictive
+      - partielle
+    answer: 2
+    explanation: Elle porte sur le sujet.
+  - id: francais1re.la-grammaire-a-l-oral.q4
+    type: tf
+    origin: redige
+    prompt: « Je me demande où il va » contient une interrogation indirecte.
+    answer: true
+    explanation: Sans point d'interrogation ni inversion.
+  - id: francais1re.la-grammaire-a-l-oral.q5
+    type: mcq
+    origin: redige
+    prompt: Dans « la ville où je suis né », « où » est…
+    choices:
+      - un adverbe interrogatif
+      - un pronom relatif
+      - une conjonction
+    answer: 1
+    explanation: Il reprend « la ville ».
+exercises:
+  - id: francais1re.la-grammaire-a-l-oral.ex1
+    title: Identifier
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Nul ne le sait
+            right: Négation partielle
+          - left: Il n'a que dix ans
+            right: Tournure restrictive
+          - left: Quand pars-tu ?
+            right: Interrogation partielle
+          - left: Je crois qu'il dort
+            right: Subordonnée complétive
+    solution: |
+      Nommer précisément la construction.

@@ -1,0 +1,74 @@
+id: ses2de.comment-se-forment-les-prix
+subject: ses2de
+title: Comment se forment les prix sur un marché
+abstract: L'offre, la demande et le prix d'équilibre.
+order: 3
+part: Chapitre 3
+objectives:
+  - Expliquer la variation d'un prix.
+sections:
+  - id: le-marche
+    title: Le marché
+    kind: notion
+    body: |
+      Lieu, réel ou non, où se rencontrent l'**offre** (vendeurs) et la **demande** (acheteurs).
+  - id: les-lois
+    title: Les lois
+    kind: formule
+    body: |
+      En général, quand le prix monte, la quantité **demandée baisse** et la quantité **offerte augmente**. Le **prix d'équilibre** égalise les deux.
+  - id: les-deplacements
+    title: Les déplacements
+    kind: notion
+    body: |
+      Une hausse de la demande à tout prix fait monter le prix d'équilibre, toutes choses égales par ailleurs. Une **taxe** sur le produit tend à augmenter le prix payé et à réduire les quantités.
+questions:
+  - id: ses2de.comment-se-forment-les-prix.q1
+    type: mcq
+    origin: redige
+    prompt: Quand le prix augmente, la demande tend à…
+    choices:
+      - augmenter
+      - baisser
+      - rester nulle
+    answer: 1
+    explanation: Loi de la demande.
+  - id: ses2de.comment-se-forment-les-prix.q2
+    type: mcq
+    origin: redige
+    prompt: "Une mauvaise récolte réduit l'offre de blé : le prix tend à…"
+    choices:
+      - baisser
+      - disparaître
+      - monter
+    answer: 2
+    explanation: Offre plus rare.
+  - id: ses2de.comment-se-forment-les-prix.q3
+    type: tf
+    origin: redige
+    prompt: Au prix d'équilibre, quantité offerte et demandée sont égales.
+    answer: true
+    explanation: C'est sa définition.
+exercises:
+  - id: ses2de.comment-se-forment-les-prix.ex1
+    title: L'équilibre
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: La demande est D = 100 − 2p et l'offre O = 3p (p en euros).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Prix d'équilibre : {{1}} €
+          Quantité échangée : {{2}}
+        blanks:
+          - answers:
+              - "20"
+          - answers:
+              - "60"
+    solution: |
+      $100 - 2p = 3p$ donne $p = 20$, et $q = 60$.

@@ -1,0 +1,104 @@
+id: histgeo3e.les-espaces-productifs
+subject: histgeo3e
+title: Les espaces productifs
+abstract: Là où la France produit.
+order: 10
+part: Chapitre 10
+objectives:
+  - Identifier les différents espaces productifs.
+sections:
+  - id: les-services
+    title: Les services
+    kind: notion
+    body: |
+      Le secteur **tertiaire** emploie la grande majorité des actifs ; les métropoles concentrent les services supérieurs.
+  - id: l-industrie
+    title: L'industrie
+    kind: notion
+    body: |
+      Des régions anciennes se reconvertissent ; les **technopôles** (Sophia Antipolis, Grenoble) et les zones **portuaires** attirent les activités.
+  - id: l-agriculture
+    title: L'agriculture
+    kind: notion
+    body: |
+      Peu d'actifs mais une forte production, de plus en plus liée à l'**agroalimentaire** ; labels et agriculture biologique se développent.
+  - id: le-tourisme
+    title: Le tourisme
+    kind: notion
+    body: |
+      La France est l'une des premières destinations mondiales.
+  - id: la-mondialisation
+    title: La mondialisation
+    kind: notion
+    body: |
+      Elle favorise les espaces bien reliés.
+questions:
+  - id: histgeo3e.les-espaces-productifs.q1
+    type: mcq
+    origin: redige
+    prompt: Quel secteur emploie le plus d'actifs ?
+    choices:
+      - L'agriculture
+      - L'industrie
+      - Les services
+    answer: 2
+    explanation: Environ trois quarts des emplois.
+  - id: histgeo3e.les-espaces-productifs.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un technopôle ?
+    choices:
+      - Un espace réunissant recherche et entreprises innovantes
+      - Une ferme
+      - Un quartier ancien
+    answer: 0
+    explanation: Sophia Antipolis en est un exemple.
+  - id: histgeo3e.les-espaces-productifs.q3
+    type: tf
+    origin: redige
+    prompt: L'agriculture emploie moins de 5 % des actifs en France.
+    answer: true
+    explanation: Mais produit beaucoup.
+  - id: histgeo3e.les-espaces-productifs.q4
+    type: mcq
+    origin: redige
+    prompt: Un ZIP est…
+    choices:
+      - un quartier d'affaires
+      - une station de ski
+      - une zone industrialo-portuaire
+    answer: 2
+    explanation: Comme à Fos ou au Havre.
+  - id: histgeo3e.les-espaces-productifs.q5
+    type: mcq
+    origin: redige
+    prompt: Le tourisme relève…
+    choices:
+      - des services
+      - de l'industrie lourde
+      - de l'agriculture
+    answer: 0
+    explanation: Une activité tertiaire.
+exercises:
+  - id: histgeo3e.les-espaces-productifs.ex1
+    title: Les espaces
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Technopôle
+            right: Innovation
+          - left: Zone industrialo-portuaire
+            right: Échanges maritimes et industrie
+          - left: Vignoble
+            right: Espace agricole
+          - left: Station balnéaire
+            right: Espace touristique
+    solution: |
+      Chaque activité a ses lieux.

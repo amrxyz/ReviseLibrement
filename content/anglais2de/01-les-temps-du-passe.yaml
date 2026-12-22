@@ -1,0 +1,111 @@
+id: anglais2de.les-temps-du-passe
+subject: anglais2de
+title: Les temps du passé
+abstract: Prétérit simple, prétérit en be + -ing et present perfect.
+order: 1
+part: Chapitre 1
+objectives:
+  - Choisir le temps qui convient.
+sections:
+  - id: preterit-simple
+    title: Prétérit simple
+    kind: formule
+    body: |
+      Action passée et **datée** ou terminée : *I visited Dublin last year.*
+  - id: preterit-en-be-ing
+    title: Prétérit en be + -ing
+    kind: formule
+    body: |
+      Action **en cours** à un moment passé : *I was sleeping at midnight.*
+  - id: present-perfect
+    title: Present perfect
+    kind: formule
+    body: |
+      Lien avec le présent : *I have lost my keys.* Avec **since** et **for** : *I have lived here for two years.*
+  - id: les-marqueurs
+    title: Les marqueurs
+    kind: piege
+    body: |
+      *yesterday, ago, in 2019* → prétérit. *already, yet, ever, since* → present perfect.
+  - id: se-poser-la-question
+    title: Se poser la question
+    kind: methode
+    body: |
+      Le moment est-il précisé et terminé ?
+questions:
+  - id: anglais2de.les-temps-du-passe.q1
+    type: mcq
+    origin: redige
+    prompt: I ___ him yesterday.
+    choices:
+      - have seen
+      - saw
+      - was see
+    answer: 1
+    explanation: Moment daté.
+  - id: anglais2de.les-temps-du-passe.q2
+    type: mcq
+    origin: redige
+    prompt: She ___ here since 2020.
+    choices:
+      - lived
+      - is living
+      - has lived
+    answer: 2
+    explanation: "Depuis : present perfect."
+  - id: anglais2de.les-temps-du-passe.q3
+    type: mcq
+    origin: redige
+    prompt: While we ___ dinner, the phone rang.
+    choices:
+      - were having
+      - have had
+      - had have
+    answer: 0
+    explanation: Action en cours.
+  - id: anglais2de.les-temps-du-passe.q4
+    type: tf
+    origin: redige
+    prompt: « I have been there in 2018 » est correct.
+    answer: false
+    explanation: "Date précise : « I went there in 2018 »."
+  - id: anglais2de.les-temps-du-passe.q5
+    type: mcq
+    origin: redige
+    prompt: ___ you ever ___ sushi?
+    choices:
+      - Did / eat
+      - Are / eating
+      - Have / eaten
+    answer: 2
+    explanation: Expérience de vie.
+exercises:
+  - id: anglais2de.les-temps-du-passe.ex1
+    title: Choisir
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Two days ago, we {{1}} (go) to the museum.
+          I {{2}} snow in my life.
+          He {{3}} (read) when I came in.
+        blanks:
+          - answers:
+              - went
+          - answers:
+              - have never seen
+            options:
+              - have never seen
+              - never saw
+              - am never seeing
+          - answers:
+              - was reading
+    solution: |
+      went, have never seen, was reading.

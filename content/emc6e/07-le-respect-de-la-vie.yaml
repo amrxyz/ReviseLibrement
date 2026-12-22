@@ -1,0 +1,93 @@
+id: emc6e.le-respect-de-la-vie
+subject: emc6e
+title: Le respect de la vie privée
+abstract: Ce que chacun a le droit de garder pour soi.
+order: 7
+part: Chapitre 7
+objectives:
+  - Définir la vie privée et le droit à l'image.
+sections:
+  - id: la-vie-privee
+    title: La vie privée
+    kind: notion
+    body: |
+      Elle couvre la famille, la santé, la correspondance, les opinions, l'intimité. L'article 9 du Code civil dit que chacun a droit à son respect.
+  - id: le-droit-a-l-image
+    title: Le droit à l'image
+    kind: notion
+    body: |
+      On ne publie pas la photo ou la vidéo d'une personne **sans son accord** ; pour un mineur, l'accord des **parents** est aussi nécessaire.
+  - id: la-correspondance
+    title: La correspondance
+    kind: notion
+    body: |
+      Lire les messages d'autrui sans autorisation porte atteinte à sa vie privée.
+  - id: avant-de-publier
+    title: Avant de publier
+    kind: methode
+    body: |
+      La personne est-elle d'accord ? Cela peut-il la blesser ? Qui pourra le voir ?
+questions:
+  - id: emc6e.le-respect-de-la-vie.q1
+    type: mcq
+    origin: redige
+    prompt: Avant de publier la photo d'un camarade, il faut…
+    choices:
+      - son accord et celui de ses parents
+      - rien du tout
+      - seulement un filtre
+    answer: 0
+    explanation: C'est le droit à l'image.
+  - id: emc6e.le-respect-de-la-vie.q2
+    type: mcq
+    origin: redige
+    prompt: Lequel relève de la vie privée ?
+    choices:
+      - Les horaires du collège
+      - La santé d'une personne
+      - La date du 14 juillet
+    answer: 1
+    explanation: Une information intime.
+  - id: emc6e.le-respect-de-la-vie.q3
+    type: tf
+    origin: redige
+    prompt: On peut filmer un professeur et diffuser la vidéo sans son accord.
+    answer: false
+    explanation: Lui aussi a droit à son image.
+  - id: emc6e.le-respect-de-la-vie.q4
+    type: tf
+    origin: redige
+    prompt: Un enfant a droit au respect de sa vie privée.
+    answer: true
+    explanation: La Convention des droits de l'enfant le prévoit.
+  - id: emc6e.le-respect-de-la-vie.q5
+    type: mcq
+    origin: redige
+    prompt: Lire en cachette les messages de sa sœur, c'est…
+    choices:
+      - un droit
+      - porter atteinte à sa vie privée
+      - sans importance
+    answer: 1
+    explanation: La correspondance est protégée.
+exercises:
+  - id: emc6e.le-respect-de-la-vie.ex1
+    title: Publier ou pas ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Juge chaque situation.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Photo de paysage sans personne
+            right: Publiable
+          - left: Vidéo moqueuse d'un camarade
+            right: À ne pas publier
+          - left: Photo de groupe avec l'accord de chacun et des parents
+            right: Publiable
+    solution: |
+      La question centrale : les personnes reconnaissables ont-elles donné leur accord ?

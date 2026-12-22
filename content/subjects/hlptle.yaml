@@ -1,0 +1,15 @@
+id: hlptle
+name: Humanités, littérature et philosophie Tle (spécialité)
+short: HLP Tle
+code: HLPT
+level: Tle
+order: 615
+color: "#8c6a9e"
+summary: La recherche de soi et l'humanité en question.
+topics:
+  - Éducation, transmission et émancipation
+  - Les expressions de la sensibilité
+  - Les métamorphoses du moi
+  - Création, continuités et ruptures
+  - Histoire et violence
+  - L'humain et ses limites

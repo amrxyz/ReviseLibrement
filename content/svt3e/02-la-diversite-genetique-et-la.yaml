@@ -1,0 +1,96 @@
+id: svt3e.la-diversite-genetique-et-la
+subject: svt3e
+title: La diversité génétique et la reproduction sexuée
+abstract: Pourquoi chaque individu est unique.
+order: 2
+part: Chapitre 2
+objectives:
+  - Expliquer le brassage des chromosomes.
+sections:
+  - id: les-nombres
+    title: Les nombres
+    kind: formule
+    body: |
+      Les cellules humaines ont **23 paires** de chromosomes ; les gamètes n'en ont que **23** (un de chaque paire).
+  - id: la-formation-des-gametes
+    title: La formation des gamètes
+    kind: formule
+    body: |
+      La **méiose** répartit au hasard un chromosome de chaque paire.
+  - id: la-fecondation
+    title: La fécondation
+    kind: formule
+    body: |
+      La réunion de deux gamètes rétablit 23 paires ; le choix des deux gamètes est aussi un hasard.
+  - id: le-sexe
+    title: Le sexe
+    kind: notion
+    body: |
+      Chromosomes sexuels : **XX** chez la femme, **XY** chez l'homme ; le spermatozoïde apporte X ou Y.
+  - id: les-mutations
+    title: Les mutations
+    kind: notion
+    body: |
+      Des modifications de l'ADN créent de nouveaux **allèles**.
+questions:
+  - id: svt3e.la-diversite-genetique-et-la.q1
+    type: numeric
+    origin: redige
+    prompt: Combien de chromosomes contient un spermatozoïde humain ?
+    answer: 23
+    explanation: La moitié d'une cellule du corps.
+  - id: svt3e.la-diversite-genetique-et-la.q2
+    type: mcq
+    origin: redige
+    prompt: Les chromosomes sexuels d'un homme sont en général…
+    choices:
+      - X et Y
+      - X et X
+      - Y et Y
+    answer: 0
+    explanation: XY.
+  - id: svt3e.la-diversite-genetique-et-la.q3
+    type: mcq
+    origin: redige
+    prompt: Qui détermine le sexe génétique de l'enfant ?
+    choices:
+      - La volonté des parents
+      - Le chromosome apporté par le spermatozoïde
+      - L'alimentation
+    answer: 1
+    explanation: X ou Y.
+  - id: svt3e.la-diversite-genetique-et-la.q4
+    type: tf
+    origin: redige
+    prompt: Deux enfants des mêmes parents, hors vrais jumeaux, ont le même patrimoine génétique.
+    answer: false
+    explanation: Le hasard combine différemment.
+  - id: svt3e.la-diversite-genetique-et-la.q5
+    type: mcq
+    origin: redige
+    prompt: Une mutation peut créer…
+    choices:
+      - un nouvel allèle
+      - une nouvelle paire obligatoire
+      - un organe en un jour
+    answer: 0
+    explanation: Source de diversité.
+exercises:
+  - id: svt3e.la-diversite-genetique-et-la.ex1
+    title: De la cellule à l'individu
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Une cellule à 23 paires de chromosomes subit la méiose
+          - Des gamètes à 23 chromosomes se forment
+          - Un ovule et un spermatozoïde fusionnent
+          - La cellule-œuf possède 23 paires
+    solution: |
+      La méiose divise, la fécondation rétablit.

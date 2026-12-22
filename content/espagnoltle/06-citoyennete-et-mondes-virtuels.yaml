@@ -1,0 +1,119 @@
+id: espagnoltle.citoyennete-et-mondes-virtuels
+subject: espagnoltle
+title: Citoyenneté et mondes virtuels
+abstract: S'engager et se protéger en ligne.
+order: 6
+part: Chapitre 6
+objectives:
+  - Exprimer avantages, risques et conseils.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Réseaux sociaux, militantisme numérique, identité, cyberharcèlement.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *las redes sociales, la pantalla, el acoso, los datos, la huella digital, compartir, un bulo (fausse nouvelle)*.
+  - id: conseiller
+    title: Conseiller
+    kind: formule
+    body: |
+      *Deberías… / Es aconsejable que + subjonctif / Hay que + infinitif*.
+  - id: interdire
+    title: Interdire
+    kind: formule
+    body: |
+      *No compartas tu contraseña* (impératif négatif = subjonctif).
+  - id: debattre
+    title: Débattre
+    kind: methode
+    body: |
+      *Por un lado… por otro lado… / En definitiva…*
+questions:
+  - id: espagnoltle.citoyennete-et-mondes-virtuels.q1
+    type: mcq
+    origin: redige
+    prompt: "« Une fausse nouvelle » :"
+    choices:
+      - un bolo
+      - un bulo
+      - una bula
+    answer: 1
+    explanation: Très employé en Espagne.
+  - id: espagnoltle.citoyennete-et-mondes-virtuels.q2
+    type: mcq
+    origin: redige
+    prompt: No ___ tu contraseña. (tú)
+    choices:
+      - compartes
+      - comparte
+      - compartas
+    answer: 2
+    explanation: Impératif négatif.
+  - id: espagnoltle.citoyennete-et-mondes-virtuels.q3
+    type: mcq
+    origin: redige
+    prompt: Es aconsejable que ___ las fuentes. (vosotros)
+    choices:
+      - verifiquéis
+      - verificáis
+      - verificar
+    answer: 0
+    explanation: Subjonctif.
+  - id: espagnoltle.citoyennete-et-mondes-virtuels.q4
+    type: tf
+    origin: redige
+    prompt: « La huella digital » désigne aussi les traces laissées en ligne.
+    answer: true
+    explanation: Et l'empreinte du doigt.
+  - id: espagnoltle.citoyennete-et-mondes-virtuels.q5
+    type: mcq
+    origin: redige
+    prompt: "« Le harcèlement » :"
+    choices:
+      - el acceso
+      - el aviso
+      - el acoso
+    answer: 2
+    explanation: Ciberacoso.
+exercises:
+  - id: espagnoltle.citoyennete-et-mondes-virtuels.ex1
+    title: Conseils
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Hay que {{1}} los datos personales.
+          No {{2}} fotos sin permiso.
+          Deberías {{3}} antes de compartir.
+        blanks:
+          - answers:
+              - proteger
+            options:
+              - proteger
+              - protejas
+              - protege
+          - answers:
+              - publiques
+            options:
+              - publiques
+              - publicas
+              - publica
+          - answers:
+              - pensar
+            options:
+              - pensar
+              - pienses
+              - piensas
+    solution: |
+      proteger, publiques, pensar.

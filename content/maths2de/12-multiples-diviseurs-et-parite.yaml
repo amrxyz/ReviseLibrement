@@ -1,0 +1,102 @@
+id: maths2de.multiples-diviseurs-et-parite
+subject: maths2de
+title: Multiples, diviseurs et parité
+abstract: Raisonner sur les entiers.
+order: 12
+part: Chapitre 12
+objectives:
+  - Démontrer des propriétés simples.
+sections:
+  - id: definitions
+    title: Définitions
+    kind: formule
+    body: |
+      $a$ est un **multiple** de $b$ s'il existe un entier $k$ avec $a = kb$.
+  - id: parite
+    title: Parité
+    kind: formule
+    body: |
+      Pair : $2k$. Impair : $2k + 1$.
+  - id: proprietes
+    title: Propriétés
+    kind: formule
+    body: |
+      La somme de deux multiples de $a$ est un multiple de $a$. Le carré d'un impair est impair.
+  - id: demontrer
+    title: Démontrer
+    kind: methode
+    body: |
+      Écrire les nombres avec des lettres, calculer, puis **mettre en facteur**.
+  - id: exemple
+    title: Exemple
+    kind: exemple
+    body: |
+      $(2k+1) + (2m+1) = 2(k+m+1)$ : la somme de deux impairs est paire.
+questions:
+  - id: maths2de.multiples-diviseurs-et-parite.q1
+    type: mcq
+    origin: redige
+    prompt: La somme de deux nombres impairs est…
+    choices:
+      - impaire
+      - paire
+      - tantôt l'un, tantôt l'autre
+    answer: 1
+    explanation: 2(k + m + 1).
+  - id: maths2de.multiples-diviseurs-et-parite.q2
+    type: mcq
+    origin: redige
+    prompt: Un nombre impair s'écrit…
+    choices:
+      - 2k
+      - k + 1
+      - 2k + 1
+    answer: 2
+    explanation: Avec k entier.
+  - id: maths2de.multiples-diviseurs-et-parite.q3
+    type: tf
+    origin: redige
+    prompt: 91 est un multiple de 7.
+    answer: true
+    explanation: 7 × 13.
+  - id: maths2de.multiples-diviseurs-et-parite.q4
+    type: mcq
+    origin: redige
+    prompt: Le produit de deux entiers consécutifs est toujours…
+    choices:
+      - impair
+      - pair
+      - premier
+    answer: 1
+    explanation: L'un des deux est pair.
+  - id: maths2de.multiples-diviseurs-et-parite.q5
+    type: tf
+    origin: redige
+    prompt: La somme de deux multiples de 5 est un multiple de 5.
+    answer: true
+    explanation: 5k + 5m = 5(k + m).
+exercises:
+  - id: maths2de.multiples-diviseurs-et-parite.ex1
+    title: Trois entiers consécutifs
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: La somme n + (n + 1) + (n + 2) est toujours un multiple d'un même nombre.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          La somme vaut {{1}} × (n + {{2}}).
+          Pour n = 10, elle vaut {{3}}.
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "1"
+          - answers:
+              - "33"
+    solution: |
+      $3n + 3 = 3(n+1)$ : c'est un multiple de 3.

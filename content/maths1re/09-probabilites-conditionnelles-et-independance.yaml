@@ -1,0 +1,108 @@
+id: maths1re.probabilites-conditionnelles-et-independance
+subject: maths1re
+title: Probabilités conditionnelles et indépendance
+abstract: Arbres, probabilités totales et indépendance.
+order: 9
+part: Chapitre 9
+objectives:
+  - Appliquer la formule des probabilités totales.
+  - Tester l'indépendance.
+sections:
+  - id: conditionnement
+    title: Conditionnement
+    kind: formule
+    body: |
+      $$P_A(B) = \dfrac{P(A \cap B)}{P(A)}$$
+  - id: probabilites-totales
+    title: Probabilités totales
+    kind: formule
+    body: |
+      $$P(B) = P(A)\,P_A(B) + P(\bar{A})\,P_{\bar{A}}(B)$$
+  - id: independance
+    title: Indépendance
+    kind: formule
+    body: |
+      $A$ et $B$ sont indépendants si $P(A \cap B) = P(A)\,P(B)$.
+  - id: epreuves-repetees
+    title: Épreuves répétées
+    kind: formule
+    body: |
+      Pour des épreuves de Bernoulli identiques et indépendantes (au plus 4), un arbre permet le calcul.
+  - id: inverser
+    title: Inverser
+    kind: methode
+    body: |
+      $P_B(A) = \dfrac{P(A \cap B)}{P(B)}$ : attention aux « faux positifs ».
+  - id: independant-n-est-pas-incompatible
+    title: Indépendant n'est pas incompatible
+    kind: piege
+    body: |
+      Incompatibles : $P(A \cap B) = 0$.
+questions:
+  - id: maths1re.probabilites-conditionnelles-et-independance.q1
+    type: numeric
+    origin: redige
+    prompt: "P(A) = 0,5 et P(B) = 0,4, A et B indépendants : P(A ∩ B) ="
+    answer: 0.2
+    explanation: Produit.
+  - id: maths1re.probabilites-conditionnelles-et-independance.q2
+    type: mcq
+    origin: redige
+    prompt: Si A et B sont indépendants, P_A(B) vaut…
+    choices:
+      - P(A)
+      - P(B)
+      - "0"
+    answer: 1
+    explanation: La connaissance de A ne change rien.
+  - id: maths1re.probabilites-conditionnelles-et-independance.q3
+    type: tf
+    origin: redige
+    prompt: Deux événements incompatibles de probabilités non nulles sont indépendants.
+    answer: false
+    explanation: P(A ∩ B) = 0 ≠ P(A)P(B).
+  - id: maths1re.probabilites-conditionnelles-et-independance.q4
+    type: mcq
+    origin: redige
+    prompt: La formule des probabilités totales sert à…
+    choices:
+      - calculer P(B) à partir d'une partition
+      - inverser une dérivée
+      - compter des droites
+    answer: 0
+    explanation: On additionne les chemins.
+  - id: maths1re.probabilites-conditionnelles-et-independance.q5
+    type: numeric
+    origin: redige
+    prompt: On lance deux fois une pièce équilibrée. Probabilité d'obtenir deux fois pile ?
+    answer: 0.25
+    explanation: 0,5 × 0,5.
+exercises:
+  - id: maths1re.probabilites-conditionnelles-et-independance.ex1
+    title: Le dépistage
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 10
+    statement: 1 % d'une population est malade. Le test est positif pour 90 % des malades et pour 5 % des non-malades.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          P(malade et positif) = {{1}}
+          P(positif) = {{2}}
+          Probabilité d'être malade sachant positif, arrondie au centième : {{3}}
+        blanks:
+          - answers:
+              - 0,009
+              - "0.009"
+          - answers:
+              - 0,0585
+              - "0.0585"
+          - answers:
+              - 0,15
+              - "0.15"
+    solution: |
+      $0{,}01 \times 0{,}9 = 0{,}009$ ; $0{,}009 + 0{,}99 \times 0{,}05 = 0{,}0585$ ; $\dfrac{0{,}009}{0{,}0585} \approx 0{,}15$.

@@ -1,0 +1,115 @@
+id: francais5e.l-attribut-du-sujet
+subject: francais5e
+title: L'attribut du sujet
+abstract: Le mot qui caractérise le sujet à travers un verbe d'état.
+order: 4
+part: Chapitre 4
+objectives:
+  - Reconnaître un attribut du sujet.
+  - L'accorder.
+sections:
+  - id: les-verbes-d-etat
+    title: Les verbes d'état
+    kind: notion
+    body: |
+      *être, paraître, sembler, devenir, rester, demeurer, avoir l'air.*
+  - id: l-attribut
+    title: L'attribut
+    kind: formule
+    body: |
+      Il donne une qualité ou une identité au **sujet** : *Elle est **médecin**. Ils semblent **heureux**.*
+  - id: l-accord
+    title: L'accord
+    kind: formule
+    body: |
+      L'adjectif attribut s'accorde avec le sujet : *La nuit devient **noire**.*
+  - id: attribut-ou-cod
+    title: Attribut ou COD ?
+    kind: piege
+    body: |
+      *Il devient un héros* (attribut : il = un héros) ; *il rencontre un héros* (COD : ce sont deux personnes).
+questions:
+  - id: francais5e.l-attribut-du-sujet.q1
+    type: mcq
+    origin: redige
+    prompt: Dans « Ces fleurs sont magnifiques », « magnifiques » est…
+    choices:
+      - attribut du sujet
+      - COD
+      - complément de phrase
+    answer: 0
+    explanation: Après le verbe être.
+  - id: francais5e.l-attribut-du-sujet.q2
+    type: mcq
+    origin: redige
+    prompt: Lequel est un verbe d'état ?
+    choices:
+      - manger
+      - sembler
+      - courir
+    answer: 1
+    explanation: Il introduit un attribut.
+  - id: francais5e.l-attribut-du-sujet.q3
+    type: mcq
+    origin: redige
+    prompt: « Mes sœurs restent ___. » (calme)
+    choices:
+      - calme
+      - calment
+      - calmes
+    answer: 2
+    explanation: Accord au pluriel.
+  - id: francais5e.l-attribut-du-sujet.q4
+    type: tf
+    origin: redige
+    prompt: Dans « Il voit un oiseau », « un oiseau » est attribut du sujet.
+    answer: false
+    explanation: "C'est un COD : voir n'est pas un verbe d'état."
+  - id: francais5e.l-attribut-du-sujet.q5
+    type: mcq
+    origin: redige
+    prompt: « La mer paraît ___. » (agité)
+    choices:
+      - agité
+      - agitée
+      - agitées
+    answer: 1
+    explanation: Féminin singulier.
+exercises:
+  - id: francais5e.l-attribut-du-sujet.ex1
+    title: Accorde l'attribut
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Choisis la forme correcte.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Ces garçons sont {{1}}.
+          La route semblait {{2}}.
+          Les voisines sont devenues {{3}}.
+        blanks:
+          - answers:
+              - curieux
+            options:
+              - curieux
+              - curieuses
+              - curieu
+          - answers:
+              - longue
+            options:
+              - longue
+              - long
+              - longs
+          - answers:
+              - amies
+            options:
+              - amies
+              - amis
+              - amie
+    solution: |
+      curieux, longue, amies.

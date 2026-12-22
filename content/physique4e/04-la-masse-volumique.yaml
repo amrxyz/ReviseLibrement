@@ -1,0 +1,98 @@
+id: physique4e.la-masse-volumique
+subject: physique4e
+title: La masse volumique
+abstract: Ce que pèse un certain volume de matière.
+order: 4
+part: Chapitre 4
+objectives:
+  - Calculer une masse volumique.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      $$\rho = \dfrac{m}{V}$$
+      en kg/m³ ou en g/cm³.
+  - id: reperes
+    title: Repères
+    kind: exemple
+    body: |
+      Eau : 1 g/cm³ (1000 kg/m³) ; glace : environ 0,92 g/cm³ ; fer : environ 7,9 g/cm³.
+  - id: flotter
+    title: Flotter
+    kind: notion
+    body: |
+      Un solide plein moins dense que l'eau **flotte**.
+  - id: identifier
+    title: Identifier
+    kind: methode
+    body: |
+      La masse volumique aide à reconnaître une substance.
+questions:
+  - id: physique4e.la-masse-volumique.q1
+    type: numeric
+    origin: redige
+    prompt: 54 g occupent 20 cm³. Masse volumique en g/cm³ ?
+    answer: 2.7
+    unit: g/cm³
+    explanation: 54 ÷ 20.
+  - id: physique4e.la-masse-volumique.q2
+    type: tf
+    origin: redige
+    prompt: La glace flotte sur l'eau liquide.
+    answer: true
+    explanation: Elle est moins dense.
+  - id: physique4e.la-masse-volumique.q3
+    type: mcq
+    origin: redige
+    prompt: 1 g/cm³ équivaut à…
+    choices:
+      - 1 kg/m³
+      - 1000 kg/m³
+      - 100 kg/m³
+    answer: 1
+    explanation: Il y a un million de cm³ par m³.
+  - id: physique4e.la-masse-volumique.q4
+    type: mcq
+    origin: redige
+    prompt: Un objet de masse volumique 7,9 g/cm³ plongé dans l'eau…
+    choices:
+      - flotte
+      - se dissout forcément
+      - coule
+    answer: 2
+    explanation: Plus dense que l'eau.
+  - id: physique4e.la-masse-volumique.q5
+    type: tf
+    origin: redige
+    prompt: La masse volumique dépend de la taille de l'échantillon.
+    answer: false
+    explanation: Elle caractérise la substance.
+exercises:
+  - id: physique4e.la-masse-volumique.ex1
+    title: Le métal mystère
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Un bloc de 50 cm³ a une masse de 395 g.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Masse volumique : {{1}} g/cm³
+          Il s'agit probablement de {{2}}.
+        blanks:
+          - answers:
+              - 7,9
+              - "7.9"
+          - answers:
+              - fer
+            options:
+              - fer
+              - glace
+              - eau
+    solution: |
+      $395 \div 50 = 7{,}9$ g/cm³ : c'est la valeur du fer.

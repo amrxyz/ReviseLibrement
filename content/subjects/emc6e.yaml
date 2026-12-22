@@ -1,0 +1,18 @@
+id: emc6e
+name: Enseignement moral et civique 6e
+short: EMC 6e
+code: EMC6
+level: 6e
+order: 3
+color: "#8a7b5a"
+summary: Respecter autrui, les droits et les règles.
+topics:
+  - Les droits de l'enfant
+  - La représentation et les délégués
+  - L'intérêt général
+  - La règle et le droit
+  - La laïcité à l'École
+  - Le harcèlement
+  - Le respect de la vie privée
+  - Les données personnelles et la réputation en ligne
+  - Les symboles de la République

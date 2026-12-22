@@ -1,0 +1,102 @@
+id: physique2de.transformations-physiques-chimiques-et-nucleaires
+subject: physique2de
+title: Transformations physiques, chimiques et nucléaires
+abstract: Trois types de changements de la matière.
+order: 5
+part: Chapitre 5
+objectives:
+  - Classer une transformation et écrire son équation.
+sections:
+  - id: physique
+    title: Physique
+    kind: formule
+    body: |
+      Changement d'**état** : les espèces restent les mêmes. Fusion, solidification, vaporisation, liquéfaction, sublimation.
+  - id: chimique
+    title: Chimique
+    kind: formule
+    body: |
+      Des **réactifs** donnent des **produits** ; conservation des **éléments** et de la charge.
+  - id: nucleaire
+    title: Nucléaire
+    kind: formule
+    body: |
+      Les **noyaux** changent ; de nouveaux éléments peuvent apparaître : fission, fusion, désintégration.
+  - id: energie
+    title: Énergie
+    kind: formule
+    body: |
+      **Endothermique** (absorbe) ou **exothermique** (libère).
+  - id: le-reactif-limitant
+    title: Le réactif limitant
+    kind: notion
+    body: |
+      Celui qui est consommé en premier arrête la réaction.
+questions:
+  - id: physique2de.transformations-physiques-chimiques-et-nucleaires.q1
+    type: mcq
+    origin: redige
+    prompt: La fusion de la glace est une transformation…
+    choices:
+      - chimique
+      - physique
+      - nucléaire
+    answer: 1
+    explanation: L'eau reste de l'eau.
+  - id: physique2de.transformations-physiques-chimiques-et-nucleaires.q2
+    type: mcq
+    origin: redige
+    prompt: Dans le Soleil se produit surtout…
+    choices:
+      - la combustion
+      - la fusion de la glace
+      - la fusion nucléaire
+    answer: 2
+    explanation: De l'hydrogène en hélium.
+  - id: physique2de.transformations-physiques-chimiques-et-nucleaires.q3
+    type: mcq
+    origin: redige
+    prompt: La vaporisation est…
+    choices:
+      - endothermique
+      - exothermique
+      - sans échange d'énergie
+    answer: 0
+    explanation: Il faut chauffer.
+  - id: physique2de.transformations-physiques-chimiques-et-nucleaires.q4
+    type: tf
+    origin: redige
+    prompt: Au cours d'une transformation chimique, les éléments se conservent.
+    answer: true
+    explanation: Contrairement au nucléaire.
+  - id: physique2de.transformations-physiques-chimiques-et-nucleaires.q5
+    type: mcq
+    origin: redige
+    prompt: Le réactif qui disparaît le premier est le réactif…
+    choices:
+      - catalyseur
+      - spectateur
+      - limitant
+    answer: 2
+    explanation: Il fixe la fin de la réaction.
+exercises:
+  - id: physique2de.transformations-physiques-chimiques-et-nucleaires.ex1
+    title: Classer
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Eau qui bout
+            right: Transformation physique
+          - left: Bois qui brûle
+            right: Transformation chimique
+          - left: Uranium qui se scinde
+            right: Transformation nucléaire
+    solution: |
+      On regarde ce qui change : l'état, les espèces ou les noyaux.

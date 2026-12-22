@@ -1,0 +1,97 @@
+id: maths5e.le-parallelogramme
+subject: maths5e
+title: Le parallélogramme
+abstract: Définition et propriétés.
+order: 7
+part: Chapitre 7
+objectives:
+  - Reconnaître et utiliser un parallélogramme.
+sections:
+  - id: definition
+    title: Définition
+    kind: notion
+    body: |
+      Un **parallélogramme** est un quadrilatère dont les côtés opposés sont **parallèles**.
+  - id: proprietes
+    title: Propriétés
+    kind: formule
+    body: |
+      - Les côtés opposés ont la même longueur.
+      - Les diagonales se coupent en leur **milieu**.
+      - Les angles opposés sont égaux ; deux angles consécutifs ont une somme de 180°.
+  - id: cas-particuliers
+    title: Cas particuliers
+    kind: notion
+    body: |
+      **Rectangle** (4 angles droits), **losange** (4 côtés égaux), **carré** (les deux à la fois).
+  - id: demontrer
+    title: Démontrer
+    kind: methode
+    body: |
+      Un quadrilatère dont les diagonales ont le même milieu est un parallélogramme.
+questions:
+  - id: maths5e.le-parallelogramme.q1
+    type: tf
+    origin: redige
+    prompt: Dans un parallélogramme, les diagonales se coupent en leur milieu.
+    answer: true
+    explanation: C'est aussi un moyen de le reconnaître.
+  - id: maths5e.le-parallelogramme.q2
+    type: numeric
+    origin: redige
+    prompt: Un angle d'un parallélogramme mesure 70°. L'angle consécutif mesure, en degrés…
+    answer: 110
+    unit: °
+    explanation: 180 − 70.
+  - id: maths5e.le-parallelogramme.q3
+    type: mcq
+    origin: redige
+    prompt: Un losange a…
+    choices:
+      - quatre côtés égaux
+      - quatre angles droits forcément
+      - aucun côté parallèle
+    answer: 0
+    explanation: C'est sa définition.
+  - id: maths5e.le-parallelogramme.q4
+    type: tf
+    origin: redige
+    prompt: Tout rectangle est un parallélogramme.
+    answer: true
+    explanation: Ses côtés opposés sont parallèles.
+  - id: maths5e.le-parallelogramme.q5
+    type: mcq
+    origin: redige
+    prompt: Les diagonales d'un rectangle sont…
+    choices:
+      - perpendiculaires forcément
+      - parallèles
+      - de même longueur
+    answer: 2
+    explanation: Et se coupent en leur milieu.
+exercises:
+  - id: maths5e.le-parallelogramme.ex1
+    title: Les côtés
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: ABCD est un parallélogramme avec AB = 6 cm et BC = 4 cm.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          CD = {{1}} cm
+          AD = {{2}} cm
+          Périmètre = {{3}} cm
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - "4"
+          - answers:
+              - "20"
+    solution: |
+      Les côtés opposés sont égaux, donc le périmètre vaut $2 \times (6 + 4) = 20$ cm.

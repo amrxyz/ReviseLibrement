@@ -1,0 +1,15 @@
+id: emc1re
+name: Enseignement moral et civique 1re
+short: EMC 1re
+code: EMC1
+level: 1re
+order: 503
+color: "#8a7b5a"
+summary: La société et les liens entre citoyens.
+topics:
+  - Les valeurs de la République et la cohésion sociale
+  - La laïcité
+  - La fraternité et la solidarité
+  - La lutte contre le racisme et les discriminations
+  - Les engagements
+  - L'information et le débat démocratique

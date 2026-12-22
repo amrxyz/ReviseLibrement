@@ -1,0 +1,94 @@
+id: emc6e.la-regle-et-le-droit
+subject: emc6e
+title: La règle et le droit
+abstract: Pourquoi des règles, et qui les fait respecter.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer à quoi sert une règle.
+  - Distinguer le règlement et la loi.
+sections:
+  - id: a-quoi-sert-une-regle
+    title: À quoi sert une règle ?
+    kind: notion
+    body: |
+      Elle permet de **vivre ensemble** : elle protège, organise et donne les mêmes droits et devoirs à chacun.
+  - id: reglement-et-loi
+    title: Règlement et loi
+    kind: notion
+    body: |
+      Le **règlement intérieur** s'applique au collège. La **loi**, votée par le **Parlement**, s'applique à tous en France.
+  - id: droits-et-devoirs
+    title: Droits et devoirs
+    kind: notion
+    body: |
+      Le droit à la sécurité a pour contrepartie le devoir de ne pas mettre les autres en danger.
+  - id: la-sanction
+    title: La sanction
+    kind: notion
+    body: |
+      Elle doit être **prévue** par la règle, **proportionnée** à la faute, et l'élève doit pouvoir **s'expliquer**.
+questions:
+  - id: emc6e.la-regle-et-le-droit.q1
+    type: mcq
+    origin: redige
+    prompt: Qui vote la loi en France ?
+    choices:
+      - Le Parlement
+      - Le principal du collège
+      - La police
+    answer: 0
+    explanation: Assemblée nationale et Sénat.
+  - id: emc6e.la-regle-et-le-droit.q2
+    type: mcq
+    origin: redige
+    prompt: Le règlement intérieur s'applique…
+    choices:
+      - à tous les pays
+      - au collège
+      - seulement aux adultes
+    answer: 1
+    explanation: C'est la règle de l'établissement.
+  - id: emc6e.la-regle-et-le-droit.q3
+    type: tf
+    origin: redige
+    prompt: Une sanction peut être décidée sans que l'élève puisse s'expliquer.
+    answer: false
+    explanation: Il doit pouvoir donner sa version.
+  - id: emc6e.la-regle-et-le-droit.q4
+    type: mcq
+    origin: redige
+    prompt: Une sanction proportionnée est…
+    choices:
+      - adaptée à la gravité de la faute
+      - toujours la plus forte
+      - la même pour tout
+    answer: 0
+    explanation: Ni trop, ni trop peu.
+  - id: emc6e.la-regle-et-le-droit.q5
+    type: tf
+    origin: redige
+    prompt: Le règlement du collège peut contredire la loi.
+    answer: false
+    explanation: Il doit la respecter.
+exercises:
+  - id: emc6e.la-regle-et-le-droit.ex1
+    title: Loi ou règlement ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Carnet de correspondance obligatoire
+            right: Règlement intérieur
+          - left: Interdiction du vol
+            right: Loi
+          - left: Horaires d'entrée du collège
+            right: Règlement intérieur
+    solution: |
+      La loi vaut pour tous ; le règlement, dans l'établissement.

@@ -1,0 +1,91 @@
+id: physique4e.la-lumiere
+subject: physique4e
+title: La lumière
+abstract: Vitesse, couleurs et grandes distances.
+order: 6
+part: Chapitre 6
+objectives:
+  - Expliquer les couleurs et calculer une durée de trajet.
+sections:
+  - id: la-vitesse
+    title: La vitesse
+    kind: formule
+    body: |
+      Dans le vide : environ $3 \times 10^8$ m/s, soit 300 000 km/s.
+  - id: la-lumiere-blanche
+    title: La lumière blanche
+    kind: notion
+    body: |
+      Un **prisme** la décompose en un **spectre** de couleurs, comme l'arc-en-ciel.
+  - id: les-couleurs
+    title: Les couleurs
+    kind: notion
+    body: |
+      En lumière, les trois couleurs primaires sont le **rouge**, le **vert** et le **bleu**.
+  - id: la-couleur-d-un-objet
+    title: La couleur d'un objet
+    kind: notion
+    body: |
+      Il diffuse certaines couleurs et absorbe les autres.
+questions:
+  - id: physique4e.la-lumiere.q1
+    type: mcq
+    origin: redige
+    prompt: Que fait un prisme à la lumière blanche ?
+    choices:
+      - Il la détruit
+      - Il la rend noire
+      - Il la décompose en plusieurs couleurs
+    answer: 2
+    explanation: On obtient un spectre.
+  - id: physique4e.la-lumiere.q2
+    type: mcq
+    origin: redige
+    prompt: Les couleurs primaires de la lumière sont…
+    choices:
+      - rouge, vert, bleu
+      - rouge, jaune, marron
+      - noir, blanc, gris
+    answer: 0
+    explanation: Celles des écrans.
+  - id: physique4e.la-lumiere.q3
+    type: numeric
+    origin: redige
+    prompt: La lumière parcourt 300 000 km en combien de secondes ?
+    answer: 1
+    explanation: Par définition de sa vitesse.
+  - id: physique4e.la-lumiere.q4
+    type: tf
+    origin: redige
+    prompt: Un objet noir absorbe presque toute la lumière reçue.
+    answer: true
+    explanation: Il en renvoie très peu.
+  - id: physique4e.la-lumiere.q5
+    type: tf
+    origin: redige
+    prompt: La lumière va moins vite que le son.
+    answer: false
+    explanation: Bien plus vite.
+exercises:
+  - id: physique4e.la-lumiere.ex1
+    title: Du Soleil à la Terre
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Le Soleil est à environ 150 000 000 km.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Durée du trajet de la lumière : {{1}} s
+          Soit environ {{2}} minutes.
+        blanks:
+          - answers:
+              - "500"
+          - answers:
+              - "8"
+    solution: |
+      $150\,000\,000 \div 300\,000 = 500$ s, un peu plus de 8 minutes.

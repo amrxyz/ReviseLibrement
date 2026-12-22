@@ -1,0 +1,105 @@
+id: francais2de.le-roman-et-le-recit
+subject: francais2de
+title: Le roman et le récit
+abstract: Narrateur, personnage et mouvements du XVIIIe au XXIe siècle.
+order: 3
+part: Chapitre 3
+objectives:
+  - Analyser la narration.
+  - Situer les mouvements romanesques.
+sections:
+  - id: qui-raconte
+    title: Qui raconte ?
+    kind: formule
+    body: |
+      L'**auteur** écrit ; le **narrateur** raconte ; le **personnage** agit.
+  - id: la-focalisation
+    title: La focalisation
+    kind: formule
+    body: |
+      **Interne** (par un personnage), **externe** (de l'extérieur), **zéro** ou omnisciente.
+  - id: le-temps-du-recit
+    title: Le temps du récit
+    kind: formule
+    body: |
+      **Scène** (dialogue, temps presque réel), **sommaire** (résumé), **ellipse** (saut), **pause** (description), **analepse** (retour en arrière), **prolepse** (anticipation).
+  - id: des-mouvements
+    title: Des mouvements
+    kind: notion
+    body: |
+      **Romantisme**, **réalisme** (Balzac, Flaubert), **naturalisme** (Zola) ; au XXe siècle, le roman de l'absurde (Camus) et le **Nouveau Roman**.
+  - id: le-personnage
+    title: Le personnage
+    kind: methode
+    body: |
+      Portrait, paroles, actes, pensées : que nous dit-il de la société ?
+questions:
+  - id: francais2de.le-roman-et-le-recit.q1
+    type: mcq
+    origin: redige
+    prompt: Un retour en arrière dans un récit est…
+    choices:
+      - une prolepse
+      - une analepse
+      - une ellipse
+    answer: 1
+    explanation: La prolepse anticipe.
+  - id: francais2de.le-roman-et-le-recit.q2
+    type: mcq
+    origin: redige
+    prompt: Sauter plusieurs années sans les raconter est…
+    choices:
+      - une scène
+      - une pause
+      - une ellipse
+    answer: 2
+    explanation: « Dix ans passèrent » est plutôt un sommaire très bref.
+  - id: francais2de.le-roman-et-le-recit.q3
+    type: mcq
+    origin: redige
+    prompt: Une focalisation interne montre les faits…
+    choices:
+      - à travers un personnage
+      - comme une caméra
+      - en sachant tout
+    answer: 0
+    explanation: On partage sa perception.
+  - id: francais2de.le-roman-et-le-recit.q4
+    type: tf
+    origin: redige
+    prompt: Le narrateur et l'auteur sont toujours la même personne.
+    answer: false
+    explanation: Le narrateur est une voix construite.
+  - id: francais2de.le-roman-et-le-recit.q5
+    type: mcq
+    origin: redige
+    prompt: Quel romancier est lié au naturalisme ?
+    choices:
+      - Stendhal seulement
+      - Proust
+      - Zola
+    answer: 2
+    explanation: Les Rougon-Macquart.
+exercises:
+  - id: francais2de.le-roman-et-le-recit.ex1
+    title: Le temps du récit
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Un long dialogue
+            right: Scène
+          - left: Trois années résumées en une phrase
+            right: Sommaire
+          - left: La description d'un salon
+            right: Pause
+          - left: « Il devait le regretter vingt ans plus tard »
+            right: Prolepse
+    solution: |
+      Le romancier accélère, ralentit ou déplace le temps.

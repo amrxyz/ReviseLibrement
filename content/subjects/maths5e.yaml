@@ -1,0 +1,25 @@
+id: maths5e
+name: Mathématiques 5e
+short: Maths 5e
+code: MA5
+level: 5e
+order: 101
+color: "#4c78c2"
+summary: Nombres relatifs, fractions, calcul littéral, géométrie.
+topics:
+  - Les nombres relatifs
+  - Les priorités opératoires
+  - "Les fractions : comparer et additionner"
+  - Le calcul littéral
+  - La proportionnalité et les pourcentages
+  - Les triangles
+  - Le parallélogramme
+  - La symétrie centrale
+  - Aires et volumes
+  - Statistiques
+  - Les probabilités
+  - Algorithmique et programmation
+  - Les puissances
+  - Les premières équations
+  - Multiples et diviseurs
+  - Les angles

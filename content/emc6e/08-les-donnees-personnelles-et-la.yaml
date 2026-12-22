@@ -1,0 +1,94 @@
+id: emc6e.les-donnees-personnelles-et-la
+subject: emc6e
+title: Les données personnelles et la réputation en ligne
+abstract: Protéger ses informations et ses traces sur internet.
+order: 8
+part: Chapitre 8
+objectives:
+  - Reconnaître une donnée personnelle.
+  - Adopter de bons réflexes numériques.
+sections:
+  - id: une-donnee-personnelle
+    title: Une donnée personnelle
+    kind: notion
+    body: |
+      Toute information qui permet d'**identifier** une personne : nom, adresse, numéro de téléphone, photo, localisation.
+  - id: les-traces
+    title: Les traces
+    kind: notion
+    body: |
+      Ce qu'on publie peut être copié et rester longtemps : cela forme la **réputation en ligne**.
+  - id: des-droits
+    title: Des droits
+    kind: notion
+    body: |
+      En France, la **CNIL** protège les données. Avant **15 ans**, l'accord d'un parent est nécessaire, avec celui de l'enfant, pour qu'un service en ligne traite ses données sur la base du consentement.
+  - id: se-proteger
+    title: Se protéger
+    kind: methode
+    body: |
+      Mot de passe long et unique, compte en privé, ne pas donner son adresse, réfléchir avant de publier.
+questions:
+  - id: emc6e.les-donnees-personnelles-et-la.q1
+    type: mcq
+    origin: redige
+    prompt: Laquelle est une donnée personnelle ?
+    choices:
+      - La hauteur de la tour Eiffel
+      - Mon adresse
+      - La date de la Révolution
+    answer: 1
+    explanation: Elle permet de m'identifier.
+  - id: emc6e.les-donnees-personnelles-et-la.q2
+    type: mcq
+    origin: redige
+    prompt: Quel organisme protège les données en France ?
+    choices:
+      - La SNCF
+      - L'INSEE
+      - La CNIL
+    answer: 2
+    explanation: Commission nationale de l'informatique et des libertés.
+  - id: emc6e.les-donnees-personnelles-et-la.q3
+    type: tf
+    origin: redige
+    prompt: Une photo supprimée disparaît toujours partout.
+    answer: false
+    explanation: Elle a pu être copiée.
+  - id: emc6e.les-donnees-personnelles-et-la.q4
+    type: mcq
+    origin: redige
+    prompt: Un bon mot de passe est…
+    choices:
+      - le même partout
+      - long et différent pour chaque service
+      - ta date de naissance
+    answer: 1
+    explanation: Difficile à deviner.
+  - id: emc6e.les-donnees-personnelles-et-la.q5
+    type: tf
+    origin: redige
+    prompt: On peut donner son mot de passe à un ami de confiance.
+    answer: false
+    explanation: Il reste secret, sauf pour les parents si on le décide avec eux.
+exercises:
+  - id: emc6e.les-donnees-personnelles-et-la.ex1
+    title: Bon ou mauvais réflexe ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Mettre son compte en privé
+            right: Bon réflexe
+          - left: Publier son adresse
+            right: Mauvais réflexe
+          - left: Utiliser un mot de passe unique
+            right: Bon réflexe
+    solution: |
+      Moins on expose, mieux on se protège.

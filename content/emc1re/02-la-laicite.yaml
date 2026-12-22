@@ -1,0 +1,100 @@
+id: emc1re.la-laicite
+subject: emc1re
+title: La laïcité
+abstract: Liberté de conscience et neutralité de l'État.
+order: 2
+part: Chapitre 2
+objectives:
+  - Appliquer le principe de laïcité à des situations.
+sections:
+  - id: la-loi-de-1905
+    title: La loi de 1905
+    kind: formule
+    body: |
+      Elle assure la **liberté de conscience** et le libre exercice des cultes (article 1) ; la République ne reconnaît, ne salarie ni ne subventionne aucun culte (article 2).
+  - id: qui-est-neutre
+    title: Qui est neutre ?
+    kind: formule
+    body: |
+      L'**État et ses agents**. Les usagers gardent leur liberté, dans les limites de la loi.
+  - id: a-l-ecole
+    title: À l'école
+    kind: notion
+    body: |
+      La loi de **2004** interdit les signes religieux **ostensibles** aux élèves des écoles, collèges et lycées publics.
+  - id: dans-le-debat
+    title: Dans le débat
+    kind: notion
+    body: |
+      Les religions peuvent s'exprimer dans le débat public, dans le respect de la loi.
+  - id: ce-que-la-laicite-n
+    title: Ce que la laïcité n'est pas
+    kind: piege
+    body: |
+      Ni une religion, ni l'interdiction de croire.
+questions:
+  - id: emc1re.la-laicite.q1
+    type: mcq
+    origin: redige
+    prompt: Que garantit d'abord la loi de 1905 ?
+    choices:
+      - Une religion d'État
+      - La liberté de conscience
+      - Le financement des cultes
+    answer: 1
+    explanation: Article 1.
+  - id: emc1re.la-laicite.q2
+    type: mcq
+    origin: redige
+    prompt: Qui est tenu à la neutralité dans un service public ?
+    choices:
+      - Tous les passants
+      - Les touristes
+      - Les agents publics
+    answer: 2
+    explanation: Ils représentent l'État.
+  - id: emc1re.la-laicite.q3
+    type: mcq
+    origin: redige
+    prompt: En quelle année la loi sur les signes religieux à l'école est-elle votée ?
+    choices:
+      - "2004"
+      - "1905"
+      - "1958"
+    answer: 0
+    explanation: Elle vise les élèves du public.
+  - id: emc1re.la-laicite.q4
+    type: tf
+    origin: redige
+    prompt: La laïcité interdit à un citoyen de pratiquer sa religion.
+    answer: false
+    explanation: Elle protège cette liberté.
+  - id: emc1re.la-laicite.q5
+    type: tf
+    origin: redige
+    prompt: La loi de 1905 ne s'applique pas de la même façon en Alsace-Moselle.
+    answer: true
+    explanation: Un régime particulier y subsiste.
+exercises:
+  - id: emc1re.la-laicite.ex1
+    title: Les cas
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Associe chaque cas à la règle.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Un professeur d'une école publique
+            right: Neutralité stricte
+          - left: Un usager dans une mairie
+            right: Liberté de porter un signe religieux
+          - left: Un élève de lycée public
+            right: Pas de signe religieux ostensible
+          - left: Une association cultuelle
+            right: Financement par ses fidèles
+    solution: |
+      La règle dépend du rôle de chacun.

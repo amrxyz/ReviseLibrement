@@ -1,0 +1,97 @@
+id: svt4e.l-evolution-des-etres-vivants
+subject: svt4e
+title: L'évolution des êtres vivants
+abstract: Des espèces qui se transforment au fil du temps.
+order: 5
+part: Chapitre 5
+objectives:
+  - Utiliser les fossiles et la parenté.
+  - Expliquer la sélection naturelle.
+sections:
+  - id: des-preuves
+    title: Des preuves
+    kind: notion
+    body: |
+      Les **fossiles** montrent que les espèces ont changé, que certaines ont disparu.
+  - id: la-parente
+    title: La parenté
+    kind: notion
+    body: |
+      Les caractères partagés indiquent un **ancêtre commun**.
+  - id: la-selection-naturelle
+    title: La sélection naturelle
+    kind: formule
+    body: |
+      Dans une population, les individus **varient**. Ceux dont les caractères héritables favorisent la survie et la reproduction laissent plus de descendants : ces caractères deviennent plus fréquents.
+  - id: darwin
+    title: Darwin
+    kind: notion
+    body: |
+      **Charles Darwin** publie *L'Origine des espèces* en **1859**.
+  - id: sans-but
+    title: Sans but
+    kind: piege
+    body: |
+      L'évolution ne poursuit pas un objectif.
+questions:
+  - id: svt4e.l-evolution-des-etres-vivants.q1
+    type: mcq
+    origin: redige
+    prompt: Qui publie « L'Origine des espèces » ?
+    choices:
+      - Pasteur
+      - Newton
+      - Darwin
+    answer: 2
+    explanation: En 1859.
+  - id: svt4e.l-evolution-des-etres-vivants.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un fossile ?
+    choices:
+      - Une trace ou un reste d'un être vivant ancien
+      - Un animal vivant
+      - Une roche sans origine
+    answer: 0
+    explanation: Conservé dans les roches.
+  - id: svt4e.l-evolution-des-etres-vivants.q3
+    type: tf
+    origin: redige
+    prompt: L'être humain descend du chimpanzé.
+    answer: false
+    explanation: Ils partagent un ancêtre commun.
+  - id: svt4e.l-evolution-des-etres-vivants.q4
+    type: tf
+    origin: redige
+    prompt: La sélection naturelle suppose des différences entre individus.
+    answer: true
+    explanation: Sans variation, pas de sélection.
+  - id: svt4e.l-evolution-des-etres-vivants.q5
+    type: mcq
+    origin: redige
+    prompt: Un caractère avantageux et héritable tend à…
+    choices:
+      - devenir plus fréquent
+      - disparaître aussitôt
+      - ne pas se transmettre
+    answer: 0
+    explanation: Au fil des générations.
+exercises:
+  - id: svt4e.l-evolution-des-etres-vivants.ex1
+    title: La sélection
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Des insectes verts et bruns vivent sur des troncs bruns. Remets le raisonnement dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - La population compte des insectes verts et bruns
+          - Les oiseaux repèrent plus facilement les verts
+          - Les bruns survivent et se reproduisent davantage
+          - La proportion d'insectes bruns augmente
+    solution: |
+      Variation, tri par le milieu, transmission, changement de fréquence.

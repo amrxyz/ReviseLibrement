@@ -1,0 +1,96 @@
+id: sciences6e.les-objets-techniques
+subject: sciences6e
+title: Les objets techniques
+abstract: Besoin, fonctions, matériaux et évolution.
+order: 8
+part: Chapitre 8
+objectives:
+  - Relier un objet à un besoin.
+  - Choisir un matériau selon ses propriétés.
+sections:
+  - id: le-besoin
+    title: Le besoin
+    kind: notion
+    body: |
+      Un objet technique est fabriqué par l'être humain pour répondre à un **besoin**. Sa **fonction d'usage** dit à quoi il sert.
+  - id: les-materiaux
+    title: Les matériaux
+    kind: notion
+    body: |
+      Métaux, bois, verre, plastiques, céramiques, textiles. On choisit selon les propriétés : solidité, masse, transparence, conductivité, recyclabilité.
+  - id: l-evolution
+    title: L'évolution
+    kind: notion
+    body: |
+      Les objets changent avec les inventions : de la bougie à la lampe à LED.
+  - id: proteger-l-environnement
+    title: Protéger l'environnement
+    kind: methode
+    body: |
+      Penser à tout le cycle de vie : matières, fabrication, usage, fin de vie.
+questions:
+  - id: sciences6e.les-objets-techniques.q1
+    type: mcq
+    origin: redige
+    prompt: Quel matériau conduit bien l'électricité ?
+    choices:
+      - Le cuivre
+      - Le verre
+      - Le bois sec
+    answer: 0
+    explanation: Les métaux sont conducteurs.
+  - id: sciences6e.les-objets-techniques.q2
+    type: mcq
+    origin: redige
+    prompt: La fonction d'usage d'un parapluie est de…
+    choices:
+      - être joli
+      - protéger de la pluie
+      - coûter peu
+    answer: 1
+    explanation: C'est son utilité.
+  - id: sciences6e.les-objets-techniques.q3
+    type: tf
+    origin: redige
+    prompt: Un rocher est un objet technique.
+    answer: false
+    explanation: Il n'est pas fabriqué pour répondre à un besoin.
+  - id: sciences6e.les-objets-techniques.q4
+    type: mcq
+    origin: redige
+    prompt: Pour une vitre, on recherche surtout…
+    choices:
+      - la transparence
+      - la conductivité
+      - la souplesse
+    answer: 0
+    explanation: On doit voir au travers.
+  - id: sciences6e.les-objets-techniques.q5
+    type: mcq
+    origin: redige
+    prompt: Réparer un objet plutôt que le jeter…
+    choices:
+      - augmente les déchets
+      - réduit les déchets
+      - ne change rien
+    answer: 1
+    explanation: Il sert plus longtemps.
+exercises:
+  - id: sciences6e.les-objets-techniques.ex1
+    title: L'éclairage
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets ces moyens d'éclairage dans l'ordre d'apparition.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Feu de bois
+          - Lampe à huile
+          - Ampoule à incandescence
+          - Lampe à LED
+    solution: |
+      Chaque invention répond mieux au même besoin : s'éclairer.

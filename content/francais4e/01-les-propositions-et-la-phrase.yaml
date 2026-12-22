@@ -1,0 +1,74 @@
+id: francais4e.les-propositions-et-la-phrase
+subject: francais4e
+title: Les propositions et la phrase complexe
+abstract: Juxtaposition, coordination et subordination.
+order: 1
+part: Chapitre 1
+objectives:
+  - Analyser une phrase complexe.
+sections:
+  - id: proposition
+    title: Proposition
+    kind: notion
+    body: |
+      Une **proposition** s'organise autour d'un verbe conjugué. Autant de verbes conjugués, autant de propositions.
+  - id: trois-liaisons
+    title: Trois liaisons
+    kind: formule
+    body: |
+      - **Juxtaposition** : virgule, point-virgule ou deux-points. *Il pleut, je reste.*
+      - **Coordination** : mais, ou, et, donc, or, ni, car. *Il pleut donc je reste.*
+      - **Subordination** : un mot subordonnant (que, quand, parce que, qui…). *Je reste parce qu'il pleut.*
+  - id: reconnaitre-la-subordonnee
+    title: Reconnaître la subordonnée
+    kind: methode
+    body: |
+      La subordonnée dépend d'une principale et ne peut généralement pas rester seule.
+questions:
+  - id: francais4e.les-propositions-et-la-phrase.q1
+    type: mcq
+    origin: redige
+    prompt: "« Il chante et elle danse » : les propositions sont…"
+    choices:
+      - juxtaposées
+      - coordonnées
+      - subordonnées
+    answer: 1
+    explanation: « et » est une conjonction de coordination.
+  - id: francais4e.les-propositions-et-la-phrase.q2
+    type: mcq
+    origin: redige
+    prompt: Dans « Je pense qu'il viendra », « qu'il viendra » est…
+    choices:
+      - la principale
+      - une proposition juxtaposée
+      - une subordonnée
+    answer: 2
+    explanation: Introduite par « que ».
+  - id: francais4e.les-propositions-et-la-phrase.q3
+    type: numeric
+    origin: redige
+    prompt: "Combien de propositions : « Quand il arrive, nous mangeons et nous rions. »"
+    answer: 3
+    explanation: Trois verbes conjugués.
+exercises:
+  - id: francais4e.les-propositions-et-la-phrase.ex1
+    title: Identifie la liaison
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe chaque phrase à sa construction.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Le vent souffle ; les volets claquent.
+            right: Juxtaposition
+          - left: Je voulais venir mais j'étais malade.
+            right: Coordination
+          - left: Nous partirons quand tu seras prêt.
+            right: Subordination
+    solution: |
+      Point-virgule : juxtaposition. « mais » : coordination. « quand » : subordination.

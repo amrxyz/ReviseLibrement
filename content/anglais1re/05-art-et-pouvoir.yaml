@@ -1,0 +1,104 @@
+id: anglais1re.art-et-pouvoir
+subject: anglais1re
+title: Art et pouvoir
+abstract: "L'art face aux autorités : célébrer, critiquer, résister."
+order: 5
+part: Chapitre 5
+objectives:
+  - Commenter une œuvre engagée en anglais.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      L'art peut servir le pouvoir (portraits officiels, propagande) ou le contester (protest songs, street art).
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *to praise, to denounce, censorship, propaganda, a protest song, a mural, satire, to raise awareness*.
+  - id: decrire-et-interpreter
+    title: Décrire et interpréter
+    kind: formule
+    body: |
+      *The painting depicts… / The artist aims to… / It can be read as…*
+  - id: le-passif
+    title: Le passif
+    kind: formule
+    body: |
+      *The book was banned. The statue was erected to celebrate…*
+  - id: exemples
+    title: Exemples
+    kind: methode
+    body: |
+      Fresques engagées, chansons de la lutte pour les droits civiques.
+questions:
+  - id: anglais1re.art-et-pouvoir.q1
+    type: mcq
+    origin: redige
+    prompt: "« La censure » :"
+    choices:
+      - censorship
+      - censure only
+      - censing
+    answer: 0
+    explanation: "Censure : blâme."
+  - id: anglais1re.art-et-pouvoir.q2
+    type: mcq
+    origin: redige
+    prompt: "« Dénoncer » :"
+    choices:
+      - to announce
+      - to denounce
+      - to renounce
+    answer: 1
+    explanation: "To renounce : renoncer."
+  - id: anglais1re.art-et-pouvoir.q3
+    type: mcq
+    origin: redige
+    prompt: The song ___ banned by the government.
+    choices:
+      - has
+      - did
+      - was
+    answer: 2
+    explanation: Passif au prétérit.
+  - id: anglais1re.art-et-pouvoir.q4
+    type: tf
+    origin: redige
+    prompt: « To raise awareness » signifie sensibiliser.
+    answer: true
+    explanation: Faire prendre conscience.
+  - id: anglais1re.art-et-pouvoir.q5
+    type: mcq
+    origin: redige
+    prompt: The artist aims ___ inequality.
+    choices:
+      - criticising at
+      - to criticise
+      - for criticise
+    answer: 1
+    explanation: aim to + base.
+exercises:
+  - id: anglais1re.art-et-pouvoir.ex1
+    title: Décrire
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: to praise
+            right: faire l'éloge
+          - left: to depict
+            right: représenter
+          - left: a mural
+            right: une peinture murale
+          - left: satire
+            right: critique par la moquerie
+    solution: |
+      Le lexique de l'analyse d'œuvre.

@@ -1,0 +1,79 @@
+id: nsitle.la-recursivite
+subject: nsitle
+title: La récursivité
+abstract: Une fonction qui s'appelle elle-même.
+order: 5
+part: Chapitre 5
+objectives:
+  - Écrire une fonction récursive.
+sections:
+  - id: deux-ingredients
+    title: Deux ingrédients
+    kind: formule
+    body: |
+      Un **cas de base** qui arrête, et un **appel récursif** sur un problème plus petit.
+  - id: la-factorielle
+    title: La factorielle
+    kind: exemple
+    body: |
+      ```python
+      def fact(n):
+          if n == 0:
+              return 1
+          return n * fact(n - 1)
+      ```
+  - id: sans-cas-de-base
+    title: Sans cas de base
+    kind: piege
+    body: |
+      Les appels s'empilent jusqu'à l'erreur `RecursionError`.
+questions:
+  - id: nsitle.la-recursivite.q1
+    type: numeric
+    origin: redige
+    prompt: Que renvoie fact(4) ?
+    answer: 24
+    explanation: 4 × 3 × 2 × 1.
+  - id: nsitle.la-recursivite.q2
+    type: mcq
+    origin: redige
+    prompt: Quel est le cas de base de fact ?
+    choices:
+      - n == 1000
+      - n == 0
+      - n < n
+    answer: 1
+    explanation: Il renvoie 1 sans s'appeler.
+  - id: nsitle.la-recursivite.q3
+    type: tf
+    origin: redige
+    prompt: Une fonction récursive doit se rapprocher du cas de base à chaque appel.
+    answer: true
+    explanation: Sinon elle ne termine pas.
+exercises:
+  - id: nsitle.la-recursivite.ex1
+    title: La somme
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète la fonction qui calcule 1 + 2 + … + n.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète le code.
+        language: python
+        code: |
+          def somme(n):
+              if n == {{1}}:
+                  return 0
+              return {{2}} + somme(n - {{3}})
+        blanks:
+          - answers:
+              - "0"
+          - answers:
+              - n
+          - answers:
+              - "1"
+    solution: |
+      Cas de base : `n == 0` ; sinon `n + somme(n - 1)`.

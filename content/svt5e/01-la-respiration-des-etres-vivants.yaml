@@ -1,0 +1,74 @@
+id: svt5e.la-respiration-des-etres-vivants
+subject: svt5e
+title: La respiration des êtres vivants
+abstract: Tous les êtres vivants prélèvent du dioxygène et rejettent du dioxyde de carbone.
+order: 1
+part: Chapitre 1
+objectives:
+  - Décrire les échanges respiratoires.
+sections:
+  - id: les-echanges
+    title: Les échanges
+    kind: notion
+    body: |
+      Respirer, c'est absorber du **dioxygène** et rejeter du **dioxyde de carbone**. Animaux et végétaux respirent, jour et nuit.
+  - id: des-organes-adaptes-au-milieu
+    title: Des organes adaptés au milieu
+    kind: notion
+    body: |
+      **Poumons** (mammifères, oiseaux), **branchies** (poissons), **trachées** (insectes), **peau** (ver de terre, en complément chez la grenouille).
+  - id: mettre-en-evidence-le-dioxyde
+    title: Mettre en évidence le dioxyde de carbone
+    kind: methode
+    body: |
+      L'**eau de chaux** se trouble en présence de dioxyde de carbone.
+questions:
+  - id: svt5e.la-respiration-des-etres-vivants.q1
+    type: mcq
+    origin: redige
+    prompt: Quel organe permet à un poisson de respirer ?
+    choices:
+      - Les poumons
+      - Les trachées
+      - Les branchies
+    answer: 2
+    explanation: Les branchies prélèvent le dioxygène dissous.
+  - id: svt5e.la-respiration-des-etres-vivants.q2
+    type: mcq
+    origin: redige
+    prompt: Que se passe-t-il quand on souffle dans de l'eau de chaux ?
+    choices:
+      - Elle se trouble
+      - Elle devient rouge
+      - Elle bout
+    answer: 0
+    explanation: Cela révèle le dioxyde de carbone.
+  - id: svt5e.la-respiration-des-etres-vivants.q3
+    type: tf
+    origin: redige
+    prompt: Les plantes ne respirent pas.
+    answer: false
+    explanation: Elles respirent, en plus de la photosynthèse.
+exercises:
+  - id: svt5e.la-respiration-des-etres-vivants.ex1
+    title: Qui respire comment ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Associe chaque animal à son organe respiratoire.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Truite
+            right: Branchies
+          - left: Chat
+            right: Poumons
+          - left: Criquet
+            right: Trachées
+          - left: Ver de terre
+            right: Peau
+    solution: |
+      Truite : branchies ; chat : poumons ; criquet : trachées ; ver de terre : peau.

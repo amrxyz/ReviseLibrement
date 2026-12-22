@@ -1,0 +1,110 @@
+id: francais1re.la-litterature-d-idees-du
+subject: francais1re
+title: La littérature d'idées du XVIe au XVIIIe siècle
+abstract: Humanistes, moralistes et philosophes des Lumières.
+order: 2
+part: Chapitre 2
+objectives:
+  - Situer auteurs, genres et combats.
+  - Identifier les stratégies argumentatives.
+sections:
+  - id: le-xvie-siecle
+    title: Le XVIe siècle
+    kind: notion
+    body: |
+      L'**humanisme** : Rabelais, **Montaigne** (*Essais*), La Boétie (*Discours de la servitude volontaire*).
+  - id: le-xviie-siecle
+    title: Le XVIIe siècle
+    kind: notion
+    body: |
+      Les **moralistes** observent les conduites : **La Fontaine** (*Fables*), **La Bruyère** (*Les Caractères*), La Rochefoucauld.
+  - id: le-xviiie-siecle
+    title: Le XVIIIe siècle
+    kind: notion
+    body: |
+      Les **Lumières** : Montesquieu, **Voltaire**, Diderot, Rousseau ; **Olympe de Gouges** (*Déclaration des droits de la femme et de la citoyenne*, 1791).
+  - id: des-genres
+    title: Des genres
+    kind: formule
+    body: |
+      Essai, fable, maxime, conte philosophique, dialogue, lettre.
+  - id: argumenter
+    title: Argumenter
+    kind: formule
+    body: |
+      **Direct** (la thèse est exposée) ou **indirect** (par un récit). **Ironie** : faire entendre le contraire de ce que l'on dit.
+  - id: les-uvres
+    title: Les œuvres
+    kind: notion
+    body: |
+      Les œuvres au programme changent selon les années.
+questions:
+  - id: francais1re.la-litterature-d-idees-du.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit les « Essais » ?
+    choices:
+      - Rabelais
+      - Voltaire
+      - Montaigne
+    answer: 2
+    explanation: À partir de 1580.
+  - id: francais1re.la-litterature-d-idees-du.q2
+    type: mcq
+    origin: redige
+    prompt: « Candide » est…
+    choices:
+      - un conte philosophique
+      - une tragédie
+      - un recueil de maximes
+    answer: 0
+    explanation: De Voltaire, 1759.
+  - id: francais1re.la-litterature-d-idees-du.q3
+    type: mcq
+    origin: redige
+    prompt: Qui rédige la « Déclaration des droits de la femme et de la citoyenne » ?
+    choices:
+      - Madame de Sévigné
+      - Olympe de Gouges
+      - George Sand
+    answer: 1
+    explanation: En 1791.
+  - id: francais1re.la-litterature-d-idees-du.q4
+    type: tf
+    origin: redige
+    prompt: La fable est une forme d'argumentation indirecte.
+    answer: true
+    explanation: Le récit porte la leçon.
+  - id: francais1re.la-litterature-d-idees-du.q5
+    type: mcq
+    origin: redige
+    prompt: Faire entendre le contraire de ce que l'on dit, c'est…
+    choices:
+      - l'ironie
+      - l'anaphore
+      - l'hyperbole
+    answer: 0
+    explanation: Arme favorite des Lumières.
+exercises:
+  - id: francais1re.la-litterature-d-idees-du.ex1
+    title: Auteurs et œuvres
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Montaigne
+            right: Essais
+          - left: La Bruyère
+            right: Les Caractères
+          - left: Montesquieu
+            right: Lettres persanes
+          - left: La Boétie
+            right: Discours de la servitude volontaire
+    solution: |
+      Quatre œuvres repères.

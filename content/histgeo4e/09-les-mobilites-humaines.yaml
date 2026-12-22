@@ -1,0 +1,95 @@
+id: histgeo4e.les-mobilites-humaines
+subject: histgeo4e
+title: Les mobilités humaines
+abstract: Migrations et tourisme.
+order: 9
+part: Chapitre 9
+objectives:
+  - Distinguer les types de mobilités.
+sections:
+  - id: les-migrations
+    title: Les migrations
+    kind: notion
+    body: |
+      Un **migrant international** vit hors de son pays de naissance : environ 280 millions de personnes en 2020, soit moins de 4 % de l'humanité.
+  - id: des-motifs
+    title: Des motifs
+    kind: notion
+    body: |
+      Travail, études, famille, mais aussi guerres et catastrophes. Un **réfugié** fuit une persécution ou un conflit et bénéficie d'une protection internationale.
+  - id: les-directions
+    title: Les directions
+    kind: notion
+    body: |
+      Du Sud vers le Nord, mais aussi beaucoup du Sud vers le Sud.
+  - id: le-tourisme
+    title: Le tourisme
+    kind: notion
+    body: |
+      Plus d'un milliard d'arrivées internationales par an.
+questions:
+  - id: histgeo4e.les-mobilites-humaines.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un réfugié ?
+    choices:
+      - Une personne qui fuit persécutions ou guerre et demande protection
+      - Un touriste
+      - Un étudiant en vacances
+    answer: 0
+    explanation: Son statut est défini par la Convention de Genève.
+  - id: histgeo4e.les-mobilites-humaines.q2
+    type: tf
+    origin: redige
+    prompt: La plupart des habitants de la planète vivent hors de leur pays de naissance.
+    answer: false
+    explanation: Moins de 4 %.
+  - id: histgeo4e.les-mobilites-humaines.q3
+    type: mcq
+    origin: redige
+    prompt: Un « émigré » est quelqu'un…
+    choices:
+      - qui y arrive forcément
+      - qui ne bouge pas
+      - qui quitte son pays
+    answer: 2
+    explanation: Il est « immigré » dans le pays d'arrivée.
+  - id: histgeo4e.les-mobilites-humaines.q4
+    type: tf
+    origin: redige
+    prompt: Beaucoup de migrations ont lieu entre pays du Sud.
+    answer: true
+    explanation: On l'oublie souvent.
+  - id: histgeo4e.les-mobilites-humaines.q5
+    type: mcq
+    origin: redige
+    prompt: Le tourisme international est surtout pratiqué par…
+    choices:
+      - tous les habitants à égalité
+      - des habitants de pays ou de milieux aisés
+      - personne
+    answer: 1
+    explanation: Voyager coûte cher.
+exercises:
+  - id: histgeo4e.les-mobilites-humaines.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Émigration
+            right: Départ de son pays
+          - left: Immigration
+            right: Arrivée dans un autre pays
+          - left: Réfugié
+            right: Personne protégée car menacée
+          - left: Touriste
+            right: Voyageur temporaire pour ses loisirs
+    solution: |
+      Des situations très différentes.

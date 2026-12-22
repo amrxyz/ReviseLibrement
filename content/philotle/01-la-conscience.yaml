@@ -1,0 +1,103 @@
+id: philotle.la-conscience
+subject: philotle
+title: La conscience
+abstract: Se savoir penser, agir et exister.
+order: 1
+part: Chapitre 1
+objectives:
+  - Distinguer conscience immédiate, réfléchie et morale.
+sections:
+  - id: les-sens-du-mot
+    title: Les sens du mot
+    kind: notion
+    body: |
+      Conscience **immédiate** (percevoir), **réfléchie** (savoir que l'on perçoit), **morale** (juger ses actes).
+  - id: descartes
+    title: Descartes
+    kind: notion
+    body: |
+      « Je pense, donc je suis » : même si je doute de tout, je ne peux douter que je pense.
+  - id: husserl
+    title: Husserl
+    kind: notion
+    body: |
+      La conscience est **intentionnelle** : toute conscience est conscience **de** quelque chose.
+  - id: autrui
+    title: Autrui
+    kind: notion
+    body: |
+      Pour **Hegel**, la conscience de soi a besoin d'être reconnue par une autre conscience ; pour **Sartre**, le regard d'autrui me révèle à moi-même.
+  - id: l-identite
+    title: L'identité
+    kind: notion
+    body: |
+      **Locke** lie l'identité personnelle à la continuité de la conscience et de la mémoire.
+  - id: un-probleme
+    title: Un problème
+    kind: piege
+    body: |
+      Suis-je transparent à moi-même ? Voir l'inconscient.
+questions:
+  - id: philotle.la-conscience.q1
+    type: mcq
+    origin: redige
+    prompt: Quel philosophe formule le « cogito » ?
+    choices:
+      - Hume
+      - Descartes
+      - Aristote
+    answer: 1
+    explanation: « Je pense, donc je suis ».
+  - id: philotle.la-conscience.q2
+    type: mcq
+    origin: redige
+    prompt: L'intentionnalité signifie que la conscience…
+    choices:
+      - est toujours morale
+      - est inconsciente
+      - vise toujours un objet
+    answer: 2
+    explanation: Conscience de quelque chose.
+  - id: philotle.la-conscience.q3
+    type: mcq
+    origin: redige
+    prompt: Qui lie l'identité personnelle à la mémoire ?
+    choices:
+      - Locke
+      - Platon
+      - Épicure
+    answer: 0
+    explanation: Essai sur l'entendement humain.
+  - id: philotle.la-conscience.q4
+    type: tf
+    origin: redige
+    prompt: La conscience morale permet de juger ses propres actes.
+    answer: true
+    explanation: C'est la voix du bien et du mal.
+  - id: philotle.la-conscience.q5
+    type: tf
+    origin: redige
+    prompt: Chez Sartre, autrui ne joue aucun rôle dans la connaissance de soi.
+    answer: false
+    explanation: "La honte le montre : le regard d'autrui me révèle."
+exercises:
+  - id: philotle.la-conscience.ex1
+    title: Les sens de la conscience
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: J'entends un bruit
+            right: Conscience immédiate
+          - left: Je remarque que je suis en train de l'écouter
+            right: Conscience réfléchie
+          - left: Je me reproche un mensonge
+            right: Conscience morale
+    solution: |
+      Trois degrés à ne pas confondre.

@@ -1,0 +1,101 @@
+id: physiquetle.mouvement-dans-un-champ-uniforme
+subject: physiquetle
+title: Mouvement dans un champ uniforme
+abstract: Projectiles et particules chargées.
+order: 6
+part: Chapitre 6
+objectives:
+  - Établir les équations horaires.
+sections:
+  - id: champ-de-pesanteur
+    title: Champ de pesanteur
+    kind: formule
+    body: |
+      Sans frottement, $\vec{a} = \vec{g}$.
+  - id: equations
+    title: Équations
+    kind: formule
+    body: |
+      Lancer avec $v_0$ et l'angle $\alpha$ : $x = v_0\cos\alpha\,t$ et $y = -\dfrac12 g t^2 + v_0\sin\alpha\,t$.
+  - id: la-trajectoire
+    title: La trajectoire
+    kind: formule
+    body: |
+      Une **parabole**.
+  - id: champ-electrique
+    title: Champ électrique
+    kind: formule
+    body: |
+      $\vec{a} = \dfrac{q}{m}\vec{E}$.
+  - id: energie
+    title: Énergie
+    kind: notion
+    body: |
+      $\Delta E_c = W(\vec{F})$ ; l'énergie mécanique se conserve sans frottement.
+questions:
+  - id: physiquetle.mouvement-dans-un-champ-uniforme.q1
+    type: tf
+    origin: redige
+    prompt: Sans frottement, tous les corps tombent avec la même accélération.
+    answer: true
+    explanation: g ne dépend pas de la masse.
+  - id: physiquetle.mouvement-dans-un-champ-uniforme.q2
+    type: mcq
+    origin: redige
+    prompt: La trajectoire d'un projectile sans frottement est…
+    choices:
+      - une ellipse fermée
+      - une droite dans tous les cas
+      - une parabole
+    answer: 2
+    explanation: Accélération constante.
+  - id: physiquetle.mouvement-dans-un-champ-uniforme.q3
+    type: mcq
+    origin: redige
+    prompt: La composante horizontale de la vitesse d'un projectile…
+    choices:
+      - reste constante
+      - augmente
+      - s'annule au sommet
+    answer: 0
+    explanation: Aucune force horizontale.
+  - id: physiquetle.mouvement-dans-un-champ-uniforme.q4
+    type: numeric
+    origin: redige
+    prompt: "Chute libre depuis le repos, g = 10 : distance parcourue en 2 s, en m ?"
+    answer: 20
+    unit: m
+    explanation: ½ × 10 × 4.
+  - id: physiquetle.mouvement-dans-un-champ-uniforme.q5
+    type: mcq
+    origin: redige
+    prompt: Une charge négative dans un champ électrique subit une force…
+    choices:
+      - dans le sens du champ
+      - nulle
+      - de sens opposé au champ
+    answer: 2
+    explanation: F = qE.
+exercises:
+  - id: physiquetle.mouvement-dans-un-champ-uniforme.ex1
+    title: La chute
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Un objet est lâché de 45 m, g = 10 m/s², sans frottement.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Durée de la chute : {{1}} s
+          Vitesse à l'arrivée : {{2}} m/s
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "30"
+    solution: |
+      $45 = 5t^2$ donne $t = 3$ s, puis $v = gt$.

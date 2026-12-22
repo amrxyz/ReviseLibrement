@@ -1,0 +1,106 @@
+id: nsi1re.le-traitement-de-donnees-en
+subject: nsi1re
+title: Le traitement de données en tables
+abstract: Lire, filtrer, trier et fusionner des tables.
+order: 4
+part: Chapitre 4
+objectives:
+  - Manipuler une liste de dictionnaires.
+sections:
+  - id: charger-un-csv
+    title: Charger un CSV
+    kind: formule
+    body: |
+      Le module `csv` et `DictReader` donnent une ligne par dictionnaire.
+  - id: filtrer
+    title: Filtrer
+    kind: formule
+    body: |
+      ```python
+      majeurs = [p for p in table if p['age'] >= 18]
+      ```
+  - id: trier
+    title: Trier
+    kind: formule
+    body: |
+      `sorted(table, key=lambda p: p['age'])`.
+  - id: fusionner
+    title: Fusionner
+    kind: formule
+    body: |
+      Réunir deux tables sur un **descripteur commun**.
+  - id: les-types
+    title: Les types
+    kind: piege
+    body: |
+      Les valeurs lues dans un CSV sont des **chaînes** : convertir avec `int` ou `float`.
+questions:
+  - id: nsi1re.le-traitement-de-donnees-en.q1
+    type: mcq
+    origin: redige
+    prompt: Les valeurs lues dans un fichier CSV sont de type…
+    choices:
+      - entier
+      - chaîne de caractères
+      - booléen
+    answer: 1
+    explanation: Il faut les convertir.
+  - id: nsi1re.le-traitement-de-donnees-en.q2
+    type: mcq
+    origin: redige
+    prompt: Que renvoie sorted([3, 1, 2]) ?
+    choices:
+      - "[3, 2, 1]"
+      - "[3, 1, 2]"
+      - "[1, 2, 3]"
+    answer: 2
+    explanation: Ordre croissant.
+  - id: nsi1re.le-traitement-de-donnees-en.q3
+    type: mcq
+    origin: redige
+    prompt: Pour garder les lignes vérifiant une condition, on…
+    choices:
+      - filtre
+      - fusionne
+      - trie
+    answer: 0
+    explanation: Liste en compréhension avec if.
+  - id: nsi1re.le-traitement-de-donnees-en.q4
+    type: tf
+    origin: redige
+    prompt: "'10' < '9' est vrai en Python."
+    answer: true
+    explanation: Comparaison de chaînes, caractère par caractère.
+  - id: nsi1re.le-traitement-de-donnees-en.q5
+    type: mcq
+    origin: redige
+    prompt: Une jointure de deux tables s'appuie sur…
+    choices:
+      - leur couleur
+      - leur nombre de lignes
+      - un descripteur commun
+    answer: 2
+    explanation: Une clé partagée.
+exercises:
+  - id: nsi1re.le-traitement-de-donnees-en.ex1
+    title: Filtrer et trier
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "table : Ana 17, Bo 19, Cy 18, Dan 16 (prénom, âge)."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre de personnes majeures : {{1}}
+          Premier prénom après tri par âge croissant : {{2}}
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - Dan
+    solution: |
+      Bo et Cy sont majeurs ; Dan est le plus jeune.

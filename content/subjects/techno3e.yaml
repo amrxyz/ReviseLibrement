@@ -1,0 +1,14 @@
+id: techno3e
+name: Technologie 3e
+short: Techno 3e
+code: TEC3
+level: 3e
+order: 309
+color: "#6f7f8f"
+summary: Projet, réseaux et programmation.
+topics:
+  - Conduire un projet
+  - Les réseaux informatiques
+  - Programmer des objets connectés
+  - Simuler et valider
+  - L'impact environnemental des objets

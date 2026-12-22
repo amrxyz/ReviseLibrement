@@ -1,0 +1,28 @@
+id: philotle
+name: Philosophie Tle
+short: Philosophie Tle
+code: PHIT
+level: Tle
+order: 616
+color: "#6a6fa8"
+summary: Les notions au programme et la méthode du bac.
+topics:
+  - La conscience
+  - L'inconscient
+  - La liberté
+  - La vérité
+  - La justice
+  - Le bonheur
+  - Le devoir
+  - L'État
+  - La raison
+  - La science
+  - La technique
+  - Le travail
+  - Le temps
+  - La religion
+  - L'art
+  - La nature
+  - Le langage
+  - Méthode de la dissertation de philosophie
+  - Méthode de l'explication de texte

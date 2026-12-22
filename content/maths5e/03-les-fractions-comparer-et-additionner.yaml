@@ -1,0 +1,105 @@
+id: maths5e.les-fractions-comparer-et-additionner
+subject: maths5e
+title: "Les fractions : comparer et additionner"
+abstract: Mettre au même dénominateur.
+order: 3
+part: Chapitre 3
+objectives:
+  - Comparer des fractions.
+  - Additionner et soustraire des fractions.
+sections:
+  - id: fractions-egales
+    title: Fractions égales
+    kind: formule
+    body: |
+      On obtient une fraction égale en multipliant ou en divisant le numérateur **et** le dénominateur par un même nombre non nul : $\dfrac23 = \dfrac{8}{12}$.
+  - id: comparer
+    title: Comparer
+    kind: methode
+    body: |
+      Avec le **même dénominateur**, la plus grande a le plus grand numérateur. Sinon, on les met d'abord au même dénominateur.
+  - id: additionner
+    title: Additionner
+    kind: formule
+    body: |
+      $$\dfrac{2}{3} + \dfrac{1}{6} = \dfrac{4}{6} + \dfrac{1}{6} = \dfrac{5}{6}$$
+
+      On additionne les numérateurs et on **garde** le dénominateur.
+  - id: l-erreur-classique
+    title: L'erreur classique
+    kind: piege
+    body: |
+      On n'additionne pas les dénominateurs : $\dfrac12 + \dfrac12$ vaut 1, pas $\dfrac24$.
+questions:
+  - id: maths5e.les-fractions-comparer-et-additionner.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle fraction est égale à 3/4 ?
+    choices:
+      - 6/12
+      - 4/3
+      - 9/12
+    answer: 2
+    explanation: On a multiplié par 3.
+  - id: maths5e.les-fractions-comparer-et-additionner.q2
+    type: mcq
+    origin: redige
+    prompt: Lequel est le plus grand ?
+    choices:
+      - 5/8
+      - 1/2
+      - 3/8
+    answer: 0
+    explanation: 1/2 = 4/8.
+  - id: maths5e.les-fractions-comparer-et-additionner.q3
+    type: mcq
+    origin: redige
+    prompt: 1/4 + 1/2 =
+    choices:
+      - 2/6
+      - 3/4
+      - 1/6
+    answer: 1
+    explanation: 1/4 + 2/4.
+  - id: maths5e.les-fractions-comparer-et-additionner.q4
+    type: mcq
+    origin: redige
+    prompt: 7/10 − 2/5 =
+    choices:
+      - 5/5
+      - 5/10
+      - 3/10
+    answer: 2
+    explanation: 7/10 − 4/10.
+  - id: maths5e.les-fractions-comparer-et-additionner.q5
+    type: tf
+    origin: redige
+    prompt: 1/3 + 1/3 = 2/6.
+    answer: false
+    explanation: C'est 2/3.
+exercises:
+  - id: maths5e.les-fractions-comparer-et-additionner.ex1
+    title: La pizza
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Lina mange 1/4 d'une pizza, Noé en mange 3/8.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les numérateurs.
+        language: phrase
+        code: |
+          1/4 = {{1}} huitièmes
+          Ensemble ils mangent {{2}} huitièmes.
+          Il reste {{3}} huitièmes.
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "5"
+          - answers:
+              - "3"
+    solution: |
+      $\dfrac14 = \dfrac28$ ; $\dfrac28 + \dfrac38 = \dfrac58$ ; il reste $\dfrac38$.

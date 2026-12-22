@@ -1,0 +1,88 @@
+id: maths5e.les-puissances
+subject: maths5e
+title: Les puissances
+abstract: Les carrés et les cubes.
+order: 13
+part: Chapitre 13
+objectives:
+  - Calculer un carré et un cube.
+sections:
+  - id: definitions
+    title: Définitions
+    kind: formule
+    body: |
+      $$a^2 = a \times a \qquad a^3 = a \times a \times a$$
+  - id: des-noms-geometriques
+    title: Des noms géométriques
+    kind: notion
+    body: |
+      $a^2$ est l'aire d'un carré de côté $a$ ; $a^3$, le volume d'un cube d'arête $a$.
+  - id: carres-a-connaitre
+    title: Carrés à connaître
+    kind: notion
+    body: |
+      1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144.
+  - id: le-piege
+    title: Le piège
+    kind: piege
+    body: |
+      $5^2 = 25$, et non 10.
+  - id: priorite
+    title: Priorité
+    kind: formule
+    body: |
+      On calcule la puissance **avant** la multiplication : $2 \times 3^2 = 18$.
+questions:
+  - id: maths5e.les-puissances.q1
+    type: numeric
+    origin: redige
+    prompt: Calcule 7².
+    answer: 49
+    explanation: 7 × 7.
+  - id: maths5e.les-puissances.q2
+    type: numeric
+    origin: redige
+    prompt: Calcule 4³.
+    answer: 64
+    explanation: 4 × 4 × 4.
+  - id: maths5e.les-puissances.q3
+    type: numeric
+    origin: redige
+    prompt: Calcule 2 × 5².
+    answer: 50
+    explanation: 2 × 25.
+  - id: maths5e.les-puissances.q4
+    type: tf
+    origin: redige
+    prompt: 3² = 6.
+    answer: false
+    explanation: 3 × 3 = 9.
+  - id: maths5e.les-puissances.q5
+    type: numeric
+    origin: redige
+    prompt: Quel nombre positif a pour carré 81 ?
+    answer: 9
+    explanation: 9 × 9.
+exercises:
+  - id: maths5e.les-puissances.ex1
+    title: Carré et cube
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: Un carré a 6 cm de côté et un cube a 3 cm d'arête.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Aire du carré : {{1}} cm²
+          Volume du cube : {{2}} cm³
+        blanks:
+          - answers:
+              - "36"
+          - answers:
+              - "27"
+    solution: |
+      $6^2 = 36$ et $3^3 = 27$.

@@ -1,0 +1,101 @@
+id: hggsp1re.s-informer
+subject: hggsp1re
+title: S'informer
+abstract: La presse, les médias et l'information numérique.
+order: 4
+part: Chapitre 4
+objectives:
+  - Retracer les révolutions de l'information.
+sections:
+  - id: les-etapes
+    title: Les étapes
+    kind: notion
+    body: |
+      Imprimerie ; presse de masse au XIXe siècle (*Le Petit Journal*) ; radio et télévision au XXe ; internet.
+  - id: liberte-et-controle
+    title: Liberté et contrôle
+    kind: formule
+    body: |
+      Loi de **1881** ; censure et propagande en temps de guerre et dans les dictatures.
+  - id: l-affaire-dreyfus
+    title: L'affaire Dreyfus
+    kind: notion
+    body: |
+      La presse divise l'opinion.
+  - id: aujourd-hui
+    title: Aujourd'hui
+    kind: notion
+    body: |
+      Réseaux sociaux, information en continu, journalisme citoyen ; **infox** et théories du complot.
+  - id: verifier
+    title: Vérifier
+    kind: methode
+    body: |
+      Croiser les sources, identifier l'émetteur et son intérêt.
+questions:
+  - id: hggsp1re.s-informer.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle innovation permet au XVe siècle de diffuser des textes en nombre ?
+    choices:
+      - La radio
+      - L'imprimerie
+      - Le télégraphe
+    answer: 1
+    explanation: Gutenberg.
+  - id: hggsp1re.s-informer.q2
+    type: mcq
+    origin: redige
+    prompt: Quel média devient central pendant la Seconde Guerre mondiale ?
+    choices:
+      - Internet
+      - La télévision par satellite
+      - La radio
+    answer: 2
+    explanation: Appel du 18 juin 1940.
+  - id: hggsp1re.s-informer.q3
+    type: mcq
+    origin: redige
+    prompt: Une théorie du complot…
+    choices:
+      - explique les événements par une manœuvre secrète sans preuve solide
+      - est une enquête vérifiée
+      - est une loi
+    answer: 0
+    explanation: Elle résiste aux démentis.
+  - id: hggsp1re.s-informer.q4
+    type: tf
+    origin: redige
+    prompt: La liberté de la presse existe sous la même forme dans tous les pays.
+    answer: false
+    explanation: Elle reste menacée dans beaucoup d'États.
+  - id: hggsp1re.s-informer.q5
+    type: mcq
+    origin: redige
+    prompt: Depuis quand la presse française bénéficie-t-elle d'une grande loi de liberté ?
+    choices:
+      - 1789 seulement
+      - "1958"
+      - "1881"
+    answer: 2
+    explanation: Loi du 29 juillet.
+exercises:
+  - id: hggsp1re.s-informer.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Invention de l'imprimerie
+          - Essor de la presse à grand tirage
+          - Diffusion de la radio
+          - Diffusion de la télévision dans les foyers
+          - Généralisation d'internet
+    solution: |
+      XVe, XIXe, années 1920, années 1950-1960, années 1990-2000.

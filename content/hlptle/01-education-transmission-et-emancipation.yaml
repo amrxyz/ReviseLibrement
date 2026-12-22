@@ -1,0 +1,72 @@
+id: hlptle.education-transmission-et-emancipation
+subject: hlptle
+title: Éducation, transmission et émancipation
+abstract: Comment on devient soi.
+order: 1
+part: Chapitre 1
+objectives:
+  - Comparer des conceptions de l'éducation.
+sections:
+  - id: rousseau
+    title: Rousseau
+    kind: notion
+    body: |
+      Dans l'*Émile* (1762), l'éducation doit suivre le développement de l'enfant.
+  - id: kant
+    title: Kant
+    kind: notion
+    body: |
+      Sortir de la **minorité**, c'est oser se servir de son propre entendement (*Qu'est-ce que les Lumières ?*, 1784).
+  - id: une-tension
+    title: Une tension
+    kind: notion
+    body: |
+      Transmettre un héritage et permettre de s'en émanciper.
+questions:
+  - id: hlptle.education-transmission-et-emancipation.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle œuvre Rousseau consacre-t-il à l'éducation ?
+    choices:
+      - Candide
+      - L'Émile
+      - Les Essais
+    answer: 1
+    explanation: Publiée en 1762.
+  - id: hlptle.education-transmission-et-emancipation.q2
+    type: mcq
+    origin: redige
+    prompt: Pour Kant, les Lumières, c'est…
+    choices:
+      - obéir à un maître
+      - accumuler des savoirs
+      - sortir de la minorité où l'on se maintient par sa faute
+    answer: 2
+    explanation: « Aie le courage de te servir de ton propre entendement ».
+  - id: hlptle.education-transmission-et-emancipation.q3
+    type: tf
+    origin: redige
+    prompt: Montaigne souhaite à l'élève un précepteur à la tête « bien faite » plutôt que « bien pleine ».
+    answer: true
+    explanation: "Essais, « De l'institution des enfants » : il le dit à propos du précepteur."
+exercises:
+  - id: hlptle.education-transmission-et-emancipation.ex1
+    title: Auteurs et idées
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Rousseau
+            right: Suivre le développement de l'enfant
+          - left: Kant
+            right: Oser penser par soi-même
+          - left: Montaigne
+            right: Exercer le jugement
+    solution: |
+      Trois repères sur l'éducation.

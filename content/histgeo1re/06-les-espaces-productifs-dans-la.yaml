@@ -1,0 +1,101 @@
+id: histgeo1re.les-espaces-productifs-dans-la
+subject: histgeo1re
+title: Les espaces productifs dans la mondialisation
+abstract: Produire en réseau à l'échelle du monde.
+order: 6
+part: Chapitre 6
+objectives:
+  - Expliquer la recomposition des espaces de production.
+sections:
+  - id: la-chaine-de-valeur
+    title: La chaîne de valeur
+    kind: formule
+    body: |
+      Les étapes d'un produit (conception, composants, assemblage, vente) sont réparties entre plusieurs pays.
+  - id: les-acteurs
+    title: Les acteurs
+    kind: notion
+    body: |
+      Firmes transnationales, États, sous-traitants.
+  - id: les-espaces-attractifs
+    title: Les espaces attractifs
+    kind: notion
+    body: |
+      Façades maritimes, métropoles, **technopôles**, zones économiques spéciales.
+  - id: en-france
+    title: En France
+    kind: notion
+    body: |
+      Désindustrialisation de certaines régions, essor des services, pôles de compétitivité (aéronautique à Toulouse).
+  - id: les-debats
+    title: Les débats
+    kind: notion
+    body: |
+      Dépendances, relocalisations, coût environnemental.
+questions:
+  - id: histgeo1re.les-espaces-productifs-dans-la.q1
+    type: mcq
+    origin: redige
+    prompt: Une entreprise présente dans plusieurs pays par des filiales est…
+    choices:
+      - une coopérative scolaire
+      - une collectivité
+      - une firme transnationale
+    answer: 2
+    explanation: Acteur majeur de la mondialisation.
+  - id: histgeo1re.les-espaces-productifs-dans-la.q2
+    type: mcq
+    origin: redige
+    prompt: Un technopôle réunit…
+    choices:
+      - entreprises innovantes, recherche et formation
+      - uniquement des fermes
+      - des mines abandonnées
+    answer: 0
+    explanation: Sophia Antipolis en est un exemple.
+  - id: histgeo1re.les-espaces-productifs-dans-la.q3
+    type: mcq
+    origin: redige
+    prompt: La plupart des marchandises mondiales sont transportées…
+    choices:
+      - par avion
+      - par mer
+      - à vélo
+    answer: 1
+    explanation: Conteneurs.
+  - id: histgeo1re.les-espaces-productifs-dans-la.q4
+    type: tf
+    origin: redige
+    prompt: La division internationale du travail répartit les étapes de production.
+    answer: true
+    explanation: Selon les coûts et les savoir-faire.
+  - id: histgeo1re.les-espaces-productifs-dans-la.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle ville française est un grand pôle aéronautique ?
+    choices:
+      - Toulouse
+      - Limoges
+      - Reims
+    answer: 0
+    explanation: Avec Airbus.
+exercises:
+  - id: histgeo1re.les-espaces-productifs-dans-la.ex1
+    title: Les étapes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre la chaîne de valeur d'un téléphone.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Conception du modèle
+          - Fabrication des composants
+          - Assemblage
+          - Transport vers les marchés
+          - Vente au consommateur
+    solution: |
+      Chaque étape peut se situer dans un pays différent.

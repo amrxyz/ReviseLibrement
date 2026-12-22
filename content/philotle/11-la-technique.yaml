@@ -1,0 +1,103 @@
+id: philotle.la-technique
+subject: philotle
+title: La technique
+abstract: Outils, maîtrise de la nature et responsabilité.
+order: 11
+part: Chapitre 11
+objectives:
+  - Interroger la puissance technique.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      L'ensemble des procédés et des outils pour produire un résultat.
+  - id: un-propre-de-l-homme
+    title: Un propre de l'homme
+    kind: notion
+    body: |
+      Dans le mythe rapporté par Platon (*Protagoras*), **Prométhée** donne aux hommes le feu et l'habileté technique.
+  - id: descartes
+    title: Descartes
+    kind: notion
+    body: |
+      La science doit permettre de nous rendre « comme maîtres et possesseurs de la nature ».
+  - id: heidegger
+    title: Heidegger
+    kind: notion
+    body: |
+      La technique moderne somme la nature de livrer son énergie comme un stock.
+  - id: jonas
+    title: Jonas
+    kind: notion
+    body: |
+      Le **principe responsabilité** : agir de façon que les effets de notre action soient compatibles avec la permanence d'une vie authentiquement humaine.
+  - id: neutralite
+    title: Neutralité
+    kind: piege
+    body: |
+      La technique est-elle un simple moyen, ou transforme-t-elle nos fins ?
+questions:
+  - id: philotle.la-technique.q1
+    type: mcq
+    origin: redige
+    prompt: Qui formule le « principe responsabilité » ?
+    choices:
+      - Descartes
+      - Hans Jonas
+      - Bergson
+    answer: 1
+    explanation: Face aux pouvoirs techniques.
+  - id: philotle.la-technique.q2
+    type: mcq
+    origin: redige
+    prompt: Qui veut rendre l'homme « comme maître et possesseur de la nature » ?
+    choices:
+      - Rousseau
+      - Heidegger
+      - Descartes
+    answer: 2
+    explanation: Discours de la méthode, VIe partie.
+  - id: philotle.la-technique.q3
+    type: mcq
+    origin: redige
+    prompt: Dans le mythe de Prométhée, l'homme reçoit…
+    choices:
+      - le feu et le savoir-faire
+      - des ailes
+      - une carapace
+    answer: 0
+    explanation: Pour compenser son dénuement.
+  - id: philotle.la-technique.q4
+    type: tf
+    origin: redige
+    prompt: Jonas invite à tenir compte des générations futures.
+    answer: true
+    explanation: Responsabilité à long terme.
+  - id: philotle.la-technique.q5
+    type: tf
+    origin: redige
+    prompt: La technique se réduit aux machines électroniques.
+    answer: false
+    explanation: Un silex taillé est déjà technique.
+exercises:
+  - id: philotle.la-technique.ex1
+    title: Les positions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Maîtrise de la nature au service des hommes
+            right: Descartes
+          - left: La nature traitée comme un fonds disponible
+            right: Heidegger
+          - left: Prudence envers les générations futures
+            right: Jonas
+    solution: |
+      De l'espoir à l'inquiétude.

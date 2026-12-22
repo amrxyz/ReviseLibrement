@@ -1,0 +1,110 @@
+id: espagnol5e.se-presenter
+subject: espagnol5e
+title: Se présenter
+abstract: Saluer et parler de soi.
+order: 1
+part: Chapitre 1
+objectives:
+  - "Se présenter : nom, âge, ville, nationalité."
+sections:
+  - id: saluer
+    title: Saluer
+    kind: formule
+    body: |
+      *¡Hola!* (salut), *Buenos días* (bonjour), *Buenas tardes* (bon après-midi), *Buenas noches* (bonsoir, bonne nuit), *Adiós*.
+  - id: parler-de-soi
+    title: Parler de soi
+    kind: formule
+    body: |
+      *Me llamo Lucía. Tengo doce años. Vivo en Toulouse. Soy francesa.*
+  - id: demander
+    title: Demander
+    kind: formule
+    body: |
+      *¿Cómo te llamas? ¿Cuántos años tienes? ¿Dónde vives?*
+  - id: l-age-avec-tener
+    title: L'âge avec tener
+    kind: piege
+    body: |
+      En espagnol, on **a** son âge : *tengo doce años*.
+questions:
+  - id: espagnol5e.se-presenter.q1
+    type: mcq
+    origin: redige
+    prompt: "« Je m'appelle Hugo » :"
+    choices:
+      - Me llamo Hugo.
+      - Tengo Hugo.
+      - Vivo Hugo.
+    answer: 0
+    explanation: Verbe llamarse.
+  - id: espagnol5e.se-presenter.q2
+    type: mcq
+    origin: redige
+    prompt: "« J'ai onze ans » :"
+    choices:
+      - Soy once años.
+      - Tengo once años.
+      - Estoy once años.
+    answer: 1
+    explanation: Verbe tener.
+  - id: espagnol5e.se-presenter.q3
+    type: mcq
+    origin: redige
+    prompt: « ¿Dónde vives? » demande…
+    choices:
+      - ton âge
+      - ton nom
+      - où tu habites
+    answer: 2
+    explanation: "Vivir : habiter."
+  - id: espagnol5e.se-presenter.q4
+    type: tf
+    origin: redige
+    prompt: « Buenas noches » s'emploie le matin.
+    answer: false
+    explanation: C'est le soir.
+  - id: espagnol5e.se-presenter.q5
+    type: mcq
+    origin: redige
+    prompt: "Une fille française dit :"
+    choices:
+      - Soy francés.
+      - Soy francesa.
+      - Soy Francia.
+    answer: 1
+    explanation: Accord au féminin.
+exercises:
+  - id: espagnol5e.se-presenter.ex1
+    title: La présentation
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          ¡Hola! Me {{1}} Carlos.
+          {{2}} doce años.
+          {{3}} en Sevilla.
+        blanks:
+          - answers:
+              - llamo
+          - answers:
+              - Tengo
+            options:
+              - Tengo
+              - Soy
+              - Estoy
+          - answers:
+              - Vivo
+            options:
+              - Vivo
+              - Vives
+              - Vive
+    solution: |
+      Me llamo, tengo, vivo.

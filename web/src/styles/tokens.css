@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Jetons de matière : l'atelier de verre.
+   Trois épaisseurs de verre (chrome / surface / puits) posées sur un fond
+   ambiant coloré, deux thèmes (porcelaine claire, noir profond), quatre encres
+   qui portent le sens. Tout est défini une fois avec light-dark() ; data-theme
+   force un mode.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  --font-ui: 'Source Sans 3 Variable', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-read: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Échelle typographique (rapport ~1.25) */
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-base: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: 1.3125rem;
+  --t-xl: 1.75rem;
+  --t-2xl: 2.375rem;
+  --t-3xl: 3rem;
+
+  /* Espacement : multiples de 4, pas privilégié de 8 */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  /* Formes : capsules pour la navigation, cartes généreuses pour le contenu */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+  --radius: var(--r-md);
+  --radius-lg: var(--r-lg);
+
+  /* ── Le fond ambiant : deux thèmes, un dégradé et trois halos ── */
+  --paper: light-dark(oklch(0.972 0.008 265), oklch(0 0 0));
+  --ambient-1: light-dark(oklch(0.86 0.075 268 / 0.55), oklch(0.42 0.16 272 / 0.16)); /* indigo */
+  --ambient-2: light-dark(oklch(0.9 0.06 210 / 0.5), oklch(0.4 0.11 210 / 0.1)); /* cyan */
+  --ambient-3: light-dark(oklch(0.92 0.05 330 / 0.42), oklch(0.4 0.13 330 / 0.09)); /* magenta */
+  --ambient-base: light-dark(linear-gradient(168deg, oklch(0.985 0.006 265), oklch(0.955 0.014 250) 52%, oklch(0.97 0.012 300)), linear-gradient(168deg, oklch(0 0 0), oklch(0.045 0.012 266) 50%, oklch(0.065 0.02 285)));
+
+  /* ── Verre : chrome (navigation), surface (contenu), puits (zones internes) ── */
+  --glass: light-dark(oklch(1 0 0 / 0.58), oklch(0.17 0.012 265 / 0.72));
+  --glass-strong: light-dark(oklch(1 0 0 / 0.8), oklch(0.15 0.01 265 / 0.86));
+  --glass-well: light-dark(oklch(1 0 0 / 0.5), oklch(0.09 0.008 265 / 0.7));
+  --glass-line: light-dark(oklch(1 0 0 / 0.72), oklch(1 0 0 / 0.1));
+  --glass-edge: light-dark(oklch(0.35 0.05 265 / 0.12), oklch(0.9 0.02 265 / 0.16));
+  --blur-chrome: 26px;
+  --blur-surface: 18px;
+
+  /* Noms historiques : les feuilles deviennent les surfaces de verre */
+  --sheet: var(--glass-strong);
+  --sheet-2: var(--glass-well);
+  --rule: var(--glass-edge);
+  --rule-strong: light-dark(oklch(0.42 0.05 265 / 0.28), oklch(0.9 0.02 265 / 0.26));
+  --grid-minor: light-dark(oklch(0.5 0.03 260 / 0.1), oklch(0.9 0.02 260 / 0.08));
+  --grid-major: light-dark(oklch(0.45 0.04 260 / 0.16), oklch(0.9 0.02 260 / 0.14));
+
+  /* ── Encre : le texte passe avant le décor ── */
+  --ink: light-dark(oklch(0.24 0.035 268), oklch(0.96 0.012 265));
+  --ink-2: light-dark(oklch(0.37 0.03 268), oklch(0.83 0.018 265));
+  --ink-3: light-dark(oklch(0.47 0.026 268), oklch(0.7 0.024 265));
+
+  /* ── Les quatre encres : bleu = agir, rouge = erreur/échéance, vert = validé, ambre = à vérifier ── */
+  --blue: light-dark(oklch(0.53 0.2 268), oklch(0.74 0.15 272));
+  --on-blue: light-dark(oklch(0.99 0.004 268), oklch(0.17 0.03 268));
+  --red: light-dark(oklch(0.56 0.2 22), oklch(0.72 0.16 20));
+  --green: light-dark(oklch(0.55 0.13 162), oklch(0.78 0.13 165));
+  --amber: light-dark(oklch(0.62 0.13 72), oklch(0.82 0.13 82));
+
+  --blue-wash: color-mix(in oklab, var(--blue) 12%, var(--sheet));
+  --red-wash: color-mix(in oklab, var(--red) 12%, var(--sheet));
+  --green-wash: color-mix(in oklab, var(--green) 13%, var(--sheet));
+  --amber-wash: color-mix(in oklab, var(--amber) 15%, var(--sheet));
+
+  --glow: 0 0 0 1px color-mix(in oklab, var(--blue) 22%, transparent), 0 8px 24px -10px color-mix(in oklab, var(--blue) 55%, transparent);
+
+  /* ── Élévation : ombres longues et douces, jamais de décalage dur ── */
+  --shadow-sheet: 0 1px 0 oklch(1 0 0 / 0.06) inset, 0 10px 30px -18px oklch(0.2 0.06 265 / 0.45);
+  --shadow-island: 0 1px 0 oklch(1 0 0 / 0.12) inset, 0 18px 44px -18px oklch(0.16 0.06 265 / 0.6);
+  --shadow-pop: 0 1px 0 oklch(1 0 0 / 0.14) inset, 0 26px 70px -24px oklch(0.12 0.06 265 / 0.65);
+  --ring: 0 0 0 3px color-mix(in oklab, var(--blue) 30%, transparent);
+
+  /* ── Mouvement : ressort court, rien de gratuit ── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur-1: 120ms;
+  --dur-2: 200ms;
+  --dur-3: 340ms;
+
+  --dock-h: 64px;
+  --content-w: 1200px;
+  --read-w: 780px;
+}
+
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+/* Couleur propre à une matière : on ne fournit que la teinte (--h) ; clarté et
+   saturation suivent le thème, pour que quinze matières pèsent pareil. */
+.subj {
+  --subject: light-dark(oklch(0.55 0.17 var(--h, 268)), oklch(0.76 0.15 var(--h, 268)));
+  --subject-wash: color-mix(in oklab, var(--subject) 14%, var(--sheet));
+  --subject-glow: color-mix(in oklab, var(--subject) 45%, transparent);
+}
+
+/* Fond ambiant : le dégradé + les halos colorés de la matière en cours.
+   C'est la seule « image » de fond de l'application ; tout texte se lit sur du verre. */
+.ambient {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(58ch 44ch at 12% -6%, var(--subject-glow, var(--ambient-1)), transparent 70%),
+    radial-gradient(50ch 40ch at 92% 4%, var(--ambient-2), transparent 68%),
+    radial-gradient(64ch 50ch at 70% 108%, var(--ambient-3), transparent 72%),
+    var(--ambient-base);
+  background-attachment: fixed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-1: 0ms; --dur-2: 0ms; --dur-3: 0ms; }
+}

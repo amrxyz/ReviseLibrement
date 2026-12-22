@@ -1,0 +1,97 @@
+id: francais4e.la-ville-dans-la-litterature
+subject: francais4e
+title: La ville dans la littérature
+abstract: La ville, décor et personnage.
+order: 8
+part: Chapitre 8
+objectives:
+  - Montrer comment un texte représente la ville.
+sections:
+  - id: un-lieu-de-tous-les
+    title: Un lieu de tous les possibles
+    kind: notion
+    body: |
+      La ville attire et inquiète : foule, réussite, solitude, misère.
+  - id: des-uvres
+    title: Des œuvres
+    kind: exemple
+    body: |
+      Paris dans *Notre-Dame de Paris* de **Hugo** (1831) ; le grand magasin dans *Au Bonheur des Dames* de **Zola** (1883) ; les « Tableaux parisiens » de **Baudelaire**.
+  - id: decrire
+    title: Décrire
+    kind: methode
+    body: |
+      Point de vue (du haut, de la rue), **champs lexicaux**, **personnifications** (*la ville dort, dévore*).
+  - id: reve-ou-monstre
+    title: Rêve ou monstre
+    kind: notion
+    body: |
+      La ville peut être présentée comme merveilleuse ou comme une machine écrasante.
+questions:
+  - id: francais4e.la-ville-dans-la-litterature.q1
+    type: mcq
+    origin: redige
+    prompt: Dans quel roman de Zola un grand magasin est-il central ?
+    choices:
+      - Germinal
+      - Au Bonheur des Dames
+      - L'Assommoir
+    answer: 1
+    explanation: Il symbolise le commerce moderne.
+  - id: francais4e.la-ville-dans-la-litterature.q2
+    type: mcq
+    origin: redige
+    prompt: « La ville avale les passants » est…
+    choices:
+      - une comparaison
+      - une litote
+      - une personnification
+    answer: 2
+    explanation: La ville agit comme un être vivant.
+  - id: francais4e.la-ville-dans-la-litterature.q3
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Notre-Dame de Paris » ?
+    choices:
+      - Victor Hugo
+      - Balzac
+      - Flaubert
+    answer: 0
+    explanation: En 1831.
+  - id: francais4e.la-ville-dans-la-litterature.q4
+    type: tf
+    origin: redige
+    prompt: La littérature ne montre que les beautés des villes.
+    answer: false
+    explanation: Elle montre aussi la misère et la solitude.
+  - id: francais4e.la-ville-dans-la-litterature.q5
+    type: mcq
+    origin: redige
+    prompt: Une description vue depuis une tour donne…
+    choices:
+      - un détail invisible
+      - un dialogue
+      - une vue d'ensemble
+    answer: 2
+    explanation: Le point de vue organise la description.
+exercises:
+  - id: francais4e.la-ville-dans-la-litterature.ex1
+    title: Images de la ville
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe chaque phrase.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Les lumières y scintillent comme des joyaux
+            right: Ville merveilleuse
+          - left: Ses cheminées crachent une fumée noire
+            right: Ville inquiétante
+          - left: Des milliers de visages, et personne à qui parler
+            right: Ville de la solitude
+    solution: |
+      La même ville change selon le regard.

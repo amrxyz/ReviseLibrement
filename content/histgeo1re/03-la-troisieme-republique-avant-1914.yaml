@@ -1,0 +1,101 @@
+id: histgeo1re.la-troisieme-republique-avant-1914
+subject: histgeo1re
+title: La Troisième République avant 1914
+abstract: Enraciner la République.
+order: 3
+part: Chapitre 3
+objectives:
+  - Montrer comment la République s'installe et se divise.
+sections:
+  - id: les-debuts
+    title: Les débuts
+    kind: notion
+    body: |
+      Proclamée en **1870** ; la **Commune de Paris** (1871) est écrasée ; lois constitutionnelles de **1875**.
+  - id: les-grandes-lois
+    title: Les grandes lois
+    kind: notion
+    body: |
+      Liberté de la presse et de réunion (1881), liberté syndicale (1884), **lois Ferry** sur l'école (1881-1882), liberté d'association (1901), **séparation des Églises et de l'État** (1905).
+  - id: les-crises
+    title: Les crises
+    kind: notion
+    body: |
+      Boulangisme ; **affaire Dreyfus** (1894-1906) ; Zola publie « J'accuse…! » (1898).
+  - id: l-empire-colonial
+    title: L'empire colonial
+    kind: notion
+    body: |
+      Il s'étend en Afrique et en Asie ; les sujets colonisés n'ont pas les mêmes droits.
+  - id: les-exclus
+    title: Les exclus
+    kind: notion
+    body: |
+      Les femmes ne votent pas.
+questions:
+  - id: histgeo1re.la-troisieme-republique-avant-1914.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la loi de séparation des Églises et de l'État est-elle votée ?
+    choices:
+      - "1905"
+      - "1881"
+      - "1914"
+    answer: 0
+    explanation: Fondement de la laïcité.
+  - id: histgeo1re.la-troisieme-republique-avant-1914.q2
+    type: mcq
+    origin: redige
+    prompt: Qui publie « J'accuse…! » ?
+    choices:
+      - Victor Hugo
+      - Émile Zola
+      - Jean Jaurès seulement
+    answer: 1
+    explanation: Dans « L'Aurore », 1898.
+  - id: histgeo1re.la-troisieme-republique-avant-1914.q3
+    type: mcq
+    origin: redige
+    prompt: Que rendent les lois Ferry ?
+    choices:
+      - Le service militaire facultatif
+      - Le vote des femmes
+      - L'école primaire gratuite, l'instruction obligatoire et l'enseignement public laïque
+    answer: 2
+    explanation: 1881 et 1882.
+  - id: histgeo1re.la-troisieme-republique-avant-1914.q4
+    type: tf
+    origin: redige
+    prompt: Les femmes obtiennent le droit de vote sous la Troisième République avant 1914.
+    answer: false
+    explanation: Il faut attendre 1944.
+  - id: histgeo1re.la-troisieme-republique-avant-1914.q5
+    type: mcq
+    origin: redige
+    prompt: Quel mouvement parisien est réprimé en 1871 ?
+    choices:
+      - La Fronde
+      - La Commune
+      - Le Front populaire
+    answer: 1
+    explanation: Semaine sanglante.
+exercises:
+  - id: histgeo1re.la-troisieme-republique-avant-1914.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Proclamation de la République
+          - Lois constitutionnelles
+          - Lois scolaires de Jules Ferry
+          - « J'accuse…! »
+          - Séparation des Églises et de l'État
+    solution: |
+      1870, 1875, 1881-1882, 1898, 1905.

@@ -1,0 +1,98 @@
+id: sestle.inegalites-et-justice-sociale
+subject: sestle
+title: Inégalités et justice sociale
+abstract: Quelle égalité viser, avec quels outils ?
+order: 12
+part: Chapitre 12
+objectives:
+  - Distinguer les conceptions de l'égalité.
+sections:
+  - id: trois-egalites
+    title: Trois égalités
+    kind: formule
+    body: |
+      Des **droits**, des **chances**, des **situations**.
+  - id: des-evolutions
+    title: Des évolutions
+    kind: notion
+    body: |
+      Les inégalités de revenus et de patrimoine sont mesurées par les rapports interdéciles et l'indice de **Gini**.
+  - id: la-redistribution
+    title: La redistribution
+    kind: formule
+    body: |
+      **Impôt progressif**, prestations sociales, services publics, protection sociale.
+  - id: des-debats
+    title: Des débats
+    kind: notion
+    body: |
+      Équité et discrimination positive ; efficacité, consentement à l'impôt, effets désincitatifs.
+  - id: rawls
+    title: Rawls
+    kind: notion
+    body: |
+      Des inégalités acceptables si elles profitent aux plus défavorisés.
+questions:
+  - id: sestle.inegalites-et-justice-sociale.q1
+    type: mcq
+    origin: redige
+    prompt: Un impôt dont le taux augmente avec le revenu est…
+    choices:
+      - proportionnel
+      - forfaitaire
+      - progressif
+    answer: 2
+    explanation: Il réduit les écarts.
+  - id: sestle.inegalites-et-justice-sociale.q2
+    type: mcq
+    origin: redige
+    prompt: L'indice de Gini vaut 0 quand…
+    choices:
+      - l'égalité est parfaite
+      - une personne a tout
+      - le PIB est nul
+    answer: 0
+    explanation: "1 : inégalité maximale."
+  - id: sestle.inegalites-et-justice-sociale.q3
+    type: mcq
+    origin: redige
+    prompt: La « discrimination positive » consiste à…
+    choices:
+      - interdire tout accès
+      - traiter différemment pour compenser un désavantage
+      - supprimer les aides
+    answer: 1
+    explanation: Au nom de l'équité.
+  - id: sestle.inegalites-et-justice-sociale.q4
+    type: tf
+    origin: redige
+    prompt: Le patrimoine est en général plus inégalement réparti que les revenus.
+    answer: true
+    explanation: Il s'accumule et se transmet.
+  - id: sestle.inegalites-et-justice-sociale.q5
+    type: tf
+    origin: redige
+    prompt: Les services publics gratuits n'ont aucun effet redistributif.
+    answer: false
+    explanation: Ils profitent aussi aux ménages modestes.
+exercises:
+  - id: sestle.inegalites-et-justice-sociale.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Même loi pour tous
+            right: Égalité des droits
+          - left: Mêmes possibilités au départ
+            right: Égalité des chances
+          - left: Niveaux de vie proches
+            right: Égalité des situations
+    solution: |
+      Des objectifs différents.

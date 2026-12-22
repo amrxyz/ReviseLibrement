@@ -1,0 +1,99 @@
+id: histgeo4e.l-europe-des-lumieres
+subject: histgeo4e
+title: L'Europe des Lumières
+abstract: Des idées nouvelles sur le savoir, la religion et le pouvoir.
+order: 3
+part: Chapitre 3
+objectives:
+  - Citer des penseurs et leurs idées.
+sections:
+  - id: l-esprit-des-lumieres
+    title: L'esprit des Lumières
+    kind: notion
+    body: |
+      Au XVIIIe siècle, des philosophes veulent utiliser la **raison** contre les préjugés et l'arbitraire.
+  - id: des-penseurs
+    title: Des penseurs
+    kind: notion
+    body: |
+      **Montesquieu** défend la **séparation des pouvoirs** (*De l'esprit des lois*, 1748) ; **Voltaire** combat le fanatisme ; **Rousseau** pense la **souveraineté du peuple**.
+  - id: l-encyclopedie
+    title: L'Encyclopédie
+    kind: notion
+    body: |
+      Dirigée par **Diderot** et **d'Alembert** (publiée de 1751 à 1772), elle rassemble les savoirs.
+  - id: la-diffusion
+    title: La diffusion
+    kind: notion
+    body: |
+      Salons, cafés, académies, journaux. Certains souverains s'en inspirent (**despotisme éclairé**).
+questions:
+  - id: histgeo4e.l-europe-des-lumieres.q1
+    type: mcq
+    origin: redige
+    prompt: Qui dirige l'Encyclopédie avec d'Alembert ?
+    choices:
+      - Louis XV
+      - Diderot
+      - Newton
+    answer: 1
+    explanation: Une œuvre collective.
+  - id: histgeo4e.l-europe-des-lumieres.q2
+    type: mcq
+    origin: redige
+    prompt: Qui défend la séparation des pouvoirs ?
+    choices:
+      - Voltaire
+      - Bossuet
+      - Montesquieu
+    answer: 2
+    explanation: Législatif, exécutif, judiciaire.
+  - id: histgeo4e.l-europe-des-lumieres.q3
+    type: mcq
+    origin: redige
+    prompt: Contre quoi Voltaire lutte-t-il surtout ?
+    choices:
+      - Le fanatisme et l'intolérance
+      - La science
+      - Le commerce
+    answer: 0
+    explanation: Notamment dans l'affaire Calas.
+  - id: histgeo4e.l-europe-des-lumieres.q4
+    type: tf
+    origin: redige
+    prompt: Les Lumières valorisent l'usage de la raison.
+    answer: true
+    explanation: C'est leur principe.
+  - id: histgeo4e.l-europe-des-lumieres.q5
+    type: mcq
+    origin: redige
+    prompt: Où circulent les idées nouvelles ?
+    choices:
+      - Seulement à l'armée
+      - Nulle part
+      - Dans les salons et les cafés
+    answer: 2
+    explanation: Des lieux de discussion.
+exercises:
+  - id: histgeo4e.l-europe-des-lumieres.ex1
+    title: Qui dit quoi ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Montesquieu
+            right: Séparer les pouvoirs
+          - left: Voltaire
+            right: Défendre la tolérance
+          - left: Rousseau
+            right: La souveraineté appartient au peuple
+          - left: Diderot
+            right: Rassembler les savoirs
+    solution: |
+      Des idées qui inspireront la Révolution.

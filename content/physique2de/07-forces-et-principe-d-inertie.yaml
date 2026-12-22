@@ -1,0 +1,102 @@
+id: physique2de.forces-et-principe-d-inertie
+subject: physique2de
+title: Forces et principe d'inertie
+abstract: Modéliser les actions mécaniques.
+order: 7
+part: Chapitre 7
+objectives:
+  - Représenter des forces.
+  - Appliquer le principe d'inertie.
+sections:
+  - id: une-force
+    title: Une force
+    kind: formule
+    body: |
+      Modélisée par un vecteur : direction, sens, norme en **newtons** (N).
+  - id: des-forces-usuelles
+    title: Des forces usuelles
+    kind: formule
+    body: |
+      **Poids** $P = m g$ ; réaction d'un support ; gravitation $F = G\dfrac{m_A m_B}{d^2}$.
+  - id: actions-reciproques
+    title: Actions réciproques
+    kind: formule
+    body: |
+      Si A agit sur B, B agit sur A avec une force opposée.
+  - id: le-principe-d-inertie
+    title: Le principe d'inertie
+    kind: formule
+    body: |
+      Un système soumis à des forces qui se **compensent** (ou à aucune) reste immobile ou a un mouvement **rectiligne uniforme**, et réciproquement.
+  - id: conclure
+    title: Conclure
+    kind: methode
+    body: |
+      Si le mouvement n'est pas rectiligne uniforme, les forces ne se compensent pas.
+questions:
+  - id: physique2de.forces-et-principe-d-inertie.q1
+    type: numeric
+    origin: redige
+    prompt: Poids d'une masse de 5 kg avec g ≈ 10 N/kg ?
+    answer: 50
+    unit: N
+    explanation: 5 × 10.
+  - id: physique2de.forces-et-principe-d-inertie.q2
+    type: mcq
+    origin: redige
+    prompt: Un palet glissant en ligne droite à vitesse constante subit des forces…
+    choices:
+      - qui se compensent
+      - non compensées
+      - toutes nulles obligatoirement
+    answer: 0
+    explanation: Principe d'inertie.
+  - id: physique2de.forces-et-principe-d-inertie.q3
+    type: mcq
+    origin: redige
+    prompt: L'unité d'une force est…
+    choices:
+      - le joule
+      - le newton
+      - le kilogramme
+    answer: 1
+    explanation: Le kilogramme mesure une masse.
+  - id: physique2de.forces-et-principe-d-inertie.q4
+    type: tf
+    origin: redige
+    prompt: Une voiture dans un virage à vitesse constante subit des forces compensées.
+    answer: false
+    explanation: La trajectoire n'est pas rectiligne.
+  - id: physique2de.forces-et-principe-d-inertie.q5
+    type: mcq
+    origin: redige
+    prompt: Si tu pousses un mur, le mur…
+    choices:
+      - exerce sur toi une force opposée
+      - n'exerce aucune force
+      - recule forcément
+    answer: 0
+    explanation: Actions réciproques.
+exercises:
+  - id: physique2de.forces-et-principe-d-inertie.ex1
+    title: Le livre posé
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 5
+    statement: Un livre est immobile sur une table. Masse 0,5 kg, g = 10 N/kg.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Poids : {{1}} N
+          Réaction de la table : {{2}} N
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "5"
+    solution: |
+      Les deux forces se compensent, donc ont la même norme.

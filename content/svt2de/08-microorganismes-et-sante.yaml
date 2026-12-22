@@ -1,0 +1,100 @@
+id: svt2de.microorganismes-et-sante
+subject: svt2de
+title: Microorganismes et santé
+abstract: Microbiote, agents pathogènes et prévention.
+order: 8
+part: Chapitre 8
+objectives:
+  - Distinguer symbiose et maladie.
+sections:
+  - id: le-microbiote
+    title: Le microbiote
+    kind: formule
+    body: |
+      Des milliards de microorganismes vivent avec nous (intestin, peau) et rendent des services.
+  - id: les-pathogenes
+    title: Les pathogènes
+    kind: formule
+    body: |
+      **Bactéries**, **virus**, **champignons**, parasites. La transmission peut être directe ou par un **vecteur** (moustique).
+  - id: se-propager
+    title: Se propager
+    kind: formule
+    body: |
+      L'épidémie dépend de la contagiosité, des contacts et de l'immunité.
+  - id: prevenir-et-soigner
+    title: Prévenir et soigner
+    kind: formule
+    body: |
+      Hygiène, **vaccination**, lutte contre les vecteurs ; **antibiotiques** (bactéries seulement), antiviraux.
+  - id: l-antibioresistance
+    title: L'antibiorésistance
+    kind: piege
+    body: |
+      Un enjeu mondial.
+questions:
+  - id: svt2de.microorganismes-et-sante.q1
+    type: mcq
+    origin: redige
+    prompt: Quel animal est un vecteur du paludisme ?
+    choices:
+      - L'abeille
+      - Le ver de terre
+      - Le moustique
+    answer: 2
+    explanation: Le parasite est transmis par sa piqûre.
+  - id: svt2de.microorganismes-et-sante.q2
+    type: mcq
+    origin: redige
+    prompt: Contre quoi les antibiotiques agissent-ils ?
+    choices:
+      - Les bactéries
+      - Les virus
+      - Les allergies
+    answer: 0
+    explanation: Jamais contre les virus.
+  - id: svt2de.microorganismes-et-sante.q3
+    type: mcq
+    origin: redige
+    prompt: Le microbiote intestinal…
+    choices:
+      - est toujours nuisible
+      - participe à la digestion et aux défenses
+      - n'existe pas chez l'adulte
+    answer: 1
+    explanation: Une association bénéfique.
+  - id: svt2de.microorganismes-et-sante.q4
+    type: tf
+    origin: redige
+    prompt: La vaccination limite aussi la circulation d'un agent pathogène.
+    answer: true
+    explanation: Protection collective.
+  - id: svt2de.microorganismes-et-sante.q5
+    type: tf
+    origin: redige
+    prompt: Tous les microorganismes sont pathogènes.
+    answer: false
+    explanation: La plupart ne le sont pas.
+exercises:
+  - id: svt2de.microorganismes-et-sante.ex1
+    title: Les moyens
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Angine bactérienne
+            right: Antibiotique sur prescription
+          - left: Paludisme
+            right: Lutte contre les moustiques
+          - left: Rougeole
+            right: Vaccination
+          - left: Gastro-entérite à transmission par les mains
+            right: Lavage des mains
+    solution: |
+      À chaque mode de transmission, sa prévention.

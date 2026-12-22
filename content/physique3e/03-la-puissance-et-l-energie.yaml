@@ -1,0 +1,102 @@
+id: physique3e.la-puissance-et-l-energie
+subject: physique3e
+title: La puissance et l'énergie électriques
+abstract: Consommation d'un appareil.
+order: 3
+part: Chapitre 3
+objectives:
+  - Calculer une puissance et une énergie.
+sections:
+  - id: la-puissance
+    title: La puissance
+    kind: formule
+    body: |
+      $$P = U \times I$$
+      en watts, avec U en volts et I en ampères.
+  - id: l-energie
+    title: L'énergie
+    kind: formule
+    body: |
+      $$E = P \times t$$
+      en joules si t est en secondes, en **kilowattheures** si P est en kW et t en heures.
+  - id: equivalence
+    title: Équivalence
+    kind: notion
+    body: |
+      $1\ kWh = 3\,600\,000\ J$.
+  - id: la-securite
+    title: La sécurité
+    kind: notion
+    body: |
+      Trop d'appareils sur une même ligne : surintensité ; le **fusible** ou le **disjoncteur** coupe.
+  - id: economiser
+    title: Économiser
+    kind: methode
+    body: |
+      Réduire la puissance ou la durée.
+questions:
+  - id: physique3e.la-puissance-et-l-energie.q1
+    type: numeric
+    origin: redige
+    prompt: U = 230 V et I = 2 A. Puissance en watts ?
+    answer: 460
+    unit: W
+    explanation: 230 × 2.
+  - id: physique3e.la-puissance-et-l-energie.q2
+    type: mcq
+    origin: redige
+    prompt: L'unité de la puissance est…
+    choices:
+      - le joule
+      - le volt
+      - le watt
+    answer: 2
+    explanation: Symbole W.
+  - id: physique3e.la-puissance-et-l-energie.q3
+    type: numeric
+    origin: redige
+    prompt: "Un appareil de 2 kW fonctionne 3 h : énergie en kWh ?"
+    answer: 6
+    unit: kWh
+    explanation: 2 × 3.
+  - id: physique3e.la-puissance-et-l-energie.q4
+    type: mcq
+    origin: redige
+    prompt: Que fait un disjoncteur ?
+    choices:
+      - Il produit de l'électricité
+      - Il coupe le circuit en cas de surintensité
+      - Il augmente la tension
+    answer: 1
+    explanation: Protection.
+  - id: physique3e.la-puissance-et-l-energie.q5
+    type: tf
+    origin: redige
+    prompt: Le kilowattheure est une unité de puissance.
+    answer: false
+    explanation: C'est une unité d'énergie.
+exercises:
+  - id: physique3e.la-puissance-et-l-energie.ex1
+    title: La facture
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Un radiateur de 1 500 W fonctionne 4 h. Le kWh coûte 0,20 €.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Énergie : {{1}} kWh
+          Coût : {{2}} €
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - 1,2
+              - "1.2"
+              - 1,20
+    solution: |
+      $1{,}5 \times 4 = 6$ kWh, puis $6 \times 0{,}20 = 1{,}20$ €.

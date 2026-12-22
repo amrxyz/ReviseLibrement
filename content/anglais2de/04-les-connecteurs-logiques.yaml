@@ -1,0 +1,89 @@
+id: anglais2de.les-connecteurs-logiques
+subject: anglais2de
+title: Les connecteurs logiques
+abstract: Organiser un texte argumenté.
+order: 4
+part: Chapitre 4
+objectives:
+  - Choisir le bon connecteur.
+sections:
+  - id: ajouter-opposer
+    title: Ajouter, opposer
+    kind: formule
+    body: |
+      *Moreover, furthermore* (de plus) ; *however, nevertheless* (cependant) ; *whereas* (tandis que) ; *although* (bien que).
+  - id: cause-et-consequence
+    title: Cause et conséquence
+    kind: formule
+    body: |
+      *Because, since, as* (parce que, puisque) ; *therefore, consequently, so* (donc) ; *thanks to / because of* (grâce à / à cause de).
+  - id: although-et-despite
+    title: Although et despite
+    kind: piege
+    body: |
+      *Although it was raining* (+ phrase) ; *despite the rain* (+ nom).
+questions:
+  - id: anglais2de.les-connecteurs-logiques.q1
+    type: mcq
+    origin: redige
+    prompt: ___ the rain, we went out.
+    choices:
+      - Despite
+      - Although
+      - However
+    answer: 0
+    explanation: "Devant un nom : despite."
+  - id: anglais2de.les-connecteurs-logiques.q2
+    type: mcq
+    origin: redige
+    prompt: It was late; ___, we left.
+    choices:
+      - whereas
+      - therefore
+      - although
+    answer: 1
+    explanation: Conséquence.
+  - id: anglais2de.les-connecteurs-logiques.q3
+    type: tf
+    origin: redige
+    prompt: « However » exprime une opposition.
+    answer: true
+    explanation: Il signifie cependant.
+exercises:
+  - id: anglais2de.les-connecteurs-logiques.ex1
+    title: Relie les idées
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          I like cities, {{1}} my brother prefers the countryside.
+          She passed {{2}} she had worked hard.
+          {{3}} he was tired, he kept running.
+        blanks:
+          - answers:
+              - whereas
+            options:
+              - whereas
+              - because
+              - therefore
+          - answers:
+              - because
+            options:
+              - because
+              - despite
+              - however
+          - answers:
+              - Although
+            options:
+              - Although
+              - Despite
+              - Moreover
+    solution: |
+      whereas ; because ; Although.

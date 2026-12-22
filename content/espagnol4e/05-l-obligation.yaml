@@ -1,0 +1,111 @@
+id: espagnol4e.l-obligation
+subject: espagnol4e
+title: L'obligation
+abstract: Tener que, hay que, deber.
+order: 5
+part: Chapitre 5
+objectives:
+  - Exprimer l'obligation personnelle et impersonnelle.
+sections:
+  - id: personnelle
+    title: Personnelle
+    kind: formule
+    body: |
+      **tener que + infinitif** : *Tengo que estudiar.*
+  - id: impersonnelle
+    title: Impersonnelle
+    kind: formule
+    body: |
+      **hay que + infinitif** : *Hay que respetar las normas.*
+  - id: deber
+    title: Deber
+    kind: formule
+    body: |
+      **deber + infinitif** : devoir moral ou conseil : *Debes descansar.*
+  - id: ne-pas-confondre
+    title: Ne pas confondre
+    kind: piege
+    body: |
+      *hay que* est invariable et sans sujet. *deber de* exprime la supposition.
+questions:
+  - id: espagnol4e.l-obligation.q1
+    type: mcq
+    origin: redige
+    prompt: "« Il faut écouter » :"
+    choices:
+      - Hay que escuchar.
+      - Tengo escuchar.
+      - Hay de escuchar.
+    answer: 0
+    explanation: Obligation générale.
+  - id: espagnol4e.l-obligation.q2
+    type: mcq
+    origin: redige
+    prompt: Yo ___ que irme.
+    choices:
+      - hay
+      - tengo
+      - debo que
+    answer: 1
+    explanation: Obligation personnelle.
+  - id: espagnol4e.l-obligation.q3
+    type: mcq
+    origin: redige
+    prompt: "« Tu devrais dormir » (conseil) :"
+    choices:
+      - Hay dormir.
+      - Tienes dormir.
+      - Deberías dormir.
+    answer: 2
+    explanation: Deber au conditionnel.
+  - id: espagnol4e.l-obligation.q4
+    type: tf
+    origin: redige
+    prompt: « Hay que » change selon la personne.
+    answer: false
+    explanation: Il est invariable.
+  - id: espagnol4e.l-obligation.q5
+    type: mcq
+    origin: redige
+    prompt: Ellos ___ que trabajar.
+    choices:
+      - tiene
+      - tienen
+      - hay
+    answer: 1
+    explanation: Tener conjugué.
+exercises:
+  - id: espagnol4e.l-obligation.ex1
+    title: Les règles
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          En clase {{1}} que escuchar.
+          Yo {{2}} que hacer los deberes.
+          Tú {{3}} comer fruta.
+        blanks:
+          - answers:
+              - hay
+            options:
+              - hay
+              - tiene
+          - answers:
+              - tengo
+            options:
+              - tengo
+              - hay
+          - answers:
+              - debes
+            options:
+              - debes
+              - hay
+    solution: |
+      hay que, tengo que, debes.

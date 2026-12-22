@@ -1,0 +1,96 @@
+id: histgeo3e.la-construction-europeenne
+subject: histgeo3e
+title: La construction européenne
+abstract: Des six à vingt-sept.
+order: 7
+part: Chapitre 7
+objectives:
+  - Connaître les étapes et les réalisations.
+sections:
+  - id: les-debuts
+    title: Les débuts
+    kind: notion
+    body: |
+      **9 mai 1950** : déclaration **Schuman**. **1951** : Communauté du charbon et de l'acier (**CECA**). **1957** : **traité de Rome**, Communauté économique européenne, à **six** (France, RFA, Italie, Belgique, Pays-Bas, Luxembourg).
+  - id: vers-l-union
+    title: Vers l'Union
+    kind: notion
+    body: |
+      **1992** : traité de **Maastricht**, Union européenne. **2002** : billets et pièces en **euros**.
+  - id: les-elargissements
+    title: Les élargissements
+    kind: notion
+    body: |
+      Jusqu'à 28 membres, puis **27** après le départ du Royaume-Uni (2020).
+  - id: les-institutions
+    title: Les institutions
+    kind: notion
+    body: |
+      Commission, Parlement européen (élu au suffrage universel depuis 1979), Conseil, Cour de justice.
+questions:
+  - id: histgeo3e.la-construction-europeenne.q1
+    type: mcq
+    origin: redige
+    prompt: Quel traité crée l'Union européenne ?
+    choices:
+      - Maastricht
+      - Rome
+      - Versailles
+    answer: 0
+    explanation: Signé en 1992.
+  - id: histgeo3e.la-construction-europeenne.q2
+    type: mcq
+    origin: redige
+    prompt: Combien de pays signent le traité de Rome ?
+    choices:
+      - "12"
+      - "6"
+      - "27"
+    answer: 1
+    explanation: Les six fondateurs.
+  - id: histgeo3e.la-construction-europeenne.q3
+    type: mcq
+    origin: redige
+    prompt: Quand l'euro circule-t-il en billets et pièces ?
+    choices:
+      - "1957"
+      - "2020"
+      - "2002"
+    answer: 2
+    explanation: Le 1er janvier.
+  - id: histgeo3e.la-construction-europeenne.q4
+    type: tf
+    origin: redige
+    prompt: Le Royaume-Uni a quitté l'Union européenne.
+    answer: true
+    explanation: En 2020.
+  - id: histgeo3e.la-construction-europeenne.q5
+    type: mcq
+    origin: redige
+    prompt: Qui élit les députés européens ?
+    choices:
+      - Les maires
+      - Les citoyens au suffrage universel direct
+      - La Commission
+    answer: 1
+    explanation: Depuis 1979.
+exercises:
+  - id: histgeo3e.la-construction-europeenne.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Déclaration Schuman
+          - Traité de Rome
+          - Traité de Maastricht
+          - Mise en circulation de l'euro
+          - Départ du Royaume-Uni
+    solution: |
+      1950, 1957, 1992, 2002, 2020.

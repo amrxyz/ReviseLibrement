@@ -1,0 +1,74 @@
+id: emc3e.la-republique-et-ses-valeurs
+subject: emc3e
+title: La République et ses valeurs
+abstract: Les quatre caractères de la République dans la Constitution de 1958.
+order: 1
+part: Chapitre 1
+objectives:
+  - Citer les valeurs et les principes de la République.
+sections:
+  - id: l-article-premier
+    title: L'article premier
+    kind: formule
+    body: |
+      La France est une République **indivisible, laïque, démocratique et sociale**.
+  - id: la-devise-et-les-symboles
+    title: La devise et les symboles
+    kind: notion
+    body: |
+      Liberté, Égalité, Fraternité. Le drapeau tricolore, la Marseillaise, Marianne, le 14 juillet.
+  - id: la-laicite
+    title: La laïcité
+    kind: notion
+    body: |
+      La loi de **1905** sépare les Églises et l'État : liberté de croire ou de ne pas croire, neutralité de l'État.
+questions:
+  - id: emc3e.la-republique-et-ses-valeurs.q1
+    type: mcq
+    origin: redige
+    prompt: Quel adjectif ne figure pas dans l'article premier ?
+    choices:
+      - Laïque
+      - Sociale
+      - Fédérale
+    answer: 2
+    explanation: Indivisible, laïque, démocratique et sociale.
+  - id: emc3e.la-republique-et-ses-valeurs.q2
+    type: mcq
+    origin: redige
+    prompt: En quelle année la loi de séparation des Églises et de l'État est-elle votée ?
+    choices:
+      - "1905"
+      - "1789"
+      - "1958"
+    answer: 0
+    explanation: Le 9 décembre 1905.
+  - id: emc3e.la-republique-et-ses-valeurs.q3
+    type: tf
+    origin: redige
+    prompt: La Ve République date de 1958.
+    answer: true
+    explanation: Constitution du 4 octobre 1958.
+exercises:
+  - id: emc3e.la-republique-et-ses-valeurs.ex1
+    title: Principe et exemple
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Indivisible
+            right: La même loi sur tout le territoire en principe
+          - left: Laïque
+            right: L'État ne reconnaît aucun culte
+          - left: Démocratique
+            right: Les citoyens votent
+          - left: Sociale
+            right: La Sécurité sociale
+    solution: |
+      Les quatre principes de l'article premier.

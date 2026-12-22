@@ -1,0 +1,100 @@
+id: histgeo6e.l-empire-romain-et-la
+subject: histgeo6e
+title: L'Empire romain et la Chine des Han
+abstract: Deux grands empires reliés indirectement par les routes de la soie.
+order: 8
+part: Chapitre 8
+objectives:
+  - Situer la Chine des Han.
+  - Expliquer comment les marchandises circulaient.
+sections:
+  - id: la-dynastie-han
+    title: La dynastie Han
+    kind: notion
+    body: |
+      Elle gouverne la Chine de **202 avant notre ère à 220**. L'empereur s'appuie sur des **fonctionnaires** instruits, inspirés notamment de **Confucius**.
+  - id: des-inventions
+    title: Des inventions
+    kind: notion
+    body: |
+      Le **papier** se perfectionne (on l'attribue souvent à Cai Lun, vers 105).
+  - id: les-routes-de-la-soie
+    title: Les routes de la soie
+    kind: notion
+    body: |
+      Des caravanes et des navires relaient les marchandises d'Asie jusqu'à la Méditerranée : **soie** vers Rome ; métaux, verre vers l'Est.
+  - id: un-contact-indirect
+    title: Un contact indirect
+    kind: notion
+    body: |
+      Les marchandises passent par des **intermédiaires** (Parthes, Indiens, marchands d'Asie centrale). Les deux empires se connaissent très mal.
+questions:
+  - id: histgeo6e.l-empire-romain-et-la.q1
+    type: mcq
+    origin: redige
+    prompt: Quel produit chinois les Romains recherchent-ils ?
+    choices:
+      - La pomme de terre
+      - Le café
+      - La soie
+    answer: 2
+    explanation: Un tissu de luxe.
+  - id: histgeo6e.l-empire-romain-et-la.q2
+    type: mcq
+    origin: redige
+    prompt: Qui gouverne la Chine à cette époque ?
+    choices:
+      - La dynastie Han
+      - La dynastie Ming
+      - Le Sénat romain
+    answer: 0
+    explanation: De 202 avant notre ère à 220.
+  - id: histgeo6e.l-empire-romain-et-la.q3
+    type: tf
+    origin: redige
+    prompt: Les marchands romains allaient habituellement jusqu'à la capitale chinoise.
+    answer: false
+    explanation: Le commerce passait par de nombreux intermédiaires.
+  - id: histgeo6e.l-empire-romain-et-la.q4
+    type: mcq
+    origin: redige
+    prompt: Quelle invention est perfectionnée sous les Han ?
+    choices:
+      - La machine à vapeur
+      - La boussole marine moderne
+      - Le papier
+    answer: 2
+    explanation: Un support bien moins coûteux que la soie.
+  - id: histgeo6e.l-empire-romain-et-la.q5
+    type: mcq
+    origin: redige
+    prompt: Les routes de la soie sont…
+    choices:
+      - un réseau de routes terrestres et maritimes
+      - une seule route pavée
+      - un fleuve
+    answer: 0
+    explanation: Plusieurs itinéraires.
+exercises:
+  - id: histgeo6e.l-empire-romain-et-la.ex1
+    title: Deux empires
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Rome
+            right: Capitale de l'Empire romain
+          - left: Chang'an
+            right: Capitale des Han
+          - left: Parthes
+            right: Intermédiaires entre l'Est et l'Ouest
+          - left: Soie
+            right: Produit exporté par la Chine
+    solution: |
+      Deux empires éloignés, reliés par des relais marchands.

@@ -1,0 +1,92 @@
+id: mathstle.orthogonalite-distances-et-equations-de
+subject: mathstle
+title: Orthogonalité, distances et équations de plans
+abstract: Le produit scalaire dans l'espace.
+order: 13
+part: Chapitre 13
+objectives:
+  - Déterminer un plan et une distance.
+sections:
+  - id: produit-scalaire
+    title: Produit scalaire
+    kind: formule
+    body: |
+      En repère orthonormé : $\vec{u}\cdot\vec{v} = xx' + yy' + zz'$.
+  - id: vecteur-normal
+    title: Vecteur normal
+    kind: formule
+    body: |
+      Orthogonal à deux vecteurs non colinéaires du plan.
+  - id: equation
+    title: Équation
+    kind: formule
+    body: |
+      Plan de vecteur normal $(a;b;c)$ : $ax + by + cz + d = 0$.
+  - id: distance
+    title: Distance
+    kind: formule
+    body: |
+      La distance d'un point à un plan est la distance à son **projeté orthogonal** $H$.
+  - id: trouver-h
+    title: Trouver H
+    kind: methode
+    body: |
+      Droite passant par le point, dirigée par le vecteur normal, puis intersection avec le plan.
+questions:
+  - id: mathstle.orthogonalite-distances-et-equations-de.q1
+    type: numeric
+    origin: redige
+    prompt: "u(1 ; 2 ; 3) et v(4 ; 0 ; −1) : u · v ="
+    answer: 1
+    explanation: 4 + 0 − 3.
+  - id: mathstle.orthogonalite-distances-et-equations-de.q2
+    type: mcq
+    origin: redige
+    prompt: Un vecteur normal à 2x − y + 3z − 5 = 0 est…
+    choices:
+      - (2 ; 1 ; −5)
+      - (2 ; −1 ; 3)
+      - (1 ; 2 ; 3)
+    answer: 1
+    explanation: Coefficients de x, y, z.
+  - id: mathstle.orthogonalite-distances-et-equations-de.q3
+    type: numeric
+    origin: redige
+    prompt: ‖(2 ; 3 ; 6)‖ =
+    answer: 7
+    explanation: √49.
+  - id: mathstle.orthogonalite-distances-et-equations-de.q4
+    type: tf
+    origin: redige
+    prompt: Une droite orthogonale à deux droites sécantes d'un plan est orthogonale au plan.
+    answer: true
+    explanation: Théorème du cours.
+  - id: mathstle.orthogonalite-distances-et-equations-de.q5
+    type: tf
+    origin: redige
+    prompt: Le plan z = 0 a pour vecteur normal (1 ; 0 ; 0).
+    answer: false
+    explanation: C'est (0 ; 0 ; 1).
+exercises:
+  - id: mathstle.orthogonalite-distances-et-equations-de.ex1
+    title: Le projeté
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 11
+    statement: Plan x + 2y + 2z − 9 = 0 et point A(0 ; 0 ; 0). La droite (A, n) est x = t, y = 2t, z = 2t.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Le projeté H correspond à t = {{1}}.
+          La distance de A au plan vaut {{2}}.
+        blanks:
+          - answers:
+              - "1"
+          - answers:
+              - "3"
+    solution: |
+      $t + 4t + 4t = 9$ donne $t = 1$, et $AH = \sqrt{1+4+4} = 3$.

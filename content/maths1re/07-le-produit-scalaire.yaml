@@ -1,0 +1,103 @@
+id: maths1re.le-produit-scalaire
+subject: maths1re
+title: Le produit scalaire
+abstract: Calculer des longueurs et des angles.
+order: 7
+part: Chapitre 7
+objectives:
+  - Choisir la bonne expression.
+  - Prouver une orthogonalité.
+sections:
+  - id: trois-expressions
+    title: Trois expressions
+    kind: formule
+    body: |
+      $$\vec{u}\cdot\vec{v} = \|\vec{u}\|\,\|\vec{v}\|\cos\theta$$
+      $$\vec{u}\cdot\vec{v} = xx' + yy' \quad \text{(repère orthonormé)}$$
+      $$\vec{u}\cdot\vec{v} = \dfrac12\left(\|\vec{u}+\vec{v}\|^2 - \|\vec{u}\|^2 - \|\vec{v}\|^2\right)$$
+  - id: orthogonalite
+    title: Orthogonalité
+    kind: formule
+    body: |
+      $\vec{u} \perp \vec{v}$ si et seulement si $\vec{u}\cdot\vec{v} = 0$.
+  - id: projection
+    title: Projection
+    kind: formule
+    body: |
+      $\vec{AB}\cdot\vec{AC} = \vec{AB}\cdot\vec{AH}$, où $H$ est le projeté orthogonal de $C$ sur $(AB)$.
+  - id: al-kashi
+    title: Al-Kashi
+    kind: formule
+    body: |
+      $a^2 = b^2 + c^2 - 2bc\cos\hat{A}$.
+  - id: choisir
+    title: Choisir
+    kind: methode
+    body: |
+      Des coordonnées ? la formule $xx'+yy'$. Un angle et deux longueurs ? le cosinus.
+questions:
+  - id: maths1re.le-produit-scalaire.q1
+    type: numeric
+    origin: redige
+    prompt: "u(2 ; 3) et v(4 ; −1) : u · v ="
+    answer: 5
+    explanation: 8 − 3.
+  - id: maths1re.le-produit-scalaire.q2
+    type: mcq
+    origin: redige
+    prompt: Deux vecteurs orthogonaux ont un produit scalaire…
+    choices:
+      - nul
+      - égal à 1
+      - négatif
+    answer: 0
+    explanation: cos 90° = 0.
+  - id: maths1re.le-produit-scalaire.q3
+    type: numeric
+    origin: redige
+    prompt: "‖u‖ = 4, ‖v‖ = 5, angle de 60° : u · v ="
+    answer: 10
+    explanation: 4 × 5 × 0,5.
+  - id: maths1re.le-produit-scalaire.q4
+    type: tf
+    origin: redige
+    prompt: Un produit scalaire est un nombre, pas un vecteur.
+    answer: true
+    explanation: Comme son nom l'indique.
+  - id: maths1re.le-produit-scalaire.q5
+    type: mcq
+    origin: redige
+    prompt: Si l'angle entre deux vecteurs non nuls est obtus, le produit scalaire est…
+    choices:
+      - négatif
+      - positif
+      - nul
+    answer: 0
+    explanation: Le cosinus est négatif.
+exercises:
+  - id: maths1re.le-produit-scalaire.ex1
+    title: Angle droit ?
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: A(1 ; 1), B(4 ; 3), C(−1 ; 4).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          AB = (3 ; {{1}})
+          AC = ({{2}} ; 3)
+          AB · AC = {{3}}
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "-2"
+              - −2
+          - answers:
+              - "0"
+    solution: |
+      $3 \times (-2) + 2 \times 3 = 0$ : le triangle est rectangle en A.

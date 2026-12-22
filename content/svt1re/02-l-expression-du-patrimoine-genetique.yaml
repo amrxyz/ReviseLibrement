@@ -1,0 +1,71 @@
+id: svt1re.l-expression-du-patrimoine-genetique
+subject: svt1re
+title: L'expression du patrimoine génétique
+abstract: "De l'ADN à la protéine : transcription et traduction."
+order: 2
+part: Chapitre 2
+objectives:
+  - Décrire transcription et traduction.
+sections:
+  - id: transcription
+    title: Transcription
+    kind: notion
+    body: |
+      Dans le **noyau**, un gène est copié en **ARN messager**. L'uracile (U) remplace la thymine (T).
+  - id: traduction
+    title: Traduction
+    kind: notion
+    body: |
+      Dans le **cytoplasme**, les **ribosomes** lisent l'ARNm par **codons** de trois nucléotides et assemblent des acides aminés.
+  - id: le-code-genetique
+    title: Le code génétique
+    kind: formule
+    body: |
+      Il est presque universel et redondant. AUG est le codon d'initiation ; UAA, UAG et UGA arrêtent la traduction.
+questions:
+  - id: svt1re.l-expression-du-patrimoine-genetique.q1
+    type: mcq
+    origin: redige
+    prompt: Où a lieu la traduction ?
+    choices:
+      - Dans le noyau
+      - Sur les ribosomes du cytoplasme
+      - Sur la membrane nucléaire seulement
+    answer: 1
+    explanation: L'ARNm sort du noyau.
+  - id: svt1re.l-expression-du-patrimoine-genetique.q2
+    type: numeric
+    origin: redige
+    prompt: Combien de nucléotides forment un codon ?
+    answer: 3
+    explanation: Trois.
+  - id: svt1re.l-expression-du-patrimoine-genetique.q3
+    type: tf
+    origin: redige
+    prompt: L'ARN contient de la thymine.
+    answer: false
+    explanation: Il contient de l'uracile.
+exercises:
+  - id: svt1re.l-expression-du-patrimoine-genetique.ex1
+    title: De l'ADN à l'ARN
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 5
+    statement: Le brin transcrit d'un ADN porte la séquence TAC GGA ATT.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Écris l'ARN messager.
+        language: phrase
+        code: |
+          ARNm : {{1}} {{2}} {{3}}
+        blanks:
+          - answers:
+              - AUG
+          - answers:
+              - CCU
+          - answers:
+              - UAA
+    solution: |
+      On associe A→U, T→A, C→G, G→C : AUG CCU UAA.

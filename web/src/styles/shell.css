@@ -1,0 +1,454 @@
+/* La coque : les îlots de verre.
+   Un îlot de navigation (le dock) : en bas au centre sous le pouce sur téléphone et
+   tablette, en haut au centre sur ordinateur (≥ 1000 px) ; un îlot d'identité en haut à
+   droite sur ordinateur, et des panneaux de verre qui en sortent (Plus, compte, ⌘K, PDF).
+   Le contenu respire entre les deux ; rien n'est collé aux bords. */
+
+/* Téléphone / tablette : le dock est posé en bas, juste au-dessus de la barre d'accueil (home indicator) de l'appareil,
+   et le contenu commence sous l'encoche / l'heure (écran plein, barre d'état translucide). */
+:root { --dock-bottom: max(8px, calc(env(safe-area-inset-bottom) - 22px)); --top-inset: env(safe-area-inset-top); }
+
+.app {
+  min-height: 100dvh;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: calc(var(--dock-h) + var(--dock-bottom) + 18px);
+}
+
+/* ───────── Le dock : capsule de verre, 5 entrées, badge de travail dû ───────── */
+.dock {
+  position: fixed;
+  left: 50%;
+  bottom: var(--dock-bottom);
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 6px;
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+  box-shadow: var(--shadow-island);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(190%);
+  transform: translateX(-50%);
+}
+.dock__brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-right: 2px;
+  border-radius: var(--r-pill);
+  color: var(--ink);
+}
+.dock__brand:hover { background: var(--glass-well); }
+.dock__brand svg { width: 26px; height: 26px; }
+.dock__item {
+  position: relative;
+  font: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  font-size: var(--t-base);
+  font-weight: 600;
+  color: var(--ink-2);
+  text-decoration: none;
+  border-radius: var(--r-pill);
+  transition: background-color var(--dur-1), color var(--dur-1), transform var(--dur-1) var(--ease-out);
+}
+.dock__item:hover { background: var(--glass-well); color: var(--ink); text-decoration: none; }
+.dock__item:active { transform: scale(0.97); }
+.dock__item[aria-current='page'],
+.dock__item[aria-expanded='true'] {
+  color: var(--blue);
+  background: color-mix(in oklab, var(--blue) 15%, var(--glass-strong));
+  box-shadow: 0 1px 0 var(--glass-line) inset, 0 8px 20px -12px var(--glow);
+}
+.dock__item .icon { width: 20px; height: 20px; }
+.dock__badge {
+  min-width: 20px;
+  padding: 0 6px;
+  font: 700 var(--t-xs)/20px var(--font-mono);
+  text-align: center;
+  color: var(--on-blue);
+  background: var(--red);
+  border-radius: var(--r-pill);
+  box-shadow: 0 2px 8px -3px color-mix(in oklab, var(--red) 80%, transparent);
+}
+.dock__sep { width: 1px; height: 24px; margin: 0 6px; background: var(--glass-edge); }
+
+/* ───────── L'îlot d'identité : haut à droite, desktop seulement ───────── */
+.identity {
+  position: fixed;
+  top: calc(18px + env(safe-area-inset-top));
+  right: 22px;
+  z-index: 38;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.identity__btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 14px 6px 8px;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+  box-shadow: var(--shadow-island);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+}
+.identity__btn:hover { background: var(--glass-strong); }
+.identity__face {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  font-weight: 700;
+  font-size: var(--t-sm);
+  color: var(--on-blue);
+  background: linear-gradient(150deg, color-mix(in oklab, var(--blue) 85%, oklch(1 0 0 / 0.35)), var(--blue));
+  border-radius: var(--r-pill);
+}
+.identity__name { font-size: var(--t-sm); font-weight: 600; }
+.identity__sub { font-size: var(--t-xs); color: var(--ink-3); }
+
+/* ───────── Panneaux de verre ───────── */
+.veil {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  background: oklch(0.2 0.05 265 / 0.35);
+  backdrop-filter: blur(10px) saturate(140%);
+  animation: veil-in var(--dur-2) var(--ease-out) both;
+}
+@keyframes veil-in { from { opacity: 0; } }
+
+.panel {
+  position: fixed;
+  z-index: 50;
+  padding: 14px;
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-pop);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(190%);
+  animation: panel-in var(--dur-3) var(--ease-spring) both;
+}
+@keyframes panel-in { from { opacity: 0; transform: translateY(12px) scale(0.97); } }
+
+/* Sous le dock : d'où partent « Plus » et le compte */
+.panel--from-dock {
+  left: 50%;
+  bottom: calc(var(--dock-h) + var(--dock-bottom) + 12px);
+  width: min(440px, calc(100vw - 24px));
+  transform: translateX(-50%);
+}
+@keyframes panel-in { from { opacity: 0; transform: translateX(-50%) translateY(12px) scale(0.97); } }
+.panel--from-dock { animation-name: panel-in-dock; }
+@keyframes panel-in-dock { from { opacity: 0; transform: translateX(-50%) translateY(12px) scale(0.97); } }
+/* Écran bas (iPhone SE, téléphone couché) : le menu défile au lieu de laisser des entrées hors de l'écran */
+.panel--from-dock { max-height: calc(100dvh - var(--dock-h) - var(--dock-bottom) - 24px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
+.panel--from-identity { max-height: calc(100dvh - 90px - env(safe-area-inset-top)); overflow-y: auto; overscroll-behavior: contain; }
+
+/* Sous l'îlot d'identité */
+.panel--from-identity {
+  top: calc(74px + env(safe-area-inset-top));
+  right: 22px;
+  width: min(300px, calc(100vw - 28px));
+}
+
+.panel__title {
+  margin: 2px 4px 10px;
+  font-size: var(--t-xs);
+  font-weight: 650;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.panel__grid { display: grid; gap: 2px; }
+.panel__link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 9px 12px;
+  color: var(--ink);
+  font-weight: 550;
+  text-decoration: none;
+  border-radius: var(--r-md);
+}
+.panel__link:hover { background: var(--glass-well); text-decoration: none; }
+.panel__link .icon { width: 18px; height: 18px; color: var(--ink-2); }
+.panel__link[aria-current='page'] { background: color-mix(in oklab, var(--blue) 14%, var(--glass-well)); color: var(--blue); }
+.panel__link[aria-current='page'] .icon { color: var(--blue); }
+.panel__hint { margin-left: auto; font-size: var(--t-xs); color: var(--ink-3); }
+.panel__foot { margin: 10px 4px 2px; padding-top: 10px; border-top: 1px solid var(--glass-edge); }
+.panel__row { display: flex; align-items: center; gap: 8px; }
+.panel__row + .panel__row { margin-top: 8px; }
+.panel__account { display: flex; align-items: center; gap: 12px; padding: 6px 4px 12px; }
+
+/* ───────── ⌘K : la palette de recherche ───────── */
+.palette {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: start center;
+  padding: min(14vh, 120px) 16px 16px;
+  background: oklch(0.18 0.05 265 / 0.4);
+  backdrop-filter: blur(14px) saturate(150%);
+  animation: veil-in var(--dur-2) var(--ease-out) both;
+}
+.palette__box {
+  width: min(660px, 100%);
+  overflow: hidden;
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-pop);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(190%);
+  animation: panel-in var(--dur-3) var(--ease-spring) both;
+}
+.palette__field { display: flex; align-items: center; gap: 12px; padding: 6px 18px; border-bottom: 1px solid var(--glass-edge); }
+.palette__field .icon { width: 20px; height: 20px; color: var(--ink-3); }
+.palette__input { flex: 1; min-height: 56px; font-size: var(--t-md); background: transparent; border: 0; outline: 0; }
+.palette__results { max-height: min(56vh, 460px); overflow: auto; padding: 8px; }
+.palette__hint { padding: 10px 14px; font-size: var(--t-sm); color: var(--ink-3); }
+.palette__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  text-align: left;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  text-decoration: none;
+  border-radius: var(--r-md);
+}
+.palette__row:hover, .palette__row--on { background: color-mix(in oklab, var(--blue) 12%, var(--glass-well)); text-decoration: none; }
+.palette__row--on { box-shadow: 0 0 0 1px color-mix(in oklab, var(--blue) 30%, transparent) inset; }
+.palette__row .icon { width: 18px; height: 18px; color: var(--ink-2); }
+.palette__row--action .icon { color: var(--blue); }
+.palette__main { min-width: 0; flex: 1; }
+.palette__main strong { display: block; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.palette__main > span { display: block; font-size: var(--t-sm); color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.palette__foot { display: flex; flex-wrap: wrap; gap: 12px; padding: 10px 16px; border-top: 1px solid var(--glass-edge); font-size: var(--t-xs); color: var(--ink-3); }
+
+/* ───────── Hors ligne : une capsule discrète sous la navigation ───────── */
+.offline-bar {
+  position: sticky;
+  top: calc(var(--top-inset, 0px) + 10px);
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  max-width: calc(100% - 24px);
+  margin: 10px auto 0;
+  padding: 6px 8px 6px 14px;
+  font-size: var(--t-sm);
+  color: var(--ink);
+  background: color-mix(in oklab, var(--amber) 16%, var(--glass-strong));
+  border: 1px solid color-mix(in oklab, var(--amber) 40%, var(--glass-edge));
+  border-radius: var(--r-pill);
+  box-shadow: var(--shadow-island);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+}
+.offline-bar .icon { width: 18px; height: 18px; color: var(--amber); flex: none; }
+.offline-bar > span { min-width: 0; }
+.offline-bar .btn { flex: none; }
+@media (max-width: 720px) {
+  .offline-bar { flex-wrap: nowrap; align-items: center; width: auto; margin-inline: 12px; padding: 10px 10px 10px 14px; border-radius: var(--r-lg); line-height: 1.35; }
+  .offline-bar > span { flex: 1; }
+}
+
+/* ───────── Pages ───────── */
+.main { min-width: 0; }
+.page {
+  width: 100%;
+  max-width: var(--content-w);
+  margin-inline: auto;
+  padding: var(--s-6) var(--s-5) var(--s-7);
+}
+/* Colonne de lecture : formulaires, réglages, résultats, séance de cartes. */
+.page--narrow { max-width: var(--read-w); }
+/* Chapitre : la fiche et son sommaire, ou l'épreuve et sa feuille de notation. */
+.page--reader { max-width: 1280px; }
+
+/* La tête de page : titre, sous-titre, état, actions — posés sur l'ambiance, pas sur du verre */
+.page__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s-4);
+  margin-bottom: var(--s-5);
+}
+.page__head > div { min-width: 0; }
+.page__head h1 { font-size: var(--t-2xl); letter-spacing: -0.03em; }
+.page__lede { margin-top: 8px; font-size: var(--t-md); line-height: 1.5; color: var(--ink-2); max-width: 64ch; }
+.page__actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: var(--s-3); font-size: var(--t-sm); color: var(--ink-3); }
+.crumbs a { color: var(--ink-2); text-decoration: none; }
+.crumbs a:hover { color: var(--blue); text-decoration: underline; }
+.crumbs .icon { width: 14px; height: 14px; }
+
+/* ───────── Panneau du PDF d'origine : une feuille de verre à droite ───────── */
+.source-panel {
+  position: fixed;
+  top: 0; right: 0; bottom: 0;
+  z-index: 55;
+  width: min(var(--source-panel-w, 620px), 100vw);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  background: var(--glass-strong);
+  border-left: 1px solid var(--glass-edge);
+  box-shadow: var(--shadow-pop);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+  overscroll-behavior: contain;
+  animation: panel-slide var(--dur-3) var(--ease-out) both;
+}
+@keyframes panel-slide { from { transform: translateX(24px); opacity: 0; } }
+/* Poignée : une bande sur le bord gauche, plus large que le trait visible pour qu'on l'attrape facilement. */
+.source-panel__grip {
+  position: absolute; top: 0; bottom: 0; left: -7px; width: 14px;
+  z-index: 2; cursor: col-resize; touch-action: none;
+}
+.source-panel__grip::after {
+  content: ''; position: absolute; top: 50%; left: 50%; width: 4px; height: 48px;
+  transform: translate(-50%, -50%); border-radius: 999px;
+  background: var(--ink-3); opacity: 0.35; transition: opacity var(--dur-2) var(--ease-out), height var(--dur-2) var(--ease-out), background var(--dur-2);
+}
+.source-panel__grip:hover::after, .source-panel__grip:focus-visible::after { opacity: 0.8; height: 72px; background: var(--blue); }
+.source-panel__grip:focus-visible { outline: none; }
+/* Pendant le glissement, l'iframe du PDF avalerait les mouvements du pointeur : on la rend transparente aux clics. */
+body.source-resizing { cursor: col-resize; user-select: none; }
+body.source-resizing .source-panel iframe { pointer-events: none; }
+/* Pas de poignée quand le PDF occupe tout l'écran (téléphone). */
+@media (max-width: 999px) { .source-panel__grip { display: none; } }
+.source-panel__head { display: flex; align-items: center; gap: var(--s-3); padding: calc(var(--s-3) + env(safe-area-inset-top)) max(var(--s-4), env(safe-area-inset-right)) var(--s-3) max(var(--s-4), env(safe-area-inset-left)); border-bottom: 1px solid var(--glass-edge); }
+.source-panel__title { min-width: 0; flex: 1; }
+/* Tablette : l'aperçu intégré d'un PDF est limité sur iPad (première page seulement, défilement capricieux) ; le bouton nomme donc l'issue de secours. */
+.source-panel__ext { display: none; }
+@media (max-width: 1399px) { .source-panel__ext { display: inline; font-size: var(--t-sm); } }
+.source-panel__title strong { display: block; font-size: var(--t-sm); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.source-panel iframe { width: 100%; height: 100%; border: 0; background: var(--paper); }
+/* Téléphone : le panneau couvre tout l'écran, y compris la barre du bas ; la hauteur suit la barre d'adresse du navigateur */
+@media (max-width: 999px) { .source-panel { width: 100vw; height: 100dvh; bottom: auto; border-left: 0; } }
+/* Téléphone et iPad en portrait (< 1000 px) : il n'y a pas la place de montrer la page et le PDF côte à côte. Le PDF recouvre tout, le dock
+   disparaît derrière lui et la page dessous ne défile plus ; la croix (ou le geste « retour ») ramène à la page. */
+@media (max-width: 999px) {
+  body.has-source-panel .dock, body.has-source-panel .identity { visibility: hidden; }
+  body.has-source-panel { overflow: hidden; }
+}
+
+/* ───────── Adaptations ───────── */
+@media (min-width: 1000px) {
+  /* Dès 1000 px (iPad en paysage compris) le PDF pousse le contenu au lieu de le recouvrir : la fiche reste visible et utilisable à gauche
+     (défilement, dock, liens), le support d'origine à droite. `width: auto` : avec `width: 100%` la marge ne réduisait rien
+     et la page débordait sous le panneau. La largeur du panneau est bornée (panelWidth.ts) pour que la page garde au moins 480 px. */
+  body.has-source-panel { --source-w: calc(var(--source-panel-w, min(620px, 40vw)) + 16px); }
+  body.has-source-panel .page { width: auto; margin-left: auto; margin-right: var(--source-w); }
+  /* Une page logée dans une autre (la fiche d'un chapitre dans la page de la matière) ne réserve pas la place du PDF une seconde fois. */
+  body.has-source-panel .page .page { margin-inline: 0; }
+  /* Le dock (centré) et l'îlot d'identité (à droite) se recentrent sur la zone libre, hors du PDF. */
+  body.has-source-panel .dock { left: calc((100vw - var(--source-w)) / 2); }
+  body.has-source-panel .identity { right: calc(var(--source-w) + 22px); }
+  /* Les menus « Plus » et « Compte » s'ouvrent dans la zone libre : au centre de la fenêtre ils passeraient sous le PDF. */
+  body.has-source-panel .panel--from-dock { left: calc((100vw - var(--source-w)) / 2); max-width: calc(100vw - var(--source-w) - 24px); }
+  body.has-source-panel .panel--from-identity { right: calc(var(--source-w) + 22px); }
+}
+/* Entre 1000 et 1400 px la zone libre est étroite : les mises en page à deux colonnes passent à une seule, comme sur un petit écran. */
+@media (min-width: 1000px) and (max-width: 1399px) {
+  body.has-source-panel .reader { grid-template-columns: minmax(0, 1fr); }
+  body.has-source-panel .reader__toc { position: static; max-height: none; }
+  body.has-source-panel .split { grid-template-columns: minmax(0, 1fr); }
+  body.has-source-panel .subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Ordinateur : le dock monte en haut, au centre, et laisse le bas de l'écran à la lecture. */
+@media (min-width: 1000px) {
+  :root { --top-inset: calc(var(--dock-h) + 22px + env(safe-area-inset-top)); }
+  .app { padding-top: var(--top-inset); padding-bottom: var(--s-6); }
+  .dock { top: calc(14px + env(safe-area-inset-top)); bottom: auto; }
+  .identity { top: calc(20px + env(safe-area-inset-top)); }
+  .panel--from-dock { top: calc(var(--dock-h) + 24px + env(safe-area-inset-top)); bottom: auto; animation-name: panel-in-dock-top; }
+  @keyframes panel-in-dock-top { from { opacity: 0; transform: translateX(-50%) translateY(-12px) scale(0.97); } }
+  .panel--from-identity { top: calc(var(--dock-h) + 24px + env(safe-area-inset-top)); }
+}
+@media (min-width: 1000px) and (max-width: 1239px) {
+  /* Entre 1000 et 1240 px, l'îlot d'identité se réduit à l'initiale pour ne pas toucher le dock. */
+  .identity__btn { padding: 6px; }
+  .identity__btn > .identity__name, .identity__btn > .icon { display: none; }
+}
+
+@media (max-width: 999px) {
+  .identity { display: none; }
+  .panel--from-identity { display: none; }
+}
+
+/* Entrées réservées à la barre mobile, ou au contraire au grand écran */
+.dock__label--short, .panel__link--narrow { display: none; }
+
+@media (max-width: 720px) {
+  .dock__item--wide { display: none; }
+  .dock__item:has(.dock__label--short) > .dock__label:not(.dock__label--short) { display: none; }
+  .dock__label--short { display: inline; }
+  .panel__link--narrow { display: flex; }
+  :root { --dock-h: 60px; }
+  .app { padding-bottom: calc(var(--dock-h) + var(--dock-bottom) + 18px); }
+  .dock { width: calc(100vw - 20px); justify-content: space-between; gap: 0; padding: 4px; }
+  .dock__brand { display: none; }
+  .dock__item { flex-direction: column; gap: 2px; padding: 7px 4px; font-size: 0.6875rem; line-height: 1.15; flex: 1; }
+  .dock__item .icon { width: 22px; height: 22px; }
+  .dock__badge { position: absolute; top: 4px; right: 50%; margin-right: -20px; min-width: 17px; padding: 0 4px; font-size: 0.625rem; line-height: 17px; }
+  .page { padding: var(--s-5) var(--s-4) var(--s-6); }
+  .page__head h1 { font-size: var(--t-xl); }
+  .page__lede { font-size: var(--t-base); }
+  /* Au doigt, la touche « Échap » n'existe pas : le champ prend toute la largeur. */
+  .palette__box { margin-top: 8vh; }
+  .palette__field kbd { display: none; }
+  .palette__results { max-height: min(52vh, 380px); }
+}
+
+/* ───────── Lecteur PDF de l'application (écrans tactiles) : les pages défilent au doigt ───────── */
+.pdfv { position: relative; min-height: 0; height: 100%; background: color-mix(in oklab, var(--ink) 7%, var(--paper)); }
+.pdfv__scroll {
+  height: 100%; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 10px 10px 84px;
+  touch-action: pan-x pan-y;
+}
+.pdfv__page { flex: none; margin-inline: auto; background: white; border-radius: 4px; box-shadow: 0 1px 4px rgb(0 0 0 / 0.22); overflow: hidden; }
+.pdfv__page canvas { display: block; width: 100%; height: 100%; }
+.pdfv__note { margin: auto; padding: var(--s-5); text-align: center; color: var(--ink-2); display: grid; gap: var(--s-3); justify-items: center; }
+.pdfv__bar {
+  position: absolute; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+  display: flex; align-items: center; gap: 4px; padding: 5px 8px; border-radius: var(--r-pill);
+  background: var(--glass-strong); border: 1px solid var(--glass-edge); box-shadow: var(--shadow-pop); backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+}
+.pdfv__btn { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; }
+.pdfv__btn:disabled { opacity: 0.3; cursor: default; }
+.pdfv__btn:not(:disabled):active { background: var(--blue-wash); }
+.pdfv__btn .icon { width: 20px; height: 20px; }
+.pdfv__n { min-width: 76px; text-align: center; font-size: var(--t-sm); color: var(--ink-2); }
+.pdfv__sep { width: 1px; height: 22px; margin: 0 4px; background: var(--glass-edge); }
+
+/* Panneau du PDF ouvert sur tablette en paysage (1000 – 1399 px) : la zone libre à gauche (500 – 800 px) est plus étroite que le dock avec ses
+   libellés (≈ 630 px) et l'îlot d'identité chevauchait le dock. Le dock passe en icônes seules (les libellés restent pour les lecteurs d'écran)
+   et l'îlot s'efface ; le profil reste dans le menu « Plus ». */
+@media (min-width: 1000px) and (max-width: 1399px) {
+  body.has-source-panel .dock { max-width: calc(100vw - var(--source-w) - 24px); }
+  body.has-source-panel .dock__item .dock__label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  body.has-source-panel .identity { visibility: hidden; }
+}

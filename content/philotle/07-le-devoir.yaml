@@ -1,0 +1,98 @@
+id: philotle.le-devoir
+subject: philotle
+title: Le devoir
+abstract: Obligation, contrainte et morale.
+order: 7
+part: Chapitre 7
+objectives:
+  - Distinguer obligation et contrainte.
+sections:
+  - id: obligation-et-contrainte
+    title: Obligation et contrainte
+    kind: formule
+    body: |
+      La **contrainte** force de l'extérieur ; l'**obligation** s'impose à une volonté libre, qui pourrait désobéir.
+  - id: kant
+    title: Kant
+    kind: notion
+    body: |
+      Agir **par devoir** et pas seulement conformément au devoir. L'**impératif catégorique** : agis d'après une maxime que tu puisses vouloir voir devenir loi universelle ; traite l'humanité toujours aussi comme une fin.
+  - id: hypothetique-ou-categorique
+    title: Hypothétique ou catégorique
+    kind: formule
+    body: |
+      *Si tu veux réussir, travaille* (hypothétique) ; *ne mens pas* (catégorique).
+  - id: les-consequences
+    title: Les conséquences
+    kind: notion
+    body: |
+      Les utilitaristes jugent l'action à ses effets.
+  - id: la-source
+    title: La source
+    kind: notion
+    body: |
+      Société (Durkheim), raison (Kant), sentiment (Rousseau, Hume).
+questions:
+  - id: philotle.le-devoir.q1
+    type: mcq
+    origin: redige
+    prompt: Une obligation suppose…
+    choices:
+      - une force physique
+      - l'absence de conscience
+      - la liberté de désobéir
+    answer: 2
+    explanation: Sinon c'est une contrainte.
+  - id: philotle.le-devoir.q2
+    type: mcq
+    origin: redige
+    prompt: « Si tu veux la santé, fais du sport » est un impératif…
+    choices:
+      - hypothétique
+      - catégorique
+      - logique
+    answer: 0
+    explanation: Il dépend d'un but.
+  - id: philotle.le-devoir.q3
+    type: mcq
+    origin: redige
+    prompt: Pour Kant, une action a une valeur morale quand elle est faite…
+    choices:
+      - par intérêt
+      - par devoir
+      - par hasard
+    answer: 1
+    explanation: La bonne volonté.
+  - id: philotle.le-devoir.q4
+    type: tf
+    origin: redige
+    prompt: L'utilitarisme juge une action à ses conséquences.
+    answer: true
+    explanation: Conséquentialisme.
+  - id: philotle.le-devoir.q5
+    type: tf
+    origin: redige
+    prompt: Rendre la monnaie exacte par peur de perdre ses clients, c'est agir par devoir.
+    answer: false
+    explanation: C'est conforme au devoir, mais par intérêt.
+exercises:
+  - id: philotle.le-devoir.ex1
+    title: Obligation ou contrainte
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Tenir sa promesse
+            right: Obligation morale
+          - left: Être maintenu de force
+            right: Contrainte
+          - left: Payer ses impôts en vertu de la loi
+            right: Obligation juridique
+    solution: |
+      Des formes différentes de « devoir ».

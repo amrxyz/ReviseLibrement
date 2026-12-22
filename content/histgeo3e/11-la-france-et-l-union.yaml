@@ -1,0 +1,104 @@
+id: histgeo3e.la-france-et-l-union
+subject: histgeo3e
+title: La France et l'Union européenne
+abstract: Aménager le territoire et peser dans le monde.
+order: 11
+part: Chapitre 11
+objectives:
+  - Expliquer le rôle de l'aménagement et de l'Union.
+sections:
+  - id: amenager
+    title: Aménager
+    kind: notion
+    body: |
+      L'État, les **collectivités** et l'Union européenne cherchent à réduire les **inégalités** entre territoires (transports, services, numérique).
+  - id: les-outre-mer
+    title: Les outre-mer
+    kind: notion
+    body: |
+      Guadeloupe, Martinique, Guyane, La Réunion, Mayotte et d'autres territoires : des atouts (biodiversité, vaste domaine maritime) et des retards à combler.
+  - id: l-espace-schengen
+    title: L'espace Schengen
+    kind: formule
+    body: |
+      La libre circulation entre les pays signataires, sans contrôles fixes aux frontières intérieures.
+  - id: l-union-dans-le-monde
+    title: L'Union dans le monde
+    kind: notion
+    body: |
+      Une grande puissance **commerciale**, avec une politique agricole commune et des fonds régionaux.
+  - id: la-france-dans-le-monde
+    title: La France dans le monde
+    kind: notion
+    body: |
+      Puissance par sa diplomatie, son armée, sa culture et la **francophonie**.
+questions:
+  - id: histgeo3e.la-france-et-l-union.q1
+    type: mcq
+    origin: redige
+    prompt: Que permet l'espace Schengen ?
+    choices:
+      - La libre circulation entre pays signataires
+      - Une armée unique
+      - Une langue unique
+    answer: 0
+    explanation: Contrôles supprimés aux frontières intérieures.
+  - id: histgeo3e.la-france-et-l-union.q2
+    type: mcq
+    origin: redige
+    prompt: Lequel est un département d'outre-mer ?
+    choices:
+      - La Corse
+      - La Réunion
+      - La Bretagne
+    answer: 1
+    explanation: Dans l'océan Indien.
+  - id: histgeo3e.la-france-et-l-union.q3
+    type: mcq
+    origin: redige
+    prompt: La francophonie réunit…
+    choices:
+      - les pays de l'OTAN
+      - les pays de l'euro
+      - des pays et des personnes qui ont le français en partage
+    answer: 2
+    explanation: Sur plusieurs continents.
+  - id: histgeo3e.la-france-et-l-union.q4
+    type: tf
+    origin: redige
+    prompt: Tous les pays de l'Union européenne utilisent l'euro.
+    answer: false
+    explanation: Certains gardent leur monnaie.
+  - id: histgeo3e.la-france-et-l-union.q5
+    type: mcq
+    origin: redige
+    prompt: La PAC concerne…
+    choices:
+      - la défense
+      - l'agriculture
+      - l'espace
+    answer: 1
+    explanation: Politique agricole commune.
+exercises:
+  - id: histgeo3e.la-france-et-l-union.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Aménagement du territoire
+            right: Organiser et équilibrer les espaces
+          - left: Schengen
+            right: Libre circulation
+          - left: Région ultrapériphérique
+            right: Territoire européen éloigné du continent
+          - left: Francophonie
+            right: Usage partagé du français
+    solution: |
+      Des notions clés du brevet.

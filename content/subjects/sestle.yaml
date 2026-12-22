@@ -1,0 +1,21 @@
+id: sestle
+name: Sciences économiques et sociales Tle (spécialité)
+short: SES Tle
+code: SEST
+level: Tle
+order: 610
+color: "#9a6fb0"
+summary: Croissance, mondialisation, mobilité sociale.
+topics:
+  - La croissance économique
+  - Le commerce international
+  - Le chômage
+  - Les crises financières
+  - Les politiques économiques européennes
+  - La structure sociale
+  - La mobilité sociale
+  - L'école
+  - Le travail et l'emploi
+  - L'action publique pour l'environnement
+  - L'engagement politique
+  - Inégalités et justice sociale

@@ -1,0 +1,101 @@
+id: nsitle.diviser-pour-regner
+subject: nsitle
+title: Diviser pour régner
+abstract: Découper, résoudre, combiner.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire le tri fusion.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: formule
+    body: |
+      **Diviser** le problème, **résoudre** les sous-problèmes (récursivement), **combiner**.
+  - id: le-tri-fusion
+    title: Le tri fusion
+    kind: formule
+    body: |
+      Couper la liste en deux, trier chaque moitié, **fusionner** les deux listes triées.
+  - id: son-cout
+    title: Son coût
+    kind: formule
+    body: |
+      En $n\log n$, meilleur que les tris quadratiques.
+  - id: la-dichotomie
+    title: La dichotomie
+    kind: formule
+    body: |
+      Un exemple où l'on ne garde qu'une moitié.
+  - id: la-condition-d-arret
+    title: La condition d'arrêt
+    kind: piege
+    body: |
+      Une liste d'un élément est déjà triée.
+questions:
+  - id: nsitle.diviser-pour-regner.q1
+    type: mcq
+    origin: redige
+    prompt: La dernière étape du tri fusion consiste à…
+    choices:
+      - fusionner deux listes triées
+      - mélanger la liste
+      - supprimer les doublons
+    answer: 0
+    explanation: Combiner.
+  - id: nsitle.diviser-pour-regner.q2
+    type: mcq
+    origin: redige
+    prompt: Le coût du tri fusion est de l'ordre de…
+    choices:
+      - n²
+      - n log n
+      - 2ⁿ
+    answer: 1
+    explanation: Plus efficace.
+  - id: nsitle.diviser-pour-regner.q3
+    type: mcq
+    origin: redige
+    prompt: Quand s'arrête la récursion ?
+    choices:
+      - Jamais
+      - Quand elle est triée par hasard
+      - Quand la liste a au plus un élément
+    answer: 2
+    explanation: Cas de base.
+  - id: nsitle.diviser-pour-regner.q4
+    type: tf
+    origin: redige
+    prompt: La recherche dichotomique relève de cette idée.
+    answer: true
+    explanation: On divise l'espace de recherche.
+  - id: nsitle.diviser-pour-regner.q5
+    type: numeric
+    origin: redige
+    prompt: Combien de découpages successifs par 2 pour passer de 16 éléments à 1 ?
+    answer: 4
+    explanation: 16, 8, 4, 2, 1.
+exercises:
+  - id: nsitle.diviser-pour-regner.ex1
+    title: La fusion
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On fusionne [1, 4, 9] et [2, 3].
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète le résultat.
+        language: phrase
+        code: |
+          [ 1 , {{1}} , {{2}} , {{3}} , 9 ]
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "3"
+          - answers:
+              - "4"
+    solution: |
+      On prend à chaque fois le plus petit des deux premiers éléments.

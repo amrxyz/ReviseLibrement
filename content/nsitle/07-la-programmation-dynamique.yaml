@@ -1,0 +1,103 @@
+id: nsitle.la-programmation-dynamique
+subject: nsitle
+title: La programmation dynamique
+abstract: Ne pas recalculer deux fois.
+order: 7
+part: Chapitre 7
+objectives:
+  - Utiliser la mémoïsation.
+sections:
+  - id: le-probleme
+    title: Le problème
+    kind: formule
+    body: |
+      Des sous-problèmes **qui se chevauchent** font exploser le coût d'une récursion naïve.
+  - id: memoisation
+    title: Mémoïsation
+    kind: formule
+    body: |
+      Stocker les résultats déjà calculés (descendant).
+  - id: tabulation
+    title: Tabulation
+    kind: formule
+    body: |
+      Remplir un tableau des petits cas vers les grands (ascendant).
+  - id: exemple
+    title: Exemple
+    kind: formule
+    body: |
+      ```python
+      def fib(n, memo={}):
+          if n < 2:
+              return n
+          if n not in memo:
+              memo[n] = fib(n - 1) + fib(n - 2)
+          return memo[n]
+      ```
+  - id: des-usages
+    title: Des usages
+    kind: notion
+    body: |
+      Rendu de monnaie, plus courts chemins, alignement de séquences.
+questions:
+  - id: nsitle.la-programmation-dynamique.q1
+    type: mcq
+    origin: redige
+    prompt: La mémoïsation consiste à…
+    choices:
+      - effacer la mémoire
+      - conserver les résultats déjà calculés
+      - trier la liste
+    answer: 1
+    explanation: Éviter les répétitions.
+  - id: nsitle.la-programmation-dynamique.q2
+    type: mcq
+    origin: redige
+    prompt: La programmation dynamique est utile quand les sous-problèmes…
+    choices:
+      - sont tous différents
+      - n'existent pas
+      - se répètent
+    answer: 2
+    explanation: Chevauchement.
+  - id: nsitle.la-programmation-dynamique.q3
+    type: numeric
+    origin: redige
+    prompt: Avec fib(0) = 0 et fib(1) = 1, fib(6) =
+    answer: 8
+    explanation: 0, 1, 1, 2, 3, 5, 8.
+  - id: nsitle.la-programmation-dynamique.q4
+    type: tf
+    origin: redige
+    prompt: Un algorithme glouton donne toujours le rendu de monnaie optimal.
+    answer: false
+    explanation: Pas pour tous les systèmes de pièces.
+  - id: nsitle.la-programmation-dynamique.q5
+    type: tf
+    origin: redige
+    prompt: La méthode ascendante remplit d'abord les petits cas.
+    answer: true
+    explanation: Tabulation.
+exercises:
+  - id: nsitle.la-programmation-dynamique.ex1
+    title: Le rendu
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 9
+    statement: Pièces de 1, 3 et 4. On veut rendre 6.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Le glouton (plus grande pièce d'abord) utilise {{1}} pièces.
+          La solution optimale en utilise {{2}}.
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "2"
+    solution: |
+      Glouton : 4 + 1 + 1 ; optimal : 3 + 3.

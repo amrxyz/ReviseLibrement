@@ -1,0 +1,48 @@
+id: maths4e.controle-pythagore
+subject: maths4e
+title: "Contrôle blanc : théorème de Pythagore"
+minutes: 30
+documents: "Calculatrice autorisée"
+summary: "Hypoténuse, côté de l'angle droit et réciproque."
+trust: calcul
+parts:
+  - title: "Calculer des longueurs"
+    questions:
+      - id: q1
+        points: 6
+        prompt: "$ABC$ est rectangle en $A$ avec $AB = 5$ cm et $AC = 12$ cm. Calcule $BC$."
+        answer: "$BC^2 = 25 + 144 = 169$, donc $BC = 13$ cm."
+        refs: [{ chapter: maths4e.pythagore, section: theoreme }]
+        tasks:
+          - id: longueur
+            type: fill
+            prompt: "Complète."
+            language: text
+            code: "BC = {{1}} cm"
+            blanks: [{ answers: ["13"] }]
+      - id: q2
+        points: 6
+        prompt: "$DEF$ est rectangle en $D$ avec $EF = 10$ cm et $DE = 6$ cm. Calcule $DF$."
+        answer: "$DF^2 = 100 - 36 = 64$, donc $DF = 8$ cm."
+        refs: [{ chapter: maths4e.pythagore, section: calculer }]
+        tasks:
+          - id: longueur
+            type: fill
+            prompt: "Complète."
+            language: text
+            code: "DF = {{1}} cm"
+            blanks: [{ answers: ["8"] }]
+  - title: "Démontrer"
+    questions:
+      - id: q3
+        points: 8
+        prompt: "Un triangle a des côtés de 9 cm, 12 cm et 15 cm. Est-il rectangle ? Justifie."
+        answer: "Le plus grand côté est 15 : $15^2 = 225$ et $9^2 + 12^2 = 81 + 144 = 225$. Les deux sont égaux : d'après la réciproque, le triangle est rectangle."
+        grading: ["2 pts : repérer le plus grand côté", "4 pts : les deux calculs", "2 pts : conclure avec la réciproque"]
+        refs: [{ chapter: maths4e.pythagore, section: reciproque }]
+        tasks:
+          - id: conclusion
+            type: choice
+            prompt: "Quelle est la bonne conclusion ?"
+            choices: ["Le triangle est rectangle", "Le triangle n'est pas rectangle"]
+            answers: [0]

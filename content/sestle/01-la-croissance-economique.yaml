@@ -1,0 +1,71 @@
+id: sestle.la-croissance-economique
+subject: sestle
+title: La croissance économique
+abstract: Ses sources et ses limites.
+order: 1
+part: Chapitre 1
+objectives:
+  - Calculer un taux de croissance.
+sections:
+  - id: le-taux
+    title: Le taux
+    kind: formule
+    body: |
+      $$\text{taux} = \dfrac{PIB_{arrivée} - PIB_{départ}}{PIB_{départ}} \times 100$$
+  - id: les-sources
+    title: Les sources
+    kind: notion
+    body: |
+      Accumulation de **travail** et de **capital**, et surtout **progrès technique** (productivité globale des facteurs). Les **institutions** comptent aussi.
+  - id: les-limites
+    title: Les limites
+    kind: notion
+    body: |
+      Épuisement des ressources, pollution, inégalités ; le PIB ne mesure pas tout le bien-être.
+questions:
+  - id: sestle.la-croissance-economique.q1
+    type: numeric
+    origin: redige
+    prompt: "Le PIB passe de 200 à 206 : taux de croissance (en %) ?"
+    answer: 3
+    unit: "%"
+    explanation: 6 / 200 = 3 %.
+  - id: sestle.la-croissance-economique.q2
+    type: mcq
+    origin: redige
+    prompt: Que désigne la productivité globale des facteurs ?
+    choices:
+      - Le nombre de salariés
+      - Le montant des impôts
+      - La part de la croissance non expliquée par les quantités de travail et de capital
+    answer: 2
+    explanation: Elle reflète notamment le progrès technique.
+  - id: sestle.la-croissance-economique.q3
+    type: tf
+    origin: redige
+    prompt: Le PIB mesure complètement le bien-être.
+    answer: false
+    explanation: Il ignore notamment la santé, l'environnement, le travail domestique.
+exercises:
+  - id: sestle.la-croissance-economique.ex1
+    title: Deux années
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 6
+    statement: Un PIB de 100 augmente de 10 %, puis baisse de 10 %.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          PIB après la hausse : {{1}}
+          PIB après la baisse : {{2}}
+        blanks:
+          - answers:
+              - "110"
+          - answers:
+              - "99"
+    solution: |
+      $100 \times 1{,}1 = 110$ puis $110 \times 0{,}9 = 99$ : les deux variations ne se compensent pas.

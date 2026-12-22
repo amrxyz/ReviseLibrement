@@ -1,0 +1,20 @@
+id: nsitle
+name: Numérique et sciences informatiques Tle (spécialité)
+short: NSI Tle
+code: NST
+level: Tle
+order: 613
+color: "#2e8b9a"
+summary: Structures de données, algorithmes, bases de données.
+topics:
+  - Les piles et les files
+  - Les arbres binaires
+  - Les graphes
+  - La programmation orientée objet
+  - La récursivité
+  - Diviser pour régner
+  - La programmation dynamique
+  - Les bases de données et SQL
+  - Les processus
+  - Le routage et la sécurisation
+  - La calculabilité et la recherche de motifs

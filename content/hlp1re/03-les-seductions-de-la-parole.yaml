@@ -1,0 +1,98 @@
+id: hlp1re.les-seductions-de-la-parole
+subject: hlp1re
+title: Les séductions de la parole
+abstract: Plaire, émouvoir, tromper.
+order: 3
+part: Chapitre 3
+objectives:
+  - Distinguer séduire, persuader et convaincre.
+sections:
+  - id: trois-moyens-aristote
+    title: Trois moyens (Aristote)
+    kind: formule
+    body: |
+      **Logos** (raisonnement), **ethos** (image de l'orateur), **pathos** (émotions du public).
+  - id: la-sophistique
+    title: La sophistique
+    kind: notion
+    body: |
+      Platon reproche aux sophistes et à la flatterie de chercher le plaisir plutôt que le vrai (*Gorgias*).
+  - id: la-seduction
+    title: La séduction
+    kind: notion
+    body: |
+      En littérature : le serpent, les Sirènes d'Ulysse, **Dom Juan**.
+  - id: des-procedes
+    title: Des procédés
+    kind: formule
+    body: |
+      Éloge, images, rythme, flatterie, question rhétorique.
+  - id: aujourd-hui
+    title: Aujourd'hui
+    kind: notion
+    body: |
+      Publicité, discours politiques, réseaux.
+questions:
+  - id: hlp1re.les-seductions-de-la-parole.q1
+    type: mcq
+    origin: redige
+    prompt: Jouer sur les émotions du public relève du…
+    choices:
+      - logos
+      - pathos
+      - ethos
+    answer: 1
+    explanation: Terme d'Aristote.
+  - id: hlp1re.les-seductions-de-la-parole.q2
+    type: mcq
+    origin: redige
+    prompt: Construire une image d'orateur digne de confiance relève de…
+    choices:
+      - le pathos
+      - la syntaxe
+      - l'ethos
+    answer: 2
+    explanation: Le caractère affiché.
+  - id: hlp1re.les-seductions-de-la-parole.q3
+    type: mcq
+    origin: redige
+    prompt: Dans quel dialogue Platon critique-t-il la rhétorique flatteuse ?
+    choices:
+      - Gorgias
+      - Le Cid
+      - Candide
+    answer: 0
+    explanation: Face à un célèbre sophiste.
+  - id: hlp1re.les-seductions-de-la-parole.q4
+    type: tf
+    origin: redige
+    prompt: Les Sirènes, dans l'Odyssée, séduisent par leur chant.
+    answer: true
+    explanation: Ulysse se fait attacher au mât.
+  - id: hlp1re.les-seductions-de-la-parole.q5
+    type: tf
+    origin: redige
+    prompt: Une parole séduisante est nécessairement vraie.
+    answer: false
+    explanation: Plaire n'est pas prouver.
+exercises:
+  - id: hlp1re.les-seductions-de-la-parole.ex1
+    title: Logos, ethos, pathos
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: « Les chiffres le montrent »
+            right: Logos
+          - left: « Je travaille sur ce sujet depuis vingt ans »
+            right: Ethos
+          - left: « Pensez à vos enfants »
+            right: Pathos
+    solution: |
+      Les trois ressorts de la persuasion.

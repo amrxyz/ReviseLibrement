@@ -1,0 +1,89 @@
+id: maths5e.les-angles
+subject: maths5e
+title: Les angles
+abstract: Angles opposés par le sommet, alternes-internes et correspondants.
+order: 16
+part: Chapitre 16
+objectives:
+  - Utiliser les paires d'angles pour calculer.
+sections:
+  - id: des-paires
+    title: Des paires
+    kind: notion
+    body: |
+      **Complémentaires** : somme 90°. **Supplémentaires** : somme 180°.
+  - id: opposes-par-le-sommet
+    title: Opposés par le sommet
+    kind: formule
+    body: |
+      Deux droites sécantes forment des angles opposés par le sommet **égaux**.
+  - id: droites-paralleles
+    title: Droites parallèles
+    kind: formule
+    body: |
+      Si deux droites parallèles sont coupées par une sécante, les angles **alternes-internes** sont égaux, ainsi que les angles **correspondants**.
+  - id: la-reciproque
+    title: La réciproque
+    kind: methode
+    body: |
+      Si deux angles alternes-internes sont égaux, les droites sont parallèles.
+questions:
+  - id: maths5e.les-angles.q1
+    type: numeric
+    origin: redige
+    prompt: Supplémentaire d'un angle de 110°, en degrés ?
+    answer: 70
+    unit: °
+    explanation: 180 − 110.
+  - id: maths5e.les-angles.q2
+    type: numeric
+    origin: redige
+    prompt: Complémentaire d'un angle de 25°, en degrés ?
+    answer: 65
+    unit: °
+    explanation: 90 − 25.
+  - id: maths5e.les-angles.q3
+    type: tf
+    origin: redige
+    prompt: Deux angles opposés par le sommet ont la même mesure.
+    answer: true
+    explanation: Toujours.
+  - id: maths5e.les-angles.q4
+    type: mcq
+    origin: redige
+    prompt: Avec des droites parallèles, des angles alternes-internes sont…
+    choices:
+      - supplémentaires
+      - complémentaires
+      - égaux
+    answer: 2
+    explanation: C'est la propriété.
+  - id: maths5e.les-angles.q5
+    type: tf
+    origin: redige
+    prompt: Des angles alternes-internes sont égaux même si les droites ne sont pas parallèles.
+    answer: false
+    explanation: Le parallélisme est nécessaire.
+exercises:
+  - id: maths5e.les-angles.ex1
+    title: Autour d'une intersection
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Deux droites se coupent ; un des angles mesure 40°.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          L'angle opposé par le sommet mesure {{1}} degrés.
+          Chacun des deux autres mesure {{2}} degrés.
+        blanks:
+          - answers:
+              - "40"
+          - answers:
+              - "140"
+    solution: |
+      L'opposé est égal ; les voisins sont supplémentaires : $180 - 40 = 140$.

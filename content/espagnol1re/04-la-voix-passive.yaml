@@ -1,0 +1,111 @@
+id: espagnol1re.la-voix-passive
+subject: espagnol1re
+title: La voix passive
+abstract: Ser + participe, et la forme avec se.
+order: 4
+part: Chapitre 4
+objectives:
+  - Transformer une phrase au passif.
+sections:
+  - id: ser-participe-passe
+    title: Ser + participe passé
+    kind: formule
+    body: |
+      Le participe **s'accorde** ; l'agent est introduit par **por** : *La carta fue escrita por Ana.*
+  - id: estar-participe
+    title: Estar + participe
+    kind: formule
+    body: |
+      Exprime le **résultat** : *La puerta está cerrada.*
+  - id: se-verbe
+    title: Se + verbe
+    kind: formule
+    body: |
+      Très courant : *Se venden pisos. Se habla español.*
+  - id: l-accord-avec-se
+    title: L'accord avec se
+    kind: piege
+    body: |
+      Le verbe s'accorde avec le nom : *se vende un coche* / *se venden coches*.
+  - id: l-impersonnel
+    title: L'impersonnel
+    kind: notion
+    body: |
+      *Se dice que…* (on dit que).
+questions:
+  - id: espagnol1re.la-voix-passive.q1
+    type: mcq
+    origin: redige
+    prompt: La ciudad ___ fundada por los romanos.
+    choices:
+      - fue
+      - estuvo
+      - hubo
+    answer: 0
+    explanation: "Action subie : ser."
+  - id: espagnol1re.la-voix-passive.q2
+    type: mcq
+    origin: redige
+    prompt: En esta tienda ___ libros.
+    choices:
+      - se vende
+      - se venden
+      - es vendido
+    answer: 1
+    explanation: Accord avec « libros ».
+  - id: espagnol1re.la-voix-passive.q3
+    type: mcq
+    origin: redige
+    prompt: "La ventana ___ abierta: hace frío."
+    choices:
+      - es
+      - fue por
+      - está
+    answer: 2
+    explanation: État résultant.
+  - id: espagnol1re.la-voix-passive.q4
+    type: tf
+    origin: redige
+    prompt: Dans « Las obras fueron pintadas por Goya », le participe s'accorde.
+    answer: true
+    explanation: Féminin pluriel.
+  - id: espagnol1re.la-voix-passive.q5
+    type: mcq
+    origin: redige
+    prompt: "« On parle français » :"
+    choices:
+      - Se hablan francés.
+      - Se habla francés.
+      - Es hablado se francés.
+    answer: 1
+    explanation: Sujet singulier.
+exercises:
+  - id: espagnol1re.la-voix-passive.ex1
+    title: Transformer
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 9
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Picasso pintó « Guernica ». → « Guernica » fue {{1}} por Picasso.
+          Construyeron la iglesia. → La iglesia fue {{2}}.
+          Alquilan habitaciones. → Se {{3}} habitaciones.
+        blanks:
+          - answers:
+              - pintado
+          - answers:
+              - construida
+          - answers:
+              - alquilan
+            options:
+              - alquilan
+              - alquila
+              - alquilado
+    solution: |
+      pintado, construida, alquilan.

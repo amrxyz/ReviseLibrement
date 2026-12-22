@@ -1,0 +1,83 @@
+id: maths5e.les-nombres-relatifs
+subject: maths5e
+title: Les nombres relatifs
+abstract: Les repérer, les comparer, les additionner et les soustraire.
+order: 1
+part: Chapitre 1
+objectives:
+  - Additionner et soustraire des nombres relatifs.
+sections:
+  - id: definition
+    title: Définition
+    kind: notion
+    body: |
+      Un nombre **relatif** porte un signe : positif (+) ou négatif (−). L'**opposé** de 5 est −5. La **distance à zéro** de −5 est 5.
+  - id: additionner
+    title: Additionner
+    kind: formule
+    body: |
+      - Mêmes signes : on garde le signe et on **ajoute** les distances à zéro. $(-3) + (-4) = -7$
+      - Signes contraires : on prend le signe de celui qui a la plus grande distance à zéro et on **soustrait** les distances. $(-9) + 5 = -4$
+  - id: soustraire
+    title: Soustraire
+    kind: formule
+    body: |
+      Soustraire un nombre, c'est **ajouter son opposé** : $7 - (-2) = 7 + 2 = 9$.
+  - id: comparer-des-negatifs
+    title: Comparer des négatifs
+    kind: piege
+    body: |
+      $-8 < -3$ : sur la droite graduée, −8 est plus à gauche.
+questions:
+  - id: maths5e.les-nombres-relatifs.q1
+    type: numeric
+    origin: redige
+    prompt: "Calcule : (−6) + 10"
+    answer: 4
+    explanation: "Signes contraires : 10 − 6, signe de 10."
+  - id: maths5e.les-nombres-relatifs.q2
+    type: numeric
+    origin: redige
+    prompt: "Calcule : 3 − 8"
+    answer: -5
+    explanation: 3 + (−8) = −5.
+  - id: maths5e.les-nombres-relatifs.q3
+    type: tf
+    origin: redige
+    prompt: −2 est plus petit que −7.
+    answer: false
+    explanation: −7 est plus à gauche sur la droite graduée.
+  - id: maths5e.les-nombres-relatifs.q4
+    type: mcq
+    origin: redige
+    prompt: Quel est l'opposé de −4 ?
+    choices:
+      - −4
+      - "4"
+      - "0"
+    answer: 1
+    explanation: L'opposé change le signe.
+exercises:
+  - id: maths5e.les-nombres-relatifs.ex1
+    title: La température
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: Le matin il fait −4 °C. La température monte de 9 °C, puis baisse de 7 °C le soir.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          À midi il fait {{1}} °C.
+          Le soir il fait {{2}} °C.
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "-2"
+              - −2
+    solution: |
+      $-4 + 9 = 5$ puis $5 - 7 = -2$.

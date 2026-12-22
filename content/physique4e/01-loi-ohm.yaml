@@ -1,0 +1,76 @@
+id: physique4e.loi-ohm
+subject: physique4e
+title: "La loi d'Ohm"
+abstract: "Relier la tension, l'intensité et la résistance, et savoir les mesurer."
+order: 1
+part: "Chapitre 1"
+objectives:
+  - "Connaître les grandeurs et leurs unités."
+  - "Brancher un ampèremètre et un voltmètre."
+  - "Appliquer la loi d'Ohm."
+sections:
+  - id: grandeurs
+    title: "Trois grandeurs"
+    body: |
+      | Grandeur | Symbole | Unité | Appareil |
+      |---|---|---|---|
+      | Tension | $U$ | volt (V) | voltmètre, **en dérivation** |
+      | Intensité | $I$ | ampère (A) | ampèremètre, **en série** |
+      | Résistance | $R$ | ohm (Ω) | ohmmètre, dipôle débranché |
+  - id: loi
+    title: "La loi d'Ohm"
+    kind: formule
+    body: |
+      Pour un conducteur ohmique (une « résistance ») :
+
+      $$U = R \times I$$
+
+      avec $U$ en volts, $R$ en ohms et $I$ en ampères. On en déduit $I = \dfrac{U}{R}$ et $R = \dfrac{U}{I}$.
+  - id: piege-unites
+    title: "Convertir avant de calculer"
+    kind: piege
+    body: |
+      $20 \text{ mA} = 0{,}020 \text{ A}$. Si tu gardes les milliampères, le résultat est mille fois faux.
+questions:
+  - id: physique4e.loi-ohm.q1
+    type: numeric
+    origin: redige
+    prompt: "Une résistance de 100 Ω est traversée par 0,2 A. Quelle est la tension à ses bornes (en V) ?"
+    answer: 20
+    unit: V
+    explanation: "U = R × I = 100 × 0,2 = 20 V."
+  - id: physique4e.loi-ohm.q2
+    type: mcq
+    origin: redige
+    prompt: "Comment branche-t-on un ampèremètre ?"
+    choices: ["En série", "En dérivation", "Aux bornes du générateur uniquement"]
+    answer: 0
+    explanation: "Le courant à mesurer doit traverser l'appareil."
+  - id: physique4e.loi-ohm.q3
+    type: cloze
+    origin: redige
+    prompt: "La résistance s'exprime en ___."
+    answers: ["ohm", "ohms", "Ω"]
+    explanation: "L'unité de résistance est l'ohm, noté Ω."
+exercises:
+  - id: physique4e.loi-ohm.ex1
+    title: "Trouver la résistance"
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "La tension aux bornes d'un conducteur ohmique est de 6 V et l'intensité qui le traverse de 20 mA. Calcule sa résistance."
+    tasks:
+      - id: calcul
+        type: fill
+        prompt: "Complète."
+        language: phrase
+        code: |
+          I = 20 mA = {{1}} A
+          R = U ÷ I = {{2}} Ω
+        blanks:
+          - answers: ["0,02", "0.02", "0,020", "0.020"]
+          - answers: ["300"]
+    solution: |
+      $I = 0{,}020$ A, donc $R = \dfrac{U}{I} = \dfrac{6}{0{,}020} = 300$ Ω.
+    final: "300 Ω"

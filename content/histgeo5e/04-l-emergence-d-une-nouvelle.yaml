@@ -1,0 +1,99 @@
+id: histgeo5e.l-emergence-d-une-nouvelle
+subject: histgeo5e
+title: L'émergence d'une nouvelle société urbaine
+abstract: Les villes d'Occident du XIe au XIIIe siècle.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer l'essor des villes.
+sections:
+  - id: la-croissance
+    title: La croissance
+    kind: notion
+    body: |
+      Les progrès agricoles nourrissent plus d'habitants : les **villes** grandissent et de nouvelles apparaissent.
+  - id: les-bourgeois
+    title: Les bourgeois
+    kind: notion
+    body: |
+      Marchands et artisans, les **bourgeois** obtiennent parfois du seigneur une **charte** qui leur donne des libertés.
+  - id: les-metiers
+    title: Les métiers
+    kind: notion
+    body: |
+      Les artisans s'organisent en **métiers** (ou corporations) : apprentis, compagnons, maîtres.
+  - id: commerce-et-savoirs
+    title: Commerce et savoirs
+    kind: notion
+    body: |
+      Les **foires de Champagne** attirent des marchands de toute l'Europe. Des **universités** naissent (Paris, Bologne), et l'on construit des **cathédrales** gothiques.
+questions:
+  - id: histgeo5e.l-emergence-d-une-nouvelle.q1
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on les habitants des villes qui ont des droits ?
+    choices:
+      - Les serfs
+      - Les bourgeois
+      - Les chevaliers
+    answer: 1
+    explanation: De « bourg ».
+  - id: histgeo5e.l-emergence-d-une-nouvelle.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une charte ?
+    choices:
+      - Une cathédrale
+      - Une monnaie
+      - Un texte accordant des libertés
+    answer: 2
+    explanation: Le seigneur s'engage par écrit.
+  - id: histgeo5e.l-emergence-d-une-nouvelle.q3
+    type: mcq
+    origin: redige
+    prompt: Où se tiennent de grandes foires ?
+    choices:
+      - En Champagne
+      - En Islande
+      - Au Sahara
+    answer: 0
+    explanation: Carrefour entre Flandre et Italie.
+  - id: histgeo5e.l-emergence-d-une-nouvelle.q4
+    type: tf
+    origin: redige
+    prompt: Les universités apparaissent au Moyen Âge.
+    answer: true
+    explanation: Paris et Bologne.
+  - id: histgeo5e.l-emergence-d-une-nouvelle.q5
+    type: mcq
+    origin: redige
+    prompt: Celui qui apprend un métier auprès d'un maître est…
+    choices:
+      - un échevin
+      - un évêque
+      - un apprenti
+    answer: 2
+    explanation: Puis il peut devenir compagnon.
+exercises:
+  - id: histgeo5e.l-emergence-d-une-nouvelle.ex1
+    title: La ville
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Charte
+            right: Libertés accordées à la ville
+          - left: Métier
+            right: Organisation d'artisans
+          - left: Foire
+            right: Grand rassemblement de marchands
+          - left: Cathédrale
+            right: Église de l'évêque
+    solution: |
+      La ville médiévale produit, échange et s'organise.

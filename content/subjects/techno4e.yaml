@@ -1,0 +1,14 @@
+id: techno4e
+name: Technologie 4e
+short: Techno 4e
+code: TEC4
+level: 4e
+order: 209
+color: "#6f7f8f"
+summary: Systèmes, automatisation et conception.
+topics:
+  - Capteurs et actionneurs
+  - Programmer un système
+  - La modélisation 3D
+  - L'évolution des objets
+  - Les réseaux et l'internet

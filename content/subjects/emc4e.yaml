@@ -1,0 +1,14 @@
+id: emc4e
+name: Enseignement moral et civique 4e
+short: EMC 4e
+code: EMC4
+level: 4e
+order: 203
+color: "#8a7b5a"
+summary: Libertés, justice et droit.
+topics:
+  - Les libertés fondamentales
+  - La justice en France
+  - La liberté de la presse
+  - La Défense nationale
+  - L'engagement des citoyens

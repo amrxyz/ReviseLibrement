@@ -1,0 +1,93 @@
+id: sciences6e.les-signaux-et-l-information
+subject: sciences6e
+title: Les signaux et l'information
+abstract: Transmettre un message avec du son, de la lumière ou des ondes.
+order: 9
+part: Chapitre 9
+objectives:
+  - Identifier émetteur, signal et récepteur.
+sections:
+  - id: communiquer
+    title: Communiquer
+    kind: notion
+    body: |
+      Un **émetteur** envoie un **signal**, un **récepteur** le reçoit et l'interprète.
+  - id: des-signaux
+    title: Des signaux
+    kind: notion
+    body: |
+      **Sonores** (sirène), **lumineux** (feu tricolore), **radio** (téléphone, wifi), **électriques** (dans un fil).
+  - id: le-son-et-la-lumiere
+    title: Le son et la lumière
+    kind: notion
+    body: |
+      Le son a besoin d'un milieu matériel : il ne se propage pas dans le vide. La lumière, elle, traverse le vide.
+  - id: le-code
+    title: Le code
+    kind: notion
+    body: |
+      Un message doit être **codé** de façon comprise par les deux côtés. Les ordinateurs utilisent le **binaire** : des 0 et des 1.
+questions:
+  - id: sciences6e.les-signaux-et-l-information.q1
+    type: mcq
+    origin: redige
+    prompt: Un feu rouge est un signal…
+    choices:
+      - sonore
+      - lumineux
+      - chimique
+    answer: 1
+    explanation: On le voit.
+  - id: sciences6e.les-signaux-et-l-information.q2
+    type: tf
+    origin: redige
+    prompt: Le son se propage dans le vide de l'espace.
+    answer: false
+    explanation: Il lui faut de la matière.
+  - id: sciences6e.les-signaux-et-l-information.q3
+    type: mcq
+    origin: redige
+    prompt: Dans une conversation téléphonique, l'oreille de celui qui écoute est…
+    choices:
+      - un récepteur
+      - un émetteur
+      - un code
+    answer: 0
+    explanation: Elle reçoit le signal.
+  - id: sciences6e.les-signaux-et-l-information.q4
+    type: mcq
+    origin: redige
+    prompt: Le codage binaire utilise…
+    choices:
+      - des lettres grecques
+      - des 0 et des 1
+      - seulement des couleurs
+    answer: 1
+    explanation: Deux symboles.
+  - id: sciences6e.les-signaux-et-l-information.q5
+    type: tf
+    origin: redige
+    prompt: La lumière du Soleil traverse le vide jusqu'à nous.
+    answer: true
+    explanation: En environ 8 minutes.
+exercises:
+  - id: sciences6e.les-signaux-et-l-information.ex1
+    title: La chaîne de communication
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Sirène des pompiers
+            right: Signal sonore
+          - left: Phare
+            right: Signal lumineux
+          - left: Wifi
+            right: Ondes radio
+    solution: |
+      Trois façons de transporter une information.

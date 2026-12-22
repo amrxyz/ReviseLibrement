@@ -1,0 +1,98 @@
+id: svt3e.l-immunite-et-la-vaccination
+subject: svt3e
+title: L'immunité et la vaccination
+abstract: Défenses et protection collective.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer l'intérêt individuel et collectif du vaccin.
+sections:
+  - id: les-defenses
+    title: Les défenses
+    kind: formule
+    body: |
+      Barrières, puis **phagocytose**, puis **lymphocytes** : anticorps (B) et destruction des cellules infectées (T).
+  - id: la-memoire
+    title: La mémoire
+    kind: formule
+    body: |
+      La seconde réponse est plus rapide et plus forte.
+  - id: le-vaccin
+    title: Le vaccin
+    kind: formule
+    body: |
+      Il présente un antigène sans donner la maladie et prépare des **cellules mémoire**.
+  - id: la-couverture-vaccinale
+    title: La couverture vaccinale
+    kind: notion
+    body: |
+      Quand beaucoup sont vaccinés, le microbe circule moins : les personnes fragiles sont protégées.
+  - id: antibiotiques
+    title: Antibiotiques
+    kind: piege
+    body: |
+      Ils agissent sur les bactéries, pas sur les virus.
+questions:
+  - id: svt3e.l-immunite-et-la-vaccination.q1
+    type: mcq
+    origin: redige
+    prompt: Que produit le vaccin ?
+    choices:
+      - Une mémoire immunitaire
+      - Des antibiotiques
+      - Une infection grave
+    answer: 0
+    explanation: Le corps se prépare.
+  - id: svt3e.l-immunite-et-la-vaccination.q2
+    type: mcq
+    origin: redige
+    prompt: La seconde réponse à un antigène est…
+    choices:
+      - plus lente
+      - plus rapide et plus forte
+      - inexistante
+    answer: 1
+    explanation: Grâce aux cellules mémoire.
+  - id: svt3e.l-immunite-et-la-vaccination.q3
+    type: tf
+    origin: redige
+    prompt: Se vacciner peut aussi protéger les autres.
+    answer: true
+    explanation: La circulation du microbe diminue.
+  - id: svt3e.l-immunite-et-la-vaccination.q4
+    type: mcq
+    origin: redige
+    prompt: Quelles cellules produisent les anticorps ?
+    choices:
+      - Les lymphocytes B
+      - Les globules rouges
+      - Les plaquettes
+    answer: 0
+    explanation: Des cellules spécialisées.
+  - id: svt3e.l-immunite-et-la-vaccination.q5
+    type: tf
+    origin: redige
+    prompt: Un antibiotique soigne la grippe.
+    answer: false
+    explanation: La grippe est virale.
+exercises:
+  - id: svt3e.l-immunite-et-la-vaccination.ex1
+    title: Première et deuxième rencontre
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Première rencontre
+            right: Réponse lente avec peu d'anticorps au début
+          - left: Rencontre suivante
+            right: Réponse rapide et intense
+          - left: Vaccination
+            right: Première rencontre sans maladie
+    solution: |
+      La mémoire fait la différence.

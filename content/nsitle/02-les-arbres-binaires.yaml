@@ -1,0 +1,103 @@
+id: nsitle.les-arbres-binaires
+subject: nsitle
+title: Les arbres binaires
+abstract: Vocabulaire, parcours et arbres de recherche.
+order: 2
+part: Chapitre 2
+objectives:
+  - Parcourir un arbre binaire.
+sections:
+  - id: vocabulaire
+    title: Vocabulaire
+    kind: formule
+    body: |
+      **Racine**, **nœud**, **feuille** (sans fils), sous-arbres gauche et droit ; **taille** (nombre de nœuds), **hauteur**.
+  - id: les-parcours
+    title: Les parcours
+    kind: formule
+    body: |
+      **Préfixe** (racine, gauche, droite), **infixe** (gauche, racine, droite), **suffixe** (gauche, droite, racine), en **largeur** (niveau par niveau).
+  - id: arbre-binaire-de-recherche
+    title: Arbre binaire de recherche
+    kind: formule
+    body: |
+      À gauche les clés plus petites, à droite les plus grandes.
+  - id: recherche
+    title: Recherche
+    kind: formule
+    body: |
+      Dans un ABR équilibré, le coût est logarithmique.
+  - id: la-hauteur
+    title: La hauteur
+    kind: piege
+    body: |
+      Sa convention (compter les nœuds ou les arêtes) doit être précisée.
+questions:
+  - id: nsitle.les-arbres-binaires.q1
+    type: mcq
+    origin: redige
+    prompt: Un nœud sans fils est…
+    choices:
+      - la racine
+      - une arête
+      - une feuille
+    answer: 2
+    explanation: Extrémité.
+  - id: nsitle.les-arbres-binaires.q2
+    type: mcq
+    origin: redige
+    prompt: Dans un ABR, le parcours infixe donne les clés…
+    choices:
+      - dans l'ordre croissant
+      - au hasard
+      - en ordre décroissant
+    answer: 0
+    explanation: Propriété fondamentale.
+  - id: nsitle.les-arbres-binaires.q3
+    type: mcq
+    origin: redige
+    prompt: Le parcours préfixe commence par…
+    choices:
+      - la feuille de droite
+      - la racine
+      - le plus petit
+    answer: 1
+    explanation: Racine d'abord.
+  - id: nsitle.les-arbres-binaires.q4
+    type: tf
+    origin: redige
+    prompt: La taille d'un arbre est son nombre de nœuds.
+    answer: true
+    explanation: Définition.
+  - id: nsitle.les-arbres-binaires.q5
+    type: tf
+    origin: redige
+    prompt: La recherche dans un ABR est toujours logarithmique.
+    answer: false
+    explanation: Un arbre dégénéré est linéaire.
+exercises:
+  - id: nsitle.les-arbres-binaires.ex1
+    title: Les parcours
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Arbre : racine B, fils gauche A, fils droit C."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Écris les lettres visitées dans l'ordre, sans espace.
+        language: phrase
+        code: |
+          Préfixe : {{1}}
+          Infixe : {{2}}
+          Suffixe : {{3}}
+        blanks:
+          - answers:
+              - BAC
+          - answers:
+              - ABC
+          - answers:
+              - ACB
+    solution: |
+      La position de la racine change d'un parcours à l'autre.

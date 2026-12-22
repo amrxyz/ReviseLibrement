@@ -1,0 +1,7 @@
+{
+  "name": "reviselibre",
+  "version": "0.1.0",
+  "description": "Créer sa propre plateforme de révision avec ses cours.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "skills": "./.claude/skills/"
+}

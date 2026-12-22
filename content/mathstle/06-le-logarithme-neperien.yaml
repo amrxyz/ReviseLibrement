@@ -1,0 +1,78 @@
+id: mathstle.le-logarithme-neperien
+subject: mathstle
+title: Le logarithme népérien
+abstract: La réciproque de la fonction exponentielle.
+order: 6
+part: Chapitre 6
+objectives:
+  - Utiliser les propriétés du logarithme.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Pour $x > 0$ : $y = \ln x \iff x = e^y$. On a $\ln 1 = 0$ et $\ln e = 1$.
+  - id: proprietes
+    title: Propriétés
+    kind: formule
+    body: |
+      Pour $a, b > 0$ et $n$ entier :
+
+      $$\ln(ab) = \ln a + \ln b \quad \ln\dfrac{a}{b} = \ln a - \ln b \quad \ln(a^n) = n \ln a$$
+  - id: derivee-et-limites
+    title: Dérivée et limites
+    kind: formule
+    body: |
+      $(\ln x)' = \dfrac1x$ : $\ln$ est strictement croissante. $\lim_{x\to 0^+}\ln x = -\infty$, $\lim_{x\to+\infty}\ln x = +\infty$.
+  - id: attention
+    title: Attention
+    kind: piege
+    body: |
+      $\ln(a+b)$ n'est pas $\ln a + \ln b$.
+questions:
+  - id: mathstle.le-logarithme-neperien.q1
+    type: numeric
+    origin: redige
+    prompt: Que vaut ln(e³) ?
+    answer: 3
+    explanation: ln et exp sont réciproques.
+  - id: mathstle.le-logarithme-neperien.q2
+    type: mcq
+    origin: redige
+    prompt: ln(6) est égal à…
+    choices:
+      - ln 2 × ln 3
+      - ln 2 + ln 4
+      - ln 2 + ln 3
+    answer: 2
+    explanation: ln(ab) = ln a + ln b.
+  - id: mathstle.le-logarithme-neperien.q3
+    type: tf
+    origin: redige
+    prompt: ln x est définie pour x négatif.
+    answer: false
+    explanation: Elle est définie sur ]0 ; +∞[.
+exercises:
+  - id: mathstle.le-logarithme-neperien.ex1
+    title: Une inéquation
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: Une quantité est multipliée par 1,05 chaque année. Au bout de combien d'années entières aura-t-elle plus que doublé ?
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          On résout 1,05ⁿ > 2, soit n > ln 2 / ln {{1}}.
+          Il faut {{2}} ans.
+        blanks:
+          - answers:
+              - 1,05
+              - "1.05"
+          - answers:
+              - "15"
+    solution: |
+      $n > \dfrac{\ln 2}{\ln 1{,}05} \approx 14{,}2$, donc $n = 15$.

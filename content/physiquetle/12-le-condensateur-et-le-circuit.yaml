@@ -1,0 +1,107 @@
+id: physiquetle.le-condensateur-et-le-circuit
+subject: physiquetle
+title: Le condensateur et le circuit RC
+abstract: Charge, décharge et constante de temps.
+order: 12
+part: Chapitre 12
+objectives:
+  - Établir et exploiter la loi de charge.
+sections:
+  - id: le-condensateur
+    title: Le condensateur
+    kind: formule
+    body: |
+      $q = C\,u_C$, avec $C$ en farads.
+  - id: intensite
+    title: Intensité
+    kind: formule
+    body: |
+      $i = \dfrac{dq}{dt} = C\dfrac{du_C}{dt}$.
+  - id: charge-sous-e
+    title: Charge sous E
+    kind: formule
+    body: |
+      $RC\dfrac{du_C}{dt} + u_C = E$, d'où $u_C = E\left(1 - e^{-t/\tau}\right)$.
+  - id: constante-de-temps
+    title: Constante de temps
+    kind: formule
+    body: |
+      $\tau = RC$ ; à $t = \tau$, environ **63 %** de la charge ; au bout de $5\tau$, régime permanent.
+  - id: decharge
+    title: Décharge
+    kind: formule
+    body: |
+      $u_C = U_0\,e^{-t/\tau}$.
+  - id: applications
+    title: Applications
+    kind: notion
+    body: |
+      Temporisation, capteurs capacitifs.
+questions:
+  - id: physiquetle.le-condensateur-et-le-circuit.q1
+    type: numeric
+    origin: redige
+    prompt: "R = 1 000 Ω et C = 0,001 F : τ en s ?"
+    answer: 1
+    unit: s
+    explanation: R × C.
+  - id: physiquetle.le-condensateur-et-le-circuit.q2
+    type: mcq
+    origin: redige
+    prompt: À t = τ, un condensateur en charge atteint environ…
+    choices:
+      - 100 % de E
+      - 63 % de E
+      - 10 % de E
+    answer: 1
+    explanation: 1 − 1/e.
+  - id: physiquetle.le-condensateur-et-le-circuit.q3
+    type: mcq
+    origin: redige
+    prompt: L'unité de la capacité est…
+    choices:
+      - l'ohm
+      - le henry
+      - le farad
+    answer: 2
+    explanation: Noté F.
+  - id: physiquetle.le-condensateur-et-le-circuit.q4
+    type: tf
+    origin: redige
+    prompt: La tension aux bornes d'un condensateur ne varie pas brusquement.
+    answer: true
+    explanation: Elle est continue.
+  - id: physiquetle.le-condensateur-et-le-circuit.q5
+    type: tf
+    origin: redige
+    prompt: Augmenter R accélère la charge.
+    answer: false
+    explanation: τ augmente.
+exercises:
+  - id: physiquetle.le-condensateur-et-le-circuit.ex1
+    title: La charge
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: E = 10 V, R = 2 000 Ω, C = 0,0005 F.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          τ = {{1}} s
+          Tension à t = τ, arrondie au dixième : {{2}} V
+          Charge finale q = {{3}} C
+        blanks:
+          - answers:
+              - "1"
+          - answers:
+              - 6,3
+              - "6.3"
+          - answers:
+              - 0,005
+              - "0.005"
+    solution: |
+      $\tau = RC$ ; $10(1-e^{-1}) \approx 6{,}3$ ; $q = CE$.

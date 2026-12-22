@@ -1,0 +1,101 @@
+id: histgeotle.la-france-depuis-1946
+subject: histgeotle
+title: La France depuis 1946
+abstract: Républiques, société et État-providence.
+order: 6
+part: Chapitre 6
+objectives:
+  - Retracer les évolutions politiques et sociales.
+sections:
+  - id: la-reconstruction
+    title: La reconstruction
+    kind: notion
+    body: |
+      Sécurité sociale (**1945**) ; IVe République (1946-1958).
+  - id: la-ve-republique
+    title: La Ve République
+    kind: notion
+    body: |
+      Constitution de **1958** (de Gaulle) ; élection du président au suffrage universel direct décidée en **1962**.
+  - id: la-societe
+    title: La société
+    kind: notion
+    body: |
+      Trente Glorieuses ; **Mai 68** ; loi **Veil** sur l'IVG (**1975**) ; abolition de la peine de mort (**1981**).
+  - id: la-vie-politique
+    title: La vie politique
+    kind: notion
+    body: |
+      Alternances et **cohabitations** (dès 1986) ; quinquennat (2000).
+  - id: la-decentralisation
+    title: La décentralisation
+    kind: notion
+    body: |
+      Lois à partir de **1982**.
+questions:
+  - id: histgeotle.la-france-depuis-1946.q1
+    type: mcq
+    origin: redige
+    prompt: Quand la Ve République est-elle fondée ?
+    choices:
+      - En 1958
+      - En 1946
+      - En 1981
+    answer: 0
+    explanation: Sa Constitution est toujours en vigueur.
+  - id: histgeotle.la-france-depuis-1946.q2
+    type: mcq
+    origin: redige
+    prompt: Que dépénalise la loi Veil ?
+    choices:
+      - Le duel
+      - L'interruption volontaire de grossesse
+      - La grève
+    answer: 1
+    explanation: "1975."
+  - id: histgeotle.la-france-depuis-1946.q3
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une cohabitation ?
+    choices:
+      - Deux présidents
+      - Une alliance militaire
+      - Un président et un Premier ministre de bords opposés
+    answer: 2
+    explanation: Première en 1986.
+  - id: histgeotle.la-france-depuis-1946.q4
+    type: tf
+    origin: redige
+    prompt: La peine de mort est abolie en France en 1981.
+    answer: true
+    explanation: Portée par Robert Badinter.
+  - id: histgeotle.la-france-depuis-1946.q5
+    type: mcq
+    origin: redige
+    prompt: Que renforce la décentralisation ?
+    choices:
+      - Le pouvoir des préfets seuls
+      - Les compétences des collectivités territoriales
+      - La censure
+    answer: 1
+    explanation: À partir de 1982.
+exercises:
+  - id: histgeotle.la-france-depuis-1946.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Création de la Sécurité sociale
+          - Naissance de la Ve République
+          - Mai 68
+          - Loi Veil
+          - Abolition de la peine de mort
+    solution: |
+      1945, 1958, 1968, 1975, 1981.

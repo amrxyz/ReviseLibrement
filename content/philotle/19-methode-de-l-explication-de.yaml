@@ -1,0 +1,105 @@
+id: philotle.methode-de-l-explication-de
+subject: philotle
+title: Méthode de l'explication de texte
+abstract: Rendre compte de la thèse et de la démarche d'un auteur.
+order: 19
+part: Chapitre 19
+objectives:
+  - Dégager thème, thèse, problème et étapes.
+sections:
+  - id: lire
+    title: Lire
+    kind: methode
+    body: |
+      Repérer les connecteurs, les définitions, les exemples, l'adversaire visé.
+  - id: les-reperes
+    title: Les repères
+    kind: formule
+    body: |
+      **Thème** (de quoi), **thèse** (ce que l'auteur soutient), **problème** (à quelle question il répond), **structure** (ses étapes).
+  - id: expliquer
+    title: Expliquer
+    kind: methode
+    body: |
+      Suivre l'ordre du texte, expliquer chaque notion, justifier chaque étape.
+  - id: discuter
+    title: Discuter
+    kind: methode
+    body: |
+      Éclairer l'intérêt et les limites, sans abandonner le texte.
+  - id: les-deux-pieges
+    title: Les deux pièges
+    kind: piege
+    body: |
+      La **paraphrase** (redire) et le **hors-texte** (réciter à propos du thème).
+  - id: au-bac
+    title: Au bac
+    kind: notion
+    body: |
+      La connaissance de la doctrine de l'auteur n'est pas requise.
+questions:
+  - id: philotle.methode-de-l-explication-de.q1
+    type: mcq
+    origin: redige
+    prompt: Paraphraser, c'est…
+    choices:
+      - redire le texte sans l'expliquer
+      - le traduire en latin
+      - le contredire
+    answer: 0
+    explanation: Il faut éclairer, pas répéter.
+  - id: philotle.methode-de-l-explication-de.q2
+    type: mcq
+    origin: redige
+    prompt: La thèse d'un texte est…
+    choices:
+      - son titre
+      - la position que l'auteur défend
+      - la date
+    answer: 1
+    explanation: Réponse au problème.
+  - id: philotle.methode-de-l-explication-de.q3
+    type: mcq
+    origin: redige
+    prompt: On explique de préférence…
+    choices:
+      - en commençant par la fin
+      - sans le citer
+      - en suivant l'ordre du texte
+    answer: 2
+    explanation: Pour montrer la démarche.
+  - id: philotle.methode-de-l-explication-de.q4
+    type: tf
+    origin: redige
+    prompt: Il faut connaître toute l'œuvre de l'auteur pour réussir.
+    answer: false
+    explanation: Le texte suffit.
+  - id: philotle.methode-de-l-explication-de.q5
+    type: tf
+    origin: redige
+    prompt: Les connecteurs logiques aident à repérer les étapes.
+    answer: true
+    explanation: Or, donc, cependant…
+exercises:
+  - id: philotle.methode-de-l-explication-de.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: De quoi parle le texte ?
+            right: Thème
+          - left: Que soutient l'auteur ?
+            right: Thèse
+          - left: À quelle question répond-il ?
+            right: Problème
+          - left: Comment avance-t-il ?
+            right: Structure
+    solution: |
+      Quatre questions à se poser d'emblée.

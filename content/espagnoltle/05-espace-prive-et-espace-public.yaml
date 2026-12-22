@@ -1,0 +1,111 @@
+id: espagnoltle.espace-prive-et-espace-public
+subject: espagnoltle
+title: Espace privé et espace public
+abstract: De la maison à la rue.
+order: 5
+part: Chapitre 5
+objectives:
+  - Débattre de la place de chacun dans la société.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Condition des femmes, vie privée, manifestations, places publiques.
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      Lorca, *La casa de Bernarda Alba* : l'enfermement des filles ; les **Madres de Plaza de Mayo** ; en Espagne, les femmes votent à partir de 1933, avant que la dictature n'interrompe les élections libres.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *la intimidad, el hogar, la calle, manifestarse, reivindicar, los derechos, la igualdad*.
+  - id: conceder
+    title: Concéder
+    kind: formule
+    body: |
+      *aunque, a pesar de, sin embargo*.
+  - id: aunque
+    title: Aunque
+    kind: piege
+    body: |
+      Avec l'indicatif : un fait réel. Avec le subjonctif : une hypothèse.
+questions:
+  - id: espagnoltle.espace-prive-et-espace-public.q1
+    type: mcq
+    origin: redige
+    prompt: "« La vie privée » :"
+    choices:
+      - la privación
+      - la propiedad
+      - la intimidad
+    answer: 2
+    explanation: Aussi « la vida privada ».
+  - id: espagnoltle.espace-prive-et-espace-public.q2
+    type: mcq
+    origin: redige
+    prompt: Aunque ___ cansado, iré a la manifestación. (hypothèse)
+    choices:
+      - esté
+      - estoy
+      - estaré
+    answer: 0
+    explanation: "Subjonctif : « même si »."
+  - id: espagnoltle.espace-prive-et-espace-public.q3
+    type: mcq
+    origin: redige
+    prompt: ¿En qué obra de Lorca las hijas viven encerradas?
+    choices:
+      - Don Quijote
+      - La casa de Bernarda Alba
+      - Rayuela
+    answer: 1
+    explanation: "1936."
+  - id: espagnoltle.espace-prive-et-espace-public.q4
+    type: tf
+    origin: redige
+    prompt: « A pesar de » peut être suivi d'un nom.
+    answer: true
+    explanation: « A pesar de la lluvia ».
+  - id: espagnoltle.espace-prive-et-espace-public.q5
+    type: mcq
+    origin: redige
+    prompt: "« Revendiquer » :"
+    choices:
+      - reivindicar
+      - vengarse
+      - revisar
+    answer: 0
+    explanation: Réclamer un droit.
+exercises:
+  - id: espagnoltle.espace-prive-et-espace-public.ex1
+    title: Concéder
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          A {{1}} de las prohibiciones, se manifestaron.
+          Aunque {{2}} verdad que hay avances, queda mucho.
+          Sin {{3}}, la desigualdad persiste.
+        blanks:
+          - answers:
+              - pesar
+          - answers:
+              - es
+            options:
+              - es
+              - sea
+              - fuera
+          - answers:
+              - embargo
+    solution: |
+      pesar, es, embargo.

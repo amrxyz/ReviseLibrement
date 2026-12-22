@@ -1,0 +1,121 @@
+id: anglais6e.se-presenter
+subject: anglais6e
+title: Se présenter
+abstract: Saluer, dire son nom, son âge, sa ville et ses goûts.
+order: 3
+part: Chapitre 3
+objectives:
+  - Se présenter et poser des questions simples.
+sections:
+  - id: saluer
+    title: Saluer
+    kind: formule
+    body: |
+      *Hello! Hi! Good morning. Goodbye. See you!*
+  - id: parler-de-soi
+    title: Parler de soi
+    kind: formule
+    body: |
+      *My name is Sam. I am eleven years old. I live in Nantes. I am from France.*
+  - id: dire-ses-gouts
+    title: Dire ses goûts
+    kind: formule
+    body: |
+      *I like swimming. I love music. I don't like spiders. My favourite sport is judo.* Après *like* et *love*, le verbe prend souvent **-ing**.
+  - id: majuscules
+    title: Majuscules
+    kind: piege
+    body: |
+      En anglais, les nationalités, les langues, les jours et les mois prennent une majuscule : *French, English, Monday, May*.
+questions:
+  - id: anglais6e.se-presenter.q1
+    type: mcq
+    origin: redige
+    prompt: « Comment t'appelles-tu ? »
+    choices:
+      - How old are you?
+      - What's your name?
+      - Where are you?
+    answer: 1
+    explanation: "Name : le nom."
+  - id: anglais6e.se-presenter.q2
+    type: mcq
+    origin: redige
+    prompt: « I ___ from Spain. »
+    choices:
+      - have
+      - do
+      - am
+    answer: 2
+    explanation: Be from.
+  - id: anglais6e.se-presenter.q3
+    type: mcq
+    origin: redige
+    prompt: « How old are you? » demande…
+    choices:
+      - l'âge
+      - la santé
+      - la ville
+    answer: 0
+    explanation: "Old : âgé."
+  - id: anglais6e.se-presenter.q4
+    type: tf
+    origin: redige
+    prompt: En anglais, « Monday » prend une majuscule.
+    answer: true
+    explanation: Comme les mois et les nationalités.
+  - id: anglais6e.se-presenter.q5
+    type: mcq
+    origin: redige
+    prompt: I like ___.
+    choices:
+      - read
+      - reads
+      - reading
+    answer: 2
+    explanation: Like + -ing.
+exercises:
+  - id: anglais6e.se-presenter.ex1
+    title: Une présentation
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète la présentation de Lucy.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Hello! My {{1}} is Lucy.
+          I {{2}} twelve years old.
+          I live {{3}} Bristol.
+          I love {{4}}.
+        blanks:
+          - answers:
+              - name
+            options:
+              - name
+              - old
+              - like
+          - answers:
+              - am
+            options:
+              - am
+              - have
+              - is
+          - answers:
+              - in
+            options:
+              - in
+              - on
+              - at
+          - answers:
+              - dancing
+            options:
+              - dance
+              - dancing
+              - dances
+    solution: |
+      name ; am ; in ; dancing.

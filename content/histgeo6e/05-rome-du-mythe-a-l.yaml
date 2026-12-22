@@ -1,0 +1,97 @@
+id: histgeo6e.rome-du-mythe-a-l
+subject: histgeo6e
+title: Rome, du mythe à l'histoire
+abstract: La légende de la fondation et ce que montre l'archéologie.
+order: 5
+part: Chapitre 5
+objectives:
+  - Distinguer le mythe et l'histoire.
+sections:
+  - id: la-legende
+    title: La légende
+    kind: notion
+    body: |
+      Les jumeaux **Romulus et Rémus**, nourris par une **louve**, seraient à l'origine de Rome. Romulus trace l'enceinte et tue son frère. La date traditionnelle est **753 avant notre ère**.
+  - id: enee
+    title: Énée
+    kind: notion
+    body: |
+      L'*Énéide* de **Virgile** (Ier siècle avant notre ère) fait des Romains les descendants d'**Énée**, héros venu de Troie.
+  - id: ce-que-dit-l-archeologie
+    title: Ce que dit l'archéologie
+    kind: notion
+    body: |
+      Des villages de cabanes existent sur les collines, comme le **Palatin**, avant et vers le VIIIe siècle ; ils se réunissent progressivement en une ville, sous influence des **Étrusques** et des Latins.
+  - id: la-republique
+    title: La République
+    kind: notion
+    body: |
+      Vers **509 avant notre ère**, les Romains chassent leur dernier roi. La **République** est dirigée par des magistrats élus (les **consuls**) et le **Sénat**.
+questions:
+  - id: histgeo6e.rome-du-mythe-a-l.q1
+    type: mcq
+    origin: redige
+    prompt: Quel animal nourrit Romulus et Rémus ?
+    choices:
+      - Une ourse
+      - Une louve
+      - Une chèvre
+    answer: 1
+    explanation: Un symbole de Rome.
+  - id: histgeo6e.rome-du-mythe-a-l.q2
+    type: mcq
+    origin: redige
+    prompt: "Date traditionnelle de la fondation de Rome :"
+    choices:
+      - "476"
+      - 27 avant notre ère
+      - 753 avant notre ère
+    answer: 2
+    explanation: Une date légendaire.
+  - id: histgeo6e.rome-du-mythe-a-l.q3
+    type: mcq
+    origin: redige
+    prompt: Qui écrit l'Énéide ?
+    choices:
+      - Virgile
+      - Homère
+      - César
+    answer: 0
+    explanation: Sous l'empereur Auguste.
+  - id: histgeo6e.rome-du-mythe-a-l.q4
+    type: tf
+    origin: redige
+    prompt: La légende de Romulus est prouvée par l'archéologie.
+    answer: false
+    explanation: Les fouilles montrent une formation progressive.
+  - id: histgeo6e.rome-du-mythe-a-l.q5
+    type: mcq
+    origin: redige
+    prompt: Sous la République romaine, qui sont les deux principaux magistrats ?
+    choices:
+      - Les pharaons
+      - Les rois
+      - Les consuls
+    answer: 2
+    explanation: Élus pour un an.
+exercises:
+  - id: histgeo6e.rome-du-mythe-a-l.ex1
+    title: Mythe ou archéologie ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Classe chaque affirmation.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Une louve allaite deux jumeaux
+            right: Récit légendaire
+          - left: Des traces de cabanes sur le Palatin
+            right: Découverte archéologique
+          - left: Énée fuit Troie et s'installe en Italie
+            right: Récit littéraire
+    solution: |
+      Le mythe raconte et donne du sens ; l'archéologie s'appuie sur des traces.

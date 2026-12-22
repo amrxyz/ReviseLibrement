@@ -1,0 +1,101 @@
+id: histgeotle.le-monde-apres-1991
+subject: histgeotle
+title: Le monde après 1991
+abstract: Entre hyperpuissance, conflits et multipolarité.
+order: 7
+part: Chapitre 7
+objectives:
+  - Caractériser le nouvel ordre mondial.
+sections:
+  - id: l-apres-guerre-froide
+    title: L'après-guerre froide
+    kind: notion
+    body: |
+      Domination des États-Unis ; guerre du Golfe (1991).
+  - id: des-violences
+    title: Des violences
+    kind: notion
+    body: |
+      Guerres en ex-**Yougoslavie** ; génocide des Tutsi au **Rwanda** (**1994**).
+  - id: le-terrorisme
+    title: Le terrorisme
+    kind: notion
+    body: |
+      Attentats du **11 septembre 2001** ; guerres en Afghanistan et en Irak.
+  - id: la-multipolarite
+    title: La multipolarité
+    kind: notion
+    body: |
+      Montée de la Chine, retour de la Russie, pays émergents ; invasion de l'**Ukraine** par la Russie (**2022**).
+  - id: la-cooperation
+    title: La coopération
+    kind: notion
+    body: |
+      ONU, justice internationale (Cour pénale internationale, créée par le statut de Rome en 1998).
+questions:
+  - id: histgeotle.le-monde-apres-1991.q1
+    type: mcq
+    origin: redige
+    prompt: Quel génocide a lieu en 1994 ?
+    choices:
+      - Celui des Arméniens
+      - Celui des Tutsi au Rwanda
+      - La Shoah
+    answer: 1
+    explanation: En une centaine de jours.
+  - id: histgeotle.le-monde-apres-1991.q2
+    type: mcq
+    origin: redige
+    prompt: Quel événement de 2001 déclenche la « guerre contre le terrorisme » ?
+    choices:
+      - La crise de 1929
+      - La chute du mur
+      - Les attentats du 11 septembre
+    answer: 2
+    explanation: New York et Washington.
+  - id: histgeotle.le-monde-apres-1991.q3
+    type: mcq
+    origin: redige
+    prompt: Un monde multipolaire comporte…
+    choices:
+      - plusieurs grands centres de puissance
+      - une seule puissance
+      - aucun État
+    answer: 0
+    explanation: Équilibre instable.
+  - id: histgeotle.le-monde-apres-1991.q4
+    type: tf
+    origin: redige
+    prompt: La Cour pénale internationale juge des individus.
+    answer: true
+    explanation: Crimes les plus graves.
+  - id: histgeotle.le-monde-apres-1991.q5
+    type: mcq
+    origin: redige
+    prompt: En quelle année la Russie envahit-elle l'Ukraine à grande échelle ?
+    choices:
+      - "2001"
+      - "1991"
+      - "2022"
+    answer: 2
+    explanation: Le 24 février.
+exercises:
+  - id: histgeotle.le-monde-apres-1991.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Disparition de l'URSS
+          - Génocide des Tutsi
+          - Statut de Rome
+          - Attentats du 11 septembre
+          - Invasion de l'Ukraine
+    solution: |
+      1991, 1994, 1998, 2001, 2022.

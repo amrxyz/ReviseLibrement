@@ -1,0 +1,91 @@
+id: emc5e.l-egalite-entre-les-femmes
+subject: emc5e
+title: L'égalité entre les femmes et les hommes
+abstract: Des droits conquis et des inégalités qui persistent.
+order: 1
+part: Chapitre 1
+objectives:
+  - Citer des étapes de l'égalité.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: notion
+    body: |
+      La loi garantit aux femmes des droits **égaux** à ceux des hommes (préambule de 1946).
+  - id: des-etapes
+    title: Des étapes
+    kind: notion
+    body: |
+      **1944** : droit de vote des femmes (premier vote en 1945). **1965** : une femme mariée peut travailler et ouvrir un compte sans l'accord de son mari. **1975** : loi Veil sur l'interruption volontaire de grossesse.
+  - id: des-inegalites
+    title: Des inégalités
+    kind: notion
+    body: |
+      Écarts de salaires, partage inégal des tâches, violences faites aux femmes, stéréotypes dans l'orientation.
+  - id: agir
+    title: Agir
+    kind: methode
+    body: |
+      Questionner les **stéréotypes** et ne pas laisser passer les propos sexistes.
+questions:
+  - id: emc5e.l-egalite-entre-les-femmes.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année les Françaises obtiennent-elles le droit de vote ?
+    choices:
+      - "1789"
+      - "1975"
+      - "1944"
+    answer: 2
+    explanation: Elles votent pour la première fois en 1945.
+  - id: emc5e.l-egalite-entre-les-femmes.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un stéréotype ?
+    choices:
+      - Une idée toute faite sur un groupe
+      - Une loi
+      - Un salaire
+    answer: 0
+    explanation: Il enferme les personnes.
+  - id: emc5e.l-egalite-entre-les-femmes.q3
+    type: tf
+    origin: redige
+    prompt: En droit, un métier peut être réservé aux hommes parce qu'il est physique.
+    answer: false
+    explanation: La loi interdit cette discrimination.
+  - id: emc5e.l-egalite-entre-les-femmes.q4
+    type: mcq
+    origin: redige
+    prompt: Depuis quand une femme mariée peut-elle travailler sans l'accord de son mari ?
+    choices:
+      - "1945"
+      - "2000"
+      - "1965"
+    answer: 2
+    explanation: Loi du 13 juillet 1965.
+  - id: emc5e.l-egalite-entre-les-femmes.q5
+    type: tf
+    origin: redige
+    prompt: Des écarts de salaires entre femmes et hommes existent encore.
+    answer: true
+    explanation: L'égalité réelle n'est pas atteinte.
+exercises:
+  - id: emc5e.l-egalite-entre-les-femmes.ex1
+    title: La frise des droits
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Droit de vote des femmes
+          - Préambule de la Constitution de 1946
+          - Liberté de travailler sans autorisation du mari
+          - Loi Veil
+    solution: |
+      1944, 1946, 1965, 1975.

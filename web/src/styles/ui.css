@@ -1,0 +1,315 @@
+/* Composants partagés : surfaces de verre, mesures en capsule, puces, avis, vides. */
+
+/* ───────── La surface : une feuille de verre, liseré lumineux en haut ───────── */
+.sheet {
+  container-type: inline-size;
+  position: relative;
+  margin-bottom: var(--s-4);
+  padding: 0 22px 22px;
+  background: var(--sheet);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sheet);
+  backdrop-filter: blur(var(--blur-surface)) saturate(170%);
+}
+.sheet::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  margin: 0 18px;
+  background: linear-gradient(90deg, transparent, var(--glass-line), transparent);
+  pointer-events: none;
+}
+.sheet__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin: 0 -22px 16px;
+  padding: 16px 22px 12px;
+  border-bottom: 1px solid var(--glass-edge);
+}
+.sheet__head h2 { font-size: var(--t-md); }
+.sheet__head p { margin: 0; font-size: var(--t-sm); }
+.sheet__foot { margin-top: 16px; }
+.sheet__foot--top { margin: 0 0 16px; }
+.sheet--flush { padding: 0; }
+.sheet--flush .sheet__head { margin: 0; }
+.sheet--flush .sheet__foot { padding: 0 22px 22px; margin-top: 0; }
+.sheet--danger { border-color: color-mix(in oklab, var(--red) 45%, var(--glass-edge)); }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--s-4); align-items: start; margin-bottom: var(--s-4); }
+.split > .sheet { margin-bottom: 0; }
+@media (max-width: 1080px) { .split { grid-template-columns: minmax(0, 1fr); } }
+
+/* ───────── Pastille de matière : code de catalogue dans la couleur de sa matière ───────── */
+.subject-tag { display: inline-flex; align-items: center; gap: 7px; color: var(--subject); font-weight: 700; font-size: var(--t-xs); letter-spacing: 0.02em; }
+.subject-tag__swatch { width: 9px; height: 9px; background: var(--subject); border-radius: var(--r-pill); box-shadow: 0 0 10px -1px var(--subject-glow, transparent); }
+.subject-tag-link { text-decoration: none; }
+.subject-tag-link:hover .subject-tag { text-decoration: underline; }
+.title-swatch { display: inline-block; width: 0.36em; height: 0.36em; margin-right: 0.45em; vertical-align: 0.1em; background: var(--subject); border-radius: var(--r-pill); box-shadow: 0 0 14px -1px var(--subject-glow, transparent); }
+
+/* ───────── La mesure : une capsule graduée, remplie jusqu'à la valeur ───────── */
+.ruler {
+  --c: var(--blue);
+  position: relative;
+  flex: 1;
+  min-width: 96px;
+  height: 12px;
+  background:
+    repeating-linear-gradient(to right, color-mix(in oklab, var(--ink-3) 55%, transparent) 0 1px, transparent 1px 10%) center / 100% 5px no-repeat,
+    var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+  overflow: hidden;
+  box-shadow: 0 1px 0 var(--glass-line) inset;
+}
+.ruler--red { --c: var(--red); }
+.ruler--amber { --c: var(--amber); }
+.ruler--green { --c: var(--green); }
+.ruler--blue { --c: var(--blue); }
+.ruler__fill {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  border-radius: var(--r-pill);
+  background: linear-gradient(90deg, color-mix(in oklab, var(--c) 70%, transparent), var(--c));
+  box-shadow: none;
+  transition: width var(--dur-3) var(--ease-out);
+}
+.ruler--none .ruler__fill { display: none; }
+
+/* ───────── Avis : bandeau de verre teinté par l'encre du propos ───────── */
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+  padding: 14px 16px;
+  margin: 0 0 var(--s-4);
+  font-size: var(--t-base);
+  color: var(--ink);
+  background: var(--blue-wash);
+  border: 1px solid color-mix(in oklab, var(--blue) 30%, var(--glass-edge));
+  border-radius: var(--r-md);
+  backdrop-filter: blur(12px) saturate(160%);
+}
+.notice .icon { margin-top: 2px; color: var(--blue); }
+.notice__body > strong { display: block; } /* le titre seulement : un mot en gras dans le texte reste dans sa phrase */
+.notice__body div { color: var(--ink-2); margin-top: 2px; }
+.notice--amber { background: var(--amber-wash); border-color: color-mix(in oklab, var(--amber) 42%, var(--glass-edge)); }
+.notice--amber .icon { color: var(--amber); }
+.notice--red { background: var(--red-wash); border-color: color-mix(in oklab, var(--red) 42%, var(--glass-edge)); }
+.notice--red .icon { color: var(--red); }
+.notice--green { background: var(--green-wash); border-color: color-mix(in oklab, var(--green) 42%, var(--glass-edge)); }
+.notice--green .icon { color: var(--green); }
+.notice:last-child { margin-bottom: 0; }
+
+.empty { padding: var(--s-7) var(--s-5); text-align: center; display: grid; justify-items: center; gap: var(--s-2); }
+.empty h3, .empty h1 { font-size: var(--t-md); }
+.empty p { max-width: 52ch; color: var(--ink-2); }
+.empty__action { margin-top: var(--s-3); }
+/* Un état vide qui porte tout l'écran se pose lui-même sur une feuille de verre ;
+   dans une feuille existante (liste vide d'une section), il reste nu. */
+.page > .empty {
+  padding-inline: var(--s-4);
+  background: var(--sheet);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sheet);
+  backdrop-filter: blur(var(--blur-surface)) saturate(160%);
+}
+
+/* ───────── Badges : petites capsules de verre ───────── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 10px;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--ink-2);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+  white-space: nowrap;
+  backdrop-filter: blur(8px);
+}
+.badge .icon { width: 12px; height: 12px; }
+.badge--redige, .badge--ai { border-style: dashed; color: var(--ink-2); background: var(--glass-well); }
+.badge--cours, .badge--td { color: var(--ink-2); }
+.badge--corrige, .badge--trust-officiel, .badge--trust-calcul, .badge--ok { color: var(--green); border-color: color-mix(in oklab, var(--green) 45%, var(--glass-edge)); background: var(--green-wash); }
+.badge--trust-relu { color: var(--blue); border-color: color-mix(in oklab, var(--blue) 45%, var(--glass-edge)); background: var(--blue-wash); }
+.badge--trust-non_verifie, .badge--todo { color: var(--amber); border-color: color-mix(in oklab, var(--amber) 50%, var(--glass-edge)); background: var(--amber-wash); }
+.badge--new { color: var(--blue); border-color: color-mix(in oklab, var(--blue) 45%, var(--glass-edge)); background: var(--blue-wash); }
+.badge--kind { color: var(--ink-3); background: transparent; }
+.badge + .badge { margin-left: 5px; }
+
+/* ───────── Échéance de DS ───────── */
+.exam-chip { display: inline-flex; align-items: baseline; gap: 8px; font-size: var(--t-sm); }
+.exam-chip .mono { font-weight: 700; color: var(--ink); }
+.exam-chip--urgent .mono { color: var(--red); }
+
+/* ───────── Couverture des chapitres : une case par chapitre, remplie par la maîtrise ───────── */
+.cells { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 0; list-style: none; }
+.cell {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 20px; height: 20px;
+  color: var(--green);
+  background: linear-gradient(to top, color-mix(in oklab, var(--subject, var(--blue)) 55%, transparent) var(--fill, 0%), var(--glass-well) var(--fill, 0%));
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xs);
+  overflow: hidden;
+}
+.cells--sm .cell { width: 12px; height: 12px; border-radius: var(--r-xs); }
+.cells--sm .cell .icon { width: 10px; height: 10px; }
+.cell .icon { width: 13px; height: 13px; stroke-width: 2.6; }
+.cell--done { background: var(--green-wash); border-color: color-mix(in oklab, var(--green) 55%, transparent); }
+.cell--due::after { content: ''; position: absolute; top: 2px; right: 2px; width: 6px; height: 6px; background: var(--red); border-radius: var(--r-pill); box-shadow: 0 0 8px -1px var(--red); }
+.cells a { display: block; border-radius: var(--r-xs); }
+.cells a:hover .cell { border-color: var(--rule-strong); }
+
+/* ───────── Chargement : une capsule dont le trait avance ───────── */
+.loading { padding: var(--s-8) 0; display: grid; place-items: center; }
+.loading__bar {
+  position: relative;
+  width: 180px;
+  height: 8px;
+  overflow: hidden;
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+}
+.loading__bar::after {
+  content: '';
+  position: absolute;
+  inset: 1px auto 1px 1px;
+  width: 46px;
+  border-radius: var(--r-pill);
+  background: linear-gradient(90deg, transparent, var(--blue));
+  animation: slide 1.15s var(--ease-out) infinite;
+}
+@keyframes slide { from { transform: translateX(-48px); } to { transform: translateX(182px); } }
+
+/* ───────── Références de source : la puce de catalogue ───────── */
+.code-ref {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  font-size: var(--t-xs);
+  color: var(--ink-2);
+  background: var(--glass);
+  border: 1px dashed color-mix(in oklab, var(--blue) 35%, var(--glass-edge));
+  border-radius: var(--r-pill);
+}
+.code-ref .icon { width: 13px; height: 13px; }
+.code-ref:hover { color: var(--blue); border-style: solid; border-color: var(--blue); background: var(--blue-wash); }
+
+/* Contexte d'un résultat de recherche : le chapitre, en retrait du titre, pour que la notion reste lisible. */
+.hit-context { font-weight: 500; color: var(--ink-3); }
+
+.link-btn { display: inline-flex; align-items: center; gap: 6px; padding: 2px 0; font: inherit; color: var(--blue); background: none; border: 0; text-align: left; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.link-btn:hover { text-decoration-thickness: 2px; }
+.link-btn.faint { color: var(--ink-3); }
+.link-btn .icon { width: 1.05em; height: 1.05em; }
+
+.chip-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  font-size: var(--t-sm);
+  font-weight: 550;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+  text-decoration: none;
+  transition: background-color var(--dur-1), border-color var(--dur-1);
+}
+.chip-link:hover { background: var(--subject-wash, var(--blue-wash)); border-color: color-mix(in oklab, var(--subject, var(--blue)) 45%, var(--glass-edge)); text-decoration: none; }
+.chip-link .icon { width: 15px; height: 15px; color: var(--subject, var(--blue)); }
+
+/* ───────── Segments, onglets, formulaires ───────── */
+.segmented {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 2px;
+  padding: 4px;
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+}
+.segmented button {
+  min-height: 38px;
+  padding: 7px 14px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: transparent;
+  border: 0;
+  border-radius: var(--r-pill);
+  transition: background-color var(--dur-1), color var(--dur-1);
+}
+.segmented button:hover { color: var(--ink); }
+.segmented button[aria-selected='true'], .segmented button[aria-pressed='true'] { color: var(--ink); background: var(--glass-strong); box-shadow: 0 1px 0 var(--glass-line) inset, 0 6px 16px -10px oklch(0.2 0.05 265 / 0.6); }
+.segmented button[aria-pressed='true'] .icon { color: var(--blue); }
+
+.input-group { position: relative; display: flex; }
+.input-group .input { padding-right: 52px; }
+/* Le bouton est centré par ses marges et non par `transform` : `.btn:active` (liquid.css) remplace tout `transform`,
+   donc l'ancien `translateY(-50%)` disparaissait à l'appui, le bouton sautait d'une demi-hauteur sous le doigt et le
+   clic était perdu (surtout au toucher). Cible tactile d'au moins 40 px. */
+.input-group__btn { position: absolute; right: 4px; top: 0; bottom: 0; margin-block: auto; height: 40px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; }
+.form-error { display: flex; align-items: center; gap: 6px; color: var(--red); font-size: var(--t-sm); font-weight: 550; }
+.row-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
+
+.tabs { display: flex; width: fit-content; max-width: 100%; gap: 4px; margin-bottom: var(--s-5); padding: 4px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-pill); overflow-x: auto; scrollbar-width: none; }
+.tabs button {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 16px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: transparent;
+  border: 0;
+  border-radius: var(--r-pill);
+  white-space: nowrap;
+  transition: background-color var(--dur-1), color var(--dur-1);
+}
+.tabs button:hover { color: var(--ink); }
+.tabs button[aria-selected='true'] { color: var(--ink); background: var(--glass-strong); box-shadow: 0 1px 0 var(--glass-line) inset, 0 6px 16px -10px oklch(0.2 0.05 265 / 0.6); }
+.tabs__n { font-size: var(--t-xs); color: var(--ink-3); }
+
+.difficulty { display: inline-flex; gap: 3px; align-items: center; }
+.difficulty i { width: 6px; height: 12px; background: transparent; border: 1px solid var(--rule-strong); border-radius: var(--r-pill); }
+.difficulty i.on { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 8px -2px var(--amber); }
+
+/* ───────── Boîte de dialogue ───────── */
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: var(--s-4);
+  background: oklch(0.18 0.05 265 / 0.42);
+  backdrop-filter: blur(12px) saturate(150%);
+  animation: veil-in var(--dur-2) var(--ease-out) both;
+}
+.dialog { width: min(480px, 100%); max-height: calc(100dvh - 2 * var(--s-4)); overflow-y: auto; margin: 0; padding: 26px; display: grid; gap: var(--s-3); box-shadow: var(--shadow-pop); border-radius: var(--r-xl); animation: panel-in var(--dur-3) var(--ease-spring) both; }
+
+/* ───────── Signalement ───────── */
+.report { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.report__form { display: grid; gap: 8px; width: min(440px, 80vw); }
+.report__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.report-sent { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); }
+.report-sent .icon { color: var(--green); }
+
+.sheet *, .reader__toc { scrollbar-color: var(--rule-strong) transparent; scrollbar-width: thin; }

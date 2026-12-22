@@ -1,0 +1,97 @@
+id: physique2de.les-signaux-sonores
+subject: physique2de
+title: Les signaux sonores
+abstract: Fréquence, période et perception.
+order: 8
+part: Chapitre 8
+objectives:
+  - Relier période et fréquence.
+  - Caractériser un son.
+sections:
+  - id: production
+    title: Production
+    kind: formule
+    body: |
+      Une vibration, amplifiée par une caisse de résonance, se propage dans un milieu matériel.
+  - id: vitesse
+    title: Vitesse
+    kind: formule
+    body: |
+      Environ **340 m/s** dans l'air ; plus grande dans l'eau et les solides.
+  - id: periode-et-frequence
+    title: Période et fréquence
+    kind: formule
+    body: |
+      $$f = \dfrac{1}{T}$$
+  - id: perception
+    title: Perception
+    kind: formule
+    body: |
+      **Hauteur** (fréquence), **timbre** (forme du signal), **intensité** (niveau en dB). Audible : 20 Hz à 20 kHz.
+  - id: la-sante
+    title: La santé
+    kind: piege
+    body: |
+      Au-delà de 85 dB, une exposition prolongée est dangereuse.
+questions:
+  - id: physique2de.les-signaux-sonores.q1
+    type: numeric
+    origin: redige
+    prompt: "Période de 0,01 s : fréquence en Hz ?"
+    answer: 100
+    unit: Hz
+    explanation: 1 ÷ 0,01.
+  - id: physique2de.les-signaux-sonores.q2
+    type: mcq
+    origin: redige
+    prompt: Deux instruments jouant la même note se distinguent par…
+    choices:
+      - la fréquence fondamentale
+      - le timbre
+      - la vitesse du son
+    answer: 1
+    explanation: La forme du signal diffère.
+  - id: physique2de.les-signaux-sonores.q3
+    type: mcq
+    origin: redige
+    prompt: Un son plus aigu a une période…
+    choices:
+      - plus longue
+      - identique
+      - plus courte
+    answer: 2
+    explanation: La fréquence est plus élevée.
+  - id: physique2de.les-signaux-sonores.q4
+    type: tf
+    origin: redige
+    prompt: Le niveau d'intensité sonore se mesure en décibels.
+    answer: true
+    explanation: Symbole dB.
+  - id: physique2de.les-signaux-sonores.q5
+    type: numeric
+    origin: redige
+    prompt: Temps mis par le son pour parcourir 1 700 m à 340 m/s, en s ?
+    answer: 5
+    unit: s
+    explanation: 1700 ÷ 340.
+exercises:
+  - id: physique2de.les-signaux-sonores.ex1
+    title: Le diapason
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Un diapason vibre à 440 Hz.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète, arrondi au centième.
+        language: phrase
+        code: |
+          Période ≈ {{1}} millisecondes
+        blanks:
+          - answers:
+              - 2,27
+              - "2.27"
+    solution: |
+      $T = 1/440 \approx 0{,}00227$ s.

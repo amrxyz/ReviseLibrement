@@ -1,0 +1,100 @@
+id: philotle.la-justice
+subject: philotle
+title: La justice
+abstract: Égalité, droit et équité.
+order: 5
+part: Chapitre 5
+objectives:
+  - Distinguer le légal et le légitime.
+sections:
+  - id: legal-et-legitime
+    title: Légal et légitime
+    kind: formule
+    body: |
+      **Légal** : conforme à la loi. **Légitime** : conforme à la justice.
+  - id: droit-positif-et-droit-naturel
+    title: Droit positif et droit naturel
+    kind: formule
+    body: |
+      Le premier est posé par les hommes ; le second vaudrait par la nature ou la raison.
+  - id: aristote
+    title: Aristote
+    kind: notion
+    body: |
+      Justice **distributive** (selon le mérite, proportionnelle) et **corrective** (stricte égalité dans les échanges) ; l'**équité** corrige la généralité de la loi.
+  - id: pascal
+    title: Pascal
+    kind: notion
+    body: |
+      Faute de pouvoir rendre fort ce qui est juste, on a fait passer pour juste ce qui est fort.
+  - id: rawls
+    title: Rawls
+    kind: notion
+    body: |
+      Choisir les règles sous un **voile d'ignorance** : libertés égales, et inégalités admises seulement si elles profitent aux plus défavorisés.
+questions:
+  - id: philotle.la-justice.q1
+    type: mcq
+    origin: redige
+    prompt: Une loi conforme à la procédure mais injuste est…
+    choices:
+      - légitime sans être légale
+      - légale sans être légitime
+      - ni l'une ni l'autre
+    answer: 1
+    explanation: Distinction essentielle.
+  - id: philotle.la-justice.q2
+    type: mcq
+    origin: redige
+    prompt: Qui propose le « voile d'ignorance » ?
+    choices:
+      - Pascal
+      - Hobbes
+      - Rawls
+    answer: 2
+    explanation: Théorie de la justice, 1971.
+  - id: philotle.la-justice.q3
+    type: mcq
+    origin: redige
+    prompt: L'équité consiste à…
+    choices:
+      - adapter la règle générale au cas particulier
+      - ignorer toute loi
+      - donner toujours la même chose
+    answer: 0
+    explanation: Selon Aristote.
+  - id: philotle.la-justice.q4
+    type: tf
+    origin: redige
+    prompt: La justice corrective suit une égalité arithmétique.
+    answer: true
+    explanation: Réparer exactement le tort.
+  - id: philotle.la-justice.q5
+    type: tf
+    origin: redige
+    prompt: Tout ce qui est légal est nécessairement juste.
+    answer: false
+    explanation: L'histoire montre des lois iniques.
+exercises:
+  - id: philotle.la-justice.ex1
+    title: Les distinctions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Conforme à la loi
+            right: Légal
+          - left: Conforme à la justice
+            right: Légitime
+          - left: Récompense selon le mérite
+            right: Justice distributive
+          - left: Réparation d'un dommage
+            right: Justice corrective
+    solution: |
+      Le vocabulaire de base d'une dissertation sur la justice.

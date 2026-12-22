@@ -1,0 +1,101 @@
+id: francais6e.partir-a-l-aventure
+subject: francais6e
+title: Partir à l'aventure
+abstract: "Les récits d'aventures : départ, épreuves et transformation du héros."
+order: 7
+part: Chapitre 7
+objectives:
+  - Reconnaître les étapes d'un récit.
+  - Expliquer comment un récit crée le suspense.
+sections:
+  - id: le-recit-d-aventures
+    title: Le récit d'aventures
+    kind: notion
+    body: |
+      Un héros quitte son monde familier, affronte des **dangers** (tempêtes, pirates, île déserte) et en revient **transformé**.
+  - id: des-uvres
+    title: Des œuvres
+    kind: exemple
+    body: |
+      *Robinson Crusoé* de Daniel Defoe (1719), *L'Île au trésor* de Robert Louis Stevenson (1883), *Vingt Mille Lieues sous les mers* de Jules Verne.
+  - id: le-schema-narratif
+    title: Le schéma narratif
+    kind: formule
+    body: |
+      1. **Situation initiale**
+      2. **Élément perturbateur**
+      3. **Péripéties**
+      4. **Élément de résolution**
+      5. **Situation finale**
+  - id: le-suspense
+    title: Le suspense
+    kind: methode
+    body: |
+      Phrases courtes, **adverbes** comme *soudain* ou *brusquement*, chapitre qui s'arrête au moment du danger.
+questions:
+  - id: francais6e.partir-a-l-aventure.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que l'élément perturbateur ?
+    choices:
+      - La fin de l'histoire
+      - L'événement qui rompt la situation de départ
+      - La description du héros
+    answer: 1
+    explanation: Il lance l'aventure.
+  - id: francais6e.partir-a-l-aventure.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « L'Île au trésor » ?
+    choices:
+      - Daniel Defoe
+      - Jules Verne
+      - Robert Louis Stevenson
+    answer: 2
+    explanation: Roman paru en 1883.
+  - id: francais6e.partir-a-l-aventure.q3
+    type: mcq
+    origin: redige
+    prompt: Qui vit seul sur une île après un naufrage ?
+    choices:
+      - Robinson Crusoé
+      - Le capitaine Nemo
+      - Jim Hawkins
+    answer: 0
+    explanation: C'est le héros de Defoe.
+  - id: francais6e.partir-a-l-aventure.q4
+    type: tf
+    origin: redige
+    prompt: Les péripéties sont les épreuves que rencontre le héros.
+    answer: true
+    explanation: Elles se situent entre la perturbation et la résolution.
+  - id: francais6e.partir-a-l-aventure.q5
+    type: mcq
+    origin: redige
+    prompt: Quel mot annonce le mieux un coup de théâtre ?
+    choices:
+      - Habituellement
+      - Toujours
+      - Soudain
+    answer: 2
+    explanation: Il rompt le cours des choses.
+exercises:
+  - id: francais6e.partir-a-l-aventure.ex1
+    title: Le schéma narratif
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Remets ce récit dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du début à la fin.
+        items:
+          - Jade mène une vie tranquille dans un port
+          - Elle découvre une carte dans un vieux coffre
+          - En mer, elle affronte une tempête
+          - Elle trouve enfin l'île indiquée
+          - De retour, elle n'est plus la même
+    solution: |
+      Situation initiale, élément perturbateur, péripétie, résolution, situation finale.

@@ -1,0 +1,98 @@
+id: francais4e.le-roman-realiste
+subject: francais4e
+title: Le roman réaliste
+abstract: Représenter la société telle qu'elle est.
+order: 9
+part: Chapitre 9
+objectives:
+  - Reconnaître les traits du réalisme.
+  - Identifier le point de vue.
+sections:
+  - id: le-realisme
+    title: Le réalisme
+    kind: notion
+    body: |
+      Au XIXe siècle, des romanciers veulent montrer la **société réelle** : argent, travail, ambitions. **Balzac**, **Flaubert**, **Maupassant** ; **Zola** prolonge ce projet avec le **naturalisme**.
+  - id: les-effets-de-reel
+    title: Les effets de réel
+    kind: methode
+    body: |
+      Lieux et dates précis, détails matériels, langage des personnages, milieu social.
+  - id: les-points-de-vue
+    title: Les points de vue
+    kind: formule
+    body: |
+      **Interne** (par un personnage), **externe** (comme une caméra), **omniscient** (le narrateur sait tout).
+  - id: une-nouvelle
+    title: Une nouvelle
+    kind: exemple
+    body: |
+      Dans *La Parure* de Maupassant (1884), une femme perd un collier emprunté et paie très cher pour le remplacer.
+questions:
+  - id: francais4e.le-roman-realiste.q1
+    type: mcq
+    origin: redige
+    prompt: Qui est associé au naturalisme ?
+    choices:
+      - Ronsard
+      - Corneille
+      - Zola
+    answer: 2
+    explanation: Il étudie l'influence du milieu et de l'hérédité.
+  - id: francais4e.le-roman-realiste.q2
+    type: mcq
+    origin: redige
+    prompt: Un narrateur qui connaît les pensées de tous est…
+    choices:
+      - omniscient
+      - interne
+      - externe
+    answer: 0
+    explanation: Il sait tout.
+  - id: francais4e.le-roman-realiste.q3
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « La Parure » ?
+    choices:
+      - Balzac
+      - Maupassant
+      - Gautier
+    answer: 1
+    explanation: Une nouvelle à chute.
+  - id: francais4e.le-roman-realiste.q4
+    type: tf
+    origin: redige
+    prompt: Le réalisme préfère les héros surnaturels.
+    answer: false
+    explanation: Il peint des personnes ordinaires et leur milieu.
+  - id: francais4e.le-roman-realiste.q5
+    type: mcq
+    origin: redige
+    prompt: Les détails précis d'un lieu servent à…
+    choices:
+      - donner une impression de réalité
+      - allonger sans but
+      - créer du merveilleux
+    answer: 0
+    explanation: Ce sont des effets de réel.
+exercises:
+  - id: francais4e.le-roman-realiste.ex1
+    title: Les points de vue
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe chaque phrase à un point de vue.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Elle se demandait s'il mentait.
+            right: Interne
+          - left: L'homme entra, posa son chapeau et s'assit.
+            right: Externe
+          - left: Aucun d'eux ne savait ce que l'autre préparait.
+            right: Omniscient
+    solution: |
+      On se demande ce que le narrateur sait.

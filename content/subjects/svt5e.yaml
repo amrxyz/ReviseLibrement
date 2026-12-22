@@ -1,0 +1,17 @@
+id: svt5e
+name: Sciences de la vie et de la Terre 5e
+short: SVT 5e
+code: SVT5
+level: 5e
+order: 107
+color: "#5c9e4a"
+summary: La Terre, le vivant et la santé.
+topics:
+  - La respiration des êtres vivants
+  - Nutrition des plantes
+  - La digestion
+  - La reproduction des êtres vivants
+  - Météo et climat
+  - Les séismes et les volcans
+  - Les écosystèmes
+  - Les microbes et l'hygiène

@@ -1,0 +1,104 @@
+id: physiquetle.la-thermodynamique
+subject: physiquetle
+title: La thermodynamique
+abstract: Énergie interne, transferts thermiques et gaz parfait.
+order: 7
+part: Chapitre 7
+objectives:
+  - Appliquer le premier principe.
+sections:
+  - id: gaz-parfait
+    title: Gaz parfait
+    kind: formule
+    body: |
+      $$PV = nRT$$ avec $T$ en kelvins.
+  - id: premier-principe
+    title: Premier principe
+    kind: formule
+    body: |
+      $$\Delta U = W + Q$$
+  - id: corps-incompressible
+    title: Corps incompressible
+    kind: formule
+    body: |
+      $\Delta U = m\,c\,\Delta T$.
+  - id: trois-transferts
+    title: Trois transferts
+    kind: formule
+    body: |
+      **Conduction**, **convection**, **rayonnement**.
+  - id: resistance-thermique
+    title: Résistance thermique
+    kind: formule
+    body: |
+      Le flux vaut $\Phi = \dfrac{\Delta T}{R_{th}}$.
+  - id: refroidissement
+    title: Refroidissement
+    kind: notion
+    body: |
+      Loi de Newton : la température tend exponentiellement vers celle du milieu.
+questions:
+  - id: physiquetle.la-thermodynamique.q1
+    type: numeric
+    origin: redige
+    prompt: 27 °C en kelvins (arrondi) ?
+    answer: 300
+    unit: K
+    explanation: 27 + 273.
+  - id: physiquetle.la-thermodynamique.q2
+    type: mcq
+    origin: redige
+    prompt: Le transfert d'énergie à travers le vide se fait par…
+    choices:
+      - conduction
+      - convection
+      - rayonnement
+    answer: 2
+    explanation: Comme du Soleil à la Terre.
+  - id: physiquetle.la-thermodynamique.q3
+    type: mcq
+    origin: redige
+    prompt: À température et quantité fixes, si le volume diminue, la pression…
+    choices:
+      - augmente
+      - diminue
+      - reste nulle
+    answer: 0
+    explanation: PV constant.
+  - id: physiquetle.la-thermodynamique.q4
+    type: numeric
+    origin: redige
+    prompt: "m = 2 kg, c = 4 000 J/(kg·K), ΔT = 10 K : ΔU en J ?"
+    answer: 80000
+    unit: J
+    explanation: m c ΔT.
+  - id: physiquetle.la-thermodynamique.q5
+    type: tf
+    origin: redige
+    prompt: Un mur à grande résistance thermique isole mieux.
+    answer: true
+    explanation: Flux plus faible.
+exercises:
+  - id: physiquetle.la-thermodynamique.ex1
+    title: Le mur
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Un mur sépare 20 °C et 0 °C. Sa résistance thermique est 0,05 K/W.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Flux thermique : {{1}} W
+          Énergie transférée en 10 s : {{2}} J
+        blanks:
+          - answers:
+              - "400"
+          - answers:
+              - "4000"
+              - 4 000
+    solution: |
+      $\Phi = 20/0{,}05 = 400$ W, puis $\Phi \times t$.

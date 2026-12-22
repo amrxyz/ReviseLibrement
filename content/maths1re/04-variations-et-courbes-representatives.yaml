@@ -1,0 +1,105 @@
+id: maths1re.variations-et-courbes-representatives
+subject: maths1re
+title: Variations et courbes représentatives
+abstract: Du signe de la dérivée au tableau de variations.
+order: 4
+part: Chapitre 4
+objectives:
+  - Dresser un tableau de variations.
+  - Trouver un extremum.
+sections:
+  - id: le-theoreme
+    title: Le théorème
+    kind: formule
+    body: |
+      $f' > 0$ sur un intervalle : $f$ est **croissante** ; $f' < 0$ : **décroissante** ; $f' = 0$ partout : constante.
+  - id: extremum
+    title: Extremum
+    kind: formule
+    body: |
+      En un extremum local à l'intérieur d'un intervalle, $f'(a) = 0$. Il faut que $f'$ **change de signe**.
+  - id: la-racine-carree
+    title: La racine carrée
+    kind: formule
+    body: |
+      $x \mapsto \sqrt{x}$ est définie sur $[0 ; +\infty[$ et croissante.
+  - id: la-parabole
+    title: La parabole
+    kind: formule
+    body: |
+      $x \mapsto ax^2+bx+c$ : axe de symétrie $x = -\dfrac{b}{2a}$, qui passe par le **sommet**.
+  - id: la-methode
+    title: La méthode
+    kind: methode
+    body: |
+      Dériver, étudier le signe de $f'$, dresser le tableau, calculer les valeurs.
+  - id: la-reciproque
+    title: La réciproque
+    kind: piege
+    body: |
+      $f'(a) = 0$ ne suffit pas : $x^3$ en 0 n'a pas d'extremum.
+questions:
+  - id: maths1re.variations-et-courbes-representatives.q1
+    type: mcq
+    origin: redige
+    prompt: Si f′(x) < 0 sur [1 ; 4], f est sur cet intervalle…
+    choices:
+      - croissante
+      - décroissante
+      - constante
+    answer: 1
+    explanation: Signe de la dérivée.
+  - id: maths1re.variations-et-courbes-representatives.q2
+    type: numeric
+    origin: redige
+    prompt: f(x) = x² − 6x. En quelle valeur f atteint-elle son minimum ?
+    answer: 3
+    explanation: f′(x) = 2x − 6.
+  - id: maths1re.variations-et-courbes-representatives.q3
+    type: mcq
+    origin: redige
+    prompt: La fonction racine carrée est définie…
+    choices:
+      - pour x ≥ 0
+      - pour tout réel
+      - pour x < 0
+    answer: 0
+    explanation: Un carré n'est jamais négatif.
+  - id: maths1re.variations-et-courbes-representatives.q4
+    type: tf
+    origin: redige
+    prompt: La fonction x³ a un extremum en 0.
+    answer: false
+    explanation: La dérivée ne change pas de signe.
+  - id: maths1re.variations-et-courbes-representatives.q5
+    type: numeric
+    origin: redige
+    prompt: "Abscisse du sommet de x² − 4x + 1 :"
+    answer: 2
+    explanation: −b/(2a).
+exercises:
+  - id: maths1re.variations-et-courbes-representatives.ex1
+    title: Le minimum
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: f(x) = x² − 8x + 20.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          f′(x) = 2x − {{1}}
+          Le minimum est atteint en x = {{2}}
+          et il vaut {{3}}.
+        blanks:
+          - answers:
+              - "8"
+          - answers:
+              - "4"
+          - answers:
+              - "4"
+    solution: |
+      $f(4) = 16 - 32 + 20 = 4$.

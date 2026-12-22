@@ -1,0 +1,81 @@
+id: espagnol3e.le-futur
+subject: espagnol3e
+title: Le futur
+abstract: Le futur simple régulier et les radicaux irréguliers.
+order: 1
+part: Chapitre 1
+objectives:
+  - Conjuguer au futur.
+sections:
+  - id: formation
+    title: Formation
+    kind: formule
+    body: |
+      **Infinitif + é, ás, á, emos, éis, án**, pour les trois groupes : *hablaré, comerás, vivirá*.
+  - id: les-irreguliers
+    title: Les irréguliers
+    kind: notion
+    body: |
+      tener → tendr-, hacer → har-, poder → podr-, salir → saldr-, decir → dir-, venir → vendr-.
+  - id: le-futur-proche
+    title: Le futur proche
+    kind: notion
+    body: |
+      **ir a + infinitif** : *Voy a estudiar.*
+questions:
+  - id: espagnol3e.le-futur.q1
+    type: mcq
+    origin: redige
+    prompt: Mañana yo ___ (hablar) con ella.
+    choices:
+      - hablaré
+      - hablará
+      - hablo
+    answer: 0
+    explanation: "Première personne : -é."
+  - id: espagnol3e.le-futur.q2
+    type: mcq
+    origin: redige
+    prompt: "Futur de « tener » à la 3e personne du singulier :"
+    choices:
+      - tenerá
+      - tendrá
+      - tiene
+    answer: 1
+    explanation: Radical irrégulier tendr-.
+  - id: espagnol3e.le-futur.q3
+    type: mcq
+    origin: redige
+    prompt: "« Voy a comer » signifie :"
+    choices:
+      - j'ai mangé
+      - je mangeais
+      - je vais manger
+    answer: 2
+    explanation: Futur proche.
+exercises:
+  - id: espagnol3e.le-futur.ex1
+    title: Au futur
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nosotros {{1}} (vivir) en México.
+          Tú {{2}} (hacer) los deberes.
+          Ellos {{3}} (poder) venir.
+        blanks:
+          - answers:
+              - viviremos
+          - answers:
+              - harás
+          - answers:
+              - podrán
+    solution: |
+      viviremos, harás, podrán.

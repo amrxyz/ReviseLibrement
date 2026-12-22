@@ -1,0 +1,16 @@
+id: anglais2de
+name: Anglais 2de
+short: Anglais 2de
+code: ANG2
+level: 2de
+order: 404
+color: "#3d8fb0"
+summary: Consolider les temps et argumenter.
+topics:
+  - Les temps du passé
+  - Le pluperfect
+  - Les modaux de probabilité
+  - Les connecteurs logiques
+  - Représentation de soi et rapport à autrui
+  - Vivre entre générations
+  - Défis et transitions

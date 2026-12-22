@@ -1,0 +1,96 @@
+id: svttle.le-stress
+subject: svttle
+title: Le stress
+abstract: Une réponse de l'organisme et ses dérèglements.
+order: 7
+part: Chapitre 7
+objectives:
+  - Décrire l'axe du stress.
+sections:
+  - id: la-reponse-rapide
+    title: La réponse rapide
+    kind: formule
+    body: |
+      Le système nerveux sympathique et la **médullosurrénale** libèrent de l'**adrénaline** : cœur et respiration s'accélèrent.
+  - id: la-reponse-prolongee
+    title: La réponse prolongée
+    kind: formule
+    body: |
+      Hypothalamus (**CRH**) → hypophyse (**ACTH**) → corticosurrénale (**cortisol**).
+  - id: le-retrocontrole
+    title: Le rétrocontrôle
+    kind: formule
+    body: |
+      Le cortisol freine l'hypothalamus et l'hypophyse.
+  - id: le-stress-chronique
+    title: Le stress chronique
+    kind: notion
+    body: |
+      Il épuise ces régulations et peut modifier des structures cérébrales.
+  - id: la-resilience
+    title: La résilience
+    kind: notion
+    body: |
+      Activité physique, sommeil, soutien ; des traitements existent.
+questions:
+  - id: svttle.le-stress.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle hormone est libérée par la corticosurrénale lors du stress ?
+    choices:
+      - L'insuline
+      - Le cortisol
+      - La LH
+    answer: 1
+    explanation: Sous l'effet de l'ACTH.
+  - id: svttle.le-stress.q2
+    type: mcq
+    origin: redige
+    prompt: L'ACTH est sécrétée par…
+    choices:
+      - le pancréas
+      - le foie
+      - l'hypophyse
+    answer: 2
+    explanation: Elle agit sur les surrénales.
+  - id: svttle.le-stress.q3
+    type: mcq
+    origin: redige
+    prompt: L'adrénaline provoque…
+    choices:
+      - l'accélération du cœur
+      - le sommeil
+      - la digestion
+    answer: 0
+    explanation: Préparation à l'action.
+  - id: svttle.le-stress.q4
+    type: tf
+    origin: redige
+    prompt: Le cortisol exerce un rétrocontrôle négatif.
+    answer: true
+    explanation: Il freine sa propre production.
+  - id: svttle.le-stress.q5
+    type: tf
+    origin: redige
+    prompt: Le stress est toujours une maladie.
+    answer: false
+    explanation: C'est d'abord une réponse adaptative.
+exercises:
+  - id: svttle.le-stress.ex1
+    title: La cascade
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Perception d'un danger
+          - L'hypothalamus libère la CRH
+          - L'hypophyse libère l'ACTH
+          - La corticosurrénale libère le cortisol
+    solution: |
+      L'axe hypothalamus-hypophyse-surrénales.

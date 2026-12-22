@@ -1,0 +1,98 @@
+id: physiquetle.la-lunette-astronomique-et-les
+subject: physiquetle
+title: La lunette astronomique et les photons
+abstract: Grossissement et effet photoélectrique.
+order: 11
+part: Chapitre 11
+objectives:
+  - Décrire une lunette afocale.
+  - Faire un bilan d'énergie photoélectrique.
+sections:
+  - id: la-lunette
+    title: La lunette
+    kind: formule
+    body: |
+      Un **objectif** et un **oculaire** convergents ; réglage **afocal** : le foyer image de l'objectif coïncide avec le foyer objet de l'oculaire.
+  - id: grossissement
+    title: Grossissement
+    kind: formule
+    body: |
+      $$G = \dfrac{\theta'}{\theta} = \dfrac{f'_{obj}}{f'_{ocu}}$$
+  - id: le-photon
+    title: Le photon
+    kind: formule
+    body: |
+      $E = h\nu = \dfrac{hc}{\lambda}$.
+  - id: l-effet-photoelectrique
+    title: L'effet photoélectrique
+    kind: formule
+    body: |
+      Un photon arrache un électron si $h\nu \geq W$ (travail d'extraction) ; $E_{c,max} = h\nu - W$.
+  - id: applications
+    title: Applications
+    kind: notion
+    body: |
+      Panneaux photovoltaïques, capteurs.
+questions:
+  - id: physiquetle.la-lunette-astronomique-et-les.q1
+    type: numeric
+    origin: redige
+    prompt: "Objectif de focale 900 mm, oculaire de 20 mm : grossissement ?"
+    answer: 45
+    explanation: 900 ÷ 20.
+  - id: physiquetle.la-lunette-astronomique-et-les.q2
+    type: mcq
+    origin: redige
+    prompt: Une lunette afocale renvoie l'image d'un astre…
+    choices:
+      - sur l'objectif
+      - à l'infini
+      - derrière l'observateur
+    answer: 1
+    explanation: L'œil n'accommode pas.
+  - id: physiquetle.la-lunette-astronomique-et-les.q3
+    type: mcq
+    origin: redige
+    prompt: L'effet photoélectrique met en évidence…
+    choices:
+      - la réflexion
+      - la gravitation
+      - l'aspect particulaire de la lumière
+    answer: 2
+    explanation: Einstein, 1905.
+  - id: physiquetle.la-lunette-astronomique-et-les.q4
+    type: tf
+    origin: redige
+    prompt: Sous le seuil de fréquence, augmenter l'intensité suffit à arracher des électrons.
+    answer: false
+    explanation: Chaque photon doit avoir assez d'énergie.
+  - id: physiquetle.la-lunette-astronomique-et-les.q5
+    type: numeric
+    origin: redige
+    prompt: "hν = 5 eV et W = 3 eV : énergie cinétique maximale en eV ?"
+    answer: 2
+    unit: eV
+    explanation: hν − W.
+exercises:
+  - id: physiquetle.la-lunette-astronomique-et-les.ex1
+    title: La lunette
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: f′ objectif = 1,2 m et f′ oculaire = 3 cm.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Grossissement : {{1}}
+          Longueur de la lunette afocale : {{2}} cm
+        blanks:
+          - answers:
+              - "40"
+          - answers:
+              - "123"
+    solution: |
+      $120/3 = 40$ et $120 + 3 = 123$ cm.

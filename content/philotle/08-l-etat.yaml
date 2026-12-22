@@ -1,0 +1,105 @@
+id: philotle.l-etat
+subject: philotle
+title: L'État
+abstract: Le pouvoir politique et sa légitimité.
+order: 8
+part: Chapitre 8
+objectives:
+  - Comparer des justifications de l'État.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Une autorité souveraine sur un territoire et une population.
+  - id: hobbes
+    title: Hobbes
+    kind: notion
+    body: |
+      Sans pouvoir commun, c'est la guerre de chacun contre chacun ; les hommes transfèrent leur droit à un souverain (*Léviathan*).
+  - id: locke
+    title: Locke
+    kind: notion
+    body: |
+      L'État protège des droits naturels ; il peut être renversé s'il les viole.
+  - id: rousseau
+    title: Rousseau
+    kind: notion
+    body: |
+      La souveraineté appartient au peuple : obéir à la **volonté générale**, c'est n'obéir qu'à soi-même.
+  - id: critiques
+    title: Critiques
+    kind: notion
+    body: |
+      **Marx** y voit l'instrument d'une classe ; les **anarchistes** le rejettent.
+  - id: weber
+    title: Weber
+    kind: notion
+    body: |
+      Le monopole de la violence physique légitime.
+questions:
+  - id: philotle.l-etat.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit le « Léviathan » ?
+    choices:
+      - Hobbes
+      - Rousseau
+      - Marx
+    answer: 0
+    explanation: "1651."
+  - id: philotle.l-etat.q2
+    type: mcq
+    origin: redige
+    prompt: La volonté générale vise…
+    choices:
+      - la somme des intérêts privés
+      - l'intérêt commun
+      - la volonté du plus fort
+    answer: 1
+    explanation: Du Contrat social.
+  - id: philotle.l-etat.q3
+    type: mcq
+    origin: redige
+    prompt: Pour Weber, l'État se définit par le monopole…
+    choices:
+      - du commerce
+      - de la religion
+      - de la violence légitime
+    answer: 2
+    explanation: Une définition par les moyens.
+  - id: philotle.l-etat.q4
+    type: tf
+    origin: redige
+    prompt: Pour Locke, le peuple peut résister à un pouvoir qui viole ses droits.
+    answer: true
+    explanation: Droit de résistance.
+  - id: philotle.l-etat.q5
+    type: tf
+    origin: redige
+    prompt: Marx considère l'État comme un arbitre neutre.
+    answer: false
+    explanation: Il sert la classe dominante.
+exercises:
+  - id: philotle.l-etat.ex1
+    title: Les auteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Sortir de la guerre de tous contre tous
+            right: Hobbes
+          - left: Protéger vie, liberté et propriété
+            right: Locke
+          - left: Volonté générale
+            right: Rousseau
+          - left: Instrument de domination de classe
+            right: Marx
+    solution: |
+      Quatre regards sur le pouvoir.

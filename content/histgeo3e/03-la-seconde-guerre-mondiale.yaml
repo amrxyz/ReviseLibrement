@@ -1,0 +1,98 @@
+id: histgeo3e.la-seconde-guerre-mondiale
+subject: histgeo3e
+title: La Seconde Guerre mondiale
+abstract: Une guerre mondiale d'anéantissement.
+order: 3
+part: Chapitre 3
+objectives:
+  - Connaître les grandes étapes.
+  - Comprendre le génocide des Juifs et des Tziganes.
+sections:
+  - id: les-etapes
+    title: Les étapes
+    kind: notion
+    body: |
+      **1939** : invasion de la Pologne. **1940** : défaite française. **1941** : attaque de l'URSS puis de Pearl Harbor. **1942-1943** : Stalingrad, tournant. **1944** : débarquement de Normandie (6 juin). **1945** : capitulation allemande (8 mai), bombes d'Hiroshima et Nagasaki (août), capitulation japonaise.
+  - id: l-aneantissement
+    title: L'anéantissement
+    kind: notion
+    body: |
+      Des violences massives contre les civils : bombardements, massacres, famines.
+  - id: le-genocide
+    title: Le génocide
+    kind: formule
+    body: |
+      La **Shoah** : environ **6 millions de Juifs** assassinés, par les fusillades puis dans les centres de mise à mort (**Auschwitz-Birkenau**). Les **Tziganes** sont aussi victimes d'un génocide.
+  - id: le-bilan
+    title: Le bilan
+    kind: notion
+    body: |
+      Plus de 50 millions de morts ; l'**ONU** est créée en **1945**.
+questions:
+  - id: histgeo3e.la-seconde-guerre-mondiale.q1
+    type: mcq
+    origin: redige
+    prompt: Quand a lieu le débarquement de Normandie ?
+    choices:
+      - 8 mai 1945
+      - 6 juin 1944
+      - 1er septembre 1939
+    answer: 1
+    explanation: Le « jour J ».
+  - id: histgeo3e.la-seconde-guerre-mondiale.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que la Shoah ?
+    choices:
+      - Une bataille navale
+      - Un traité
+      - Le génocide des Juifs d'Europe
+    answer: 2
+    explanation: Environ six millions de victimes.
+  - id: histgeo3e.la-seconde-guerre-mondiale.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle bataille marque un tournant à l'Est ?
+    choices:
+      - Stalingrad
+      - Verdun
+      - Waterloo
+    answer: 0
+    explanation: Défaite allemande début 1943.
+  - id: histgeo3e.la-seconde-guerre-mondiale.q4
+    type: tf
+    origin: redige
+    prompt: La Seconde Guerre mondiale se termine en Europe le 8 mai 1945.
+    answer: true
+    explanation: Et en Asie en septembre.
+  - id: histgeo3e.la-seconde-guerre-mondiale.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle organisation naît en 1945 ?
+    choices:
+      - L'OTAN
+      - L'Union européenne
+      - L'ONU
+    answer: 2
+    explanation: Pour préserver la paix.
+exercises:
+  - id: histgeo3e.la-seconde-guerre-mondiale.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Invasion de la Pologne
+          - Défaite de la France
+          - Bataille de Stalingrad
+          - Débarquement de Normandie
+          - Capitulation de l'Allemagne
+          - Bombe d'Hiroshima
+    solution: |
+      1939, 1940, 1942-1943, juin 1944, mai 1945, août 1945.

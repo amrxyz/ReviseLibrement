@@ -1,0 +1,106 @@
+id: maths1re.la-fonction-exponentielle
+subject: maths1re
+title: La fonction exponentielle
+abstract: Définition, propriétés et croissance.
+order: 5
+part: Chapitre 5
+objectives:
+  - Utiliser les propriétés algébriques.
+  - Étudier une fonction avec exponentielle.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      L'unique fonction dérivable sur ℝ telle que $f' = f$ et $f(0) = 1$. Notée $e^x$, avec $e \approx 2{,}718$.
+  - id: proprietes
+    title: Propriétés
+    kind: formule
+    body: |
+      $$e^{a+b} = e^a e^b \quad e^{-a} = \dfrac{1}{e^a} \quad (e^a)^n = e^{na}$$
+  - id: signe-et-variations
+    title: Signe et variations
+    kind: formule
+    body: |
+      $e^x > 0$ pour tout réel ; la fonction est strictement **croissante**.
+  - id: derivee
+    title: Dérivée
+    kind: formule
+    body: |
+      $(e^{kt})' = k\,e^{kt}$.
+  - id: avec-les-suites
+    title: Avec les suites
+    kind: notion
+    body: |
+      $u_n = e^{na}$ est une suite **géométrique** de raison $e^a$.
+  - id: resoudre
+    title: Résoudre
+    kind: methode
+    body: |
+      $e^a = e^b$ équivaut à $a = b$ ; $e^a < e^b$ à $a < b$.
+questions:
+  - id: maths1re.la-fonction-exponentielle.q1
+    type: mcq
+    origin: redige
+    prompt: e⁰ vaut…
+    choices:
+      - "0"
+      - e
+      - "1"
+    answer: 2
+    explanation: Définition.
+  - id: maths1re.la-fonction-exponentielle.q2
+    type: mcq
+    origin: redige
+    prompt: e³ × e² =
+    choices:
+      - e⁵
+      - e⁶
+      - e
+    answer: 0
+    explanation: On additionne les exposants.
+  - id: maths1re.la-fonction-exponentielle.q3
+    type: mcq
+    origin: redige
+    prompt: La dérivée de e^(3x) est…
+    choices:
+      - e^(3x)
+      - 3e^(3x)
+      - 3x e^(3x−1)
+    answer: 1
+    explanation: k e^(kt).
+  - id: maths1re.la-fonction-exponentielle.q4
+    type: tf
+    origin: redige
+    prompt: Il existe un réel x tel que eˣ = 0.
+    answer: false
+    explanation: L'exponentielle est strictement positive.
+  - id: maths1re.la-fonction-exponentielle.q5
+    type: numeric
+    origin: redige
+    prompt: "Solution de e^(2x) = e^6 :"
+    answer: 3
+    explanation: 2x = 6.
+exercises:
+  - id: maths1re.la-fonction-exponentielle.ex1
+    title: Une équation
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Résous.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          e^(x + 1) = e^(3x − 5) donne x = {{1}}
+          e^x = 1 donne x = {{2}}
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "0"
+    solution: |
+      $x + 1 = 3x - 5$ donne $x = 3$ ; $e^0 = 1$.

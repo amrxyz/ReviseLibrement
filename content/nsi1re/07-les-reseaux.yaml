@@ -1,0 +1,97 @@
+id: nsi1re.les-reseaux
+subject: nsi1re
+title: Les réseaux
+abstract: Protocoles, adresses et transmission.
+order: 7
+part: Chapitre 7
+objectives:
+  - Décrire la transmission de paquets.
+sections:
+  - id: les-couches
+    title: Les couches
+    kind: formule
+    body: |
+      Application (HTTP), transport (**TCP**), internet (**IP**), accès au réseau.
+  - id: l-encapsulation
+    title: L'encapsulation
+    kind: formule
+    body: |
+      Chaque couche ajoute son en-tête.
+  - id: les-adresses
+    title: Les adresses
+    kind: formule
+    body: |
+      IPv4 : 4 octets ; le **masque** sépare la partie réseau de la partie machine.
+  - id: le-bit-alterne
+    title: Le bit alterné
+    kind: formule
+    body: |
+      Un protocole simple : l'émetteur attend un **accusé de réception** et réémet après un délai.
+  - id: le-materiel
+    title: Le matériel
+    kind: notion
+    body: |
+      Un **commutateur** relie les machines d'un réseau local ; un **routeur** relie des réseaux.
+questions:
+  - id: nsi1re.les-reseaux.q1
+    type: mcq
+    origin: redige
+    prompt: Quel appareil relie des réseaux différents ?
+    choices:
+      - Le commutateur
+      - Le clavier
+      - Le routeur
+    answer: 2
+    explanation: Il choisit un chemin.
+  - id: nsi1re.les-reseaux.q2
+    type: numeric
+    origin: redige
+    prompt: Une adresse IPv4 compte combien de bits ?
+    answer: 32
+    explanation: 4 octets.
+  - id: nsi1re.les-reseaux.q3
+    type: mcq
+    origin: redige
+    prompt: Dans 192.168.1.10 avec le masque 255.255.255.0, la partie réseau est…
+    choices:
+      - "192"
+      - 192.168.1
+      - "10"
+    answer: 1
+    explanation: Les trois premiers octets.
+  - id: nsi1re.les-reseaux.q4
+    type: tf
+    origin: redige
+    prompt: Dans le protocole du bit alterné, l'absence d'accusé provoque une réémission.
+    answer: true
+    explanation: Après un délai.
+  - id: nsi1re.les-reseaux.q5
+    type: mcq
+    origin: redige
+    prompt: Quel protocole assure l'arrivée complète et ordonnée ?
+    choices:
+      - TCP
+      - IP
+      - ARP seul
+    answer: 0
+    explanation: Accusés de réception.
+exercises:
+  - id: nsi1re.les-reseaux.ex1
+    title: L'encapsulation
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Remets dans l'ordre à l'émission.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Données de l'application
+          - Ajout de l'en-tête TCP
+          - Ajout de l'en-tête IP
+          - Ajout de la trame du réseau local
+          - Envoi des bits
+    solution: |
+      Chaque couche emballe la précédente.

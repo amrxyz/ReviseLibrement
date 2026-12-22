@@ -1,0 +1,104 @@
+id: maths1re.geometrie-reperee
+subject: maths1re
+title: Géométrie repérée
+abstract: Équations de droites et de cercles.
+order: 8
+part: Chapitre 8
+objectives:
+  - Utiliser un vecteur normal.
+  - Reconnaître l'équation d'un cercle.
+sections:
+  - id: vecteur-normal
+    title: Vecteur normal
+    kind: formule
+    body: |
+      La droite $ax + by + c = 0$ a pour vecteur **normal** $\vec{n}(a ; b)$ et pour vecteur **directeur** $(-b ; a)$.
+  - id: droite-par-un-point
+    title: Droite par un point
+    kind: formule
+    body: |
+      Droite de vecteur normal $(a;b)$ passant par $A$ : $a(x - x_A) + b(y - y_A) = 0$.
+  - id: cercle
+    title: Cercle
+    kind: formule
+    body: |
+      Centre $\Omega(a ; b)$, rayon $r$ : $(x-a)^2 + (y-b)^2 = r^2$.
+  - id: projete-orthogonal
+    title: Projeté orthogonal
+    kind: methode
+    body: |
+      Couper la droite avec la perpendiculaire qui passe par le point.
+  - id: le-rayon
+    title: Le rayon
+    kind: piege
+    body: |
+      Le second membre est $r^2$, pas $r$.
+questions:
+  - id: maths1re.geometrie-reperee.q1
+    type: mcq
+    origin: redige
+    prompt: Un vecteur normal à 3x − 2y + 5 = 0 est…
+    choices:
+      - (3 ; −2)
+      - (2 ; 3)
+      - (3 ; 5)
+    answer: 0
+    explanation: Les coefficients de x et y.
+  - id: maths1re.geometrie-reperee.q2
+    type: mcq
+    origin: redige
+    prompt: "(x − 1)² + (y + 2)² = 9 : le centre est…"
+    choices:
+      - (−1 ; 2)
+      - (1 ; −2)
+      - (1 ; 2)
+    answer: 1
+    explanation: Attention aux signes.
+  - id: maths1re.geometrie-reperee.q3
+    type: numeric
+    origin: redige
+    prompt: "Rayon de ce cercle :"
+    answer: 3
+    explanation: √9.
+  - id: maths1re.geometrie-reperee.q4
+    type: tf
+    origin: redige
+    prompt: Les droites de vecteurs normaux (1 ; 2) et (2 ; −1) sont perpendiculaires.
+    answer: true
+    explanation: Produit scalaire nul.
+  - id: maths1re.geometrie-reperee.q5
+    type: mcq
+    origin: redige
+    prompt: Un vecteur directeur de ax + by + c = 0 est…
+    choices:
+      - (a ; b)
+      - (−b ; a)
+      - (c ; a)
+    answer: 1
+    explanation: Orthogonal au vecteur normal.
+exercises:
+  - id: maths1re.geometrie-reperee.ex1
+    title: Appartenance
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Cercle de centre (2 ; 1) et de rayon 5.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Pour le point (5 ; 5) : (5 − 2)² + (5 − 1)² = {{1}}
+          Le point {{2}} au cercle.
+        blanks:
+          - answers:
+              - "25"
+          - answers:
+              - appartient
+            options:
+              - appartient
+              - n'appartient pas
+    solution: |
+      $9 + 16 = 25 = 5^2$.

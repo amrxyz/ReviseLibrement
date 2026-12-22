@@ -1,0 +1,98 @@
+id: francais5e.la-phrase-simple-et-ses
+subject: francais5e
+title: La phrase simple et ses constituants
+abstract: Sujet, groupe verbal et complément de phrase.
+order: 9
+part: Chapitre 9
+objectives:
+  - Repérer les constituants d'une phrase simple.
+  - Distinguer les types et les formes de phrases.
+sections:
+  - id: la-phrase-simple
+    title: La phrase simple
+    kind: notion
+    body: |
+      Elle ne contient qu'**un seul verbe conjugué**.
+  - id: les-constituants
+    title: Les constituants
+    kind: formule
+    body: |
+      - Le **sujet** : ce dont on parle.
+      - Le **prédicat** (le groupe verbal) : ce qu'on en dit.
+      - Le **complément de phrase** : il précise le lieu, le temps, la cause… ; il est facultatif.
+
+      *Le soir, les enfants lisent un conte* : complément de phrase, sujet, groupe verbal.
+  - id: les-manipulations
+    title: Les manipulations
+    kind: methode
+    body: |
+      Le complément de phrase peut être **déplacé** et **supprimé** ; le sujet s'encadre par « c'est … qui ».
+  - id: types-et-formes
+    title: Types et formes
+    kind: notion
+    body: |
+      Trois types : **déclaratif**, **interrogatif**, **impératif**. Des formes s'y ajoutent : **négative**, **exclamative**, **passive**.
+questions:
+  - id: francais5e.la-phrase-simple-et-ses.q1
+    type: mcq
+    origin: redige
+    prompt: Dans « Demain, nous partirons », « Demain » est…
+    choices:
+      - le sujet
+      - le verbe
+      - un complément de phrase
+    answer: 2
+    explanation: On peut le déplacer et le supprimer.
+  - id: francais5e.la-phrase-simple-et-ses.q2
+    type: numeric
+    origin: redige
+    prompt: Combien de verbes conjugués contient une phrase simple ?
+    answer: 1
+    explanation: Un seul.
+  - id: francais5e.la-phrase-simple-et-ses.q3
+    type: mcq
+    origin: redige
+    prompt: « Ferme la porte. » est une phrase de type…
+    choices:
+      - interrogatif
+      - impératif
+      - déclaratif
+    answer: 1
+    explanation: Elle donne un ordre.
+  - id: francais5e.la-phrase-simple-et-ses.q4
+    type: tf
+    origin: redige
+    prompt: Le complément de phrase peut souvent être déplacé.
+    answer: true
+    explanation: C'est un bon moyen de le reconnaître.
+  - id: francais5e.la-phrase-simple-et-ses.q5
+    type: mcq
+    origin: redige
+    prompt: Dans « Le vieux chien dort sur le tapis », le sujet est…
+    choices:
+      - Le vieux chien
+      - dort
+      - sur le tapis
+    answer: 0
+    explanation: C'est le vieux chien qui dort.
+exercises:
+  - id: francais5e.la-phrase-simple-et-ses.ex1
+    title: Les constituants
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: "Phrase : « Chaque matin, ma voisine arrose ses fleurs. » Associe chaque groupe à son rôle."
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Chaque matin
+            right: Complément de phrase
+          - left: ma voisine
+            right: Sujet
+          - left: arrose ses fleurs
+            right: Prédicat
+    solution: |
+      Le complément de phrase se déplace : « Ma voisine arrose ses fleurs chaque matin. »

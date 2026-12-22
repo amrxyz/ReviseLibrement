@@ -1,0 +1,20 @@
+id: histgeotle
+name: Histoire-géographie Tle
+short: Histoire-géo Tle
+code: HGT
+level: Tle
+order: 602
+color: "#c0605a"
+summary: Le monde depuis les années 1930.
+topics:
+  - Fragilités des démocraties et totalitarismes
+  - La Seconde Guerre mondiale
+  - La bipolarisation du monde
+  - Décolonisation et tiers monde
+  - Les bouleversements des années 1970 à 1991
+  - La France depuis 1946
+  - Le monde après 1991
+  - Mers et océans dans la mondialisation
+  - Dynamiques territoriales et intégration régionale
+  - L'Union européenne
+  - La France et ses régions dans la mondialisation

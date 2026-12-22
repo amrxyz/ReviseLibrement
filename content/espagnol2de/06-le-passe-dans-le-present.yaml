@@ -1,0 +1,104 @@
+id: espagnol2de.le-passe-dans-le-present
+subject: espagnol2de
+title: Le passé dans le présent
+abstract: Mémoire, patrimoine et héritages.
+order: 6
+part: Chapitre 6
+objectives:
+  - Parler de traces du passé en espagnol.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Comment l'histoire marque les lieux, les fêtes et la mémoire d'aujourd'hui.
+  - id: des-heritages
+    title: Des héritages
+    kind: notion
+    body: |
+      Civilisations **maya**, **aztèque**, **inca** ; l'héritage d'**al-Ándalus** (l'Alhambra de Grenade).
+  - id: la-memoire
+    title: La mémoire
+    kind: notion
+    body: |
+      La guerre civile espagnole (1936-1939) et la dictature ; en Argentine, les **Madres de Plaza de Mayo**.
+  - id: parler-du-passe
+    title: Parler du passé
+    kind: formule
+    body: |
+      *hace dos siglos, en aquella época, desde entonces, seguir + gérondif*.
+  - id: seguir-gerundio
+    title: Seguir + gerundio
+    kind: formule
+    body: |
+      *La tradición sigue viviendo.*
+questions:
+  - id: espagnol2de.le-passe-dans-le-present.q1
+    type: mcq
+    origin: redige
+    prompt: ¿Dónde está la Alhambra?
+    choices:
+      - En Lima
+      - En Granada
+      - En Sevilla
+    answer: 1
+    explanation: Palais nasride.
+  - id: espagnol2de.le-passe-dans-le-present.q2
+    type: mcq
+    origin: redige
+    prompt: ¿Qué civilización construyó Machu Picchu?
+    choices:
+      - Los mayas
+      - Los romanos
+      - Los incas
+    answer: 2
+    explanation: Au Pérou.
+  - id: espagnol2de.le-passe-dans-le-present.q3
+    type: mcq
+    origin: redige
+    prompt: "« Il continue à chanter » :"
+    choices:
+      - Sigue cantando.
+      - Sigue a cantar.
+      - Continúa de cantar.
+    answer: 0
+    explanation: Seguir + gérondif.
+  - id: espagnol2de.le-passe-dans-le-present.q4
+    type: tf
+    origin: redige
+    prompt: Las Madres de Plaza de Mayo reclaman por sus hijos desaparecidos.
+    answer: true
+    explanation: Sous la dictature argentine.
+  - id: espagnol2de.le-passe-dans-le-present.q5
+    type: mcq
+    origin: redige
+    prompt: "« Depuis lors » :"
+    choices:
+      - hasta luego
+      - en seguida
+      - desde entonces
+    answer: 2
+    explanation: "Entonces : alors."
+exercises:
+  - id: espagnol2de.le-passe-dans-le-present.ex1
+    title: Les héritages
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Chichén Itzá
+            right: Mayas
+          - left: Tenochtitlan
+            right: Aztèques
+          - left: Machu Picchu
+            right: Incas
+          - left: La Alhambra
+            right: Al-Ándalus
+    solution: |
+      Des traces toujours visibles.

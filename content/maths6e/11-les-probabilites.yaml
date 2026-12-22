@@ -1,0 +1,97 @@
+id: maths6e.les-probabilites
+subject: maths6e
+title: Les probabilités
+abstract: Mesurer la chance qu'un événement se produise.
+order: 11
+part: Chapitre 11
+objectives:
+  - Calculer une probabilité quand les issues ont la même chance.
+sections:
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: notion
+    body: |
+      Une **expérience aléatoire** a des résultats que l'on ne peut pas prévoir. Chaque résultat possible est une **issue**. Un **événement** regroupe une ou plusieurs issues.
+  - id: la-probabilite
+    title: La probabilité
+    kind: formule
+    body: |
+      C'est un nombre entre **0** (impossible) et **1** (certain). Si toutes les issues ont la même chance :
+
+      $$P = \dfrac{\text{nombre d'issues favorables}}{\text{nombre d'issues possibles}}$$
+  - id: le-de
+    title: Le dé
+    kind: exemple
+    body: |
+      Avec un dé équilibré à 6 faces, obtenir un nombre pair a une probabilité de $\dfrac36 = \dfrac12$.
+  - id: le-hasard-n-a-pas
+    title: Le hasard n'a pas de mémoire
+    kind: piege
+    body: |
+      Après trois « pile », la probabilité d'obtenir « face » reste $\dfrac12$.
+questions:
+  - id: maths6e.les-probabilites.q1
+    type: mcq
+    origin: redige
+    prompt: "Probabilité d'obtenir 5 avec un dé équilibré à 6 faces :"
+    choices:
+      - 1/6
+      - 1/5
+      - 5/6
+    answer: 0
+    explanation: Une issue sur six.
+  - id: maths6e.les-probabilites.q2
+    type: mcq
+    origin: redige
+    prompt: "Probabilité d'un événement impossible :"
+    choices:
+      - "1"
+      - "0"
+      - 0,5
+    answer: 1
+    explanation: Aucune chance.
+  - id: maths6e.les-probabilites.q3
+    type: tf
+    origin: redige
+    prompt: Une probabilité peut valoir 1,2.
+    answer: false
+    explanation: Elle reste entre 0 et 1.
+  - id: maths6e.les-probabilites.q4
+    type: tf
+    origin: redige
+    prompt: Après quatre « pile » de suite, « face » devient plus probable.
+    answer: false
+    explanation: La pièce n'a pas de mémoire.
+  - id: maths6e.les-probabilites.q5
+    type: mcq
+    origin: redige
+    prompt: "Un sac a 3 billes rouges et 7 bleues. Probabilité de tirer une rouge :"
+    choices:
+      - 3/7
+      - 3/10
+      - 7/10
+    answer: 1
+    explanation: 3 favorables sur 10.
+exercises:
+  - id: maths6e.les-probabilites.ex1
+    title: La roue
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: "Une roue a 8 secteurs de même taille : 2 verts, 6 jaunes."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Probabilité du vert, en pourcentage : {{1}} %
+          Probabilité du jaune, en pourcentage : {{2}} %
+        blanks:
+          - answers:
+              - "25"
+          - answers:
+              - "75"
+    solution: |
+      $\dfrac28 = 25\ \%$ et $\dfrac68 = 75\ \%$ ; les deux font bien $100\ \%$.

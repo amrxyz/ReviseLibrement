@@ -1,0 +1,104 @@
+id: espagnol1re.art-et-pouvoir
+subject: espagnol1re
+title: Art et pouvoir
+abstract: Quand les artistes servent ou contestent le pouvoir.
+order: 6
+part: Chapitre 6
+objectives:
+  - Commenter une œuvre du monde hispanique.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Portraits de cour, fresques, chansons : l'art célèbre ou dénonce.
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      **Velázquez** peint la cour ; **Goya** montre les violences de la guerre (*El tres de mayo*) ; **Picasso** peint *Guernica* (1937) ; le **muralisme** mexicain (Diego Rivera).
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *denunciar, alabar, la censura, el mural, el poder, comprometido (engagé)*.
+  - id: decrire
+    title: Décrire
+    kind: formule
+    body: |
+      *En primer plano… / El cuadro representa… / El artista quiere denunciar…*
+  - id: interpreter
+    title: Interpréter
+    kind: methode
+    body: |
+      Décrire, contextualiser, puis donner le message.
+questions:
+  - id: espagnol1re.art-et-pouvoir.q1
+    type: mcq
+    origin: redige
+    prompt: ¿Quién pintó « Guernica »?
+    choices:
+      - Picasso
+      - Goya
+      - Dalí
+    answer: 0
+    explanation: En 1937.
+  - id: espagnol1re.art-et-pouvoir.q2
+    type: mcq
+    origin: redige
+    prompt: "« Un artiste engagé » : un artista ___."
+    choices:
+      - contratado
+      - comprometido
+      - ocupado
+    answer: 1
+    explanation: "Contratado : embauché."
+  - id: espagnol1re.art-et-pouvoir.q3
+    type: mcq
+    origin: redige
+    prompt: ¿En qué país floreció el muralismo de Diego Rivera?
+    choices:
+      - Chile
+      - España
+      - México
+    answer: 2
+    explanation: Après la Révolution mexicaine.
+  - id: espagnol1re.art-et-pouvoir.q4
+    type: tf
+    origin: redige
+    prompt: « El tres de mayo » de Goya muestra una ejecución.
+    answer: true
+    explanation: Des Madrilènes fusillés en 1808.
+  - id: espagnol1re.art-et-pouvoir.q5
+    type: mcq
+    origin: redige
+    prompt: "« La censure » :"
+    choices:
+      - el censo
+      - la censura
+      - la cena
+    answer: 1
+    explanation: "Censo : recensement."
+exercises:
+  - id: espagnol1re.art-et-pouvoir.ex1
+    title: Les œuvres
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Las Meninas
+            right: Velázquez
+          - left: El tres de mayo
+            right: Goya
+          - left: Guernica
+            right: Picasso
+          - left: Murales de Ciudad de México
+            right: Diego Rivera
+    solution: |
+      Des artistes face au pouvoir.

@@ -1,0 +1,102 @@
+id: physique1re.la-chimie-organique
+subject: physique1re
+title: La chimie organique
+abstract: Familles, groupes caractéristiques et synthèse.
+order: 3
+part: Chapitre 3
+objectives:
+  - Identifier une famille et calculer un rendement.
+sections:
+  - id: le-squelette
+    title: Le squelette
+    kind: formule
+    body: |
+      Chaîne carbonée : méthane (1 C), éthane (2), propane (3), butane (4).
+  - id: les-groupes
+    title: Les groupes
+    kind: formule
+    body: |
+      **Hydroxyle** (alcool), **carbonyle** (aldéhyde, cétone), **carboxyle** (acide carboxylique).
+  - id: la-spectroscopie-ir
+    title: La spectroscopie IR
+    kind: notion
+    body: |
+      Des bandes signalent les liaisons présentes (O–H, C=O).
+  - id: la-synthese
+    title: La synthèse
+    kind: formule
+    body: |
+      Transformation, séparation, purification, identification.
+  - id: le-rendement
+    title: Le rendement
+    kind: formule
+    body: |
+      $$\eta = \dfrac{n_{obtenue}}{n_{maximale}}$$
+  - id: la-combustion
+    title: La combustion
+    kind: notion
+    body: |
+      Un combustible organique brûlant complètement donne CO₂ et H₂O.
+questions:
+  - id: physique1re.la-chimie-organique.q1
+    type: mcq
+    origin: redige
+    prompt: Le groupe hydroxyle caractérise…
+    choices:
+      - les cétones
+      - les alcools
+      - les alcanes
+    answer: 1
+    explanation: –OH.
+  - id: physique1re.la-chimie-organique.q2
+    type: mcq
+    origin: redige
+    prompt: Le groupe carboxyle caractérise…
+    choices:
+      - les alcools
+      - les alcènes
+      - les acides carboxyliques
+    answer: 2
+    explanation: –COOH.
+  - id: physique1re.la-chimie-organique.q3
+    type: numeric
+    origin: redige
+    prompt: "Nombre d'atomes de carbone dans le propane :"
+    answer: 3
+    explanation: Préfixe prop-.
+  - id: physique1re.la-chimie-organique.q4
+    type: tf
+    origin: redige
+    prompt: La combustion complète d'un hydrocarbure produit du dioxyde de carbone et de l'eau.
+    answer: true
+    explanation: Avec le dioxygène.
+  - id: physique1re.la-chimie-organique.q5
+    type: mcq
+    origin: redige
+    prompt: Le montage à reflux permet de…
+    choices:
+      - peser
+      - filtrer à froid
+      - chauffer sans perdre de matière
+    answer: 2
+    explanation: Les vapeurs recondensent.
+exercises:
+  - id: physique1re.la-chimie-organique.ex1
+    title: Le rendement
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On attendait au maximum 0,40 mol de produit et l'on en obtient 0,30 mol.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Rendement : {{1}} %
+        blanks:
+          - answers:
+              - "75"
+    solution: |
+      $0{,}30 / 0{,}40 = 0{,}75$.

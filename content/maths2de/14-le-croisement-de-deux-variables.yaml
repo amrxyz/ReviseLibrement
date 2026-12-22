@@ -1,0 +1,102 @@
+id: maths2de.le-croisement-de-deux-variables
+subject: maths2de
+title: Le croisement de deux variables qualitatives
+abstract: Tableaux croisés et fréquences conditionnelles.
+order: 14
+part: Chapitre 14
+objectives:
+  - Compléter un tableau croisé.
+  - Calculer des fréquences marginales et conditionnelles.
+sections:
+  - id: le-tableau-croise
+    title: Le tableau croisé
+    kind: notion
+    body: |
+      Il compte les individus selon **deux caractères** à la fois ; les totaux sont dans les **marges**.
+  - id: frequence-marginale
+    title: Fréquence marginale
+    kind: formule
+    body: |
+      Un total de ligne ou de colonne, divisé par l'**effectif total**.
+  - id: frequence-conditionnelle
+    title: Fréquence conditionnelle
+    kind: formule
+    body: |
+      La proportion **parmi une sous-population** : on divise par le total de cette ligne ou de cette colonne.
+  - id: lire-la-question
+    title: Lire la question
+    kind: methode
+    body: |
+      « Parmi les filles, la part des internes » n'est pas « parmi les internes, la part des filles ».
+  - id: exemple
+    title: Exemple
+    kind: exemple
+    body: |
+      Sur 100 élèves, 60 filles dont 15 internes : $15/60 = 25\,\%$ des filles sont internes.
+questions:
+  - id: maths2de.le-croisement-de-deux-variables.q1
+    type: mcq
+    origin: redige
+    prompt: La fréquence marginale se calcule en divisant par…
+    choices:
+      - l'effectif total
+      - le total d'une autre ligne
+      - 100 toujours
+    answer: 0
+    explanation: Un total de marge sur le total général.
+  - id: maths2de.le-croisement-de-deux-variables.q2
+    type: numeric
+    origin: redige
+    prompt: Sur 40 garçons, 10 font du latin. Fréquence conditionnelle du latin parmi les garçons, en % ?
+    answer: 25
+    unit: "%"
+    explanation: 10 ÷ 40.
+  - id: maths2de.le-croisement-de-deux-variables.q3
+    type: tf
+    origin: redige
+    prompt: « La part des filles parmi les internes » égale toujours « la part des internes parmi les filles ».
+    answer: false
+    explanation: Les dénominateurs diffèrent.
+  - id: maths2de.le-croisement-de-deux-variables.q4
+    type: mcq
+    origin: redige
+    prompt: La case à l'intersection d'une ligne et d'une colonne donne…
+    choices:
+      - un effectif vérifiant les deux caractères
+      - un total général
+      - une moyenne
+    answer: 0
+    explanation: Les deux à la fois.
+  - id: maths2de.le-croisement-de-deux-variables.q5
+    type: tf
+    origin: redige
+    prompt: La somme des fréquences conditionnelles d'une même ligne vaut 1.
+    answer: true
+    explanation: Toute la sous-population est répartie.
+exercises:
+  - id: maths2de.le-croisement-de-deux-variables.ex1
+    title: Internes et externes
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Sur 200 élèves : 120 filles, dont 30 internes ; 80 garçons, dont 30 internes."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète en pourcentage.
+        language: phrase
+        code: |
+          Part des internes parmi les filles : {{1}} %
+          Part des internes parmi les garçons : {{2}} %
+          Fréquence marginale des internes : {{3}} %
+        blanks:
+          - answers:
+              - "25"
+          - answers:
+              - 37,5
+              - "37.5"
+          - answers:
+              - "30"
+    solution: |
+      $30/120$, $30/80$ et $60/200$.

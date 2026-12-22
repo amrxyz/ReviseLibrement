@@ -1,0 +1,102 @@
+id: francais3e.visions-poetiques-du-monde
+subject: francais3e
+title: Visions poétiques du monde
+abstract: Le poète transforme le regard sur les choses.
+order: 7
+part: Chapitre 7
+objectives:
+  - Analyser des images et des sonorités.
+sections:
+  - id: voir-autrement
+    title: Voir autrement
+    kind: notion
+    body: |
+      Le poète fait découvrir le monde sous un angle neuf, même les objets les plus ordinaires.
+  - id: des-poetes
+    title: Des poètes
+    kind: exemple
+    body: |
+      **Baudelaire**, *Correspondances* (les parfums, les couleurs et les sons se répondent) ; **Rimbaud**, *Voyelles* ; **Apollinaire**, *Alcools* (1913) et les calligrammes ; **Francis Ponge**, *Le Parti pris des choses* (1942).
+  - id: les-sonorites
+    title: Les sonorités
+    kind: formule
+    body: |
+      **Allitération** (consonne répétée), **assonance** (voyelle répétée).
+  - id: les-images
+    title: Les images
+    kind: methode
+    body: |
+      Comparaison, métaphore, **synesthésie** (mélange des sens).
+  - id: le-calligramme
+    title: Le calligramme
+    kind: notion
+    body: |
+      Le texte dessine la forme de ce qu'il évoque.
+questions:
+  - id: francais3e.visions-poetiques-du-monde.q1
+    type: mcq
+    origin: redige
+    prompt: La répétition d'une consonne s'appelle…
+    choices:
+      - une assonance
+      - une anaphore
+      - une allitération
+    answer: 2
+    explanation: Comme le « s » de « Pour qui sont ces serpents ».
+  - id: francais3e.visions-poetiques-du-monde.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Le Parti pris des choses » ?
+    choices:
+      - Francis Ponge
+      - Rimbaud
+      - Lamartine
+    answer: 0
+    explanation: Il décrit l'huître, le pain, le cageot.
+  - id: francais3e.visions-poetiques-du-monde.q3
+    type: mcq
+    origin: redige
+    prompt: Un poème dont la disposition forme un dessin est…
+    choices:
+      - un sonnet
+      - un calligramme
+      - une épopée
+    answer: 1
+    explanation: Apollinaire en a composé.
+  - id: francais3e.visions-poetiques-du-monde.q4
+    type: tf
+    origin: redige
+    prompt: "« Un parfum vert » mêle deux sens : c'est une synesthésie."
+    answer: true
+    explanation: Odorat et vue.
+  - id: francais3e.visions-poetiques-du-monde.q5
+    type: mcq
+    origin: redige
+    prompt: Une assonance répète…
+    choices:
+      - une voyelle
+      - une consonne
+      - un vers entier
+    answer: 0
+    explanation: Un son vocalique.
+exercises:
+  - id: francais3e.visions-poetiques-du-monde.ex1
+    title: Repérer les procédés
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Les sanglots longs des violons
+            right: Assonance en « on »
+          - left: La terre est bleue comme une orange
+            right: Comparaison surprenante
+          - left: Une dentelle de givre
+            right: Métaphore
+    solution: |
+      Sons et images construisent une vision.

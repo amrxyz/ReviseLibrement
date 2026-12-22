@@ -1,0 +1,100 @@
+id: nsitle.le-routage-et-la-securisation
+subject: nsitle
+title: Le routage et la sécurisation
+abstract: RIP, OSPF et chiffrement.
+order: 10
+part: Chapitre 10
+objectives:
+  - Comparer des protocoles et des chiffrements.
+sections:
+  - id: les-tables-de-routage
+    title: Les tables de routage
+    kind: formule
+    body: |
+      Chaque routeur choisit le prochain saut vers la destination.
+  - id: rip
+    title: RIP
+    kind: formule
+    body: |
+      Minimise le **nombre de sauts**.
+  - id: ospf
+    title: OSPF
+    kind: formule
+    body: |
+      Minimise un **coût** lié au débit des liaisons (algorithme de plus court chemin).
+  - id: chiffrement
+    title: Chiffrement
+    kind: formule
+    body: |
+      **Symétrique** : même clé pour chiffrer et déchiffrer. **Asymétrique** : clé **publique** et clé **privée**.
+  - id: https
+    title: HTTPS
+    kind: formule
+    body: |
+      Un certificat authentifie le serveur ; le chiffrement asymétrique sert à échanger une clé symétrique.
+questions:
+  - id: nsitle.le-routage-et-la-securisation.q1
+    type: mcq
+    origin: redige
+    prompt: RIP choisit le chemin avec…
+    choices:
+      - le plus grand débit total
+      - le moins de sauts
+      - le plus de routeurs
+    answer: 1
+    explanation: Métrique simple.
+  - id: nsitle.le-routage-et-la-securisation.q2
+    type: mcq
+    origin: redige
+    prompt: OSPF tient compte…
+    choices:
+      - de la couleur des câbles
+      - de l'heure
+      - du débit des liaisons
+    answer: 2
+    explanation: Coût.
+  - id: nsitle.le-routage-et-la-securisation.q3
+    type: mcq
+    origin: redige
+    prompt: Dans un chiffrement asymétrique, on chiffre un message pour Alice avec…
+    choices:
+      - la clé publique d'Alice
+      - la clé privée d'Alice
+      - son mot de passe
+    answer: 0
+    explanation: Elle seule peut déchiffrer.
+  - id: nsitle.le-routage-et-la-securisation.q4
+    type: tf
+    origin: redige
+    prompt: Le chiffrement symétrique est en général plus rapide.
+    answer: true
+    explanation: D'où son usage pour les données.
+  - id: nsitle.le-routage-et-la-securisation.q5
+    type: tf
+    origin: redige
+    prompt: La clé privée doit être diffusée à tous.
+    answer: false
+    explanation: Elle reste secrète.
+exercises:
+  - id: nsitle.le-routage-et-la-securisation.ex1
+    title: Deux chemins
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Chemin 1 : 2 sauts, coût 20. Chemin 2 : 3 sauts, coût 6."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          RIP choisit le chemin {{1}}.
+          OSPF choisit le chemin {{2}}.
+        blanks:
+          - answers:
+              - "1"
+          - answers:
+              - "2"
+    solution: |
+      RIP compte les sauts, OSPF additionne les coûts.

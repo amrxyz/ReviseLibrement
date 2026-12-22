@@ -1,0 +1,105 @@
+id: francais3e.se-raconter-se-representer
+subject: francais3e
+title: Se raconter, se représenter
+abstract: L'autobiographie et ses questions.
+order: 4
+part: Chapitre 4
+objectives:
+  - Définir l'autobiographie.
+  - Distinguer le moment vécu et le moment de l'écriture.
+sections:
+  - id: l-autobiographie
+    title: L'autobiographie
+    kind: formule
+    body: |
+      Récit dans lequel **l'auteur, le narrateur et le personnage** sont la même personne, qui raconte sa propre vie.
+  - id: deux-je
+    title: Deux « je »
+    kind: formule
+    body: |
+      Le **je narré** (celui qui a vécu) et le **je narrant** (celui qui écrit, plus tard) : le second juge, explique, doute.
+  - id: des-uvres
+    title: Des œuvres
+    kind: exemple
+    body: |
+      **Montaigne**, *Les Essais* ; **Rousseau**, *Les Confessions* ; **Sarraute**, *Enfance* (1983) ; **Perec**, *W ou le souvenir d'enfance* (1975).
+  - id: pourquoi-ecrire-sur-soi
+    title: Pourquoi écrire sur soi ?
+    kind: notion
+    body: |
+      Se comprendre, témoigner, se justifier, fixer la mémoire.
+  - id: la-memoire
+    title: La mémoire
+    kind: piege
+    body: |
+      Elle est incertaine : l'auteur peut oublier ou recomposer.
+questions:
+  - id: francais3e.se-raconter-se-representer.q1
+    type: mcq
+    origin: redige
+    prompt: Dans une autobiographie, auteur, narrateur et personnage sont…
+    choices:
+      - trois personnes différentes
+      - des animaux
+      - la même personne
+    answer: 2
+    explanation: C'est le pacte autobiographique.
+  - id: francais3e.se-raconter-se-representer.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Les Confessions » ?
+    choices:
+      - Rousseau
+      - Zola
+      - Molière
+    answer: 0
+    explanation: Au XVIIIe siècle.
+  - id: francais3e.se-raconter-se-representer.q3
+    type: mcq
+    origin: redige
+    prompt: Le « je narrant » est…
+    choices:
+      - l'enfant qui vit la scène
+      - l'adulte qui écrit
+      - le lecteur
+    answer: 1
+    explanation: Il regarde son passé.
+  - id: francais3e.se-raconter-se-representer.q4
+    type: tf
+    origin: redige
+    prompt: Un roman à la première personne est forcément une autobiographie.
+    answer: false
+    explanation: Le narrateur peut être inventé.
+  - id: francais3e.se-raconter-se-representer.q5
+    type: mcq
+    origin: redige
+    prompt: "« Aujourd'hui encore, je me demande pourquoi j'ai menti » : la phrase relève…"
+    choices:
+      - du moment de l'écriture
+      - du moment vécu seulement
+      - d'un dialogue
+    answer: 0
+    explanation: « Aujourd'hui » désigne l'écriture.
+exercises:
+  - id: francais3e.se-raconter-se-representer.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Autobiographie
+            right: Récit de sa propre vie
+          - left: Journal intime
+            right: Notes écrites au jour le jour
+          - left: Mémoires
+            right: Témoignage sur une époque vécue
+          - left: Autoportrait
+            right: Description de soi
+    solution: |
+      Plusieurs formes d'écriture de soi.

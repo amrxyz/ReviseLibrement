@@ -1,0 +1,104 @@
+id: anglais1re.identites-et-echanges
+subject: anglais1re
+title: Identités et échanges
+abstract: Parler d'identités, de migrations et de rencontres.
+order: 4
+part: Chapitre 4
+objectives:
+  - Présenter un point de vue nuancé sur les échanges.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Comment les identités se construisent au contact des autres : voyages, migrations, langues, mondialisation.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *roots, heritage, to belong, to settle, newcomer, melting pot, cultural exchange, stereotype*.
+  - id: nuancer
+    title: Nuancer
+    kind: formule
+    body: |
+      *To some extent… / On the one hand… on the other hand… / Nevertheless…*
+  - id: le-gerondif
+    title: Le gérondif
+    kind: formule
+    body: |
+      *Living abroad broadens your mind.*
+  - id: a-l-oral
+    title: À l'oral
+    kind: methode
+    body: |
+      Annoncer une problématique, illustrer, conclure.
+questions:
+  - id: anglais1re.identites-et-echanges.q1
+    type: mcq
+    origin: redige
+    prompt: "« Les racines » :"
+    choices:
+      - routes
+      - roots
+      - roofs
+    answer: 1
+    explanation: "Routes : itinéraires."
+  - id: anglais1re.identites-et-echanges.q2
+    type: mcq
+    origin: redige
+    prompt: "« Appartenir à » :"
+    choices:
+      - to belong at
+      - to own to
+      - to belong to
+    answer: 2
+    explanation: belong to.
+  - id: anglais1re.identites-et-echanges.q3
+    type: mcq
+    origin: redige
+    prompt: ___ abroad changes your view of home.
+    choices:
+      - Living
+      - Live to
+      - To living
+    answer: 0
+    explanation: Gérondif sujet.
+  - id: anglais1re.identites-et-echanges.q4
+    type: tf
+    origin: redige
+    prompt: « Nevertheless » introduit une opposition.
+    answer: true
+    explanation: Néanmoins.
+  - id: anglais1re.identites-et-echanges.q5
+    type: mcq
+    origin: redige
+    prompt: "« Un nouvel arrivant » :"
+    choices:
+      - a comeback
+      - an outcome
+      - a newcomer
+    answer: 2
+    explanation: "Outcome : résultat."
+exercises:
+  - id: anglais1re.identites-et-echanges.ex1
+    title: Nuancer
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: On the one hand
+            right: D'une part
+          - left: On the other hand
+            right: D'autre part
+          - left: To some extent
+            right: Dans une certaine mesure
+          - left: Nevertheless
+            right: Néanmoins
+    solution: |
+      Pour construire un avis équilibré.

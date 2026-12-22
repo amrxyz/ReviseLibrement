@@ -1,0 +1,98 @@
+id: sestle.l-ecole
+subject: sestle
+title: L'école
+abstract: Massification, inégalités et stratégies.
+order: 8
+part: Chapitre 8
+objectives:
+  - Expliquer les inégalités de réussite scolaire.
+sections:
+  - id: massification-et-democratisation
+    title: Massification et démocratisation
+    kind: formule
+    body: |
+      Plus d'élèves accèdent aux diplômes, sans que les écarts sociaux disparaissent.
+  - id: bourdieu
+    title: Bourdieu
+    kind: notion
+    body: |
+      Le **capital culturel** transmis par la famille favorise certains élèves : reproduction sociale.
+  - id: boudon
+    title: Boudon
+    kind: notion
+    body: |
+      Les familles arbitrent selon **coûts et avantages** ; les ambitions diffèrent selon le milieu.
+  - id: d-autres-facteurs
+    title: D'autres facteurs
+    kind: notion
+    body: |
+      Genre (orientation différente), configuration familiale, contexte.
+  - id: les-politiques
+    title: Les politiques
+    kind: notion
+    body: |
+      Éducation prioritaire, bourses.
+questions:
+  - id: sestle.l-ecole.q1
+    type: mcq
+    origin: redige
+    prompt: Quel sociologue met en avant le capital culturel ?
+    choices:
+      - Boudon
+      - Ricardo
+      - Bourdieu
+    answer: 2
+    explanation: Avec Passeron.
+  - id: sestle.l-ecole.q2
+    type: mcq
+    origin: redige
+    prompt: Boudon explique les inégalités surtout par…
+    choices:
+      - les choix d'orientation des familles
+      - les gènes
+      - le hasard
+    answer: 0
+    explanation: Individualisme méthodologique.
+  - id: sestle.l-ecole.q3
+    type: mcq
+    origin: redige
+    prompt: La massification signifie…
+    choices:
+      - la fin des inégalités
+      - plus d'élèves dans les études longues
+      - moins de diplômés
+    answer: 1
+    explanation: Effet quantitatif.
+  - id: sestle.l-ecole.q4
+    type: tf
+    origin: redige
+    prompt: La démocratisation complète est acquise.
+    answer: false
+    explanation: Les écarts persistent.
+  - id: sestle.l-ecole.q5
+    type: tf
+    origin: redige
+    prompt: Les filles et les garçons ne s'orientent pas de la même façon en moyenne.
+    answer: true
+    explanation: Socialisation différenciée.
+exercises:
+  - id: sestle.l-ecole.ex1
+    title: Les explications
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Héritage culturel et reproduction
+            right: Bourdieu
+          - left: Arbitrage coûts-avantages
+            right: Boudon
+          - left: Plus de bacheliers qu'hier
+            right: Massification
+    solution: |
+      Des explications complémentaires.

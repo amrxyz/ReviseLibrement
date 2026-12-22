@@ -1,0 +1,106 @@
+id: francais1re.le-roman-et-le-recit
+subject: francais1re
+title: Le roman et le récit du Moyen Âge à nos jours
+abstract: L'évolution d'un genre et de ses personnages.
+order: 3
+part: Chapitre 3
+objectives:
+  - Situer les grandes étapes du roman.
+  - Analyser personnage, narration et vision du monde.
+sections:
+  - id: les-etapes
+    title: Les étapes
+    kind: notion
+    body: |
+      **Roman de chevalerie** (Chrétien de Troyes), roman comique et parodique (Rabelais, Cervantès), roman d'analyse (**Madame de Lafayette**, *La Princesse de Clèves*, 1678), roman-mémoires et épistolaire au XVIIIe siècle.
+  - id: les-xixe-et-xxe-siecles
+    title: Les XIXe et XXe siècles
+    kind: notion
+    body: |
+      Réalisme et naturalisme (Stendhal, Balzac, Flaubert, Zola) ; renouvellement avec **Proust**, Céline, Camus, puis le Nouveau Roman.
+  - id: narration
+    title: Narration
+    kind: formule
+    body: |
+      Narrateur, **focalisation**, ordre et vitesse du récit ; **discours** direct, indirect, **indirect libre**.
+  - id: le-discours-indirect-libre
+    title: Le discours indirect libre
+    kind: formule
+    body: |
+      Les pensées d'un personnage sans verbe introducteur ni subordination.
+  - id: analyser
+    title: Analyser
+    kind: methode
+    body: |
+      Que révèle la scène du personnage et de la société ? Quel regard le narrateur porte-t-il ?
+  - id: les-uvres
+    title: Les œuvres
+    kind: notion
+    body: |
+      Les œuvres au programme changent selon les années.
+questions:
+  - id: francais1re.le-roman-et-le-recit.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « La Princesse de Clèves » ?
+    choices:
+      - Madame de Lafayette
+      - Madame de Staël
+      - Colette
+    answer: 0
+    explanation: "1678."
+  - id: francais1re.le-roman-et-le-recit.q2
+    type: mcq
+    origin: redige
+    prompt: "« Il partirait demain, c'était décidé. » (pensée du héros, sans verbe introducteur) :"
+    choices:
+      - discours direct
+      - discours indirect libre
+      - narration neutre
+    answer: 1
+    explanation: La voix du personnage se mêle au récit.
+  - id: francais1re.le-roman-et-le-recit.q3
+    type: mcq
+    origin: redige
+    prompt: Quel auteur médiéval écrit des romans de chevalerie ?
+    choices:
+      - Flaubert
+      - Proust
+      - Chrétien de Troyes
+    answer: 2
+    explanation: XIIe siècle.
+  - id: francais1re.le-roman-et-le-recit.q4
+    type: tf
+    origin: redige
+    prompt: Le roman épistolaire est composé de lettres.
+    answer: true
+    explanation: Comme « Les Liaisons dangereuses ».
+  - id: francais1re.le-roman-et-le-recit.q5
+    type: mcq
+    origin: redige
+    prompt: « À la recherche du temps perdu » est de…
+    choices:
+      - Zola
+      - Proust
+      - Camus
+    answer: 1
+    explanation: Publié de 1913 à 1927.
+exercises:
+  - id: francais1re.le-roman-et-le-recit.ex1
+    title: La chronologie
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Romans de Chrétien de Troyes
+          - La Princesse de Clèves
+          - Madame Bovary
+          - L'Étranger
+    solution: |
+      XIIe siècle, 1678, 1857, 1942.

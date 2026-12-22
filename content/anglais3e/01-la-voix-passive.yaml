@@ -1,0 +1,89 @@
+id: anglais3e.la-voix-passive
+subject: anglais3e
+title: La voix passive
+abstract: Mettre en avant l'action subie plutôt que celui qui agit.
+order: 1
+part: Chapitre 1
+objectives:
+  - Former le passif.
+sections:
+  - id: formation
+    title: Formation
+    kind: formule
+    body: |
+      **be** (au temps voulu) **+ participe passé** : *The book is read. The house was built in 1900.*
+  - id: le-complement-d-agent
+    title: Le complément d'agent
+    kind: notion
+    body: |
+      Introduit par **by** : *It was written by Orwell.*
+  - id: transformer
+    title: Transformer
+    kind: methode
+    body: |
+      Le complément devient sujet ; be prend le temps du verbe actif.
+questions:
+  - id: anglais3e.la-voix-passive.q1
+    type: mcq
+    origin: redige
+    prompt: "« They speak English here » au passif :"
+    choices:
+      - English is spoken here.
+      - English speaks here.
+      - English was spoken here.
+    answer: 0
+    explanation: "Présent : is + spoken."
+  - id: anglais3e.la-voix-passive.q2
+    type: mcq
+    origin: redige
+    prompt: The bridge ___ in 1890.
+    choices:
+      - is built
+      - was built
+      - built
+    answer: 1
+    explanation: "Date passée : was built."
+  - id: anglais3e.la-voix-passive.q3
+    type: tf
+    origin: redige
+    prompt: « by » introduit l'auteur de l'action au passif.
+    answer: true
+    explanation: C'est le complément d'agent.
+exercises:
+  - id: anglais3e.la-voix-passive.ex1
+    title: Au passif
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Hamlet {{1}} written by Shakespeare.
+          Millions of emails {{2}} sent every day.
+          The windows were {{3}} last night.
+        blanks:
+          - answers:
+              - was
+            options:
+              - was
+              - is
+              - did
+          - answers:
+              - are
+            options:
+              - are
+              - is
+              - be
+          - answers:
+              - broken
+            options:
+              - broken
+              - broke
+              - break
+    solution: |
+      was written ; are sent ; were broken.

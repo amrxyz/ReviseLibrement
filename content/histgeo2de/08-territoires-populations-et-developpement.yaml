@@ -1,0 +1,100 @@
+id: histgeo2de.territoires-populations-et-developpement
+subject: histgeo2de
+title: Territoires, populations et développement
+abstract: Des trajectoires démographiques et de développement contrastées.
+order: 8
+part: Chapitre 8
+objectives:
+  - Comparer des situations de développement.
+sections:
+  - id: la-population
+    title: La population
+    kind: notion
+    body: |
+      8 milliards d'habitants en 2022 ; croissance rapide en Afrique, vieillissement en Europe et en Asie de l'Est.
+  - id: la-transition-demographique
+    title: La transition démographique
+    kind: notion
+    body: |
+      Mortalité puis natalité en baisse, à des rythmes différents.
+  - id: mesurer
+    title: Mesurer
+    kind: notion
+    body: |
+      **PIB par habitant**, **IDH**, indicateurs d'inégalités.
+  - id: le-developpement-durable
+    title: Le développement durable
+    kind: notion
+    body: |
+      Les **17 objectifs** de développement durable de l'ONU (2015).
+  - id: les-moyennes-trompent
+    title: Les moyennes trompent
+    kind: piege
+    body: |
+      Elles cachent les inégalités internes.
+questions:
+  - id: histgeo2de.territoires-populations-et-developpement.q1
+    type: numeric
+    origin: redige
+    prompt: Combien d'objectifs de développement durable l'ONU a-t-elle fixés en 2015 ?
+    answer: 17
+    explanation: Agenda 2030.
+  - id: histgeo2de.territoires-populations-et-developpement.q2
+    type: mcq
+    origin: redige
+    prompt: L'IDH prend en compte…
+    choices:
+      - seulement la richesse
+      - santé, éducation et revenu
+      - la superficie
+    answer: 1
+    explanation: Trois dimensions.
+  - id: histgeo2de.territoires-populations-et-developpement.q3
+    type: mcq
+    origin: redige
+    prompt: Le vieillissement concerne surtout…
+    choices:
+      - l'Afrique subsaharienne
+      - aucun continent
+      - l'Europe et l'Asie de l'Est
+    answer: 2
+    explanation: Faible fécondité.
+  - id: histgeo2de.territoires-populations-et-developpement.q4
+    type: tf
+    origin: redige
+    prompt: La transition démographique se déroule partout au même moment.
+    answer: false
+    explanation: Les calendriers diffèrent.
+  - id: histgeo2de.territoires-populations-et-developpement.q5
+    type: mcq
+    origin: redige
+    prompt: Deux pays de même PIB par habitant ont forcément les mêmes inégalités.
+    choices:
+      - Oui toujours
+      - Non, la répartition peut différer
+      - Oui sauf en été
+    answer: 1
+    explanation: Une moyenne ne dit pas la répartition.
+exercises:
+  - id: histgeo2de.territoires-populations-et-developpement.ex1
+    title: Les indicateurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: PIB par habitant
+            right: Richesse moyenne
+          - left: IDH
+            right: Développement humain
+          - left: Espérance de vie
+            right: Santé
+          - left: Indice de Gini
+            right: Inégalités de revenus
+    solution: |
+      Chaque indicateur éclaire un aspect.

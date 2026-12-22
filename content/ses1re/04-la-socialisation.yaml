@@ -1,0 +1,100 @@
+id: ses1re.la-socialisation
+subject: ses1re
+title: La socialisation
+abstract: Primaire, secondaire et différenciée.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer comment se construisent les manières d'agir.
+sections:
+  - id: la-socialisation-primaire
+    title: La socialisation primaire
+    kind: formule
+    body: |
+      Durant l'enfance : famille, école, pairs, médias.
+  - id: la-socialisation-secondaire
+    title: La socialisation secondaire
+    kind: formule
+    body: |
+      À l'âge adulte : travail, couple, engagements ; elle peut renforcer ou transformer la première.
+  - id: les-processus
+    title: Les processus
+    kind: formule
+    body: |
+      **Inculcation** explicite, **imitation**, interactions.
+  - id: des-differences
+    title: Des différences
+    kind: notion
+    body: |
+      Selon le **milieu social**, le **genre**, la configuration familiale.
+  - id: la-pluralite
+    title: La pluralité
+    kind: notion
+    body: |
+      Des influences parfois contradictoires, et des trajectoires de **mobilité**.
+questions:
+  - id: ses1re.la-socialisation.q1
+    type: mcq
+    origin: redige
+    prompt: La socialisation secondaire se déroule surtout…
+    choices:
+      - avant la naissance
+      - seulement à la crèche
+      - à l'âge adulte
+    answer: 2
+    explanation: Travail, vie de couple.
+  - id: ses1re.la-socialisation.q2
+    type: mcq
+    origin: redige
+    prompt: Apprendre en observant et en reproduisant, c'est…
+    choices:
+      - l'imitation
+      - l'inculcation
+      - le scrutin
+    answer: 0
+    explanation: Processus souvent inconscient.
+  - id: ses1re.la-socialisation.q3
+    type: mcq
+    origin: redige
+    prompt: Offrir des jouets différents aux filles et aux garçons relève…
+    choices:
+      - du marché concurrentiel
+      - de la socialisation différenciée
+      - d'une externalité
+    answer: 1
+    explanation: Selon le genre.
+  - id: ses1re.la-socialisation.q4
+    type: tf
+    origin: redige
+    prompt: La socialisation primaire détermine tout, définitivement.
+    answer: false
+    explanation: La socialisation secondaire peut la transformer.
+  - id: ses1re.la-socialisation.q5
+    type: tf
+    origin: redige
+    prompt: Les pairs sont une instance de socialisation.
+    answer: true
+    explanation: Surtout à l'adolescence.
+exercises:
+  - id: ses1re.la-socialisation.ex1
+    title: Primaire ou secondaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Apprendre à parler en famille
+            right: Socialisation primaire
+          - left: Acquérir les codes d'un métier
+            right: Socialisation secondaire
+          - left: Consigne répétée par un parent
+            right: Inculcation
+          - left: Copier les gestes d'un aîné
+            right: Imitation
+    solution: |
+      Des moments et des processus distincts.

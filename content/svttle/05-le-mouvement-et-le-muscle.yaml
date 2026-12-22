@@ -1,0 +1,97 @@
+id: svttle.le-mouvement-et-le-muscle
+subject: svttle
+title: Le mouvement et le muscle
+abstract: Réflexe, commande volontaire et contraction.
+order: 5
+part: Chapitre 5
+objectives:
+  - Décrire le trajet d'un message nerveux et la contraction.
+sections:
+  - id: le-reflexe-myotatique
+    title: Le réflexe myotatique
+    kind: formule
+    body: |
+      Étirement → **fuseau neuromusculaire** → neurone sensitif → moelle épinière → **motoneurone** → contraction.
+  - id: le-message
+    title: Le message
+    kind: formule
+    body: |
+      Des **potentiels d'action** ; à la synapse, un **neurotransmetteur** (acétylcholine à la jonction neuromusculaire).
+  - id: le-cerveau
+    title: Le cerveau
+    kind: formule
+    body: |
+      Le **cortex moteur** commande le mouvement volontaire ; la **plasticité** permet apprentissage et récupération.
+  - id: la-contraction
+    title: La contraction
+    kind: formule
+    body: |
+      Glissement des filaments d'**actine** et de **myosine**, avec de l'**ATP** et du calcium.
+  - id: l-energie
+    title: L'énergie
+    kind: notion
+    body: |
+      Respiration et fermentation régénèrent l'ATP.
+questions:
+  - id: svttle.le-mouvement-et-le-muscle.q1
+    type: mcq
+    origin: redige
+    prompt: Le réflexe myotatique passe par…
+    choices:
+      - le cortex uniquement
+      - la moelle épinière
+      - l'estomac
+    answer: 1
+    explanation: Circuit court.
+  - id: svttle.le-mouvement-et-le-muscle.q2
+    type: mcq
+    origin: redige
+    prompt: Quel neurotransmetteur agit à la jonction neuromusculaire ?
+    choices:
+      - L'insuline
+      - Le cortisol
+      - L'acétylcholine
+    answer: 2
+    explanation: Il se fixe sur la fibre musculaire.
+  - id: svttle.le-mouvement-et-le-muscle.q3
+    type: mcq
+    origin: redige
+    prompt: La contraction repose sur le glissement…
+    choices:
+      - de l'actine et de la myosine
+      - de l'ADN et de l'ARN
+      - de deux os
+    answer: 0
+    explanation: Raccourcissement du sarcomère.
+  - id: svttle.le-mouvement-et-le-muscle.q4
+    type: tf
+    origin: redige
+    prompt: La contraction musculaire consomme de l'ATP.
+    answer: true
+    explanation: Énergie chimique.
+  - id: svttle.le-mouvement-et-le-muscle.q5
+    type: tf
+    origin: redige
+    prompt: Le cerveau adulte ne peut plus se modifier.
+    answer: false
+    explanation: Il reste plastique.
+exercises:
+  - id: svttle.le-mouvement-et-le-muscle.ex1
+    title: L'arc réflexe
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Choc sur le tendon et étirement du muscle
+          - Excitation du fuseau neuromusculaire
+          - Message dans le neurone sensitif
+          - Relais dans la moelle épinière
+          - Message dans le motoneurone et contraction
+    solution: |
+      Du récepteur à l'effecteur.

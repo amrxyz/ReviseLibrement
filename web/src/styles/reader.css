@@ -1,0 +1,366 @@
+/* Lecture : texte de cours en empattement, formules, code, blocs de fiche.
+   La lecture se pose toujours sur du verre opaque : le décor reste derrière. */
+
+.md { font-family: var(--font-read); font-size: 1.0625rem; line-height: 1.7; color: var(--ink); max-width: 70ch; overflow-wrap: anywhere; }
+.md > :first-child { margin-top: 0; }
+.md > :last-child { margin-bottom: 0; }
+.md p { margin: 0 0 0.9em; }
+/* Une formule en ligne plus large que la colonne (téléphone, tablette en portrait) défile au lieu d'élargir la page */
+@media (max-width: 1000px) { .md p { overflow-x: auto; overflow-y: hidden; } }
+.md strong { font-weight: 650; }
+.md em { font-style: italic; }
+.md ul, .md ol { margin: 0 0 0.9em; padding-left: 1.5em; }
+.md li { margin: 0.28em 0; padding-left: 0.2em; }
+.md li > p { margin-bottom: 0.4em; }
+.md h1, .md h2, .md h3, .md h4 { font-family: var(--font-ui); margin: 1.4em 0 0.5em; }
+.md h3 { font-size: var(--t-md); }
+.md a { color: var(--blue); }
+.md hr { margin: 1.2em 0; border-top: 1px solid var(--glass-edge); }
+.md blockquote {
+  margin: 0 0 0.9em;
+  padding: 12px 16px;
+  color: var(--ink-2);
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-md);
+}
+.md code { font-family: var(--font-mono); font-size: 0.84em; padding: 2px 6px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-xs); font-variant-ligatures: none; }
+.md pre {
+  margin: 0 0 1em;
+  padding: 16px 18px;
+  overflow-x: auto;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-md);
+  tab-size: 4;
+}
+/* Bloc de code avec sa barre « Copier » */
+.codeblock { margin: 0 0 1em; }
+.codeblock__bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 36px; padding: 3px 6px 3px 14px; background: color-mix(in oklab, var(--glass-well) 70%, var(--glass-edge)); border: 1px solid var(--glass-edge); border-bottom: 0; border-radius: var(--r-md) var(--r-md) 0 0; font-family: var(--font-ui); }
+.codeblock__lang { font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.03em; text-transform: uppercase; color: var(--ink-3); }
+.codeblock__actions { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+.codeblock__note { font-size: var(--t-xs); color: var(--green); margin-right: 6px; }
+.codeblock .btn { font-size: var(--t-xs); }
+.codeblock pre { margin: 0; border-radius: 0 0 var(--r-md) var(--r-md); }
+.md pre code { padding: 0; font-size: inherit; background: none; border: 0; }
+.md table { margin: 0 0 1em; font-family: var(--font-ui); font-size: var(--t-base); display: block; overflow-x: auto; width: max-content; max-width: 100%; border-radius: var(--r-md); }
+.md th { background: var(--glass-well); }
+/* Dans un tableau, on ne coupe un mot que s'il ne tient pas : sinon « 15 » se lit « 1 » puis « 5 » dans une colonne étroite (le tableau défile s'il le faut). */
+.md th, .md td { padding: 8px 14px; border: 1px solid var(--glass-edge); overflow-wrap: break-word; }
+.md img { max-width: 100%; height: auto; }
+
+/* Variantes selon le contexte */
+.md--card { font-size: 1.375rem; line-height: 1.55; max-width: none; }
+.md--card pre { font-size: 0.8125rem; }
+.md--question, .md--statement { font-size: 1.1875rem; line-height: 1.65; max-width: none; }
+.md--toc { display: inline; font-family: var(--font-ui); font-size: var(--t-sm); line-height: 1.45; color: var(--ink-2); max-width: none; }
+.md--toc p { display: inline; margin: 0; }
+.md--toc .katex { font-size: 1em; }
+
+/* Formules : même corps que le texte, défilement horizontal si trop larges */
+.katex { font-size: 1.04em; }
+/* La règle générale « svg { max-width: 100% } » réduisait à zéro la flèche de \vec (parent KaTeX sans largeur). */
+.katex svg { max-width: none; }
+.katex-display { margin: 1em 0; padding: 4px 0; overflow-x: auto; overflow-y: hidden; }
+.md--card .katex-display { margin: 0.6em 0; }
+
+/* Coloration du code, dans les jetons du thème */
+.hljs { color: var(--ink); }
+.hljs-comment, .hljs-quote { color: var(--ink-3); font-style: italic; }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal, .hljs-built_in, .hljs-type { color: var(--blue); font-weight: 500; }
+.hljs-string, .hljs-regexp, .hljs-addition { color: var(--green); }
+.hljs-number, .hljs-symbol, .hljs-bullet, .hljs-meta { color: var(--amber); }
+.hljs-title, .hljs-section, .hljs-function .hljs-title { color: var(--red); font-weight: 600; }
+.hljs-attr, .hljs-attribute, .hljs-variable, .hljs-params { color: var(--ink-2); }
+.hljs-deletion { color: var(--red); }
+
+/* ───────── Lecteur de chapitre ───────── */
+.reader { display: grid; grid-template-columns: 224px minmax(0, 1fr); gap: var(--s-5); align-items: start; }
+.reader__toc {
+  position: sticky;
+  top: calc(var(--top-inset, 0px) + var(--s-4));
+  max-height: calc(100dvh - 128px - var(--top-inset, 0px));
+  overflow: auto;
+  padding: var(--s-4);
+  font-size: var(--t-sm);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sheet);
+  backdrop-filter: blur(var(--blur-surface)) saturate(170%);
+}
+.reader__toc ol, .reader__toc ul { margin: 8px 0 var(--s-4); padding-left: 1.1em; }
+.reader__toc li { margin: 7px 0; line-height: 1.4; }
+.reader__toc a { color: var(--ink-2); text-decoration: none; }
+.reader__toc a:hover { color: var(--blue); text-decoration: underline; }
+.reader__toc-title { display: block; font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink-3); }
+.reader__objectives { list-style: disc; color: var(--ink-2); }
+.reader__body { min-width: 0; }
+@media (max-width: 1000px) { .reader { grid-template-columns: minmax(0, 1fr); } .reader__toc { position: static; max-height: none; } }
+
+/* Le sommaire se replie sur le côté : il ne reste qu'un bouton, la fiche reprend toute la largeur. */
+.reader__toc-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.reader__toc-toggle {
+  display: grid; place-items: center; flex: none; width: 32px; height: 32px; padding: 0;
+  color: var(--ink-2); background: transparent; border: 1px solid transparent; border-radius: var(--r-pill);
+  transition: background-color var(--dur-1), color var(--dur-1), border-color var(--dur-1);
+}
+.reader__toc-toggle:hover { color: var(--ink); background: var(--glass-well); border-color: var(--glass-edge); }
+.reader__toc--closed { width: fit-content; padding: 6px; overflow: visible; }
+@media (min-width: 1000px) {
+  .reader[data-toc='closed'] { grid-template-columns: 48px minmax(0, 1fr); gap: var(--s-4); }
+  .reader__toc--closed { width: 48px; }
+}
+
+/* ───────── Les blocs de fiche : points clés, formules, vidéos ───────── */
+.keys, .formulas, .videos, .recap__facts {
+  position: relative;
+  margin-bottom: var(--s-4);
+  padding: 20px 28px 22px;
+  background: var(--sheet);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sheet);
+  backdrop-filter: blur(var(--blur-surface)) saturate(170%);
+}
+.keys__title, .formulas__title, .videos__title, .recap__facts-title { display: flex; align-items: center; gap: 9px; font-size: var(--t-lg); }
+.keys__title .icon, .formulas__title .icon, .videos__title .icon, .recap__facts-title .icon { width: 19px; height: 19px; color: var(--blue); }
+.keys { background: linear-gradient(180deg, var(--blue-wash), var(--sheet) 44%); }
+.keys__list { margin: 15px 0 0; padding: 0; list-style: none; display: grid; gap: 11px; }
+.keys__list li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; align-items: start; }
+.keys__n { display: grid; place-items: center; height: 22px; margin-top: 4px; font-size: var(--t-xs); font-weight: 700; color: var(--blue); background: var(--blue-wash); border: 1px solid color-mix(in oklab, var(--blue) 28%, var(--glass-edge)); border-radius: var(--r-sm); }
+.keys__list .md { font-size: var(--t-md); }
+
+.formulas { background: linear-gradient(180deg, var(--blue-wash), var(--sheet) 38%); }
+.formulas__list { margin: 15px 0 0; padding: 0; list-style: none; display: grid; gap: 15px; }
+.formulas__list li { display: grid; gap: 8px; }
+.formulas__name { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-base); font-weight: 650; color: var(--ink); text-decoration: none; }
+.formulas__name .icon { width: 14px; height: 14px; color: var(--blue); }
+.formulas__name:hover { color: var(--blue); }
+.formulas__body { padding: 13px 16px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); min-width: 0; overflow-x: auto; }
+
+/* Un tableau ou une formule large ne doit jamais élargir la page : le bloc se contraint
+   et c'est son contenu qui défile (les pistes de grille ont « min-width: auto » par défaut,
+   donc elles refusent de descendre sous la largeur maximale de leur contenu). */
+.reader__body > *, .formulas__list li > * { min-width: 0; }
+.formulas__body .md { font-size: 1rem; max-width: none; }
+
+.videos__hint { margin: 10px 0 0; font-size: var(--t-sm); color: var(--ink-3); max-width: 68ch; }
+
+/* ───────── Récap d'une fiche de TD ou de TP : à connaître par cœur ─────────
+   Le récap rassemble des blocs déjà connus (points clés, formules) et en ajoute un
+   pour les méthodes et les pièges : seul ce dernier a donc besoin d'un style propre. */
+.recap { display: grid; min-width: 0; }
+.recap__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: var(--s-3); }
+.recap__title { display: flex; align-items: center; gap: 9px; font-size: var(--t-lg); }
+.recap__title .icon { width: 19px; height: 19px; color: var(--blue); }
+.recap__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.recap__flash { flex-basis: 100%; margin: 0; font-size: var(--t-xs); color: var(--green); }
+.recap__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: var(--s-4); margin-top: 15px; }
+.recap__col { min-width: 0; }
+.recap__col-title { display: flex; align-items: center; gap: 7px; margin: 0; font-size: var(--t-sm); font-weight: 650; color: var(--ink-2); }
+.recap__col-title .icon { width: 15px; height: 15px; color: var(--blue); }
+.recap__col-list { margin: 12px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.recap__col-list > li { min-width: 0; }
+.recap__col-link { font-size: var(--t-base); font-weight: 650; color: var(--ink); text-decoration: none; }
+.recap__col-link:hover { color: var(--blue); text-decoration: underline; }
+.recap__col-body { margin-top: 6px; padding: 11px 14px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); overflow-x: auto; }
+.recap__col-body .md { font-size: var(--t-sm); max-width: none; }
+
+/* Étiquette d'ouverture d'une fiche de TD ou de TP */
+.fiche-kind { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px; font-size: var(--t-sm); }
+.fiche-kind__code { padding: 3px 11px; font-weight: 700; color: var(--on-blue); background: var(--blue); border-radius: var(--r-pill); }
+.fiche-kind__what { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); }
+.fiche-kind__what .icon { width: 15px; height: 15px; }
+.fiche-kind__part { color: var(--ink-3); }
+@media (max-width: 640px) { .keys, .formulas, .videos, .recap__facts { padding-inline: 18px; } }
+
+.block {
+  position: relative;
+  scroll-margin-top: var(--s-5);
+  margin-bottom: var(--s-4);
+  padding: 0 28px 18px;
+  background: var(--sheet);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sheet);
+  backdrop-filter: blur(var(--blur-surface)) saturate(170%);
+}
+.block::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  margin: 0 22px;
+  background: linear-gradient(90deg, transparent, var(--glass-line), transparent);
+}
+.block__head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 20px 0 14px; }
+.block__head h2 { font-size: var(--t-lg); flex: 1 1 18ch; }
+/* La nature du bloc : une capsule pleine dans sa couleur, icône comprise */
+.block__kind {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 11px 4px 8px;
+  font-size: var(--t-xs); font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+  color: var(--kind, var(--ink-3));
+  background: color-mix(in oklab, var(--kind, var(--ink-3)) 14%, var(--glass-strong));
+  border: 1px solid color-mix(in oklab, var(--kind, var(--ink-3)) 34%, transparent);
+  border-radius: var(--r-pill);
+}
+.block__kind .icon { width: 15px; height: 15px; }
+
+/* Chaque nature a sa couleur, et elle irrigue le bloc : lavis, puces, gras, tableaux, formules. */
+.block--notion { --kind: var(--blue); --kind-2: light-dark(oklch(0.6 0.14 215), oklch(0.8 0.12 215)); }
+.block--methode { --kind: var(--green); --kind-2: light-dark(oklch(0.6 0.12 195), oklch(0.8 0.11 195)); }
+.block--piege { --kind: var(--red); --kind-2: light-dark(oklch(0.58 0.19 350), oklch(0.76 0.15 350)); }
+.block--formule { --kind: light-dark(oklch(0.55 0.19 295), oklch(0.77 0.14 295)); --kind-2: var(--blue); }
+.block--exemple { --kind: var(--amber); --kind-2: light-dark(oklch(0.64 0.17 45), oklch(0.79 0.14 45)); }
+.block {
+  background:
+    radial-gradient(80% 140px at 0% 0%, color-mix(in oklab, var(--kind, var(--blue)) 17%, transparent), transparent 75%),
+    radial-gradient(60% 120px at 100% 0%, color-mix(in oklab, var(--kind-2, var(--kind, var(--blue))) 11%, transparent), transparent 75%),
+    var(--sheet);
+}
+.block .md strong { color: color-mix(in oklab, var(--kind, var(--ink)) 42%, var(--ink)); }
+.block .md li::marker { color: var(--kind, var(--ink-3)); font-weight: 700; }
+.block .md ol > li::marker { font-family: var(--font-mono); font-size: 0.86em; }
+.block .md th { background: color-mix(in oklab, var(--kind, var(--blue)) 13%, var(--glass-strong)); color: var(--ink); }
+.block .md tr:nth-child(even) td { background: color-mix(in oklab, var(--kind, var(--blue)) 4%, transparent); }
+.block .md blockquote { background: color-mix(in oklab, var(--kind, var(--blue)) 8%, var(--glass-well)); border-color: color-mix(in oklab, var(--kind, var(--blue)) 26%, var(--glass-edge)); }
+.block .md pre { border-color: color-mix(in oklab, var(--kind, var(--blue)) 18%, var(--glass-edge)); }
+.block .md :not(pre) > code { background: color-mix(in oklab, var(--kind, var(--blue)) 9%, var(--glass-well)); border-color: color-mix(in oklab, var(--kind, var(--blue)) 20%, var(--glass-edge)); }
+
+/* Sommaire : une pastille de la couleur de chaque bloc */
+.reader__toc li[data-kind] { list-style: none; position: relative; margin-left: -1.1em; padding-left: 1.25em; }
+.reader__toc li[data-kind]::before { content: ''; position: absolute; left: 0; top: 0.42em; width: 8px; height: 8px; border-radius: 3px; background: var(--kind); }
+.reader__toc li[data-kind='notion'] { --kind: var(--blue); }
+.reader__toc li[data-kind='methode'] { --kind: var(--green); }
+.reader__toc li[data-kind='piege'] { --kind: var(--red); }
+.reader__toc li[data-kind='formule'] { --kind: light-dark(oklch(0.55 0.19 295), oklch(0.77 0.14 295)); }
+.reader__toc li[data-kind='exemple'] { --kind: var(--amber); }
+.toc-lab { display: inline-flex; vertical-align: -2px; margin-left: 5px; color: var(--subject, var(--blue)); }
+.toc-lab .icon { width: 14px; height: 14px; }
+.block__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--glass-edge); }
+@media (max-width: 640px) { .block { padding-inline: 18px; } }
+
+/* ───────── Cartes et exercices d'un chapitre ───────── */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
+.mini-card { display: grid; gap: 12px; align-content: start; margin: 0; padding: 18px 20px; border-radius: var(--r-lg); }
+.mini-card .md { font-size: 1rem; }
+.mini-card__front { font-weight: 500; }
+.mini-card__back summary { cursor: pointer; font-size: var(--t-sm); font-weight: 600; color: var(--blue); list-style: none; }
+.mini-card__back summary::-webkit-details-marker { display: none; }
+.mini-card__back[open] summary { margin-bottom: 10px; color: var(--ink-3); }
+.mini-card__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 12px; border-top: 1px dashed var(--glass-edge); }
+
+/* Fiche d’exo type des annales : la liste des vrais exercices, sous la méthode. */
+.annale-exos { display: grid; gap: var(--s-3); margin-top: var(--s-6); }
+.annale-exos h2 { display: flex; align-items: center; gap: var(--s-2); margin: 0; }
+.annale-exos > p { margin: 0; }
+.exo-list { margin: 0; padding: 0; list-style: none; }
+.exo-row { display: grid; grid-template-columns: minmax(0, 1fr) 58px 44px auto 100px; align-items: center; gap: 14px; padding: 14px 22px; color: var(--ink); text-decoration: none; border-top: 1px solid var(--glass-edge); transition: background-color var(--dur-1); }
+.exo-list li:first-child .exo-row { border-top: 0; }
+.exo-row:hover { background: var(--subject-wash, var(--glass-well)); text-decoration: none; }
+.exo-row__last { text-align: right; font-size: var(--t-sm); }
+.grade { font-weight: 600; }
+.grade--0 { color: var(--red); }
+.grade--1 { color: var(--amber); }
+.grade--2 { color: var(--blue); }
+.grade--3 { color: var(--green); }
+@container (max-width: 640px) { .exo-row { grid-template-columns: minmax(0, 1fr) auto; } .exo-row > :nth-child(2), .exo-row > :nth-child(3), .exo-row > :nth-child(4) { display: none; } }
+.ai-note { display: flex; align-items: center; gap: 6px; margin: var(--s-2) 0 0; font-size: var(--t-sm); }
+.ai-note .icon { width: 14px; height: 14px; color: var(--blue); }
+
+/* ───────── Formules en évidence ─────────
+   Une formule doit sauter aux yeux, même en survolant la page. Chaque formule centrée
+   devient une plaque teintée à liseré, dans la couleur du bloc qui la porte ; ses lettres
+   et ses opérateurs prennent cette couleur, et les maths dans le texte sont surlignées.
+   Hors d'un bloc (exercices, corrigés, examens), la couleur par défaut est le violet. */
+:root {
+  --math-1: light-dark(oklch(0.52 0.2 295), oklch(0.78 0.14 295));  /* violet */
+  --math-2: light-dark(oklch(0.5 0.19 262), oklch(0.76 0.14 262));   /* bleu */
+  --math-3: light-dark(oklch(0.5 0.11 200), oklch(0.8 0.11 200));    /* sarcelle */
+  --math-4: light-dark(oklch(0.5 0.13 155), oklch(0.8 0.13 155));    /* vert */
+  --math-5: light-dark(oklch(0.56 0.15 55), oklch(0.82 0.13 70));    /* ambre */
+  --math-6: light-dark(oklch(0.54 0.2 350), oklch(0.78 0.14 350));   /* rose */
+}
+
+.md .katex-display {
+  --m: var(--kind, var(--math-1));
+  --m2: var(--kind-2, var(--m));
+  margin: 1.1em 0;
+  padding: 14px 20px 14px 18px;
+  font-size: 1.07em;
+  background:
+    linear-gradient(100deg, color-mix(in oklab, var(--m) 14%, transparent), color-mix(in oklab, var(--m2) 6%, transparent) 72%),
+    var(--glass-well);
+  border: 1px solid color-mix(in oklab, var(--m) 28%, var(--glass-edge));
+  border-left: 4px solid var(--m);
+  border-radius: var(--r-md);
+}
+.md .katex-display .mathnormal,
+.md .katex-display .boldsymbol { color: color-mix(in oklab, var(--m) 74%, var(--ink)); }
+.md .katex-display :is(.mop, .mrel) { color: color-mix(in oklab, var(--m2) 70%, var(--ink)); }
+.md .katex-display .frac-line { border-bottom-color: color-mix(in oklab, var(--m) 55%, var(--ink)); }
+/* \boxed{…} : le résultat à retenir, encadré de la couleur du bloc */
+.md .katex .fbox { border-color: var(--m, var(--math-1)); border-width: 2px; border-radius: 4px; }
+
+/* Les maths dans le texte : un surlignage léger, qui garde la ligne lisible */
+.md :not(.katex-display) > .katex {
+  padding: 0.04em 0.26em;
+  color: color-mix(in oklab, var(--kind, var(--math-1)) 58%, var(--ink));
+  background: color-mix(in oklab, var(--kind, var(--math-1)) 9%, transparent);
+  border-radius: 0.3em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.md--toc :not(.katex-display) > .katex, .md :is(h1, h2, h3, h4) .katex { padding: 0; color: inherit; background: none; }
+/* Dans un bloc « formule », la plaque grossit : c'est le cœur du bloc */
+.block--formule .md .katex-display { font-size: 1.14em; padding-block: 16px; box-shadow: 0 6px 22px -14px color-mix(in oklab, var(--m) 70%, transparent); }
+
+/* Les listes « Formules à connaître » : une couleur par formule, qui tourne */
+.formulas__list > li, .recap-card__formulas > li { --kind: var(--math-1); }
+.formulas__list > li:nth-child(6n + 2), .recap-card__formulas > li:nth-child(6n + 2) { --kind: var(--math-2); }
+.formulas__list > li:nth-child(6n + 3), .recap-card__formulas > li:nth-child(6n + 3) { --kind: var(--math-3); }
+.formulas__list > li:nth-child(6n + 4), .recap-card__formulas > li:nth-child(6n + 4) { --kind: var(--math-4); }
+.formulas__list > li:nth-child(6n + 5), .recap-card__formulas > li:nth-child(6n + 5) { --kind: var(--math-5); }
+.formulas__list > li:nth-child(6n + 6), .recap-card__formulas > li:nth-child(6n + 6) { --kind: var(--math-6); }
+.formulas__name .icon { color: var(--kind); }
+.formulas__name::before, .recap-card__fname::before {
+  content: '';
+  display: inline-block;
+  width: 9px; height: 9px;
+  margin-right: 7px;
+  vertical-align: 0.05em;
+  background: var(--kind);
+  border-radius: 3px;
+}
+.formulas__name::before { display: none; }
+.formulas__body, .recap-card__fbody, .recap__col-body {
+  background:
+    linear-gradient(100deg, color-mix(in oklab, var(--kind, var(--blue)) 12%, transparent), transparent 75%),
+    var(--glass-well);
+  border-color: color-mix(in oklab, var(--kind, var(--blue)) 26%, var(--glass-edge));
+  border-left: 4px solid var(--kind, var(--blue));
+}
+/* Déjà sur une plaque : la formule centrée n'en rajoute pas une seconde */
+:is(.formulas__body, .recap-card__fbody, .recap__col-body) .md .katex-display {
+  margin: 0.5em 0;
+  padding: 4px 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.formulas__body .md strong, .recap-card__fbody .md strong { color: color-mix(in oklab, var(--kind) 50%, var(--ink)); }
+.recap__col--methode { --kind: var(--green); }
+.recap__col--piege { --kind: var(--red); }
+.recap__col-title .icon { color: var(--kind, var(--blue)); }
+
+/* Le bord de chaque carte se voit : on sait où la fiche s'arrête, y compris quand le CM est ouvert à droite. */
+.block { border: 1.5px solid color-mix(in oklab, var(--kind, var(--blue)) 42%, var(--glass-edge)); }
+.keys, .formulas, .videos, .recap__facts { border: 1.5px solid color-mix(in oklab, var(--blue) 38%, var(--glass-edge)); }
+
+/* Texte court avec formules (titres, bonnes réponses) : il se lit dans la phrase, sans les réglages d'un bloc de lecture. */
+.md--run { display: inline; font: inherit; color: inherit; line-height: inherit; max-width: none; overflow-wrap: anywhere; }
+.md--run code { font-size: 0.9em; }

@@ -1,0 +1,94 @@
+id: maths3e.homotheties-et-transformations
+subject: maths3e
+title: Homothéties et transformations
+abstract: Agrandir, réduire, déplacer.
+order: 8
+part: Chapitre 8
+objectives:
+  - Reconnaître une transformation.
+  - Utiliser le rapport d'une homothétie.
+sections:
+  - id: les-transformations-du-plan
+    title: Les transformations du plan
+    kind: notion
+    body: |
+      Symétries axiale et centrale, translation, **rotation** : elles conservent les longueurs.
+  - id: l-homothetie
+    title: L'homothétie
+    kind: formule
+    body: |
+      De centre O et de rapport $k$ : $M'$ est sur la droite (OM) avec $OM' = |k| \times OM$. Si $k > 0$, du même côté ; si $k < 0$, de l'autre côté de O.
+  - id: effets
+    title: Effets
+    kind: formule
+    body: |
+      Longueurs × $|k|$ ; aires × $k^2$ ; volumes × $|k|^3$ ; angles conservés.
+  - id: rotation
+    title: Rotation
+    kind: notion
+    body: |
+      Définie par un centre, un angle et un sens.
+questions:
+  - id: maths3e.homotheties-et-transformations.q1
+    type: numeric
+    origin: redige
+    prompt: "Homothétie de rapport 3 : un segment de 4 cm devient, en cm…"
+    answer: 12
+    unit: cm
+    explanation: 4 × 3.
+  - id: maths3e.homotheties-et-transformations.q2
+    type: numeric
+    origin: redige
+    prompt: "Rapport 2 : une aire de 5 cm² devient, en cm² ?"
+    answer: 20
+    unit: cm²
+    explanation: 5 × 4.
+  - id: maths3e.homotheties-et-transformations.q3
+    type: mcq
+    origin: redige
+    prompt: Une homothétie de rapport 0,5 produit…
+    choices:
+      - une réduction
+      - un agrandissement
+      - une figure identique
+    answer: 0
+    explanation: Le rapport est entre 0 et 1.
+  - id: maths3e.homotheties-et-transformations.q4
+    type: tf
+    origin: redige
+    prompt: Une rotation modifie les longueurs.
+    answer: false
+    explanation: Elle les conserve.
+  - id: maths3e.homotheties-et-transformations.q5
+    type: mcq
+    origin: redige
+    prompt: Avec un rapport négatif, l'image est…
+    choices:
+      - du même côté
+      - confondue avec le centre
+      - de l'autre côté du centre
+    answer: 2
+    explanation: Demi-tour inclus.
+exercises:
+  - id: maths3e.homotheties-et-transformations.ex1
+    title: La maquette
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Une maquette est une réduction de rapport 1/50 d'un bâtiment haut de 20 m.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Hauteur de la maquette : {{1}} cm
+          Une aire de 100 m² devient {{2}} cm².
+        blanks:
+          - answers:
+              - "40"
+          - answers:
+              - "400"
+    solution: |
+      $20 \div 50 = 0{,}4$ m ; $100 \div 2500 = 0{,}04$ m² $= 400$ cm².

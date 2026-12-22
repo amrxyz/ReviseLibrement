@@ -1,0 +1,92 @@
+id: histgeo4e.la-mondialisation-des-echanges
+subject: histgeo4e
+title: La mondialisation des échanges
+abstract: Des marchandises et des informations qui font le tour du monde.
+order: 10
+part: Chapitre 10
+objectives:
+  - Expliquer le rôle des transports et des entreprises.
+sections:
+  - id: la-mondialisation
+    title: La mondialisation
+    kind: notion
+    body: |
+      C'est la mise en relation de plus en plus forte des territoires par les échanges.
+  - id: les-transports
+    title: Les transports
+    kind: notion
+    body: |
+      La **mer** assure environ 80 % du commerce de marchandises en volume, grâce aux **conteneurs**. Les **câbles sous-marins** portent l'essentiel des données.
+  - id: les-acteurs
+    title: Les acteurs
+    kind: notion
+    body: |
+      Les **firmes transnationales** répartissent conception, production et vente entre plusieurs pays.
+  - id: des-inegalites
+    title: Des inégalités
+    kind: notion
+    body: |
+      Les grands pôles (Asie de l'Est, Amérique du Nord, Europe) dominent ; d'autres territoires restent à l'écart.
+questions:
+  - id: histgeo4e.la-mondialisation-des-echanges.q1
+    type: mcq
+    origin: redige
+    prompt: Par quoi passe l'essentiel des marchandises ?
+    choices:
+      - Par la mer
+      - Par l'avion
+      - Par le vélo
+    answer: 0
+    explanation: Environ 80 % en volume.
+  - id: histgeo4e.la-mondialisation-des-echanges.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une firme transnationale ?
+    choices:
+      - Une petite boulangerie
+      - Une entreprise présente dans plusieurs pays
+      - Une administration
+    answer: 1
+    explanation: Elle organise sa production à l'échelle mondiale.
+  - id: histgeo4e.la-mondialisation-des-echanges.q3
+    type: tf
+    origin: redige
+    prompt: Les données d'internet passent surtout par des câbles sous-marins.
+    answer: true
+    explanation: Plus que par satellite.
+  - id: histgeo4e.la-mondialisation-des-echanges.q4
+    type: mcq
+    origin: redige
+    prompt: Le conteneur permet…
+    choices:
+      - de transporter et transborder facilement les marchandises
+      - d'éviter les ports
+      - de voyager en famille
+    answer: 0
+    explanation: Une boîte de taille standard.
+  - id: histgeo4e.la-mondialisation-des-echanges.q5
+    type: tf
+    origin: redige
+    prompt: Tous les territoires profitent également de la mondialisation.
+    answer: false
+    explanation: Elle est très inégale.
+exercises:
+  - id: histgeo4e.la-mondialisation-des-echanges.ex1
+    title: Le trajet d'un téléphone
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Remets les étapes dans un ordre logique.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Conception par une entreprise
+          - Fabrication des composants dans plusieurs pays
+          - Assemblage dans une usine
+          - Transport par conteneurs
+          - Vente en magasin
+    solution: |
+      Un même objet mobilise de nombreux pays.

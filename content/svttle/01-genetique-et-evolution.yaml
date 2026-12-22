@@ -1,0 +1,93 @@
+id: svttle.genetique-et-evolution
+subject: svttle
+title: Génétique et évolution
+abstract: Méiose, brassages et autres sources de diversité.
+order: 1
+part: Chapitre 1
+objectives:
+  - Expliquer les brassages génétiques.
+sections:
+  - id: la-meiose
+    title: La méiose
+    kind: formule
+    body: |
+      Deux divisions après une réplication : quatre cellules **haploïdes**.
+  - id: les-brassages
+    title: Les brassages
+    kind: formule
+    body: |
+      **Intrachromosomique** (crossing-over en prophase I) et **interchromosomique** (répartition aléatoire des homologues). La **fécondation** ajoute sa part de hasard.
+  - id: des-anomalies
+    title: Des anomalies
+    kind: formule
+    body: |
+      Une mauvaise répartition des chromosomes (trisomie 21) ; des duplications de gènes (familles multigéniques).
+  - id: au-dela-de-la-reproduction
+    title: Au-delà de la reproduction
+    kind: formule
+    body: |
+      **Transferts horizontaux** de gènes ; **endosymbiose** à l'origine des mitochondries et des chloroplastes.
+  - id: les-forces-evolutives
+    title: Les forces évolutives
+    kind: notion
+    body: |
+      Sélection, dérive, mutation, migration.
+questions:
+  - id: svttle.genetique-et-evolution.q1
+    type: numeric
+    origin: redige
+    prompt: Nombre de cellules obtenues à la fin d'une méiose ?
+    answer: 4
+    explanation: Deux divisions.
+  - id: svttle.genetique-et-evolution.q2
+    type: mcq
+    origin: redige
+    prompt: Le crossing-over a lieu…
+    choices:
+      - pendant la mitose
+      - en prophase I
+      - à la fécondation
+    answer: 1
+    explanation: Entre chromosomes homologues appariés.
+  - id: svttle.genetique-et-evolution.q3
+    type: mcq
+    origin: redige
+    prompt: Les mitochondries proviennent probablement…
+    choices:
+      - du noyau
+      - d'un virus végétal
+      - d'une bactérie intégrée par endosymbiose
+    answer: 2
+    explanation: Elles gardent leur ADN.
+  - id: svttle.genetique-et-evolution.q4
+    type: tf
+    origin: redige
+    prompt: La fécondation rétablit la diploïdie.
+    answer: true
+    explanation: Deux cellules haploïdes fusionnent.
+  - id: svttle.genetique-et-evolution.q5
+    type: numeric
+    origin: redige
+    prompt: Sans crossing-over, nombre de types de gamètes pour 2n = 6 ?
+    answer: 8
+    explanation: 2³.
+exercises:
+  - id: svttle.genetique-et-evolution.ex1
+    title: La méiose
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Réplication de l'ADN
+          - Appariement des homologues en prophase I
+          - Séparation des chromosomes homologues
+          - Séparation des chromatides
+          - Fin de la méiose avec quatre cellules
+    solution: |
+      Deux divisions successives.

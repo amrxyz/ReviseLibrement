@@ -1,0 +1,95 @@
+id: physique5e.melanges-et-solutions
+subject: physique5e
+title: Mélanges et solutions
+abstract: Dissoudre, mélanger et observer.
+order: 2
+part: Chapitre 2
+objectives:
+  - Distinguer mélange homogène et hétérogène.
+  - Utiliser le vocabulaire de la dissolution.
+sections:
+  - id: deux-types-de-melanges
+    title: Deux types de mélanges
+    kind: notion
+    body: |
+      **Homogène** : on ne distingue pas les constituants (eau salée). **Hétérogène** : on les distingue (eau et huile, eau boueuse).
+  - id: la-solution
+    title: La solution
+    kind: formule
+    body: |
+      Le **soluté** (le sel) se dissout dans le **solvant** (l'eau).
+  - id: la-saturation
+    title: La saturation
+    kind: notion
+    body: |
+      Au-delà d'une certaine quantité, le soluté ne se dissout plus : la solution est **saturée**.
+  - id: la-conservation-de-la-masse
+    title: La conservation de la masse
+    kind: formule
+    body: |
+      La masse de la solution = masse du solvant + masse du soluté.
+questions:
+  - id: physique5e.melanges-et-solutions.q1
+    type: mcq
+    origin: redige
+    prompt: L'eau salée est un mélange…
+    choices:
+      - hétérogène
+      - gazeux
+      - homogène
+    answer: 2
+    explanation: On ne voit pas le sel.
+  - id: physique5e.melanges-et-solutions.q2
+    type: mcq
+    origin: redige
+    prompt: Dans le sirop, l'eau est…
+    choices:
+      - le solvant
+      - le soluté
+      - le filtre
+    answer: 0
+    explanation: Elle dissout.
+  - id: physique5e.melanges-et-solutions.q3
+    type: numeric
+    origin: redige
+    prompt: On dissout 20 g de sucre dans 180 g d'eau. Masse de la solution, en g ?
+    answer: 200
+    unit: g
+    explanation: 180 + 20.
+  - id: physique5e.melanges-et-solutions.q4
+    type: tf
+    origin: redige
+    prompt: Le sucre dissous a disparu.
+    answer: false
+    explanation: Il est toujours là, sa masse aussi.
+  - id: physique5e.melanges-et-solutions.q5
+    type: mcq
+    origin: redige
+    prompt: Une solution qui ne peut plus dissoudre de soluté est…
+    choices:
+      - saturée
+      - filtrée
+      - pure
+    answer: 0
+    explanation: L'excès reste au fond.
+exercises:
+  - id: physique5e.melanges-et-solutions.ex1
+    title: Homogène ou hétérogène ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Eau et sable
+            right: Hétérogène
+          - left: Eau et sucre dissous
+            right: Homogène
+          - left: Eau et huile
+            right: Hétérogène avec deux liquides
+    solution: |
+      On regarde si l'on distingue les constituants.

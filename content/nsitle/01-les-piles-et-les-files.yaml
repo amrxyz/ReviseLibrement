@@ -1,0 +1,108 @@
+id: nsitle.les-piles-et-les-files
+subject: nsitle
+title: Les piles et les files
+abstract: Deux structures linéaires.
+order: 1
+part: Chapitre 1
+objectives:
+  - Choisir et utiliser une pile ou une file.
+sections:
+  - id: la-pile
+    title: La pile
+    kind: formule
+    body: |
+      **Dernier entré, premier sorti** (LIFO) : empiler, dépiler.
+  - id: la-file
+    title: La file
+    kind: formule
+    body: |
+      **Premier entré, premier sorti** (FIFO) : enfiler, défiler.
+  - id: en-python
+    title: En Python
+    kind: formule
+    body: |
+      ```python
+      pile = []
+      pile.append(1)
+      x = pile.pop()
+      ```
+      Pour une file, `collections.deque` avec `append` et `popleft`.
+  - id: des-usages
+    title: Des usages
+    kind: notion
+    body: |
+      Annulation (pile), file d'impression (file).
+  - id: l-interface
+    title: L'interface
+    kind: piege
+    body: |
+      On distingue ce que fait la structure de la façon dont elle est codée.
+questions:
+  - id: nsitle.les-piles-et-les-files.q1
+    type: mcq
+    origin: redige
+    prompt: La structure « dernier entré, premier sorti » est…
+    choices:
+      - une file
+      - un arbre
+      - une pile
+    answer: 2
+    explanation: Comme une pile d'assiettes.
+  - id: nsitle.les-piles-et-les-files.q2
+    type: mcq
+    origin: redige
+    prompt: Le bouton « annuler » d'un logiciel s'appuie sur…
+    choices:
+      - une pile
+      - une file
+      - un graphe orienté
+    answer: 0
+    explanation: La dernière action d'abord.
+  - id: nsitle.les-piles-et-les-files.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle méthode retire le premier élément d'une deque ?
+    choices:
+      - pop
+      - popleft
+      - append
+    answer: 1
+    explanation: Extrémité gauche.
+  - id: nsitle.les-piles-et-les-files.q4
+    type: tf
+    origin: redige
+    prompt: Une file d'attente suit l'ordre d'arrivée.
+    answer: true
+    explanation: FIFO.
+  - id: nsitle.les-piles-et-les-files.q5
+    type: numeric
+    origin: redige
+    prompt: On empile 1, 2, 3 puis on dépile une fois. Valeur obtenue ?
+    answer: 3
+    explanation: La dernière entrée.
+exercises:
+  - id: nsitle.les-piles-et-les-files.ex1
+    title: La pile
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: "Sur une pile vide : empiler 4, empiler 7, dépiler, empiler 9."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Valeur dépilée : {{1}}
+          Sommet final : {{2}}
+          Nombre d'éléments : {{3}}
+        blanks:
+          - answers:
+              - "7"
+          - answers:
+              - "9"
+          - answers:
+              - "2"
+    solution: |
+      La pile contient 4 puis 9.

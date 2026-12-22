@@ -1,0 +1,105 @@
+id: philotle.le-bonheur
+subject: philotle
+title: Le bonheur
+abstract: Une fin que tous recherchent et que chacun conçoit autrement.
+order: 6
+part: Chapitre 6
+objectives:
+  - Comparer des conceptions du bonheur.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Un état de satisfaction **complète et durable**, différent du plaisir (ponctuel) et de la joie.
+  - id: aristote
+    title: Aristote
+    kind: notion
+    body: |
+      Le bonheur est le **souverain bien** : il est désiré pour lui-même et réside dans l'activité vertueuse.
+  - id: epicure
+    title: Épicure
+    kind: notion
+    body: |
+      L'**ataraxie** (absence de trouble) : satisfaire les désirs naturels et nécessaires.
+  - id: les-stoiciens
+    title: Les stoïciens
+    kind: notion
+    body: |
+      Distinguer ce qui **dépend de nous** de ce qui n'en dépend pas (Épictète).
+  - id: kant
+    title: Kant
+    kind: notion
+    body: |
+      Le bonheur est un idéal de l'imagination, indéterminé ; la morale ne peut se fonder sur lui.
+  - id: mill
+    title: Mill
+    kind: notion
+    body: |
+      L'utilitarisme : le plus grand bonheur du plus grand nombre.
+questions:
+  - id: philotle.le-bonheur.q1
+    type: mcq
+    origin: redige
+    prompt: Pour Épicure, le bonheur suppose surtout…
+    choices:
+      - l'accumulation de richesses
+      - l'absence de trouble de l'âme
+      - la gloire
+    answer: 1
+    explanation: L'ataraxie.
+  - id: philotle.le-bonheur.q2
+    type: mcq
+    origin: redige
+    prompt: Qui distingue ce qui dépend de nous et ce qui n'en dépend pas ?
+    choices:
+      - Kant
+      - Mill
+      - Épictète
+    answer: 2
+    explanation: Début du Manuel.
+  - id: philotle.le-bonheur.q3
+    type: mcq
+    origin: redige
+    prompt: Chez Aristote, le bonheur est recherché…
+    choices:
+      - pour lui-même
+      - en vue de l'argent
+      - par obligation légale
+    answer: 0
+    explanation: Fin dernière.
+  - id: philotle.le-bonheur.q4
+    type: tf
+    origin: redige
+    prompt: Pour Kant, le bonheur est un concept parfaitement déterminé.
+    answer: false
+    explanation: C'est un idéal de l'imagination.
+  - id: philotle.le-bonheur.q5
+    type: tf
+    origin: redige
+    prompt: Plaisir et bonheur ne sont pas synonymes.
+    answer: true
+    explanation: Durée et plénitude les distinguent.
+exercises:
+  - id: philotle.le-bonheur.ex1
+    title: Les doctrines
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Désirs naturels et nécessaires
+            right: Épicure
+          - left: Ce qui dépend de nous
+            right: Épictète
+          - left: Activité selon la vertu
+            right: Aristote
+          - left: Plus grand bonheur du plus grand nombre
+            right: Mill
+    solution: |
+      Quatre voies vers le bonheur.

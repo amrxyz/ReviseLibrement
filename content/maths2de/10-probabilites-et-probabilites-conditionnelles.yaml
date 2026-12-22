@@ -1,0 +1,105 @@
+id: maths2de.probabilites-et-probabilites-conditionnelles
+subject: maths2de
+title: Probabilités et probabilités conditionnelles
+abstract: Arbres pondérés et conditionnement.
+order: 10
+part: Chapitre 10
+objectives:
+  - Construire et utiliser un arbre.
+sections:
+  - id: rappels
+    title: Rappels
+    kind: formule
+    body: |
+      $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ ; $P(\bar{A}) = 1 - P(A)$.
+  - id: probabilite-conditionnelle
+    title: Probabilité conditionnelle
+    kind: formule
+    body: |
+      $$P_A(B) = \dfrac{P(A \cap B)}{P(A)} \quad (P(A) \neq 0)$$
+  - id: l-arbre-pondere
+    title: L'arbre pondéré
+    kind: formule
+    body: |
+      Sur un chemin, on **multiplie** ; entre plusieurs chemins menant à un même événement, on **additionne**. Les branches issues d'un nœud font 1.
+  - id: lire
+    title: Lire
+    kind: methode
+    body: |
+      $P_A(B)$ se lit sur la branche qui part de $A$ vers $B$.
+  - id: ne-pas-confondre
+    title: Ne pas confondre
+    kind: piege
+    body: |
+      $P_A(B)$ et $P(A \cap B)$.
+questions:
+  - id: maths2de.probabilites-et-probabilites-conditionnelles.q1
+    type: mcq
+    origin: redige
+    prompt: P(A) = 0,4 et P_A(B) = 0,5. P(A ∩ B) =
+    choices:
+      - 0,9
+      - 0,2
+      - 0,8
+    answer: 1
+    explanation: On multiplie.
+  - id: maths2de.probabilites-et-probabilites-conditionnelles.q2
+    type: mcq
+    origin: redige
+    prompt: P(A ∩ B) = 0,12 et P(A) = 0,3. P_A(B) =
+    choices:
+      - 0,036
+      - 0,42
+      - 0,4
+    answer: 2
+    explanation: Quotient.
+  - id: maths2de.probabilites-et-probabilites-conditionnelles.q3
+    type: numeric
+    origin: redige
+    prompt: Les branches issues d'un même nœud ont pour somme…
+    answer: 1
+    explanation: Toutes les issues.
+  - id: maths2de.probabilites-et-probabilites-conditionnelles.q4
+    type: mcq
+    origin: redige
+    prompt: P(A) = 0,5 ; P(B) = 0,4 ; P(A ∩ B) = 0,2. P(A ∪ B) =
+    choices:
+      - 0,9
+      - 0,7
+      - 0,2
+    answer: 1
+    explanation: 0,5 + 0,4 − 0,2.
+  - id: maths2de.probabilites-et-probabilites-conditionnelles.q5
+    type: tf
+    origin: redige
+    prompt: P_A(B) est toujours égal à P_B(A).
+    answer: false
+    explanation: En général non.
+exercises:
+  - id: maths2de.probabilites-et-probabilites-conditionnelles.ex1
+    title: Le test
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 9
+    statement: Une usine a deux machines. M1 fabrique 60 % des pièces, avec 2 % de défauts ; M2 le reste, avec 5 % de défauts.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète en pourcentage.
+        language: phrase
+        code: |
+          Pièces défectueuses venant de M1 : {{1}} %
+          Pièces défectueuses venant de M2 : {{2}} %
+          Proportion totale de pièces défectueuses : {{3}} %
+        blanks:
+          - answers:
+              - 1,2
+              - "1.2"
+          - answers:
+              - "2"
+          - answers:
+              - 3,2
+              - "3.2"
+    solution: |
+      $0{,}6 \times 0{,}02 = 0{,}012$ ; $0{,}4 \times 0{,}05 = 0{,}02$ ; total $0{,}032$.

@@ -1,0 +1,74 @@
+id: svt4e.la-tectonique-des-plaques
+subject: svt4e
+title: La tectonique des plaques
+abstract: La surface de la Terre est découpée en plaques qui se déplacent.
+order: 1
+part: Chapitre 1
+objectives:
+  - Relier séismes, volcans et limites de plaques.
+sections:
+  - id: la-lithosphere
+    title: La lithosphère
+    kind: notion
+    body: |
+      La **lithosphère**, enveloppe rigide, est découpée en **plaques** qui se déplacent de quelques centimètres par an sur l'**asthénosphère**, plus déformable.
+  - id: les-limites
+    title: Les limites
+    kind: notion
+    body: |
+      - **Dorsales** : les plaques s'écartent, du nouveau plancher océanique se forme.
+      - **Fosses de subduction** : une plaque plonge sous une autre.
+      - **Zones de collision** : des montagnes se forment (Himalaya).
+  - id: seismes-et-volcans
+    title: Séismes et volcans
+    kind: notion
+    body: |
+      Ils se concentrent surtout aux limites des plaques.
+questions:
+  - id: svt4e.la-tectonique-des-plaques.q1
+    type: mcq
+    origin: redige
+    prompt: Que se passe-t-il à une dorsale ?
+    choices:
+      - Une plaque plonge
+      - Les plaques s'écartent
+      - Deux continents se heurtent
+    answer: 1
+    explanation: Du magma forme un nouveau plancher.
+  - id: svt4e.la-tectonique-des-plaques.q2
+    type: mcq
+    origin: redige
+    prompt: À quelle vitesse les plaques se déplacent-elles ?
+    choices:
+      - Quelques mètres par jour
+      - Quelques kilomètres par an
+      - Quelques centimètres par an
+    answer: 2
+    explanation: C'est lent mais continu.
+  - id: svt4e.la-tectonique-des-plaques.q3
+    type: tf
+    origin: redige
+    prompt: L'Himalaya résulte d'une collision de plaques.
+    answer: true
+    explanation: La plaque indienne a heurté l'Eurasie.
+exercises:
+  - id: svt4e.la-tectonique-des-plaques.ex1
+    title: Les limites de plaques
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Dorsale
+            right: Écartement
+          - left: Subduction
+            right: Plongée d'une plaque
+          - left: Collision
+            right: Formation de montagnes
+    solution: |
+      Dorsale : écartement ; subduction : plongée ; collision : montagnes.

@@ -1,0 +1,97 @@
+id: nsitle.les-processus
+subject: nsitle
+title: Les processus
+abstract: Exécution, ordonnancement et interblocage.
+order: 9
+part: Chapitre 9
+objectives:
+  - Décrire les états d'un processus.
+sections:
+  - id: un-processus
+    title: Un processus
+    kind: formule
+    body: |
+      Un programme en cours d'exécution, identifié par un **PID**.
+  - id: les-etats
+    title: Les états
+    kind: formule
+    body: |
+      **Prêt**, **élu** (en exécution), **bloqué** (en attente d'une ressource).
+  - id: l-ordonnanceur
+    title: L'ordonnanceur
+    kind: formule
+    body: |
+      Il partage le processeur (tourniquet, priorités…).
+  - id: l-interblocage
+    title: L'interblocage
+    kind: formule
+    body: |
+      Des processus s'attendent mutuellement pour des ressources.
+  - id: commandes
+    title: Commandes
+    kind: notion
+    body: |
+      `ps` liste les processus, `kill` en arrête un.
+questions:
+  - id: nsitle.les-processus.q1
+    type: mcq
+    origin: redige
+    prompt: Un processus qui attend une lecture sur le disque est…
+    choices:
+      - élu
+      - terminé
+      - bloqué
+    answer: 2
+    explanation: Il attend une ressource.
+  - id: nsitle.les-processus.q2
+    type: mcq
+    origin: redige
+    prompt: Le programme qui choisit le processus à exécuter est…
+    choices:
+      - l'ordonnanceur
+      - le compilateur
+      - le navigateur
+    answer: 0
+    explanation: Partie du système.
+  - id: nsitle.les-processus.q3
+    type: mcq
+    origin: redige
+    prompt: Deux processus qui attendent chacun la ressource de l'autre sont en…
+    choices:
+      - exécution
+      - interblocage
+      - veille
+    answer: 1
+    explanation: Aucun n'avance.
+  - id: nsitle.les-processus.q4
+    type: tf
+    origin: redige
+    prompt: La commande ps affiche des processus.
+    answer: true
+    explanation: Sous Linux.
+  - id: nsitle.les-processus.q5
+    type: tf
+    origin: redige
+    prompt: Un processus prêt est en train d'utiliser le processeur.
+    answer: false
+    explanation: Il attend son tour.
+exercises:
+  - id: nsitle.les-processus.ex1
+    title: Le cycle
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: La vie d'un processus qui lit un fichier.
+        items:
+          - Il est créé et passe à l'état prêt
+          - L'ordonnanceur l'élit
+          - Il demande une lecture et se bloque
+          - Les données arrivent, il redevient prêt
+          - Il est de nouveau élu puis se termine
+    solution: |
+      Prêt, élu, bloqué.

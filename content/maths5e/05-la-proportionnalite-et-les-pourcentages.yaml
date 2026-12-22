@@ -1,0 +1,93 @@
+id: maths5e.la-proportionnalite-et-les-pourcentages
+subject: maths5e
+title: La proportionnalité et les pourcentages
+abstract: Calculer une quatrième valeur, un pourcentage, une échelle.
+order: 5
+part: Chapitre 5
+objectives:
+  - Utiliser un coefficient ou le retour à l'unité.
+  - Calculer un pourcentage d'une quantité.
+sections:
+  - id: le-tableau
+    title: Le tableau
+    kind: notion
+    body: |
+      Deux grandeurs sont proportionnelles si l'on passe de l'une à l'autre en multipliant toujours par le **même nombre**.
+  - id: un-pourcentage
+    title: Un pourcentage
+    kind: formule
+    body: |
+      $$t\ \% \text{ de } n = \dfrac{t}{100} \times n$$
+  - id: la-vitesse-constante
+    title: La vitesse constante
+    kind: exemple
+    body: |
+      À vitesse constante, la distance est proportionnelle à la durée : 80 km en 1 h donne 240 km en 3 h.
+  - id: l-echelle
+    title: L'échelle
+    kind: formule
+    body: |
+      À l'échelle 1/100, 1 cm sur le plan représente 100 cm, soit 1 m.
+questions:
+  - id: maths5e.la-proportionnalite-et-les-pourcentages.q1
+    type: numeric
+    origin: redige
+    prompt: 30 % de 50 =
+    answer: 15
+    explanation: 0,3 × 50.
+  - id: maths5e.la-proportionnalite-et-les-pourcentages.q2
+    type: numeric
+    origin: redige
+    prompt: 5 stylos coûtent 6 €. Prix de 8 stylos, en euros ?
+    answer: 9.6
+    unit: €
+    explanation: 1,20 € pièce.
+  - id: maths5e.la-proportionnalite-et-les-pourcentages.q3
+    type: mcq
+    origin: redige
+    prompt: À l'échelle 1/100, 4 cm représentent…
+    choices:
+      - 4 m
+      - 40 m
+      - 400 m
+    answer: 0
+    explanation: 400 cm.
+  - id: maths5e.la-proportionnalite-et-les-pourcentages.q4
+    type: tf
+    origin: redige
+    prompt: Si x et y sont proportionnels, x = 0 donne y = 0.
+    answer: true
+    explanation: 0 multiplié par le coefficient.
+  - id: maths5e.la-proportionnalite-et-les-pourcentages.q5
+    type: mcq
+    origin: redige
+    prompt: Une remise de 20 % sur 40 € donne un prix de…
+    choices:
+      - 20 €
+      - 38 €
+      - 32 €
+    answer: 2
+    explanation: 20 % de 40 = 8.
+exercises:
+  - id: maths5e.la-proportionnalite-et-les-pourcentages.ex1
+    title: Les soldes
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Un pull coûte 45 €. Il est soldé à −20 %.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Montant de la remise : {{1}} €
+          Prix soldé : {{2}} €
+        blanks:
+          - answers:
+              - "9"
+          - answers:
+              - "36"
+    solution: |
+      $0{,}2 \times 45 = 9$ puis $45 - 9 = 36$.

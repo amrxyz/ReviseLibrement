@@ -1,0 +1,104 @@
+id: emc5e.la-solidarite-et-la-securite
+subject: emc5e
+title: La solidarité et la sécurité sociale
+abstract: Se protéger ensemble contre les risques de la vie.
+order: 3
+part: Chapitre 3
+objectives:
+  - Expliquer le principe de la Sécurité sociale.
+sections:
+  - id: la-creation
+    title: La création
+    kind: notion
+    body: |
+      La **Sécurité sociale** est créée en **1945**.
+  - id: le-principe
+    title: Le principe
+    kind: formule
+    body: |
+      Chacun **cotise selon ses moyens** et **reçoit selon ses besoins**.
+  - id: les-branches
+    title: Les branches
+    kind: notion
+    body: |
+      Maladie, accidents du travail, retraite, famille, autonomie.
+  - id: le-financement
+    title: Le financement
+    kind: notion
+    body: |
+      Cotisations sur les salaires, contributions et impôts.
+  - id: d-autres-solidarites
+    title: D'autres solidarités
+    kind: notion
+    body: |
+      Associations, bénévolat, aide entre voisins.
+questions:
+  - id: emc5e.la-solidarite-et-la-securite.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la Sécurité sociale est-elle créée ?
+    choices:
+      - "1905"
+      - "1981"
+      - "1945"
+    answer: 2
+    explanation: À la Libération.
+  - id: emc5e.la-solidarite-et-la-securite.q2
+    type: mcq
+    origin: redige
+    prompt: Qui finance la Sécurité sociale ?
+    choices:
+      - Les cotisations et les impôts
+      - La publicité
+      - Un seul riche donateur
+    answer: 0
+    explanation: Un financement collectif.
+  - id: emc5e.la-solidarite-et-la-securite.q3
+    type: mcq
+    origin: redige
+    prompt: Une consultation chez le médecin relève de la branche…
+    choices:
+      - famille
+      - maladie
+      - retraite
+    answer: 1
+    explanation: Elle est en partie remboursée.
+  - id: emc5e.la-solidarite-et-la-securite.q4
+    type: tf
+    origin: redige
+    prompt: On cotise seulement quand on est malade.
+    answer: false
+    explanation: On cotise quand on travaille, pour être protégé quand on en a besoin.
+  - id: emc5e.la-solidarite-et-la-securite.q5
+    type: mcq
+    origin: redige
+    prompt: La carte Vitale sert à…
+    choices:
+      - se faire rembourser des soins
+      - voter
+      - prendre le train
+    answer: 0
+    explanation: Elle transmet les informations à l'assurance maladie.
+exercises:
+  - id: emc5e.la-solidarite-et-la-securite.ex1
+    title: Quel risque, quelle branche ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Une grippe
+            right: Maladie
+          - left: Une chute sur un chantier
+            right: Accident du travail
+          - left: La fin de la vie active
+            right: Retraite
+          - left: La naissance d'un enfant
+            right: Famille
+    solution: |
+      Chaque branche couvre un type de situation.

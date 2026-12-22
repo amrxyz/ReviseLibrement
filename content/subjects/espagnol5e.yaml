@@ -1,0 +1,15 @@
+id: espagnol5e
+name: Espagnol 5e
+short: Espagnol 5e
+code: ESP5
+level: 5e
+order: 105
+color: "#c98a2b"
+summary: "Débuter en espagnol : se présenter et parler de soi."
+topics:
+  - Se présenter
+  - Ser et estar
+  - Le présent des verbes réguliers
+  - Les goûts avec gustar
+  - La famille
+  - L'heure et la journée

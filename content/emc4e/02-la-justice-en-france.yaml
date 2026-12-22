@@ -1,0 +1,72 @@
+id: emc4e.la-justice-en-france
+subject: emc4e
+title: La justice en France
+abstract: Les principes d'un procès équitable et les principales juridictions.
+order: 2
+part: Chapitre 2
+objectives:
+  - Connaître les grands principes de la justice.
+sections:
+  - id: les-principes
+    title: Les principes
+    kind: notion
+    body: |
+      La **présomption d'innocence** (on est innocent tant que la culpabilité n'est pas établie), le droit à un **avocat**, un juge **indépendant** et la possibilité de faire **appel**.
+  - id: civil-et-penal
+    title: Civil et pénal
+    kind: notion
+    body: |
+      La justice **civile** règle les conflits entre personnes. La justice **pénale** juge les infractions : **contraventions** (tribunal de police), **délits** (tribunal correctionnel), **crimes** (cour d'assises ou cour criminelle départementale).
+  - id: les-mineurs
+    title: Les mineurs
+    kind: notion
+    body: |
+      Ils relèvent d'une justice spécialisée, qui privilégie l'éducation.
+questions:
+  - id: emc4e.la-justice-en-france.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle infraction est la plus grave ?
+    choices:
+      - Le délit
+      - Le crime
+      - La contravention
+    answer: 1
+    explanation: Le crime relève des assises.
+  - id: emc4e.la-justice-en-france.q2
+    type: tf
+    origin: redige
+    prompt: Une personne mise en cause est coupable tant qu'elle n'a pas prouvé son innocence.
+    answer: false
+    explanation: "C'est l'inverse : la présomption d'innocence."
+  - id: emc4e.la-justice-en-france.q3
+    type: mcq
+    origin: redige
+    prompt: Quel tribunal juge un délit ?
+    choices:
+      - Le tribunal correctionnel
+      - La cour d'assises
+      - Le tribunal de police
+    answer: 0
+    explanation: Le tribunal de police juge les contraventions.
+exercises:
+  - id: emc4e.la-justice-en-france.ex1
+    title: Quelle infraction ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Associe la catégorie et la juridiction.
+        pairs:
+          - left: Contravention
+            right: Tribunal de police
+          - left: Délit
+            right: Tribunal correctionnel
+          - left: Crime
+            right: Cour d'assises ou cour criminelle
+    solution: |
+      Trois niveaux de gravité, trois juridictions.

@@ -1,0 +1,96 @@
+id: anglais6e.be-et-have-got
+subject: anglais6e
+title: Be et have got
+abstract: Dire qui l'on est et ce que l'on a.
+order: 1
+part: Chapitre 1
+objectives:
+  - Conjuguer be et have got.
+sections:
+  - id: be-etre
+    title: Be (être)
+    kind: formule
+    body: |
+      I **am**, you **are**, he / she / it **is**, we / you / they **are**. Négation : *I am not*, *he isn't*. Question : *Are you French?*
+  - id: have-got-avoir-posseder
+    title: Have got (avoir, posséder)
+    kind: formule
+    body: |
+      I / you / we / they **have got**, he / she / it **has got**. *She has got a brother.* Question : *Have you got a pet?*
+  - id: l-age
+    title: L'âge
+    kind: piege
+    body: |
+      En anglais, on **est** son âge : *I am eleven* (et non *I have eleven*).
+questions:
+  - id: anglais6e.be-et-have-got.q1
+    type: mcq
+    origin: redige
+    prompt: She ___ twelve years old.
+    choices:
+      - has
+      - is
+      - have got
+    answer: 1
+    explanation: L'âge se dit avec be.
+  - id: anglais6e.be-et-have-got.q2
+    type: mcq
+    origin: redige
+    prompt: My friends ___ a dog.
+    choices:
+      - has got
+      - is got
+      - have got
+    answer: 2
+    explanation: "Sujet pluriel : have got."
+  - id: anglais6e.be-et-have-got.q3
+    type: tf
+    origin: redige
+    prompt: « I have 11 » veut dire « j'ai 11 ans ».
+    answer: false
+    explanation: Il faut dire « I am 11 ».
+exercises:
+  - id: anglais6e.be-et-have-got.ex1
+    title: Présente Tom
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Complète la présentation.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          This {{1}} Tom.
+          He {{2}} eleven.
+          He {{3}} got two sisters.
+          They {{4}} very funny.
+        blanks:
+          - answers:
+              - is
+            options:
+              - is
+              - are
+              - am
+          - answers:
+              - is
+            options:
+              - is
+              - has
+              - have
+          - answers:
+              - has
+            options:
+              - has
+              - have
+              - is
+          - answers:
+              - are
+            options:
+              - is
+              - are
+              - am
+    solution: |
+      This is Tom. He is eleven. He has got two sisters. They are very funny.

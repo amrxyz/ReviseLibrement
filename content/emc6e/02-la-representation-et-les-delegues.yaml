@@ -1,0 +1,96 @@
+id: emc6e.la-representation-et-les-delegues
+subject: emc6e
+title: La représentation et les délégués
+abstract: Choisir des personnes qui parlent au nom d'un groupe.
+order: 2
+part: Chapitre 2
+objectives:
+  - Expliquer le rôle d'un délégué.
+  - Connaître les règles d'une élection.
+sections:
+  - id: representer
+    title: Représenter
+    kind: notion
+    body: |
+      Un **représentant** parle au nom de ceux qui l'ont choisi et agit dans l'intérêt de tous, pas seulement de ses amis.
+  - id: au-college
+    title: Au collège
+    kind: notion
+    body: |
+      Chaque classe élit **deux délégués** et leurs suppléants. Ils participent au **conseil de classe**. Il existe aussi le **conseil de la vie collégienne** et des élèves élus au conseil d'administration.
+  - id: une-election-democratique
+    title: Une élection démocratique
+    kind: formule
+    body: |
+      Candidatures libres, **vote secret**, une voix par personne, dépouillement public, résultat accepté par tous.
+  - id: etre-un-bon-delegue
+    title: Être un bon délégué
+    kind: methode
+    body: |
+      Écouter, recueillir les avis, les transmettre avec respect, rendre compte.
+questions:
+  - id: emc6e.la-representation-et-les-delegues.q1
+    type: mcq
+    origin: redige
+    prompt: Pourquoi le vote est-il secret ?
+    choices:
+      - Pour aller plus vite
+      - Pour cacher le résultat
+      - Pour que chacun choisisse librement
+    answer: 2
+    explanation: Personne ne doit subir de pression.
+  - id: emc6e.la-representation-et-les-delegues.q2
+    type: mcq
+    origin: redige
+    prompt: Le délégué représente…
+    choices:
+      - toute la classe
+      - seulement ses amis
+      - le professeur
+    answer: 0
+    explanation: Même ceux qui n'ont pas voté pour lui.
+  - id: emc6e.la-representation-et-les-delegues.q3
+    type: mcq
+    origin: redige
+    prompt: Ouvrir les bulletins et compter les voix, c'est…
+    choices:
+      - la candidature
+      - le dépouillement
+      - le débat
+    answer: 1
+    explanation: Il est fait devant témoins.
+  - id: emc6e.la-representation-et-les-delegues.q4
+    type: tf
+    origin: redige
+    prompt: Un élève peut voter deux fois s'il est très motivé.
+    answer: false
+    explanation: Une personne, une voix.
+  - id: emc6e.la-representation-et-les-delegues.q5
+    type: mcq
+    origin: redige
+    prompt: Dans quel conseil les délégués interviennent-ils pour leur classe ?
+    choices:
+      - Le conseil de classe
+      - Le conseil municipal
+      - Le Conseil constitutionnel
+    answer: 0
+    explanation: Avec les professeurs.
+exercises:
+  - id: emc6e.la-representation-et-les-delegues.ex1
+    title: Les étapes d'une élection
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Les candidats se déclarent
+          - Chacun présente son projet
+          - Les élèves votent à bulletin secret
+          - On dépouille et on proclame le résultat
+    solution: |
+      Candidature, campagne, vote, dépouillement.

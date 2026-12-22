@@ -1,0 +1,89 @@
+id: maths6e.la-pensee-algebrique
+subject: maths6e
+title: La pensée algébrique
+abstract: Chercher un nombre inconnu et décrire des régularités.
+order: 12
+part: Chapitre 12
+objectives:
+  - Trouver un nombre inconnu avec un schéma ou une balance.
+  - Prolonger et décrire un motif.
+sections:
+  - id: les-schemas-en-barres
+    title: Les schémas en barres
+    kind: notion
+    body: |
+      On représente une quantité inconnue par une barre. Si 3 barres identiques valent 24, une barre vaut $24 \div 3 = 8$.
+  - id: la-balance-en-equilibre
+    title: La balance en équilibre
+    kind: notion
+    body: |
+      Les deux plateaux pèsent autant. Si on **retire la même chose** des deux côtés, l'équilibre reste.
+  - id: un-motif-qui-grandit
+    title: Un motif qui grandit
+    kind: exemple
+    body: |
+      Figure 1 : 4 allumettes (un carré). Chaque nouveau carré accolé en ajoute 3 : 4, 7, 10, 13…
+  - id: decrire-la-regle
+    title: Décrire la règle
+    kind: methode
+    body: |
+      Pour $n$ carrés : $3 \times n + 1$ allumettes. Pour 10 carrés : $3 \times 10 + 1 = 31$.
+questions:
+  - id: maths6e.la-pensee-algebrique.q1
+    type: numeric
+    origin: redige
+    prompt: Quel nombre ajouté à 17 donne 45 ?
+    answer: 28
+    explanation: 45 − 17.
+  - id: maths6e.la-pensee-algebrique.q2
+    type: numeric
+    origin: redige
+    prompt: Trois sacs identiques et 2 kg pèsent 17 kg. Masse d'un sac, en kg ?
+    answer: 5
+    unit: kg
+    explanation: On retire 2 kg, puis on partage 15 en 3.
+  - id: maths6e.la-pensee-algebrique.q3
+    type: numeric
+    origin: redige
+    prompt: "Suite 4, 7, 10, 13 : quel est le nombre suivant ?"
+    answer: 16
+    explanation: On ajoute 3.
+  - id: maths6e.la-pensee-algebrique.q4
+    type: tf
+    origin: redige
+    prompt: Sur une balance en équilibre, retirer 1 kg d'un seul côté garde l'équilibre.
+    answer: false
+    explanation: Il faut retirer des deux côtés.
+  - id: maths6e.la-pensee-algebrique.q5
+    type: mcq
+    origin: redige
+    prompt: Le double d'un nombre est 34. Ce nombre est…
+    choices:
+      - "17"
+      - "68"
+      - "32"
+    answer: 0
+    explanation: 34 ÷ 2.
+exercises:
+  - id: maths6e.la-pensee-algebrique.ex1
+    title: Les allumettes
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: On aligne des carrés faits d'allumettes, avec la règle 3 × n + 1.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Pour 6 carrés : {{1}} allumettes
+          Avec 25 allumettes, on forme {{2}} carrés
+        blanks:
+          - answers:
+              - "19"
+          - answers:
+              - "8"
+    solution: |
+      $3 \times 6 + 1 = 19$. Pour 25 : $25 - 1 = 24$, puis $24 \div 3 = 8$.

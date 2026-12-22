@@ -1,0 +1,100 @@
+id: emctle.le-debat-et-l-ethique
+subject: emctle
+title: Le débat et l'éthique de la discussion
+abstract: Discuter pour décider sans se détruire.
+order: 1
+part: Chapitre 1
+objectives:
+  - Poser les règles d'un débat loyal.
+sections:
+  - id: le-debat
+    title: Le débat
+    kind: notion
+    body: |
+      La démocratie suppose que des désaccords s'expriment et se discutent.
+  - id: des-regles
+    title: Des règles
+    kind: formule
+    body: |
+      Écouter, argumenter, répondre à l'argument et non à la personne, accepter d'être contredit.
+  - id: habermas
+    title: Habermas
+    kind: notion
+    body: |
+      Une discussion est équitable si chacun peut participer librement et si seule compte la force du **meilleur argument**.
+  - id: debat-ou-affrontement
+    title: Débat ou affrontement
+    kind: piege
+    body: |
+      L'invective, la désinformation et la recherche du « clash » détruisent la discussion.
+  - id: preparer
+    title: Préparer
+    kind: methode
+    body: |
+      S'informer, distinguer faits et valeurs, envisager l'objection.
+questions:
+  - id: emctle.le-debat-et-l-ethique.q1
+    type: mcq
+    origin: redige
+    prompt: Attaquer la personne au lieu de son argument, c'est…
+    choices:
+      - une bonne méthode
+      - un raisonnement fautif
+      - une preuve
+    answer: 1
+    explanation: Appelé « ad hominem ».
+  - id: emctle.le-debat-et-l-ethique.q2
+    type: mcq
+    origin: redige
+    prompt: Quel philosophe a réfléchi à l'éthique de la discussion ?
+    choices:
+      - Ptolémée
+      - Newton
+      - Habermas
+    answer: 2
+    explanation: La raison communicationnelle.
+  - id: emctle.le-debat-et-l-ethique.q3
+    type: mcq
+    origin: redige
+    prompt: Un débat démocratique suppose…
+    choices:
+      - le pluralisme des opinions
+      - une opinion unique
+      - le silence des minorités
+    answer: 0
+    explanation: Sinon rien à débattre.
+  - id: emctle.le-debat-et-l-ethique.q4
+    type: tf
+    origin: redige
+    prompt: Changer d'avis après un bon argument est une faiblesse.
+    answer: false
+    explanation: C'est le sens de la discussion.
+  - id: emctle.le-debat-et-l-ethique.q5
+    type: tf
+    origin: redige
+    prompt: Distinguer un fait d'un jugement de valeur aide à débattre.
+    answer: true
+    explanation: On ne les discute pas de la même façon.
+exercises:
+  - id: emctle.le-debat-et-l-ethique.ex1
+    title: La discussion loyale
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: « Les données montrent que… »
+            right: Argument factuel
+          - left: « Il est plus juste de… »
+            right: Jugement de valeur
+          - left: « Tu dis ça parce que tu es bête »
+            right: Attaque personnelle
+          - left: « Tu as raison sur ce point »
+            right: Concession
+    solution: |
+      Reconnaître ce qui fait avancer un débat.

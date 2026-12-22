@@ -1,0 +1,96 @@
+id: francais4e.le-recit-fantastique
+subject: francais4e
+title: Le récit fantastique
+abstract: Quand le surnaturel trouble le monde réel.
+order: 4
+part: Chapitre 4
+objectives:
+  - Reconnaître l'hésitation propre au fantastique.
+sections:
+  - id: le-fantastique
+    title: Le fantastique
+    kind: notion
+    body: |
+      Dans un cadre **réaliste**, un événement étrange surgit. Le personnage et le lecteur **hésitent** : explication rationnelle ou surnaturelle ? À la différence du **merveilleux**, où le surnaturel va de soi.
+  - id: des-uvres
+    title: Des œuvres
+    kind: exemple
+    body: |
+      *La Vénus d'Ille* de **Mérimée** (1837), *La Morte amoureuse* de **Gautier**, *Le Horla* de **Maupassant** (1887).
+  - id: les-procedes
+    title: Les procédés
+    kind: methode
+    body: |
+      Narrateur à la **première personne**, **modalisateurs** (*peut-être, il me sembla, comme si*), lexique de la peur, progression de l'angoisse.
+  - id: la-fin
+    title: La fin
+    kind: notion
+    body: |
+      Elle reste souvent **ouverte** : le doute persiste.
+questions:
+  - id: francais4e.le-recit-fantastique.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qui caractérise le fantastique ?
+    choices:
+      - L'hésitation entre explication rationnelle et surnaturelle
+      - La présence normale de fées
+      - L'absence de tout mystère
+    answer: 0
+    explanation: Le doute est essentiel.
+  - id: francais4e.le-recit-fantastique.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Le Horla » ?
+    choices:
+      - Mérimée
+      - Maupassant
+      - Zola
+    answer: 1
+    explanation: Sous forme de journal dans sa version la plus connue.
+  - id: francais4e.le-recit-fantastique.q3
+    type: mcq
+    origin: redige
+    prompt: « Il me sembla voir bouger la statue » contient…
+    choices:
+      - un ordre
+      - une morale
+      - un modalisateur
+    answer: 2
+    explanation: « Il me sembla » exprime l'incertitude.
+  - id: francais4e.le-recit-fantastique.q4
+    type: tf
+    origin: redige
+    prompt: Dans un conte merveilleux, les personnages s'étonnent de la magie comme dans le fantastique.
+    answer: false
+    explanation: Elle y paraît naturelle.
+  - id: francais4e.le-recit-fantastique.q5
+    type: mcq
+    origin: redige
+    prompt: Le narrateur à la première personne permet surtout…
+    choices:
+      - de tout savoir
+      - de partager le trouble du personnage
+      - de supprimer le doute
+    answer: 1
+    explanation: On ne voit que par ses yeux.
+exercises:
+  - id: francais4e.le-recit-fantastique.ex1
+    title: La progression
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets le schéma d'un récit fantastique dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Un cadre ordinaire est installé
+          - Un détail étrange survient
+          - L'inquiétude grandit
+          - Un événement inexplicable a lieu
+          - Le doute demeure
+    solution: |
+      La tension monte à partir d'un monde rassurant.

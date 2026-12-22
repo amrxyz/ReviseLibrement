@@ -1,0 +1,100 @@
+id: histgeo2de.l-affirmation-de-l-etat
+subject: histgeo2de
+title: L'affirmation de l'État dans le royaume de France
+abstract: De François Ier à Louis XIV.
+order: 5
+part: Chapitre 5
+objectives:
+  - Montrer le renforcement du pouvoir royal.
+sections:
+  - id: des-outils
+    title: Des outils
+    kind: notion
+    body: |
+      **Ordonnance de Villers-Cotterêts** (1539) : le français dans les actes administratifs ; impôts, armée, officiers.
+  - id: des-crises
+    title: Des crises
+    kind: notion
+    body: |
+      Guerres de Religion (1562-1598) ; la **Fronde** (1648-1653).
+  - id: l-absolutisme
+    title: L'absolutisme
+    kind: notion
+    body: |
+      **Louis XIV** (règne personnel à partir de **1661**) gouverne avec des ministres comme **Colbert** ; la cour à **Versailles** contrôle la noblesse.
+  - id: la-religion
+    title: La religion
+    kind: notion
+    body: |
+      **1685** : révocation de l'édit de Nantes.
+  - id: absolu-ne-veut-pas-dire
+    title: Absolu ne veut pas dire sans limites
+    kind: piege
+    body: |
+      Coutumes, privilèges et résistances demeurent.
+questions:
+  - id: histgeo2de.l-affirmation-de-l-etat.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'impose l'ordonnance de Villers-Cotterêts ?
+    choices:
+      - La liberté religieuse
+      - L'impôt sur le sel
+      - Le français dans les actes administratifs
+    answer: 2
+    explanation: 1539, sous François Ier.
+  - id: histgeo2de.l-affirmation-de-l-etat.q2
+    type: mcq
+    origin: redige
+    prompt: En quelle année commence le règne personnel de Louis XIV ?
+    choices:
+      - "1661"
+      - "1643"
+      - "1715"
+    answer: 0
+    explanation: À la mort de Mazarin.
+  - id: histgeo2de.l-affirmation-de-l-etat.q3
+    type: mcq
+    origin: redige
+    prompt: Quel ministre s'occupe des finances et de l'économie ?
+    choices:
+      - Richelieu
+      - Colbert
+      - Turgot
+    answer: 1
+    explanation: Sous Louis XIV.
+  - id: histgeo2de.l-affirmation-de-l-etat.q4
+    type: tf
+    origin: redige
+    prompt: La Fronde est une révolte sous la minorité de Louis XIV.
+    answer: true
+    explanation: 1648-1653.
+  - id: histgeo2de.l-affirmation-de-l-etat.q5
+    type: mcq
+    origin: redige
+    prompt: Que se passe-t-il en 1685 ?
+    choices:
+      - La révocation de l'édit de Nantes
+      - La mort de Louis XIV
+      - La prise de la Bastille
+    answer: 0
+    explanation: Le culte protestant est interdit.
+exercises:
+  - id: histgeo2de.l-affirmation-de-l-etat.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Ordonnance de Villers-Cotterêts
+          - La Fronde
+          - Début du règne personnel de Louis XIV
+          - Révocation de l'édit de Nantes
+    solution: |
+      1539, 1648, 1661, 1685.

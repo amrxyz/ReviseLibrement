@@ -1,0 +1,123 @@
+id: francais6e.le-groupe-nominal-et-ses
+subject: francais6e
+title: Le groupe nominal et ses accords
+abstract: Accorder le déterminant et l'adjectif avec le nom.
+order: 4
+part: Chapitre 4
+objectives:
+  - Repérer le nom noyau.
+  - Faire les accords en genre et en nombre.
+sections:
+  - id: le-groupe-nominal
+    title: Le groupe nominal
+    kind: notion
+    body: |
+      Il s'organise autour d'un **nom noyau**, accompagné d'un déterminant et parfois d'expansions : adjectif (*un chien **noir***), complément du nom (*le chien **du voisin***), proposition relative (*le chien **qui aboie***).
+  - id: la-regle-d-accord
+    title: La règle d'accord
+    kind: formule
+    body: |
+      Le déterminant et l'adjectif prennent le **genre** et le **nombre** du nom : *une petite fille, des petites filles*.
+  - id: les-marques
+    title: Les marques
+    kind: formule
+    body: |
+      - Féminin : le plus souvent **-e** (*grand → grande*) ; mais aussi *heureux → heureuse*, *neuf → neuve*, *blanc → blanche*.
+      - Pluriel : le plus souvent **-s** ; **-x** pour beaucoup de mots en -au, -eau, -eu (*des bateaux, des jeux*) ; *-al → -aux* (*un journal, des journaux*).
+  - id: le-complement-du-nom
+    title: Le complément du nom
+    kind: piege
+    body: |
+      Il ne s'accorde pas avec le nom noyau : *des sacs **de sable**, les jouets **des enfants***.
+questions:
+  - id: francais6e.le-groupe-nominal-et-ses.q1
+    type: mcq
+    origin: redige
+    prompt: Quel est le nom noyau de « les grandes fenêtres de la maison » ?
+    choices:
+      - maison
+      - fenêtres
+      - grandes
+    answer: 1
+    explanation: « de la maison » est complément du nom.
+  - id: francais6e.le-groupe-nominal-et-ses.q2
+    type: mcq
+    origin: redige
+    prompt: "Pluriel de « un beau cheval » :"
+    choices:
+      - des beaux chevals
+      - de beau chevaux
+      - de beaux chevaux
+    answer: 2
+    explanation: Beau → beaux, cheval → chevaux.
+  - id: francais6e.le-groupe-nominal-et-ses.q3
+    type: mcq
+    origin: redige
+    prompt: "Féminin de « heureux » :"
+    choices:
+      - heureuse
+      - heureuxe
+      - heurese
+    answer: 0
+    explanation: -eux devient -euse.
+  - id: francais6e.le-groupe-nominal-et-ses.q4
+    type: tf
+    origin: redige
+    prompt: Dans « des fleurs rouge », il manque un -s à l'adjectif.
+    answer: true
+    explanation: "Rouge s'accorde avec fleurs : des fleurs rouges."
+  - id: francais6e.le-groupe-nominal-et-ses.q5
+    type: mcq
+    origin: redige
+    prompt: « des jeux ___ » (amusant)
+    choices:
+      - amusant
+      - amusantes
+      - amusants
+    answer: 2
+    explanation: Jeu est masculin pluriel.
+exercises:
+  - id: francais6e.le-groupe-nominal-et-ses.ex1
+    title: Accords
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Choisis la forme correctement accordée.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Des histoires {{1}}.
+          De {{2}} livres.
+          Une robe {{3}}.
+          Des {{4}} rapides.
+        blanks:
+          - answers:
+              - passionnantes
+            options:
+              - passionnantes
+              - passionnants
+              - passionnante
+          - answers:
+              - vieux
+            options:
+              - vieux
+              - vieil
+              - vieilles
+          - answers:
+              - blanche
+            options:
+              - blanche
+              - blanc
+              - blanches
+          - answers:
+              - bateaux
+            options:
+              - bateaux
+              - bateaus
+              - bateau
+    solution: |
+      passionnantes, vieux, blanche, bateaux.

@@ -1,0 +1,100 @@
+id: philotle.le-temps
+subject: philotle
+title: Le temps
+abstract: Passé, présent, avenir et conscience de la durée.
+order: 13
+part: Chapitre 13
+objectives:
+  - Distinguer temps mesuré et temps vécu.
+sections:
+  - id: l-enigme
+    title: L'énigme
+    kind: notion
+    body: |
+      **Augustin** : si personne ne me demande ce qu'est le temps, je le sais ; si je veux l'expliquer, je ne le sais plus. Le passé est **mémoire**, l'avenir **attente**.
+  - id: bergson
+    title: Bergson
+    kind: notion
+    body: |
+      La **durée** vécue diffère du temps spatialisé de l'horloge.
+  - id: pascal
+    title: Pascal
+    kind: notion
+    body: |
+      Nous ne tenons pas au présent : le **divertissement** nous détourne de penser à notre condition.
+  - id: la-mort
+    title: La mort
+    kind: notion
+    body: |
+      Pour **Épicure**, elle n'est rien pour nous ; pour les stoïciens, elle rappelle le prix du présent.
+  - id: irreversibilite
+    title: Irréversibilité
+    kind: piege
+    body: |
+      On se déplace dans l'espace, pas à rebours dans le temps.
+questions:
+  - id: philotle.le-temps.q1
+    type: mcq
+    origin: redige
+    prompt: Qui distingue la durée du temps de l'horloge ?
+    choices:
+      - Hobbes
+      - Bergson
+      - Mill
+    answer: 1
+    explanation: Essai sur les données immédiates de la conscience.
+  - id: philotle.le-temps.q2
+    type: mcq
+    origin: redige
+    prompt: Chez Augustin, le passé existe comme…
+    choices:
+      - illusion complète
+      - objet matériel
+      - mémoire
+    answer: 2
+    explanation: Présent du passé.
+  - id: philotle.le-temps.q3
+    type: mcq
+    origin: redige
+    prompt: Le divertissement, chez Pascal, sert à…
+    choices:
+      - détourner l'esprit de sa condition
+      - mesurer le temps
+      - prouver la liberté
+    answer: 0
+    explanation: Pensées.
+  - id: philotle.le-temps.q4
+    type: tf
+    origin: redige
+    prompt: Pour Épicure, la mort n'est rien pour nous.
+    answer: true
+    explanation: Là où elle est, nous ne sommes plus.
+  - id: philotle.le-temps.q5
+    type: tf
+    origin: redige
+    prompt: Une heure d'ennui et une heure de joie ont la même durée vécue.
+    answer: false
+    explanation: La mesure est égale, pas le vécu.
+exercises:
+  - id: philotle.le-temps.ex1
+    title: Les auteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Mémoire, attention, attente
+            right: Augustin
+          - left: Durée intérieure
+            right: Bergson
+          - left: Divertissement
+            right: Pascal
+          - left: La mort n'est rien
+            right: Épicure
+    solution: |
+      Quatre approches du temps.

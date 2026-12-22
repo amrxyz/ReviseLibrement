@@ -1,0 +1,95 @@
+id: maths5e.multiples-et-diviseurs
+subject: maths5e
+title: Multiples et diviseurs
+abstract: Divisibilité et nombres premiers.
+order: 15
+part: Chapitre 15
+objectives:
+  - Utiliser les critères de divisibilité.
+  - Reconnaître un petit nombre premier.
+sections:
+  - id: vocabulaire
+    title: Vocabulaire
+    kind: notion
+    body: |
+      $24 = 6 \times 4$ : 24 est un **multiple** de 6 ; 6 est un **diviseur** de 24.
+  - id: les-criteres
+    title: Les critères
+    kind: formule
+    body: |
+      Par **2** : chiffre des unités pair. Par **5** : unités 0 ou 5. Par **10** : unités 0. Par **3** : somme des chiffres divisible par 3. Par **9** : somme des chiffres divisible par 9.
+  - id: les-nombres-premiers
+    title: Les nombres premiers
+    kind: notion
+    body: |
+      Un nombre premier a exactement **deux** diviseurs : 1 et lui-même. Les premiers : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+  - id: le-cas-de-1
+    title: Le cas de 1
+    kind: piege
+    body: |
+      1 n'est pas premier : il n'a qu'un diviseur.
+questions:
+  - id: maths5e.multiples-et-diviseurs.q1
+    type: mcq
+    origin: redige
+    prompt: Lequel est divisible par 3 ?
+    choices:
+      - "124"
+      - "123"
+      - "125"
+    answer: 1
+    explanation: 1 + 2 + 3 = 6.
+  - id: maths5e.multiples-et-diviseurs.q2
+    type: mcq
+    origin: redige
+    prompt: Lequel est un nombre premier ?
+    choices:
+      - "15"
+      - "21"
+      - "13"
+    answer: 2
+    explanation: 15 = 3 × 5 et 21 = 3 × 7.
+  - id: maths5e.multiples-et-diviseurs.q3
+    type: tf
+    origin: redige
+    prompt: 1 est un nombre premier.
+    answer: false
+    explanation: Il n'a qu'un diviseur.
+  - id: maths5e.multiples-et-diviseurs.q4
+    type: numeric
+    origin: redige
+    prompt: Combien de diviseurs a le nombre 12 ?
+    answer: 6
+    explanation: 1, 2, 3, 4, 6 et 12.
+  - id: maths5e.multiples-et-diviseurs.q5
+    type: tf
+    origin: redige
+    prompt: 270 est divisible par 9.
+    answer: true
+    explanation: 2 + 7 + 0 = 9.
+exercises:
+  - id: maths5e.multiples-et-diviseurs.ex1
+    title: Les paquets
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: On veut répartir 36 billes en paquets identiques, sans reste.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Avec 4 paquets : {{1}} billes par paquet
+          Avec 12 paquets : {{2}} billes par paquet
+          Nombre total de diviseurs de 36 : {{3}}
+        blanks:
+          - answers:
+              - "9"
+          - answers:
+              - "3"
+          - answers:
+              - "9"
+    solution: |
+      $36 = 4 \times 9 = 12 \times 3$. Diviseurs : 1, 2, 3, 4, 6, 9, 12, 18, 36.

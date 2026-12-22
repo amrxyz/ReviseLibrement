@@ -1,0 +1,99 @@
+id: histgeo4e.conditions-feminines-au-xixe-siecle
+subject: histgeo4e
+title: Conditions féminines au XIXe siècle
+abstract: Des droits refusés et des femmes qui les réclament.
+order: 7
+part: Chapitre 7
+objectives:
+  - Décrire la situation des femmes et leurs combats.
+sections:
+  - id: le-code-civil
+    title: Le Code civil
+    kind: notion
+    body: |
+      En **1804**, il place la femme mariée sous l'autorité de son mari.
+  - id: le-travail
+    title: Le travail
+    kind: notion
+    body: |
+      Des femmes travaillent aux champs, à l'usine, comme domestiques, souvent moins payées que les hommes.
+  - id: l-instruction
+    title: L'instruction
+    kind: notion
+    body: |
+      L'enseignement des filles progresse : lois de 1850 et 1867, lycées de filles en 1880 (loi Camille Sée). **Julie-Victoire Daubié** est la première bachelière en 1861.
+  - id: des-voix
+    title: Des voix
+    kind: notion
+    body: |
+      **Olympe de Gouges** avait écrit en 1791 la *Déclaration des droits de la femme et de la citoyenne* ; au XIXe siècle, George Sand, Louise Michel et les premières féministes prolongent le combat.
+questions:
+  - id: histgeo4e.conditions-feminines-au-xixe-siecle.q1
+    type: mcq
+    origin: redige
+    prompt: Que fait le Code civil de 1804 pour la femme mariée ?
+    choices:
+      - Il lui donne le droit de vote
+      - Il la place sous l'autorité du mari
+      - Il la fait juge
+    answer: 1
+    explanation: Une « incapacité » juridique.
+  - id: histgeo4e.conditions-feminines-au-xixe-siecle.q2
+    type: mcq
+    origin: redige
+    prompt: Qui est la première bachelière française ?
+    choices:
+      - George Sand
+      - Marie Curie
+      - Julie-Victoire Daubié
+    answer: 2
+    explanation: En 1861.
+  - id: histgeo4e.conditions-feminines-au-xixe-siecle.q3
+    type: mcq
+    origin: redige
+    prompt: Qui écrit la Déclaration des droits de la femme et de la citoyenne ?
+    choices:
+      - Olympe de Gouges
+      - Louise Michel
+      - Simone Veil
+    answer: 0
+    explanation: En 1791.
+  - id: histgeo4e.conditions-feminines-au-xixe-siecle.q4
+    type: tf
+    origin: redige
+    prompt: Les Françaises votent au XIXe siècle.
+    answer: false
+    explanation: Elles obtiennent ce droit en 1944.
+  - id: histgeo4e.conditions-feminines-au-xixe-siecle.q5
+    type: mcq
+    origin: redige
+    prompt: La loi Camille Sée crée…
+    choices:
+      - des usines
+      - le divorce
+      - des lycées de jeunes filles
+    answer: 2
+    explanation: En 1880.
+exercises:
+  - id: histgeo4e.conditions-feminines-au-xixe-siecle.ex1
+    title: Des figures
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Olympe de Gouges
+            right: Déclaration de 1791
+          - left: Julie-Victoire Daubié
+            right: Première bachelière
+          - left: Louise Michel
+            right: Engagée pendant la Commune
+          - left: George Sand
+            right: Romancière
+    solution: |
+      Des femmes qui ont ouvert la voie.

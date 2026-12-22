@@ -1,0 +1,101 @@
+id: maths4e.le-calcul-litteral
+subject: maths4e
+title: Le calcul littéral
+abstract: Développer, factoriser et réduire.
+order: 5
+part: Chapitre 5
+objectives:
+  - Utiliser la distributivité.
+sections:
+  - id: la-distributivite
+    title: La distributivité
+    kind: formule
+    body: |
+      $$k(a + b) = ka + kb \qquad k(a - b) = ka - kb$$
+  - id: developper-et-factoriser
+    title: Développer et factoriser
+    kind: notion
+    body: |
+      **Développer** : transformer un produit en somme. **Factoriser** : transformer une somme en produit.
+  - id: reduire
+    title: Réduire
+    kind: methode
+    body: |
+      On regroupe les termes de même nature : $3x + 5 - x + 2 = 2x + 7$.
+  - id: supprimer-des-parentheses
+    title: Supprimer des parenthèses
+    kind: methode
+    body: |
+      Précédées d'un signe moins, les signes à l'intérieur changent : $-(x - 4) = -x + 4$.
+questions:
+  - id: maths4e.le-calcul-litteral.q1
+    type: mcq
+    origin: redige
+    prompt: Développe 3(x + 4).
+    choices:
+      - 3x + 4
+      - 3x + 12
+      - 7x
+    answer: 1
+    explanation: On multiplie chaque terme.
+  - id: maths4e.le-calcul-litteral.q2
+    type: mcq
+    origin: redige
+    prompt: Factorise 5x − 10.
+    choices:
+      - 5(x − 10)
+      - x(5 − 10)
+      - 5(x − 2)
+    answer: 2
+    explanation: 5 est commun.
+  - id: maths4e.le-calcul-litteral.q3
+    type: mcq
+    origin: redige
+    prompt: Réduis 4x + 3 − 2x.
+    choices:
+      - 2x + 3
+      - 5x
+      - 6x + 3
+    answer: 0
+    explanation: 4x − 2x.
+  - id: maths4e.le-calcul-litteral.q4
+    type: tf
+    origin: redige
+    prompt: −(2x − 1) = −2x + 1.
+    answer: true
+    explanation: Les deux signes changent.
+  - id: maths4e.le-calcul-litteral.q5
+    type: mcq
+    origin: redige
+    prompt: Développe −2(x − 3).
+    choices:
+      - −2x − 6
+      - 2x − 6
+      - −2x + 6
+    answer: 2
+    explanation: Le produit de deux négatifs est positif.
+exercises:
+  - id: maths4e.le-calcul-litteral.ex1
+    title: Prouver
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On développe puis réduit 2(x + 3) + 4x.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          2(x + 3) + 4x = {{1}} x + {{2}}
+          Pour x = 5 le résultat vaut {{3}}.
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - "6"
+          - answers:
+              - "36"
+    solution: |
+      $2x + 6 + 4x = 6x + 6$, et $6 \times 5 + 6 = 36$.

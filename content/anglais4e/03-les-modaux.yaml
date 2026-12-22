@@ -1,0 +1,98 @@
+id: anglais4e.les-modaux
+subject: anglais4e
+title: Les modaux
+abstract: Capacité, permission, obligation, probabilité.
+order: 3
+part: Chapitre 3
+objectives:
+  - Choisir le modal qui convient.
+sections:
+  - id: la-regle
+    title: La règle
+    kind: formule
+    body: |
+      **modal + base verbale**, sans -s ni to.
+  - id: les-sens
+    title: Les sens
+    kind: notion
+    body: |
+      - **can / could** : capacité, possibilité ; **could** au passé.
+      - **may / might** : éventualité ; **may** pour demander poliment.
+      - **must** : obligation, ou forte certitude.
+      - **should** : conseil.
+      - **would** : politesse, hypothèse.
+  - id: equivalents
+    title: Équivalents
+    kind: notion
+    body: |
+      *be able to* (pouvoir), *have to* (devoir), *be allowed to* (avoir la permission), utiles à tous les temps.
+questions:
+  - id: anglais4e.les-modaux.q1
+    type: mcq
+    origin: redige
+    prompt: "Take an umbrella: it ___ rain."
+    choices:
+      - musts
+      - can to
+      - might
+    answer: 2
+    explanation: Une éventualité.
+  - id: anglais4e.les-modaux.q2
+    type: mcq
+    origin: redige
+    prompt: You look pale. You ___ see a doctor.
+    choices:
+      - should
+      - would to
+      - mays
+    answer: 0
+    explanation: Conseil.
+  - id: anglais4e.les-modaux.q3
+    type: mcq
+    origin: redige
+    prompt: When I was five, I ___ swim.
+    choices:
+      - can't
+      - couldn't
+      - mayn't to
+    answer: 1
+    explanation: Capacité passée.
+  - id: anglais4e.les-modaux.q4
+    type: tf
+    origin: redige
+    prompt: « She can to drive » est correct.
+    answer: false
+    explanation: She can drive.
+  - id: anglais4e.les-modaux.q5
+    type: mcq
+    origin: redige
+    prompt: "He's not at school and he has a fever: he ___ be ill."
+    choices:
+      - must
+      - mustn't
+      - shouldn't
+    answer: 0
+    explanation: Forte certitude.
+exercises:
+  - id: anglais4e.les-modaux.ex1
+    title: Quel sens ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: You must wear a seatbelt.
+            right: Obligation
+          - left: May I come in?
+            right: Permission
+          - left: You should drink water.
+            right: Conseil
+          - left: It might snow.
+            right: Éventualité
+    solution: |
+      Le modal dit l'attitude de la personne qui parle.

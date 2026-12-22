@@ -1,0 +1,111 @@
+id: maths1re.les-fonctions-cosinus-et-sinus
+subject: maths1re
+title: Les fonctions cosinus et sinus
+abstract: Cercle trigonométrique, périodicité et courbes.
+order: 6
+part: Chapitre 6
+objectives:
+  - Lire des valeurs sur le cercle.
+  - Utiliser parité et périodicité.
+sections:
+  - id: le-radian
+    title: Le radian
+    kind: formule
+    body: |
+      Un tour complet vaut $2\pi$ radians ; $180° = \pi$ rad.
+  - id: sur-le-cercle
+    title: Sur le cercle
+    kind: formule
+    body: |
+      Au réel $x$ correspond un point d'abscisse $\cos x$ et d'ordonnée $\sin x$.
+      $$\cos^2 x + \sin^2 x = 1$$
+  - id: valeurs
+    title: Valeurs
+    kind: formule
+    body: |
+      | x | 0 | π/6 | π/4 | π/3 | π/2 |
+      |---|---|---|---|---|---|
+      | cos x | 1 | √3/2 | √2/2 | 1/2 | 0 |
+      | sin x | 0 | 1/2 | √2/2 | √3/2 | 1 |
+  - id: parite-et-periode
+    title: Parité et période
+    kind: formule
+    body: |
+      $\cos(-x) = \cos x$ (paire) ; $\sin(-x) = -\sin x$ (impaire) ; période $2\pi$.
+  - id: les-courbes
+    title: Les courbes
+    kind: methode
+    body: |
+      Deux ondes entre −1 et 1, utiles pour les phénomènes périodiques.
+questions:
+  - id: maths1re.les-fonctions-cosinus-et-sinus.q1
+    type: mcq
+    origin: redige
+    prompt: cos 0 vaut…
+    choices:
+      - "0"
+      - −1
+      - "1"
+    answer: 2
+    explanation: Le point de départ du cercle.
+  - id: maths1re.les-fonctions-cosinus-et-sinus.q2
+    type: mcq
+    origin: redige
+    prompt: sin(π/2) vaut…
+    choices:
+      - "1"
+      - "0"
+      - 1/2
+    answer: 0
+    explanation: Haut du cercle.
+  - id: maths1re.les-fonctions-cosinus-et-sinus.q3
+    type: mcq
+    origin: redige
+    prompt: La fonction cosinus est…
+    choices:
+      - impaire
+      - paire
+      - ni l'un ni l'autre
+    answer: 1
+    explanation: cos(−x) = cos x.
+  - id: maths1re.les-fonctions-cosinus-et-sinus.q4
+    type: tf
+    origin: redige
+    prompt: La fonction sinus a pour période 2π.
+    answer: true
+    explanation: Un tour complet.
+  - id: maths1re.les-fonctions-cosinus-et-sinus.q5
+    type: numeric
+    origin: redige
+    prompt: "90° en radians, en multiple de π : 90° = k × π avec k ="
+    answer: 0.5
+    explanation: π/2.
+exercises:
+  - id: maths1re.les-fonctions-cosinus-et-sinus.ex1
+    title: Valeurs
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          cos π = {{1}}
+          sin π = {{2}}
+          cos(π/3) = {{3}}
+        blanks:
+          - answers:
+              - "-1"
+              - −1
+          - answers:
+              - "0"
+          - answers:
+              - 0,5
+              - "0.5"
+              - 1/2
+    solution: |
+      On lit les coordonnées sur le cercle.

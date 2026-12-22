@@ -1,0 +1,100 @@
+id: espagnoltle.territoire-et-memoire
+subject: espagnoltle
+title: Territoire et mémoire
+abstract: Lieux, héritages et mémoire historique.
+order: 7
+part: Chapitre 7
+objectives:
+  - Parler de mémoire dans le monde hispanique.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Guerre civile et dictature, exil, peuples autochtones, patrimoine.
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      La **Guerre civile** espagnole (1936-1939), la dictature de Franco jusqu'en **1975**, la loi de mémoire démocratique (2022) ; **Guernica** ; les dictatures du Chili et d'Argentine.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *la memoria, el recuerdo, el exilio, la dictadura, la fosa, conmemorar, olvidar*.
+  - id: situer
+    title: Situer
+    kind: formule
+    body: |
+      *hace + durée, desde, durante, a finales de*.
+  - id: acordarse-et-recordar
+    title: Acordarse et recordar
+    kind: piege
+    body: |
+      *me acuerdo **de** algo* ; *recuerdo algo*.
+questions:
+  - id: espagnoltle.territoire-et-memoire.q1
+    type: mcq
+    origin: redige
+    prompt: ¿En qué año murió Franco?
+    choices:
+      - "1975"
+      - "1939"
+      - "1992"
+    answer: 0
+    explanation: Début de la transition.
+  - id: espagnoltle.territoire-et-memoire.q2
+    type: mcq
+    origin: redige
+    prompt: "« Se souvenir de » :"
+    choices:
+      - recordarse de
+      - acordarse de
+      - acordar a
+    answer: 1
+    explanation: Verbe pronominal.
+  - id: espagnoltle.territoire-et-memoire.q3
+    type: mcq
+    origin: redige
+    prompt: La guerra civil terminó ___ más de ochenta años.
+    choices:
+      - desde
+      - durante
+      - hace
+    answer: 2
+    explanation: hace + durée.
+  - id: espagnoltle.territoire-et-memoire.q4
+    type: tf
+    origin: redige
+    prompt: « Olvidar » signifie oublier.
+    answer: true
+    explanation: Contraire de recordar.
+  - id: espagnoltle.territoire-et-memoire.q5
+    type: mcq
+    origin: redige
+    prompt: « La transition démocratique » espagnole suit…
+    choices:
+      - la guerre d'indépendance
+      - la mort de Franco
+      - l'entrée dans l'euro
+    answer: 1
+    explanation: À partir de 1975.
+exercises:
+  - id: espagnoltle.territoire-et-memoire.ex1
+    title: La chronologie
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Début de la guerre civile
+          - Bombardement de Guernica
+          - Mort de Franco
+          - Constitution démocratique
+    solution: |
+      1936, 1937, 1975, 1978.

@@ -1,0 +1,14 @@
+id: ensci1re
+name: Enseignement scientifique 1re
+short: Ens. scientifique 1re
+code: ES1
+level: 1re
+order: 512
+color: "#4f9d8f"
+summary: Matière, Soleil, Terre et son, pour tous.
+topics:
+  - Une longue histoire de la matière
+  - Le Soleil, notre source d'énergie
+  - La Terre, un astre singulier
+  - Son et musique
+  - Projet expérimental et numérique

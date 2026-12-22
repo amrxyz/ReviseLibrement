@@ -1,0 +1,94 @@
+id: anglais6e.les-questions-en-wh
+subject: anglais6e
+title: Les questions en Wh-
+abstract: Demander qui, quoi, où, quand, pourquoi et comment.
+order: 6
+part: Chapitre 6
+objectives:
+  - Choisir le bon mot interrogatif.
+sections:
+  - id: les-mots
+    title: Les mots
+    kind: formule
+    body: |
+      **What** (quoi), **Who** (qui), **Where** (où), **When** (quand), **Why** (pourquoi), **How** (comment), **How many** (combien, dénombrable), **How much** (combien, non dénombrable ou prix).
+  - id: l-ordre
+    title: L'ordre
+    kind: formule
+    body: |
+      Mot en Wh- + auxiliaire + sujet + verbe : *Where **do** you live?* Avec *be* : *Where **is** he?*
+  - id: repondre-a-why
+    title: Répondre à Why
+    kind: notion
+    body: |
+      Avec **because** : *Why are you happy? Because it's Friday.*
+questions:
+  - id: anglais6e.les-questions-en-wh.q1
+    type: mcq
+    origin: redige
+    prompt: ___ do you live? — In York.
+    choices:
+      - Who
+      - Where
+      - When
+    answer: 1
+    explanation: La réponse est un lieu.
+  - id: anglais6e.les-questions-en-wh.q2
+    type: mcq
+    origin: redige
+    prompt: ___ is your birthday? — In June.
+    choices:
+      - Where
+      - How many
+      - When
+    answer: 2
+    explanation: La réponse est un moment.
+  - id: anglais6e.les-questions-en-wh.q3
+    type: mcq
+    origin: redige
+    prompt: ___ brothers have you got?
+    choices:
+      - How many
+      - How much
+      - What
+    answer: 0
+    explanation: Brothers se compte.
+  - id: anglais6e.les-questions-en-wh.q4
+    type: mcq
+    origin: redige
+    prompt: ___ is that girl? — She's my cousin.
+    choices:
+      - Where
+      - Who
+      - Why
+    answer: 1
+    explanation: On demande qui.
+  - id: anglais6e.les-questions-en-wh.q5
+    type: tf
+    origin: redige
+    prompt: À « Why », on répond souvent avec « because ».
+    answer: true
+    explanation: Cause.
+exercises:
+  - id: anglais6e.les-questions-en-wh.ex1
+    title: Question et réponse
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: What is your name?
+            right: My name is Leo.
+          - left: Where do you live?
+            right: I live in Leeds.
+          - left: How old are you?
+            right: I'm eleven.
+          - left: Why are you late?
+            right: Because of the bus.
+    solution: |
+      Le mot interrogatif indique le type de réponse attendu.

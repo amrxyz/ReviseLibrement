@@ -1,0 +1,100 @@
+id: emc2de.le-numerique-et-les-libertes
+subject: emc2de
+title: Le numérique et les libertés
+abstract: Vie privée, données et expression en ligne.
+order: 4
+part: Chapitre 4
+objectives:
+  - Connaître ses droits sur ses données.
+sections:
+  - id: le-rgpd
+    title: Le RGPD
+    kind: formule
+    body: |
+      Règlement européen appliqué depuis **2018** : droits d'**accès**, de **rectification**, d'**effacement**, d'**opposition**.
+  - id: la-cnil
+    title: La CNIL
+    kind: formule
+    body: |
+      Elle contrôle et sanctionne.
+  - id: l-age
+    title: L'âge
+    kind: notion
+    body: |
+      En France, avant **15 ans**, l'accord des parents est requis pour certains traitements de données.
+  - id: en-ligne
+    title: En ligne
+    kind: notion
+    body: |
+      Les lois s'appliquent : injure, menace, **cyberharcèlement** sont punis. Numéro d'aide : **3018**.
+  - id: des-enjeux
+    title: Des enjeux
+    kind: notion
+    body: |
+      Surveillance, algorithmes, désinformation.
+questions:
+  - id: emc2de.le-numerique-et-les-libertes.q1
+    type: mcq
+    origin: redige
+    prompt: Quel droit permet de demander la suppression de ses données ?
+    choices:
+      - Le droit à l'effacement
+      - Le droit d'auteur
+      - Le droit de grève
+    answer: 0
+    explanation: Parfois appelé droit à l'oubli.
+  - id: emc2de.le-numerique-et-les-libertes.q2
+    type: mcq
+    origin: redige
+    prompt: Quel numéro aide les victimes de cyberharcèlement ?
+    choices:
+      - 17 seulement
+      - "3018"
+      - "36"
+    answer: 1
+    explanation: Gratuit et confidentiel.
+  - id: emc2de.le-numerique-et-les-libertes.q3
+    type: mcq
+    origin: redige
+    prompt: En quelle année le RGPD s'applique-t-il ?
+    choices:
+      - "1978"
+      - "2005"
+      - "2018"
+    answer: 2
+    explanation: La loi Informatique et Libertés date, elle, de 1978.
+  - id: emc2de.le-numerique-et-les-libertes.q4
+    type: tf
+    origin: redige
+    prompt: Publier la photo d'une personne sans son accord peut porter atteinte à ses droits.
+    answer: true
+    explanation: Droit à l'image et vie privée.
+  - id: emc2de.le-numerique-et-les-libertes.q5
+    type: tf
+    origin: redige
+    prompt: Sur internet, la loi ne s'applique pas.
+    answer: false
+    explanation: Elle s'y applique.
+exercises:
+  - id: emc2de.le-numerique-et-les-libertes.ex1
+    title: Mes droits
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Voir les données détenues sur moi
+            right: Accès
+          - left: Corriger une erreur
+            right: Rectification
+          - left: Faire supprimer
+            right: Effacement
+          - left: Refuser la prospection
+            right: Opposition
+    solution: |
+      Quatre droits à connaître.

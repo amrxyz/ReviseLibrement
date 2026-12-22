@@ -1,0 +1,110 @@
+id: espagnol1re.le-subjonctif-imparfait
+subject: espagnol1re
+title: Le subjonctif imparfait
+abstract: Former et employer les formes en -ra et -se.
+order: 3
+part: Chapitre 3
+objectives:
+  - Construire le subjonctif imparfait.
+sections:
+  - id: formation
+    title: Formation
+    kind: formule
+    body: |
+      3e personne du pluriel du prétérit, sans **-ron**, plus **-ra, -ras, -ra, -ramos, -rais, -ran** (ou **-se**…).
+  - id: exemples
+    title: Exemples
+    kind: formule
+    body: |
+      *hablaron → hablara* ; *comieron → comiera* ; *hicieron → hiciera* ; *fueron → fuera* ; *pudieron → pudiera*.
+  - id: l-accent
+    title: L'accent
+    kind: piege
+    body: |
+      À la 1re personne du pluriel : *habláramos, tuviéramos*.
+  - id: les-emplois
+    title: Les emplois
+    kind: formule
+    body: |
+      Après un verbe principal au passé ou au conditionnel ; après *como si* ; dans l'hypothèse avec *si*.
+  - id: la-politesse
+    title: La politesse
+    kind: notion
+    body: |
+      *Quisiera un café.*
+questions:
+  - id: espagnol1re.le-subjonctif-imparfait.q1
+    type: mcq
+    origin: redige
+    prompt: "Subjonctif imparfait de « hacer » (yo) :"
+    choices:
+      - haciera
+      - hizo
+      - hiciera
+    answer: 2
+    explanation: De « hicieron ».
+  - id: espagnol1re.le-subjonctif-imparfait.q2
+    type: mcq
+    origin: redige
+    prompt: Era necesario que nosotros ___. (salir)
+    choices:
+      - saliéramos
+      - salimos
+      - salgamos
+    answer: 0
+    explanation: Principale au passé.
+  - id: espagnol1re.le-subjonctif-imparfait.q3
+    type: mcq
+    origin: redige
+    prompt: « Quisiera » exprime souvent…
+    choices:
+      - un ordre brutal
+      - une demande polie
+      - un passé terminé
+    answer: 1
+    explanation: Je voudrais.
+  - id: espagnol1re.le-subjonctif-imparfait.q4
+    type: tf
+    origin: redige
+    prompt: « Hablase » et « hablara » sont deux formes du même temps.
+    answer: true
+    explanation: Interchangeables dans la plupart des cas.
+  - id: espagnol1re.le-subjonctif-imparfait.q5
+    type: mcq
+    origin: redige
+    prompt: "Subjonctif imparfait de « ir » et « ser » (él) :"
+    choices:
+      - fuera
+      - iera
+      - sería
+    answer: 0
+    explanation: Formes identiques.
+exercises:
+  - id: espagnol1re.le-subjonctif-imparfait.ex1
+    title: Former
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète à la 1re personne du singulier.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          tener → {{1}}
+          decir → {{2}}
+          poder → {{3}}
+        blanks:
+          - answers:
+              - tuviera
+              - tuviese
+          - answers:
+              - dijera
+              - dijese
+          - answers:
+              - pudiera
+              - pudiese
+    solution: |
+      De « tuvieron », « dijeron », « pudieron ».

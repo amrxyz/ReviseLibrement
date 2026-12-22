@@ -1,0 +1,16 @@
+id: physique3e
+name: Physique-chimie 3e
+short: Physique-chimie 3e
+code: PC3
+level: 3e
+order: 308
+color: "#d08a3c"
+summary: "Préparer le brevet : atomes, ions, énergie et mouvement."
+topics:
+  - Atomes et ions
+  - Acides et bases
+  - La puissance et l'énergie électriques
+  - L'énergie cinétique
+  - La gravitation et le poids
+  - Les signaux lumineux et sonores
+  - L'Univers

@@ -1,0 +1,95 @@
+id: histgeo4e.bourgeoisies-marchandes-negoces-et-traites
+subject: histgeo4e
+title: Bourgeoisies marchandes, négoces et traites négrières
+abstract: Le grand commerce atlantique au XVIIIe siècle.
+order: 2
+part: Chapitre 2
+objectives:
+  - Décrire le commerce triangulaire et ses conséquences.
+sections:
+  - id: l-essor-des-ports
+    title: L'essor des ports
+    kind: notion
+    body: |
+      En France, **Nantes**, **Bordeaux**, **La Rochelle** et **Le Havre** s'enrichissent. Des négociants forment une **bourgeoisie** puissante.
+  - id: le-commerce-triangulaire
+    title: Le commerce triangulaire
+    kind: notion
+    body: |
+      Des navires partent d'Europe vers l'Afrique, où l'on échange des marchandises contre des captifs ; ils les déportent vers les Amériques ; ils reviennent chargés de sucre, café, coton.
+  - id: la-traite-et-l-esclavage
+    title: La traite et l'esclavage
+    kind: notion
+    body: |
+      Environ **12 millions** d'Africains sont déportés à travers l'Atlantique entre le XVIe et le XIXe siècle. Le **Code noir** (1685) encadre l'esclavage dans les colonies françaises.
+  - id: resistances-et-abolitions
+    title: Résistances et abolitions
+    kind: notion
+    body: |
+      Révoltes (Saint-Domingue, 1791) ; abolition en **1794**, rétablissement en 1802, abolition définitive en **1848** (Victor Schœlcher). Depuis 2001, la loi française reconnaît la traite et l'esclavage comme **crime contre l'humanité**.
+questions:
+  - id: histgeo4e.bourgeoisies-marchandes-negoces-et-traites.q1
+    type: mcq
+    origin: redige
+    prompt: Quel port français est le premier port négrier ?
+    choices:
+      - Nantes
+      - Marseille
+      - Strasbourg
+    answer: 0
+    explanation: Loin devant les autres.
+  - id: histgeo4e.bourgeoisies-marchandes-negoces-et-traites.q2
+    type: mcq
+    origin: redige
+    prompt: Quand l'esclavage est-il définitivement aboli dans les colonies françaises ?
+    choices:
+      - "1789"
+      - "1848"
+      - "1905"
+    answer: 1
+    explanation: Sous la Deuxième République.
+  - id: histgeo4e.bourgeoisies-marchandes-negoces-et-traites.q3
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que le Code noir ?
+    choices:
+      - Un journal
+      - Un traité de paix
+      - Un texte réglant l'esclavage dans les colonies
+    answer: 2
+    explanation: Promulgué en 1685.
+  - id: histgeo4e.bourgeoisies-marchandes-negoces-et-traites.q4
+    type: tf
+    origin: redige
+    prompt: L'esclavage a été aboli une première fois en 1794.
+    answer: true
+    explanation: Puis rétabli en 1802.
+  - id: histgeo4e.bourgeoisies-marchandes-negoces-et-traites.q5
+    type: mcq
+    origin: redige
+    prompt: Que rapportent les navires des Amériques ?
+    choices:
+      - De la soie chinoise
+      - Du sucre, du café, du coton
+      - Des voitures
+    answer: 1
+    explanation: Des produits des plantations.
+exercises:
+  - id: histgeo4e.bourgeoisies-marchandes-negoces-et-traites.ex1
+    title: Le trajet
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets les étapes du commerce triangulaire dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Départ d'un port européen avec des marchandises
+          - Échange contre des captifs sur les côtes d'Afrique
+          - Traversée de l'Atlantique et vente aux Amériques
+          - Retour en Europe avec les produits des plantations
+    solution: |
+      Europe, Afrique, Amériques, Europe.

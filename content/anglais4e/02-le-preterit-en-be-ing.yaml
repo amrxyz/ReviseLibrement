@@ -1,0 +1,107 @@
+id: anglais4e.le-preterit-en-be-ing
+subject: anglais4e
+title: Le prétérit en be + -ing
+abstract: Une action en cours à un moment du passé.
+order: 2
+part: Chapitre 2
+objectives:
+  - Former et employer le prétérit en be + -ing.
+sections:
+  - id: la-forme
+    title: La forme
+    kind: formule
+    body: |
+      **was / were + verbe-ing** : *I was reading. They were playing.*
+  - id: l-emploi
+    title: L'emploi
+    kind: notion
+    body: |
+      Une action **en train** de se dérouler dans le passé : *At eight, I was having breakfast.*
+  - id: interrompre
+    title: Interrompre
+    kind: formule
+    body: |
+      *I was sleeping **when** the phone rang.* (action longue en be + -ing, action brève au prétérit simple)
+  - id: while
+    title: While
+    kind: formule
+    body: |
+      *While she was cooking, he was setting the table.*
+  - id: negation-et-question
+    title: Négation et question
+    kind: formule
+    body: |
+      *He wasn't listening. Were you working?*
+questions:
+  - id: anglais4e.le-preterit-en-be-ing.q1
+    type: mcq
+    origin: redige
+    prompt: I ___ TV when you called.
+    choices:
+      - watched always
+      - was watching
+      - am watching
+    answer: 1
+    explanation: Action en cours interrompue.
+  - id: anglais4e.le-preterit-en-be-ing.q2
+    type: mcq
+    origin: redige
+    prompt: They ___ in the garden at noon.
+    choices:
+      - was playing
+      - are play
+      - were playing
+    answer: 2
+    explanation: Sujet pluriel.
+  - id: anglais4e.le-preterit-en-be-ing.q3
+    type: mcq
+    origin: redige
+    prompt: While I was walking, I ___ a fox.
+    choices:
+      - saw
+      - was seeing
+      - see
+    answer: 0
+    explanation: "Action brève : prétérit simple."
+  - id: anglais4e.le-preterit-en-be-ing.q4
+    type: tf
+    origin: redige
+    prompt: « She were reading » est correct.
+    answer: false
+    explanation: She was reading.
+  - id: anglais4e.le-preterit-en-be-ing.q5
+    type: mcq
+    origin: redige
+    prompt: "« Que faisais-tu ? » :"
+    choices:
+      - What did you did?
+      - What you were doing?
+      - What were you doing?
+    answer: 2
+    explanation: Auxiliaire avant le sujet.
+exercises:
+  - id: anglais4e.le-preterit-en-be-ing.ex1
+    title: L'interruption
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          I {{1}} (do) my homework when the lights went out.
+          We {{2}} (have) dinner at seven.
+          He fell while he {{3}} (run).
+        blanks:
+          - answers:
+              - was doing
+          - answers:
+              - were having
+          - answers:
+              - was running
+    solution: |
+      was doing, were having, was running.

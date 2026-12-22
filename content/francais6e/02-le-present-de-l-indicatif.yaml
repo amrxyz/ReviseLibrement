@@ -1,0 +1,110 @@
+id: francais6e.le-present-de-l-indicatif
+subject: francais6e
+title: Le présent de l'indicatif
+abstract: Les terminaisons des trois groupes et les verbes irréguliers les plus fréquents.
+order: 2
+part: Chapitre 2
+objectives:
+  - Conjuguer un verbe au présent.
+sections:
+  - id: les-terminaisons
+    title: Les terminaisons
+    kind: formule
+    body: |
+      - **1er groupe** (infinitif en -er, sauf aller) : -e, -es, -e, -ons, -ez, -ent.
+      - **2e groupe** (-ir, participe présent en -issant) : -is, -is, -it, -issons, -issez, -issent.
+      - **3e groupe** : le plus souvent -s, -s, -t (ou -d), -ons, -ez, -ent. Les verbes *pouvoir* et *vouloir* prennent -x, -x, -t.
+  - id: etre-avoir-aller
+    title: Être, avoir, aller
+    kind: notion
+    body: |
+      - être : je suis, tu es, il est, nous sommes, vous êtes, ils sont.
+      - avoir : j'ai, tu as, il a, nous avons, vous avez, ils ont.
+      - aller : je vais, tu vas, il va, nous allons, vous allez, ils vont.
+  - id: les-pieges-frequents
+    title: Les pièges fréquents
+    kind: piege
+    body: |
+      On écrit *nous mangeons* (le e garde le son [j]), *nous lançons* (cédille), *vous dites*, *vous faites*.
+questions:
+  - id: francais6e.le-present-de-l-indicatif.q1
+    type: mcq
+    origin: redige
+    prompt: "Complète : « Tu ___ ton exercice. »"
+    choices:
+      - finis
+      - finit
+      - fini
+    answer: 0
+    explanation: "Finir est du 2e groupe : tu finis."
+  - id: francais6e.le-present-de-l-indicatif.q2
+    type: mcq
+    origin: redige
+    prompt: "Complète : « Nous ___ à table. »"
+    choices:
+      - mangons
+      - mangeons
+      - mangeont
+    answer: 1
+    explanation: On garde le e devant o pour conserver le son [j].
+  - id: francais6e.le-present-de-l-indicatif.q3
+    type: tf
+    origin: redige
+    prompt: « Vous faisez » est correct.
+    answer: false
+    explanation: On écrit « vous faites ».
+  - id: francais6e.le-present-de-l-indicatif.q4
+    type: mcq
+    origin: redige
+    prompt: "Complète : « Ils ___ partir. »"
+    choices:
+      - veulent
+      - veuxent
+      - voulent
+    answer: 0
+    explanation: "Vouloir : ils veulent."
+exercises:
+  - id: francais6e.le-present-de-l-indicatif.ex1
+    title: Conjugue au présent
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Choisis la bonne forme.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les phrases.
+        language: phrase
+        code: |
+          Je {{1}} dans la chorale.
+          Tu {{2}} le bus.
+          Elle {{3}} vite.
+          Vous {{4}} la vérité.
+        blanks:
+          - answers:
+              - chante
+            options:
+              - chante
+              - chantes
+              - chantent
+          - answers:
+              - prends
+            options:
+              - prend
+              - prends
+              - prent
+          - answers:
+              - grandit
+            options:
+              - grandis
+              - grandit
+              - grandie
+          - answers:
+              - dites
+            options:
+              - disez
+              - dites
+              - dite
+    solution: |
+      Je chante, tu prends, elle grandit, vous dites.

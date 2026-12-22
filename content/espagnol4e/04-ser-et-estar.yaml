@@ -1,0 +1,106 @@
+id: espagnol4e.ser-et-estar
+subject: espagnol4e
+title: Ser et estar
+abstract: Les emplois à bien distinguer.
+order: 4
+part: Chapitre 4
+objectives:
+  - Choisir ser ou estar, y compris quand le sens change.
+sections:
+  - id: ser
+    title: Ser
+    kind: formule
+    body: |
+      Identité, origine, métier, matière, **heure et date**, lieu d'un **événement** (*La fiesta es en mi casa*).
+  - id: estar
+    title: Estar
+    kind: formule
+    body: |
+      Lieu d'une personne ou d'une chose, état, et **estar + gérondif** (*estoy comiendo*).
+  - id: le-sens-change
+    title: Le sens change
+    kind: piege
+    body: |
+      *ser listo* (intelligent) / *estar listo* (prêt). *ser aburrido* (ennuyeux) / *estar aburrido* (s'ennuyer).
+questions:
+  - id: espagnol4e.ser-et-estar.q1
+    type: mcq
+    origin: redige
+    prompt: La reunión ___ en el aula 3.
+    choices:
+      - es
+      - está
+      - estamos
+    answer: 0
+    explanation: "Un événement : ser."
+  - id: espagnol4e.ser-et-estar.q2
+    type: mcq
+    origin: redige
+    prompt: ¿___ listos para salir? (vous, prêts)
+    choices:
+      - Sois
+      - Estáis
+      - Son siempre
+    answer: 1
+    explanation: "Estar listo : être prêt."
+  - id: espagnol4e.ser-et-estar.q3
+    type: mcq
+    origin: redige
+    prompt: Este libro ___ muy aburrido. (ennuyeux)
+    choices:
+      - está
+      - hay
+      - es
+    answer: 2
+    explanation: Caractéristique.
+  - id: espagnol4e.ser-et-estar.q4
+    type: tf
+    origin: redige
+    prompt: « Estoy estudiando » exprime une action en cours.
+    answer: true
+    explanation: Estar + gérondif.
+  - id: espagnol4e.ser-et-estar.q5
+    type: mcq
+    origin: redige
+    prompt: Hoy ___ lunes.
+    choices:
+      - está
+      - es
+      - hay
+    answer: 1
+    explanation: La date avec ser.
+exercises:
+  - id: espagnol4e.ser-et-estar.ex1
+    title: Ser ou estar
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Las llaves {{1}} en la mesa.
+          Mi padre {{2}} ingeniero.
+          El concierto {{3}} en el parque.
+        blanks:
+          - answers:
+              - están
+            options:
+              - están
+              - son
+          - answers:
+              - es
+            options:
+              - es
+              - está
+          - answers:
+              - es
+            options:
+              - es
+              - está
+    solution: |
+      están (lieu d'une chose), es (métier), es (événement).

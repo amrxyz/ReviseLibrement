@@ -1,0 +1,76 @@
+id: physique2de.la-quantite-de-matiere
+subject: physique2de
+title: La quantité de matière
+abstract: La mole et la concentration.
+order: 3
+part: Chapitre 3
+objectives:
+  - Calculer une quantité de matière.
+sections:
+  - id: la-mole
+    title: La mole
+    kind: formule
+    body: |
+      Une mole contient $N_A \approx 6{,}02 \times 10^{23}$ entités.
+
+      $$n = \dfrac{N}{N_A}$$
+  - id: masse-et-concentration
+    title: Masse et concentration
+    kind: formule
+    body: |
+      $n = \dfrac{m}{M}$ ($m$ en g, $M$ en g/mol). Concentration en masse : $C_m = \dfrac{m}{V}$ en g/L.
+  - id: les-unites
+    title: Les unités
+    kind: piege
+    body: |
+      Convertir les volumes en litres avant de calculer.
+questions:
+  - id: physique2de.la-quantite-de-matiere.q1
+    type: numeric
+    origin: redige
+    prompt: Combien de moles dans 36 g d'eau (M = 18 g/mol) ?
+    answer: 2
+    unit: mol
+    explanation: 36 / 18 = 2.
+  - id: physique2de.la-quantite-de-matiere.q2
+    type: mcq
+    origin: redige
+    prompt: La concentration en masse s'exprime en…
+    choices:
+      - g/L
+      - mol
+      - g
+    answer: 0
+    explanation: Masse par volume.
+  - id: physique2de.la-quantite-de-matiere.q3
+    type: tf
+    origin: redige
+    prompt: Une mole contient environ 6,02 × 10²³ entités.
+    answer: true
+    explanation: C'est la constante d'Avogadro.
+exercises:
+  - id: physique2de.la-quantite-de-matiere.ex1
+    title: L'eau sucrée
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: On dissout 17,1 g de saccharose (M = 342 g/mol) dans de l'eau pour obtenir 500 mL de solution.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          n = {{1}} mol
+          concentration en masse = {{2}} g/L
+        blanks:
+          - answers:
+              - 0,05
+              - 0,050
+              - "0.05"
+          - answers:
+              - 34,2
+              - "34.2"
+    solution: |
+      $n = 17{,}1 / 342 = 0{,}050$ mol ; $C_m = 17{,}1 / 0{,}500 = 34{,}2$ g/L.

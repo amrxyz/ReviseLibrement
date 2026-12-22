@@ -1,0 +1,79 @@
+id: svt2de.l-organisation-du-vivant-et
+subject: svt2de
+title: L'organisation du vivant et la cellule
+abstract: La cellule, unité de base des êtres vivants.
+order: 1
+part: Chapitre 1
+objectives:
+  - Comparer les types de cellules.
+sections:
+  - id: la-cellule
+    title: La cellule
+    kind: notion
+    body: |
+      Tous les êtres vivants sont faits d'une ou plusieurs **cellules**, limitées par une membrane et contenant de l'ADN.
+  - id: deux-grandes-organisations
+    title: Deux grandes organisations
+    kind: notion
+    body: |
+      **Eucaryotes** : noyau et organites (animaux, végétaux, champignons). **Procaryotes** : pas de noyau (bactéries).
+  - id: cellule-vegetale
+    title: Cellule végétale
+    kind: notion
+    body: |
+      Elle possède en plus une **paroi**, une grande vacuole et, dans les parties vertes, des **chloroplastes**.
+  - id: specialisation
+    title: Spécialisation
+    kind: notion
+    body: |
+      Les cellules d'un organisme ont le même ADN mais n'expriment pas les mêmes gènes.
+questions:
+  - id: svt2de.l-organisation-du-vivant-et.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle cellule n'a pas de noyau ?
+    choices:
+      - Une bactérie
+      - Une cellule de feuille
+      - Un neurone
+    answer: 0
+    explanation: C'est un procaryote.
+  - id: svt2de.l-organisation-du-vivant-et.q2
+    type: mcq
+    origin: redige
+    prompt: Où a lieu la photosynthèse ?
+    choices:
+      - Dans le noyau
+      - Dans les chloroplastes
+      - Dans la paroi
+    answer: 1
+    explanation: Ils contiennent la chlorophylle.
+  - id: svt2de.l-organisation-du-vivant-et.q3
+    type: tf
+    origin: redige
+    prompt: Toutes les cellules d'un individu ont en principe le même ADN.
+    answer: true
+    explanation: Leur différence vient des gènes exprimés.
+exercises:
+  - id: svt2de.l-organisation-du-vivant-et.ex1
+    title: Animale, végétale ou les deux ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Membrane plasmique
+            right: Les deux
+          - left: Paroi
+            right: Végétale seulement
+          - left: Chloroplaste
+            right: Végétale seulement
+          - left: Noyau
+            right: Les deux
+    solution: |
+      Membrane et noyau : les deux ; paroi et chloroplastes : végétale.

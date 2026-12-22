@@ -1,0 +1,80 @@
+id: francais3e.les-figures-de-style
+subject: francais3e
+title: Les figures de style
+abstract: Reconnaître les figures les plus fréquentes et dire leur effet.
+order: 1
+part: Chapitre 1
+objectives:
+  - Identifier une figure de style.
+sections:
+  - id: les-images
+    title: Les images
+    kind: notion
+    body: |
+      - **Comparaison** : avec un outil (comme, tel). *Fort comme un lion.*
+      - **Métaphore** : sans outil. *Cet homme est un lion.*
+      - **Personnification** : un objet ou un animal prend des traits humains. *Le vent gémit.*
+  - id: insistance-et-opposition
+    title: Insistance et opposition
+    kind: notion
+    body: |
+      - **Hyperbole** : exagération. *Je meurs de faim.*
+      - **Anaphore** : répétition en début de vers ou de phrase.
+      - **Antithèse** : deux idées opposées rapprochées.
+  - id: au-brevet
+    title: Au brevet
+    kind: methode
+    body: |
+      Nommer la figure, citer le texte, puis **expliquer l'effet**.
+questions:
+  - id: francais3e.les-figures-de-style.q1
+    type: mcq
+    origin: redige
+    prompt: « La mer était un miroir. »
+    choices:
+      - Comparaison
+      - Métaphore
+      - Anaphore
+    answer: 1
+    explanation: Pas d'outil de comparaison.
+  - id: francais3e.les-figures-de-style.q2
+    type: mcq
+    origin: redige
+    prompt: « Je te l'ai dit mille fois ! »
+    choices:
+      - Antithèse
+      - Personnification
+      - Hyperbole
+    answer: 2
+    explanation: Exagération.
+  - id: francais3e.les-figures-de-style.q3
+    type: mcq
+    origin: redige
+    prompt: « Les arbres frissonnaient de peur. »
+    choices:
+      - Personnification
+      - Anaphore
+      - Comparaison
+    answer: 0
+    explanation: Des arbres éprouvent un sentiment humain.
+exercises:
+  - id: francais3e.les-figures-de-style.ex1
+    title: Associe les figures
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Trouve la figure de chaque exemple.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Il est rusé comme un renard.
+            right: Comparaison
+          - left: C'est une nuit claire et pourtant si sombre.
+            right: Antithèse
+          - left: Partir, c'est mourir ; partir, c'est renaître.
+            right: Anaphore
+    solution: |
+      « comme » : comparaison ; claire et sombre : antithèse ; « partir » répété : anaphore.

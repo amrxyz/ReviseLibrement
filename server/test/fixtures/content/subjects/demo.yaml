@@ -1,0 +1,12 @@
+id: demo
+name: "Matière de test"
+short: "Démo"
+code: DEM
+color: "#4477aa"
+coef: 3
+threshold: 6
+control: ET
+exam: E
+sourceDir: "demo"
+summary: "Fixture des tests automatiques."
+level: "3e"

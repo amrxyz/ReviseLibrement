@@ -1,0 +1,95 @@
+id: svt5e.la-reproduction-des-etres-vivants
+subject: svt5e
+title: La reproduction des êtres vivants
+abstract: Sexuée ou non, chez les animaux et les plantes.
+order: 4
+part: Chapitre 4
+objectives:
+  - Distinguer les modes de reproduction.
+sections:
+  - id: la-reproduction-sexuee
+    title: La reproduction sexuée
+    kind: notion
+    body: |
+      Elle unit un **gamète mâle** et un **gamète femelle** (fécondation). Le résultat est une **cellule-œuf**. La descendance ressemble aux parents sans être identique.
+  - id: la-fecondation
+    title: La fécondation
+    kind: notion
+    body: |
+      **Interne** (dans le corps de la femelle : mammifères, oiseaux) ou **externe** (dans l'eau : beaucoup de poissons et d'amphibiens).
+  - id: le-developpement
+    title: Le développement
+    kind: notion
+    body: |
+      **Ovipare** (dans un œuf hors du corps) ou **vivipare** (dans le corps de la mère).
+  - id: sans-partenaire
+    title: Sans partenaire
+    kind: notion
+    body: |
+      La reproduction **asexuée** donne des individus identiques : bouturage, stolons du fraisier.
+questions:
+  - id: svt5e.la-reproduction-des-etres-vivants.q1
+    type: mcq
+    origin: redige
+    prompt: La fécondation unit…
+    choices:
+      - deux organes
+      - deux graines
+      - deux gamètes
+    answer: 2
+    explanation: Un mâle et un femelle.
+  - id: svt5e.la-reproduction-des-etres-vivants.q2
+    type: mcq
+    origin: redige
+    prompt: Un animal ovipare…
+    choices:
+      - pond des œufs
+      - allaite forcément
+      - n'a pas de petits
+    answer: 0
+    explanation: Comme la poule.
+  - id: svt5e.la-reproduction-des-etres-vivants.q3
+    type: mcq
+    origin: redige
+    prompt: Le bouturage d'une plante est une reproduction…
+    choices:
+      - sexuée
+      - asexuée
+      - externe
+    answer: 1
+    explanation: Sans gamètes.
+  - id: svt5e.la-reproduction-des-etres-vivants.q4
+    type: tf
+    origin: redige
+    prompt: La reproduction sexuée donne des descendants identiques entre eux.
+    answer: false
+    explanation: Elle crée de la diversité.
+  - id: svt5e.la-reproduction-des-etres-vivants.q5
+    type: tf
+    origin: redige
+    prompt: La fécondation de la grenouille a lieu dans l'eau.
+    answer: true
+    explanation: Elle est externe.
+exercises:
+  - id: svt5e.la-reproduction-des-etres-vivants.ex1
+    title: Classer
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Poule
+            right: Ovipare à fécondation interne
+          - left: Chat
+            right: Vivipare
+          - left: Truite
+            right: Fécondation externe
+          - left: Fraisier à stolons
+            right: Reproduction asexuée
+    solution: |
+      Plusieurs stratégies assurent la descendance.

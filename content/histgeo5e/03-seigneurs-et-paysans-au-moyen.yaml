@@ -1,0 +1,74 @@
+id: histgeo5e.seigneurs-et-paysans-au-moyen
+subject: histgeo5e
+title: Seigneurs et paysans au Moyen Âge
+abstract: "La seigneurie : qui possède la terre, qui la travaille, et à quelles conditions."
+order: 3
+part: Chapitre 3
+objectives:
+  - Décrire une seigneurie.
+sections:
+  - id: la-seigneurie
+    title: La seigneurie
+    kind: notion
+    body: |
+      La **seigneurie** est le territoire dominé par un seigneur (laïc ou religieux). Elle comprend la **réserve**, exploitée pour le seigneur, et les **tenures**, confiées aux paysans.
+  - id: les-obligations-des-paysans
+    title: Les obligations des paysans
+    kind: notion
+    body: |
+      Ils paient des **redevances** (comme le cens), doivent des **corvées** (travaux gratuits) et paient pour utiliser le four, le moulin ou le pressoir : les **banalités**. L'Église perçoit la **dîme**.
+  - id: des-progres-agricoles
+    title: Des progrès agricoles
+    kind: notion
+    body: |
+      Entre le XIe et le XIIIe siècle, les **défrichements**, la charrue et l'assolement triennal augmentent les récoltes et la population.
+questions:
+  - id: histgeo5e.seigneurs-et-paysans-au-moyen.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une corvée ?
+    choices:
+      - Un impôt payé à l'Église
+      - Un champ du paysan
+      - Un travail gratuit dû au seigneur
+    answer: 2
+    explanation: C'est du travail obligatoire.
+  - id: histgeo5e.seigneurs-et-paysans-au-moyen.q2
+    type: mcq
+    origin: redige
+    prompt: Qui perçoit la dîme ?
+    choices:
+      - L'Église
+      - Le roi seul
+      - Les paysans
+    answer: 0
+    explanation: Environ un dixième des récoltes revient à l'Église.
+  - id: histgeo5e.seigneurs-et-paysans-au-moyen.q3
+    type: tf
+    origin: redige
+    prompt: Les tenures sont les terres que le seigneur exploite pour lui.
+    answer: false
+    explanation: C'est la réserve ; les tenures sont confiées aux paysans.
+exercises:
+  - id: histgeo5e.seigneurs-et-paysans-au-moyen.ex1
+    title: Le vocabulaire de la seigneurie
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque mot à sa définition.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Réserve
+            right: Terres exploitées pour le seigneur
+          - left: Tenure
+            right: Terre confiée à un paysan
+          - left: Banalités
+            right: Taxes pour le four ou le moulin
+          - left: Dîme
+            right: Part des récoltes pour l'Église
+    solution: |
+      Réserve, tenure, banalités et dîme : les quatre mots à connaître.

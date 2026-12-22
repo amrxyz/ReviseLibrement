@@ -1,0 +1,96 @@
+id: histgeo5e.l-affirmation-de-l-etat
+subject: histgeo5e
+title: L'affirmation de l'État monarchique
+abstract: Les rois de France renforcent leur pouvoir.
+order: 5
+part: Chapitre 5
+objectives:
+  - Montrer comment le roi impose son autorité.
+sections:
+  - id: les-capetiens
+    title: Les Capétiens
+    kind: notion
+    body: |
+      **Hugues Capet** devient roi en **987**. Ses successeurs agrandissent le domaine royal.
+  - id: des-rois-forts
+    title: Des rois forts
+    kind: notion
+    body: |
+      **Philippe Auguste** remporte la bataille de **Bouvines** (1214). **Louis IX** (Saint Louis) renforce la justice royale.
+  - id: la-guerre-de-cent-ans
+    title: La guerre de Cent Ans
+    kind: notion
+    body: |
+      De **1337 à 1453**, elle oppose les rois de France et d'Angleterre. **Jeanne d'Arc** délivre Orléans en **1429** et fait sacrer **Charles VII** à Reims. Elle est brûlée à Rouen en **1431**.
+  - id: les-outils-de-l-etat
+    title: Les outils de l'État
+    kind: notion
+    body: |
+      Impôt permanent, armée permanente, officiers du roi.
+questions:
+  - id: histgeo5e.l-affirmation-de-l-etat.q1
+    type: mcq
+    origin: redige
+    prompt: Qui devient roi en 987 ?
+    choices:
+      - Charlemagne
+      - Hugues Capet
+      - Louis XIV
+    answer: 1
+    explanation: Début de la dynastie capétienne.
+  - id: histgeo5e.l-affirmation-de-l-etat.q2
+    type: mcq
+    origin: redige
+    prompt: Où les rois de France sont-ils sacrés ?
+    choices:
+      - À Orléans
+      - À Rouen
+      - À Reims
+    answer: 2
+    explanation: Dans la cathédrale.
+  - id: histgeo5e.l-affirmation-de-l-etat.q3
+    type: mcq
+    origin: redige
+    prompt: Qui délivre Orléans en 1429 ?
+    choices:
+      - Jeanne d'Arc
+      - Aliénor d'Aquitaine
+      - Blanche de Castille
+    answer: 0
+    explanation: Elle convainc ensuite d'aller à Reims.
+  - id: histgeo5e.l-affirmation-de-l-etat.q4
+    type: tf
+    origin: redige
+    prompt: La guerre de Cent Ans dure exactement cent ans de combats continus.
+    answer: false
+    explanation: Elle s'étale de 1337 à 1453, avec des trêves.
+  - id: histgeo5e.l-affirmation-de-l-etat.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle bataille Philippe Auguste gagne-t-il en 1214 ?
+    choices:
+      - Azincourt
+      - Marignan
+      - Bouvines
+    answer: 2
+    explanation: Une victoire qui renforce le roi.
+exercises:
+  - id: histgeo5e.l-affirmation-de-l-etat.ex1
+    title: La frise des rois
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Avènement d'Hugues Capet
+          - Bataille de Bouvines
+          - Début de la guerre de Cent Ans
+          - Délivrance d'Orléans
+          - Fin de la guerre de Cent Ans
+    solution: |
+      987, 1214, 1337, 1429, 1453.

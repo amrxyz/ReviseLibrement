@@ -1,0 +1,93 @@
+id: sciences6e.la-terre-dans-le-systeme
+subject: sciences6e
+title: La Terre dans le système solaire
+abstract: Planètes, jour, année et saisons.
+order: 7
+part: Chapitre 7
+objectives:
+  - Citer les planètes.
+  - Expliquer le jour et les saisons.
+sections:
+  - id: le-systeme-solaire
+    title: Le système solaire
+    kind: notion
+    body: |
+      Le **Soleil**, une étoile, et 8 planètes : **Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune**. La **Lune** est le satellite naturel de la Terre.
+  - id: la-rotation
+    title: La rotation
+    kind: notion
+    body: |
+      La Terre tourne sur elle-même en environ **24 heures** : c'est l'alternance du jour et de la nuit.
+  - id: la-revolution
+    title: La révolution
+    kind: notion
+    body: |
+      Elle tourne autour du Soleil en environ **365 jours et un quart**.
+  - id: les-saisons
+    title: Les saisons
+    kind: piege
+    body: |
+      Elles viennent de l'**inclinaison** de l'axe de la Terre, pas de la distance au Soleil.
+questions:
+  - id: sciences6e.la-terre-dans-le-systeme.q1
+    type: numeric
+    origin: redige
+    prompt: Combien y a-t-il de planètes dans le système solaire ?
+    answer: 8
+    explanation: Pluton est classée planète naine depuis 2006.
+  - id: sciences6e.la-terre-dans-le-systeme.q2
+    type: mcq
+    origin: redige
+    prompt: Quelle est la troisième planète à partir du Soleil ?
+    choices:
+      - Mars
+      - La Terre
+      - Vénus
+    answer: 1
+    explanation: Après Mercure et Vénus.
+  - id: sciences6e.la-terre-dans-le-systeme.q3
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qui explique le jour et la nuit ?
+    choices:
+      - La Lune qui s'allume
+      - La révolution autour du Soleil
+      - La rotation de la Terre sur elle-même
+    answer: 2
+    explanation: Un tour en 24 heures.
+  - id: sciences6e.la-terre-dans-le-systeme.q4
+    type: tf
+    origin: redige
+    prompt: Il fait plus chaud en été en France parce que la Terre est alors plus près du Soleil.
+    answer: false
+    explanation: La Terre est même un peu plus loin en juillet ; c'est l'inclinaison de l'axe.
+  - id: sciences6e.la-terre-dans-le-systeme.q5
+    type: mcq
+    origin: redige
+    prompt: La Lune est…
+    choices:
+      - une étoile
+      - un satellite naturel
+      - une planète
+    answer: 1
+    explanation: Elle tourne autour de la Terre.
+exercises:
+  - id: sciences6e.la-terre-dans-le-systeme.ex1
+    title: Les planètes dans l'ordre
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Range à partir du Soleil.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus proche au plus lointain.
+        items:
+          - Mercure
+          - Vénus
+          - Terre
+          - Mars
+          - Jupiter
+    solution: |
+      Mercure, Vénus, Terre, Mars, puis Jupiter.

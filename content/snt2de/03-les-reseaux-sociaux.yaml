@@ -1,0 +1,100 @@
+id: snt2de.les-reseaux-sociaux
+subject: snt2de
+title: Les réseaux sociaux
+abstract: Graphes, algorithmes et usages.
+order: 3
+part: Chapitre 3
+objectives:
+  - Modéliser un réseau par un graphe.
+sections:
+  - id: le-graphe
+    title: Le graphe
+    kind: formule
+    body: |
+      Des **sommets** (les personnes) reliés par des **arêtes** (les liens).
+  - id: mesures
+    title: Mesures
+    kind: formule
+    body: |
+      **Degré** (nombre de liens), **distance** (plus court chemin), **diamètre** (plus grande distance).
+  - id: le-petit-monde
+    title: Le petit monde
+    kind: notion
+    body: |
+      Dans de grands réseaux, peu d'intermédiaires séparent deux personnes.
+  - id: les-algorithmes
+    title: Les algorithmes
+    kind: notion
+    body: |
+      Ils recommandent des contenus ; ils peuvent enfermer dans des bulles.
+  - id: les-droits
+    title: Les droits
+    kind: notion
+    body: |
+      Données personnelles, identité numérique, **cyberharcèlement** (3018).
+questions:
+  - id: snt2de.les-reseaux-sociaux.q1
+    type: mcq
+    origin: redige
+    prompt: Dans un graphe d'amitiés, une personne est représentée par…
+    choices:
+      - une arête
+      - un sommet
+      - un diamètre
+    answer: 1
+    explanation: Les liens sont les arêtes.
+  - id: snt2de.les-reseaux-sociaux.q2
+    type: mcq
+    origin: redige
+    prompt: Le degré d'un sommet est…
+    choices:
+      - sa température
+      - sa distance au centre
+      - le nombre de ses liens
+    answer: 2
+    explanation: Le nombre de voisins.
+  - id: snt2de.les-reseaux-sociaux.q3
+    type: mcq
+    origin: redige
+    prompt: Le diamètre d'un graphe est…
+    choices:
+      - la plus grande des distances entre deux sommets
+      - le nombre de sommets
+      - le plus petit degré
+    answer: 0
+    explanation: Il mesure l'étendue du réseau.
+  - id: snt2de.les-reseaux-sociaux.q4
+    type: tf
+    origin: redige
+    prompt: Les algorithmes de recommandation influencent ce que l'on voit.
+    answer: true
+    explanation: Ils trient les contenus.
+  - id: snt2de.les-reseaux-sociaux.q5
+    type: tf
+    origin: redige
+    prompt: Un contenu supprimé disparaît forcément de partout.
+    answer: false
+    explanation: Il a pu être copié.
+exercises:
+  - id: snt2de.les-reseaux-sociaux.ex1
+    title: Un petit réseau
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Ana est liée à Bo, Cy et Dan. Bo est lié à Cy. Dan est lié à Eve.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Degré d'Ana : {{1}}
+          Distance entre Bo et Eve : {{2}}
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "3"
+    solution: |
+      Bo → Ana → Dan → Eve : trois liens.

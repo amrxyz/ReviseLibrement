@@ -1,0 +1,106 @@
+id: ensci1re.son-et-musique
+subject: ensci1re
+title: Son et musique
+abstract: Du signal sonore à l'audition et au numérique.
+order: 4
+part: Chapitre 4
+objectives:
+  - Relier fréquences, gammes et audition.
+sections:
+  - id: le-son
+    title: Le son
+    kind: formule
+    body: |
+      Une vibration ; un son musical périodique se décompose en un **fondamental** et des **harmoniques** de fréquences multiples.
+  - id: les-cordes
+    title: Les cordes
+    kind: formule
+    body: |
+      La fréquence augmente quand la corde est plus courte, plus tendue ou plus légère.
+  - id: les-intervalles
+    title: Les intervalles
+    kind: formule
+    body: |
+      Une **octave** correspond à un doublement de fréquence ; la **quinte** au rapport 3/2.
+  - id: la-gamme-temperee
+    title: La gamme tempérée
+    kind: notion
+    body: |
+      Douze demi-tons égaux, de rapport $2^{1/12}$.
+  - id: le-numerique
+    title: Le numérique
+    kind: formule
+    body: |
+      **Échantillonnage** et **quantification** ; puis compression.
+  - id: l-audition
+    title: L'audition
+    kind: notion
+    body: |
+      Les **cellules ciliées** de l'oreille interne ne se renouvellent pas.
+questions:
+  - id: ensci1re.son-et-musique.q1
+    type: numeric
+    origin: redige
+    prompt: Octave au-dessus de 220 Hz ?
+    answer: 440
+    unit: Hz
+    explanation: On double.
+  - id: ensci1re.son-et-musique.q2
+    type: mcq
+    origin: redige
+    prompt: Le fondamental d'un son est à 200 Hz. Un harmonique possible est…
+    choices:
+      - 600 Hz
+      - 350 Hz
+      - 90 Hz
+    answer: 0
+    explanation: Multiple entier.
+  - id: ensci1re.son-et-musique.q3
+    type: mcq
+    origin: redige
+    prompt: Raccourcir une corde tendue rend le son…
+    choices:
+      - plus grave
+      - plus aigu
+      - inaudible
+    answer: 1
+    explanation: La fréquence augmente.
+  - id: ensci1re.son-et-musique.q4
+    type: tf
+    origin: redige
+    prompt: Les cellules ciliées détruites se régénèrent chez l'être humain.
+    answer: false
+    explanation: La perte est irréversible.
+  - id: ensci1re.son-et-musique.q5
+    type: mcq
+    origin: redige
+    prompt: Mesurer un signal à intervalles réguliers, c'est…
+    choices:
+      - l'échantillonner
+      - le compresser
+      - l'amplifier
+    answer: 0
+    explanation: Première étape de la numérisation.
+exercises:
+  - id: ensci1re.son-et-musique.ex1
+    title: La quinte
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: On part d'une note à 440 Hz.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          La quinte au-dessus est à {{1}} Hz.
+          L'octave au-dessous est à {{2}} Hz.
+        blanks:
+          - answers:
+              - "660"
+          - answers:
+              - "220"
+    solution: |
+      $440 \times 3/2 = 660$ et $440 / 2 = 220$.

@@ -1,0 +1,71 @@
+id: ensci1re.une-longue-histoire-de-la
+subject: ensci1re
+title: Une longue histoire de la matière
+abstract: De la formation des noyaux à la radioactivité.
+order: 1
+part: Chapitre 1
+objectives:
+  - Utiliser la demi-vie.
+sections:
+  - id: les-elements
+    title: Les éléments
+    kind: notion
+    body: |
+      L'hydrogène et l'essentiel de l'hélium datent du début de l'Univers ; les éléments plus lourds sont produits surtout dans les **étoiles**.
+  - id: la-decroissance-radioactive
+    title: La décroissance radioactive
+    kind: formule
+    body: |
+      La **demi-vie** $T$ est la durée au bout de laquelle la moitié des noyaux radioactifs s'est désintégrée. Après $n$ demi-vies il en reste la fraction $\left(\dfrac12\right)^n$.
+  - id: datation
+    title: Datation
+    kind: notion
+    body: |
+      Le carbone 14 (demi-vie d'environ **5 730 ans**) permet de dater des restes d'êtres vivants de moins de 50 000 ans environ.
+questions:
+  - id: ensci1re.une-longue-histoire-de-la.q1
+    type: numeric
+    origin: redige
+    prompt: Quelle fraction reste après 2 demi-vies (en %) ?
+    answer: 25
+    unit: "%"
+    explanation: La moitié de la moitié.
+  - id: ensci1re.une-longue-histoire-de-la.q2
+    type: mcq
+    origin: redige
+    prompt: Où se forment surtout les éléments plus lourds que l'hélium ?
+    choices:
+      - Dans les étoiles
+      - Dans les océans
+      - Dans l'atmosphère
+    answer: 0
+    explanation: Par fusion nucléaire et explosions.
+  - id: ensci1re.une-longue-histoire-de-la.q3
+    type: tf
+    origin: redige
+    prompt: Le carbone 14 sert à dater des roches de plusieurs milliards d'années.
+    answer: false
+    explanation: Sa demi-vie est trop courte.
+exercises:
+  - id: ensci1re.une-longue-histoire-de-la.ex1
+    title: L'échantillon
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Un échantillon contient 800 noyaux radioactifs de demi-vie 10 ans.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Après 10 ans : {{1}} noyaux
+          Après 30 ans : {{2}} noyaux
+        blanks:
+          - answers:
+              - "400"
+          - answers:
+              - "100"
+    solution: |
+      $800 \times 1/2 = 400$ ; après trois demi-vies, $800/8 = 100$.

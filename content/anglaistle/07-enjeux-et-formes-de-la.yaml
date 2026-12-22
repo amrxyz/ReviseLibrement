@@ -1,0 +1,104 @@
+id: anglaistle.enjeux-et-formes-de-la
+subject: anglaistle
+title: Enjeux et formes de la communication
+abstract: Médias, réseaux, publicité et langage.
+order: 7
+part: Chapitre 7
+objectives:
+  - Analyser un message et son intention.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Presse, réseaux sociaux, discours, publicité, censure.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *headline, fake news, to broadcast, audience, to convey a message, biased, freedom of speech*.
+  - id: analyser
+    title: Analyser
+    kind: formule
+    body: |
+      *Who is speaking? To whom? What for?*
+  - id: rapporter
+    title: Rapporter
+    kind: formule
+    body: |
+      *The article claims that… / According to…*
+  - id: faux-amis
+    title: Faux amis
+    kind: piege
+    body: |
+      *actually* = en fait ; *to advertise* = faire de la publicité.
+questions:
+  - id: anglaistle.enjeux-et-formes-de-la.q1
+    type: mcq
+    origin: redige
+    prompt: "« Un gros titre » :"
+    choices:
+      - a headlight
+      - a headline
+      - a deadline
+    answer: 1
+    explanation: "Deadline : date limite."
+  - id: anglaistle.enjeux-et-formes-de-la.q2
+    type: mcq
+    origin: redige
+    prompt: "« Partial, orienté » :"
+    choices:
+      - based
+      - basic
+      - biased
+    answer: 2
+    explanation: "Bias : parti pris."
+  - id: anglaistle.enjeux-et-formes-de-la.q3
+    type: mcq
+    origin: redige
+    prompt: '"Actually" means…'
+    choices:
+      - en fait
+      - actuellement
+      - activement
+    answer: 0
+    explanation: "Actuellement : currently."
+  - id: anglaistle.enjeux-et-formes-de-la.q4
+    type: tf
+    origin: redige
+    prompt: « Freedom of speech » signifie liberté d'expression.
+    answer: true
+    explanation: Droit fondamental.
+  - id: anglaistle.enjeux-et-formes-de-la.q5
+    type: mcq
+    origin: redige
+    prompt: ___ to the report, sales have fallen.
+    choices:
+      - Accorded
+      - Accordance
+      - According
+    answer: 2
+    explanation: according to.
+exercises:
+  - id: anglaistle.enjeux-et-formes-de-la.ex1
+    title: Les médias
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: to broadcast
+            right: diffuser
+          - left: to claim
+            right: affirmer
+          - left: audience
+            right: public
+          - left: to convey
+            right: transmettre
+    solution: |
+      Le vocabulaire des médias.

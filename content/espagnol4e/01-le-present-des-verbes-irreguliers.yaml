@@ -1,0 +1,103 @@
+id: espagnol4e.le-present-des-verbes-irreguliers
+subject: espagnol4e
+title: Le présent des verbes irréguliers
+abstract: Diphtongues et premières personnes irrégulières.
+order: 1
+part: Chapitre 1
+objectives:
+  - Conjuguer les principaux irréguliers.
+sections:
+  - id: la-diphtongue
+    title: La diphtongue
+    kind: formule
+    body: |
+      La voyelle change quand elle est **accentuée** (pas avec nosotros ni vosotros) :
+      - e → **ie** : querer → quiero, queremos ;
+      - o → **ue** : poder → puedo, podemos ;
+      - e → **i** : pedir → pido, pedimos.
+  - id: yo-irregulier
+    title: Yo irrégulier
+    kind: formule
+    body: |
+      hago, pongo, salgo, tengo, vengo, digo, conozco, sé, doy.
+  - id: ir-et-ser
+    title: Ir et ser
+    kind: notion
+    body: |
+      ir : voy, vas, va, vamos, vais, van. ser : soy, eres, es, somos, sois, son.
+questions:
+  - id: espagnol4e.le-present-des-verbes-irreguliers.q1
+    type: mcq
+    origin: redige
+    prompt: Yo ___ (poder) salir.
+    choices:
+      - puedo
+      - podo
+      - puede
+    answer: 0
+    explanation: o → ue.
+  - id: espagnol4e.le-present-des-verbes-irreguliers.q2
+    type: mcq
+    origin: redige
+    prompt: Nosotros ___ (querer) agua.
+    choices:
+      - quieremos
+      - queremos
+      - quiero
+    answer: 1
+    explanation: Pas de diphtongue avec nosotros.
+  - id: espagnol4e.le-present-des-verbes-irreguliers.q3
+    type: mcq
+    origin: redige
+    prompt: Yo ___ (hacer) deporte.
+    choices:
+      - hazo
+      - haco
+      - hago
+    answer: 2
+    explanation: Première personne irrégulière.
+  - id: espagnol4e.le-present-des-verbes-irreguliers.q4
+    type: tf
+    origin: redige
+    prompt: « Yo sabo » est correct.
+    answer: false
+    explanation: On dit « yo sé ».
+  - id: espagnol4e.le-present-des-verbes-irreguliers.q5
+    type: mcq
+    origin: redige
+    prompt: Ellos ___ (pedir) la cuenta.
+    choices:
+      - peden
+      - piden
+      - pieden
+    answer: 1
+    explanation: e → i.
+exercises:
+  - id: espagnol4e.le-present-des-verbes-irreguliers.ex1
+    title: Conjugue
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Yo {{1}} (tener) catorce años.
+          Tú {{2}} (querer) venir.
+          Mi hermano {{3}} (dormir) mucho.
+          Yo {{4}} (salir) a las ocho.
+        blanks:
+          - answers:
+              - tengo
+          - answers:
+              - quieres
+          - answers:
+              - duerme
+          - answers:
+              - salgo
+    solution: |
+      tengo, quieres, duerme, salgo.

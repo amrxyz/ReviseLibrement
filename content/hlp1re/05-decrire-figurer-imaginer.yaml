@@ -1,0 +1,100 @@
+id: hlp1re.decrire-figurer-imaginer
+subject: hlp1re
+title: Décrire, figurer, imaginer
+abstract: Les manières de représenter le monde.
+order: 5
+part: Chapitre 5
+objectives:
+  - Comparer représentations scientifiques et artistiques.
+sections:
+  - id: la-revolution-astronomique
+    title: La révolution astronomique
+    kind: notion
+    body: |
+      De **Copernic** à **Galilée**, la Terre n'est plus au centre : « du monde clos à l'univers infini » (Koyré).
+  - id: les-cartes
+    title: Les cartes
+    kind: formule
+    body: |
+      Toute carte choisit une **projection** : elle déforme.
+  - id: la-perspective
+    title: La perspective
+    kind: notion
+    body: |
+      À la Renaissance, les peintres construisent l'espace à partir d'un point de vue.
+  - id: l-imagination
+    title: L'imagination
+    kind: notion
+    body: |
+      **Utopies** (Thomas More, 1516), voyages imaginaires (Cyrano de Bergerac).
+  - id: interroger
+    title: Interroger
+    kind: methode
+    body: |
+      Qu'est-ce qu'une représentation montre, et que laisse-t-elle de côté ?
+questions:
+  - id: hlp1re.decrire-figurer-imaginer.q1
+    type: mcq
+    origin: redige
+    prompt: Qui propose au XVIe siècle un système centré sur le Soleil ?
+    choices:
+      - Copernic
+      - Ptolémée
+      - Aristote
+    answer: 0
+    explanation: Héliocentrisme.
+  - id: hlp1re.decrire-figurer-imaginer.q2
+    type: mcq
+    origin: redige
+    prompt: Qui invente le mot « utopie » ?
+    choices:
+      - Platon
+      - Thomas More
+      - Voltaire
+    answer: 1
+    explanation: En 1516.
+  - id: hlp1re.decrire-figurer-imaginer.q3
+    type: mcq
+    origin: redige
+    prompt: Pourquoi une carte plane du monde déforme-t-elle ?
+    choices:
+      - Le papier est trop petit
+      - Les satellites se trompent
+      - Une sphère ne s'aplatit pas sans déformation
+    answer: 2
+    explanation: Choix de projection.
+  - id: hlp1re.decrire-figurer-imaginer.q4
+    type: tf
+    origin: redige
+    prompt: La perspective suppose un point de vue.
+    answer: true
+    explanation: L'image s'organise pour un regard situé.
+  - id: hlp1re.decrire-figurer-imaginer.q5
+    type: tf
+    origin: redige
+    prompt: Une représentation est la réalité elle-même.
+    answer: false
+    explanation: Elle sélectionne et construit.
+exercises:
+  - id: hlp1re.decrire-figurer-imaginer.ex1
+    title: Les représentations
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Mappemonde
+            right: Représentation géographique
+          - left: Utopie
+            right: Société imaginaire
+          - left: Héliocentrisme
+            right: Modèle astronomique
+          - left: Point de fuite
+            right: Perspective
+    solution: |
+      Décrire et imaginer se répondent.

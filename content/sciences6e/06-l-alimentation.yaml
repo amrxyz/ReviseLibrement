@@ -1,0 +1,100 @@
+id: sciences6e.l-alimentation
+subject: sciences6e
+title: L'alimentation
+abstract: Les besoins du corps et la conservation des aliments.
+order: 6
+part: Chapitre 6
+objectives:
+  - Relier les familles d'aliments aux besoins.
+  - Comprendre le rôle des micro-organismes.
+sections:
+  - id: les-constituants
+    title: Les constituants
+    kind: notion
+    body: |
+      **Glucides** et **lipides** (énergie), **protéines** (construire et réparer), **vitamines** et **minéraux** (bon fonctionnement), **eau** (indispensable).
+  - id: equilibrer
+    title: Équilibrer
+    kind: notion
+    body: |
+      Varier, manger des fruits et légumes, limiter le sucre, le sel et le gras, boire de l'eau.
+  - id: les-micro-organismes
+    title: Les micro-organismes
+    kind: notion
+    body: |
+      Certains **transforment** les aliments : levure du pain, bactéries du yaourt. D'autres les **abîment** ou rendent malade.
+  - id: conserver
+    title: Conserver
+    kind: methode
+    body: |
+      Le **froid** ralentit les microbes ; la **pasteurisation** et la stérilisation en détruisent ; le séchage et le sel les gênent.
+questions:
+  - id: sciences6e.l-alimentation.q1
+    type: mcq
+    origin: redige
+    prompt: Quel constituant sert surtout à construire les muscles ?
+    choices:
+      - Les protéines
+      - L'eau
+      - Les vitamines seules
+    answer: 0
+    explanation: Viande, poisson, œufs, légumineuses.
+  - id: sciences6e.l-alimentation.q2
+    type: mcq
+    origin: redige
+    prompt: Que fait le froid aux microbes ?
+    choices:
+      - Il les fait grandir vite
+      - Il ralentit leur multiplication
+      - Il les transforme en sucre
+    answer: 1
+    explanation: Le réfrigérateur ne les tue pas tous.
+  - id: sciences6e.l-alimentation.q3
+    type: mcq
+    origin: redige
+    prompt: Qui fait lever la pâte à pain ?
+    choices:
+      - Le sel
+      - La farine seule
+      - La levure
+    answer: 2
+    explanation: Un champignon microscopique.
+  - id: sciences6e.l-alimentation.q4
+    type: tf
+    origin: redige
+    prompt: Tous les microbes rendent malade.
+    answer: false
+    explanation: Beaucoup sont utiles ou sans danger.
+  - id: sciences6e.l-alimentation.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle boisson est indispensable ?
+    choices:
+      - Le soda
+      - L'eau
+      - Le sirop
+    answer: 1
+    explanation: La seule vraiment nécessaire.
+exercises:
+  - id: sciences6e.l-alimentation.ex1
+    title: Les rôles
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Pain et pâtes
+            right: Surtout des glucides
+          - left: Huile et beurre
+            right: Surtout des lipides
+          - left: Œuf et lentilles
+            right: Sources de protéines
+          - left: Fruits et légumes
+            right: Vitamines et fibres
+    solution: |
+      Une alimentation variée apporte tout cela.

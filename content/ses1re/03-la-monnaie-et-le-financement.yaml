@@ -1,0 +1,72 @@
+id: ses1re.la-monnaie-et-le-financement
+subject: ses1re
+title: La monnaie et le financement
+abstract: Les fonctions de la monnaie et la création monétaire.
+order: 3
+part: Chapitre 3
+objectives:
+  - Citer les fonctions de la monnaie.
+sections:
+  - id: trois-fonctions
+    title: Trois fonctions
+    kind: formule
+    body: |
+      **Unité de compte**, **intermédiaire des échanges**, **réserve de valeur**.
+  - id: la-creation-monetaire
+    title: La création monétaire
+    kind: notion
+    body: |
+      Les banques commerciales créent de la monnaie quand elles **accordent des crédits** ; le remboursement la détruit. La **banque centrale** (la BCE en zone euro) influence ce mécanisme par ses taux.
+  - id: financer
+    title: Financer
+    kind: notion
+    body: |
+      Financement **direct** par les marchés (actions, obligations) ou **indirect** par les banques.
+questions:
+  - id: ses1re.la-monnaie-et-le-financement.q1
+    type: mcq
+    origin: redige
+    prompt: Quand une banque crée-t-elle de la monnaie ?
+    choices:
+      - Quand elle ferme un compte
+      - Quand un prêt est remboursé
+      - Quand elle accorde un crédit
+    answer: 2
+    explanation: Le remboursement détruit la monnaie.
+  - id: ses1re.la-monnaie-et-le-financement.q2
+    type: tf
+    origin: redige
+    prompt: Comparer des prix utilise la fonction d'unité de compte.
+    answer: true
+    explanation: La monnaie mesure les valeurs.
+  - id: ses1re.la-monnaie-et-le-financement.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle est la banque centrale de la zone euro ?
+    choices:
+      - La Banque mondiale
+      - La BCE
+      - Le FMI
+    answer: 1
+    explanation: Basée à Francfort.
+exercises:
+  - id: ses1re.la-monnaie-et-le-financement.ex1
+    title: Les fonctions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Afficher un prix en euros
+            right: Unité de compte
+          - left: Payer son pain
+            right: Intermédiaire des échanges
+          - left: Épargner pour plus tard
+            right: Réserve de valeur
+    solution: |
+      Les trois fonctions de la monnaie.

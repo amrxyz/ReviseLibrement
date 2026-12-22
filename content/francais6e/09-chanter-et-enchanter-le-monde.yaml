@@ -1,0 +1,96 @@
+id: francais6e.chanter-et-enchanter-le-monde
+subject: francais6e
+title: Chanter et enchanter le monde
+abstract: "La poésie : vers, rimes et images."
+order: 9
+part: Chapitre 9
+objectives:
+  - Utiliser le vocabulaire du poème.
+  - Lire un vers en respectant son rythme.
+sections:
+  - id: le-poeme
+    title: Le poème
+    kind: notion
+    body: |
+      Un **vers** est une ligne du poème ; une **strophe** est un groupe de vers (**quatrain** : 4 vers, **tercet** : 3). Le **sonnet** compte deux quatrains et deux tercets.
+  - id: compter-les-syllabes
+    title: Compter les syllabes
+    kind: formule
+    body: |
+      Le **e muet** se prononce devant une consonne, pas devant une voyelle ni à la fin du vers. L'**alexandrin** a 12 syllabes, le décasyllabe 10, l'octosyllabe 8.
+  - id: les-rimes
+    title: Les rimes
+    kind: formule
+    body: |
+      **Plates** (AABB), **croisées** (ABAB), **embrassées** (ABBA).
+  - id: les-images
+    title: Les images
+    kind: notion
+    body: |
+      **Comparaison**, **métaphore** et **personnification** font voir le monde autrement. Le poète lyrique, comme **Orphée** qui charme les animaux par son chant, exprime des émotions.
+questions:
+  - id: francais6e.chanter-et-enchanter-le-monde.q1
+    type: mcq
+    origin: redige
+    prompt: Combien de vers dans un quatrain ?
+    choices:
+      - "3"
+      - "4"
+      - "14"
+    answer: 1
+    explanation: Quatre.
+  - id: francais6e.chanter-et-enchanter-le-monde.q2
+    type: numeric
+    origin: redige
+    prompt: Combien de syllabes dans un alexandrin ?
+    answer: 12
+    explanation: C'est le grand vers français.
+  - id: francais6e.chanter-et-enchanter-le-monde.q3
+    type: mcq
+    origin: redige
+    prompt: Des rimes ABAB sont…
+    choices:
+      - croisées
+      - plates
+      - embrassées
+    answer: 0
+    explanation: Elles alternent.
+  - id: francais6e.chanter-et-enchanter-le-monde.q4
+    type: tf
+    origin: redige
+    prompt: Un sonnet compte quatorze vers.
+    answer: true
+    explanation: 4 + 4 + 3 + 3.
+  - id: francais6e.chanter-et-enchanter-le-monde.q5
+    type: mcq
+    origin: redige
+    prompt: Qui charme les animaux par son chant dans la mythologie ?
+    choices:
+      - Hermès
+      - Ulysse
+      - Orphée
+    answer: 2
+    explanation: Son chant et sa lyre apaisent même les bêtes.
+exercises:
+  - id: francais6e.chanter-et-enchanter-le-monde.ex1
+    title: Le vocabulaire du poème
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque mot à sa définition.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Vers
+            right: Une ligne du poème
+          - left: Strophe
+            right: Un groupe de vers
+          - left: Rime
+            right: Retour d'un même son en fin de vers
+          - left: Tercet
+            right: Strophe de trois vers
+    solution: |
+      Vers, strophe, rime et tercet.

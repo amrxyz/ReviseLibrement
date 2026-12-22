@@ -1,0 +1,90 @@
+id: mathstle.sommes-de-variables-aleatoires-et
+subject: mathstle
+title: Sommes de variables aléatoires et loi des grands nombres
+abstract: Espérance, variance et concentration.
+order: 11
+part: Chapitre 11
+objectives:
+  - Calculer l'espérance et la variance d'une somme.
+sections:
+  - id: esperance
+    title: Espérance
+    kind: formule
+    body: |
+      $E(X+Y) = E(X) + E(Y)$ et $E(aX) = aE(X)$, toujours.
+  - id: variance
+    title: Variance
+    kind: formule
+    body: |
+      Si $X$ et $Y$ sont **indépendantes**, $V(X+Y) = V(X) + V(Y)$ ; $V(aX) = a^2 V(X)$.
+  - id: echantillon
+    title: Échantillon
+    kind: formule
+    body: |
+      Moyenne $M_n$ de $n$ variables indépendantes de même loi : $E(M_n) = \mu$, $V(M_n) = \dfrac{V}{n}$.
+  - id: bienayme-tchebychev
+    title: Bienaymé-Tchebychev
+    kind: formule
+    body: |
+      $$P(|X - E(X)| \geq \delta) \leq \dfrac{V(X)}{\delta^2}$$
+  - id: grands-nombres
+    title: Grands nombres
+    kind: formule
+    body: |
+      $P(|M_n - \mu| \geq \delta) \to 0$ quand $n \to +\infty$.
+questions:
+  - id: mathstle.sommes-de-variables-aleatoires-et.q1
+    type: numeric
+    origin: redige
+    prompt: "V(X) = 4 : V(3X) ="
+    answer: 36
+    explanation: 9 × 4.
+  - id: mathstle.sommes-de-variables-aleatoires-et.q2
+    type: numeric
+    origin: redige
+    prompt: "E(X) = 2 et E(Y) = 5 : E(X + Y) ="
+    answer: 7
+    explanation: Linéarité.
+  - id: mathstle.sommes-de-variables-aleatoires-et.q3
+    type: numeric
+    origin: redige
+    prompt: "V = 9 pour une variable, n = 9 copies indépendantes : V(Mₙ) ="
+    answer: 1
+    explanation: V/n.
+  - id: mathstle.sommes-de-variables-aleatoires-et.q4
+    type: tf
+    origin: redige
+    prompt: V(X + Y) = V(X) + V(Y) pour deux variables quelconques.
+    answer: false
+    explanation: Il faut l'indépendance.
+  - id: mathstle.sommes-de-variables-aleatoires-et.q5
+    type: mcq
+    origin: redige
+    prompt: Quand n grandit, la moyenne d'un échantillon…
+    choices:
+      - s'en éloigne
+      - se concentre autour de l'espérance
+      - devient toujours exacte
+    answer: 1
+    explanation: Loi des grands nombres.
+exercises:
+  - id: mathstle.sommes-de-variables-aleatoires-et.ex1
+    title: La majoration
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 9
+    statement: E(X) = 50 et V(X) = 25.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          P(|X − 50| ≥ 10) est au plus {{1}}.
+        blanks:
+          - answers:
+              - 0,25
+              - "0.25"
+    solution: |
+      $25 / 10^2 = 0{,}25$.

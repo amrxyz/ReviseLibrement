@@ -1,0 +1,97 @@
+id: francais5e.imaginer-sentir-raisonner-des-histoires
+subject: francais5e
+title: "Imaginer, sentir, raisonner : des histoires pour plaire et instruire"
+abstract: Fables et récits qui font réfléchir.
+order: 8
+part: Chapitre 8
+objectives:
+  - Dégager la morale d'un récit.
+sections:
+  - id: plaire-et-instruire
+    title: Plaire et instruire
+    kind: notion
+    body: |
+      Une histoire **divertit** et fait passer une **leçon** : c'est l'**apologue** (fable, conte, parabole).
+  - id: la-fontaine
+    title: La Fontaine
+    kind: exemple
+    body: |
+      Ses *Fables* (premier recueil en 1668) font parler les animaux pour critiquer les humains : *Le Loup et l'Agneau*, *La Cigale et la Fourmi*, *Le Lièvre et la Tortue*. Il s'inspire d'**Ésope**.
+  - id: la-structure
+    title: La structure
+    kind: formule
+    body: |
+      Un **récit** court, puis ou d'abord une **morale**, explicite ou à deviner.
+  - id: raisonner
+    title: Raisonner
+    kind: methode
+    body: |
+      Chercher ce que représentent les personnages, puis se demander si l'on est d'accord avec la leçon.
+questions:
+  - id: francais5e.imaginer-sentir-raisonner-des-histoires.q1
+    type: mcq
+    origin: redige
+    prompt: Quel auteur antique inspire souvent La Fontaine ?
+    choices:
+      - Homère
+      - Ésope
+      - Virgile
+    answer: 1
+    explanation: Fabuliste grec.
+  - id: francais5e.imaginer-sentir-raisonner-des-histoires.q2
+    type: mcq
+    origin: redige
+    prompt: La morale du « Lièvre et la Tortue » enseigne…
+    choices:
+      - qu'il faut courir vite
+      - que le lièvre a toujours raison
+      - qu'il faut partir à temps
+    answer: 2
+    explanation: « Rien ne sert de courir ; il faut partir à point. »
+  - id: francais5e.imaginer-sentir-raisonner-des-histoires.q3
+    type: mcq
+    origin: redige
+    prompt: Dans « Le Loup et l'Agneau », qui l'emporte ?
+    choices:
+      - Le loup, par la force
+      - L'agneau, par ses arguments
+      - Personne
+    answer: 0
+    explanation: La raison du plus fort est la meilleure, constate le fabuliste.
+  - id: francais5e.imaginer-sentir-raisonner-des-histoires.q4
+    type: tf
+    origin: redige
+    prompt: Une morale est toujours écrite en toutes lettres.
+    answer: false
+    explanation: Le lecteur doit parfois la trouver.
+  - id: francais5e.imaginer-sentir-raisonner-des-histoires.q5
+    type: mcq
+    origin: redige
+    prompt: Un court récit qui porte une leçon est…
+    choices:
+      - une tirade
+      - une didascalie
+      - un apologue
+    answer: 2
+    explanation: La fable en est un.
+exercises:
+  - id: francais5e.imaginer-sentir-raisonner-des-histoires.ex1
+    title: Fable et morale
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe chaque fable à sa leçon.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Le Corbeau et le Renard
+            right: Il faut se méfier des flatteurs
+          - left: La Cigale et la Fourmi
+            right: Il faut songer à l'avenir
+          - left: Le Lion et le Rat
+            right: On a souvent besoin d'un plus petit que soi
+    solution: |
+      L'animal représente un comportement humain.

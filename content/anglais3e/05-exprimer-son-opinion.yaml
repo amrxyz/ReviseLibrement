@@ -1,0 +1,104 @@
+id: anglais3e.exprimer-son-opinion
+subject: anglais3e
+title: Exprimer son opinion
+abstract: Donner un avis et le justifier.
+order: 5
+part: Chapitre 5
+objectives:
+  - Argumenter à l'écrit et à l'oral.
+sections:
+  - id: donner-son-avis
+    title: Donner son avis
+    kind: formule
+    body: |
+      *In my opinion, … / I think that… / As far as I'm concerned, …*
+  - id: d-accord-ou-pas
+    title: D'accord ou pas
+    kind: formule
+    body: |
+      *I agree / I disagree / I partly agree.* (Pas « I am agree ».)
+  - id: relier
+    title: Relier
+    kind: formule
+    body: |
+      *First, … Moreover, … However, … On the one hand, … on the other hand, … To conclude, …*
+  - id: justifier
+    title: Justifier
+    kind: notion
+    body: |
+      *because, since, for example, such as*.
+  - id: nuancer
+    title: Nuancer
+    kind: methode
+    body: |
+      *may, might, probably, it depends*.
+questions:
+  - id: anglais3e.exprimer-son-opinion.q1
+    type: mcq
+    origin: redige
+    prompt: "« Je suis d'accord » :"
+    choices:
+      - I agree.
+      - I am agree.
+      - I'm agreeing with.
+    answer: 0
+    explanation: Agree est un verbe.
+  - id: anglais3e.exprimer-son-opinion.q2
+    type: mcq
+    origin: redige
+    prompt: Which word introduces a contrast?
+    choices:
+      - Moreover
+      - However
+      - For example
+    answer: 1
+    explanation: Cependant.
+  - id: anglais3e.exprimer-son-opinion.q3
+    type: mcq
+    origin: redige
+    prompt: "« De plus » :"
+    choices:
+      - Instead
+      - Although
+      - Moreover
+    answer: 2
+    explanation: Ajoute un argument.
+  - id: anglais3e.exprimer-son-opinion.q4
+    type: mcq
+    origin: redige
+    prompt: "« À mon avis » :"
+    choices:
+      - In my opinion
+      - At my advice
+      - On my opinion
+    answer: 0
+    explanation: Préposition in.
+  - id: anglais3e.exprimer-son-opinion.q5
+    type: tf
+    origin: redige
+    prompt: « On the one hand » s'accompagne souvent de « on the other hand ».
+    answer: true
+    explanation: Deux côtés d'un argument.
+exercises:
+  - id: anglais3e.exprimer-son-opinion.ex1
+    title: Les connecteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Firstly
+            right: Tout d'abord
+          - left: However
+            right: Cependant
+          - left: Moreover
+            right: De plus
+          - left: To conclude
+            right: Pour conclure
+    solution: |
+      Des mots pour organiser son texte.

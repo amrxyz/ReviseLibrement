@@ -1,0 +1,100 @@
+id: histgeo2de.renaissance-humanisme-et-reformes
+subject: histgeo2de
+title: Renaissance, humanisme et réformes
+abstract: Une nouvelle vision de l'être humain et de la foi.
+order: 4
+part: Chapitre 4
+objectives:
+  - Relier humanisme, imprimerie, arts et réformes.
+sections:
+  - id: l-humanisme
+    title: L'humanisme
+    kind: notion
+    body: |
+      Retour aux textes antiques, confiance dans l'éducation : **Érasme**, Thomas More, Rabelais.
+  - id: les-arts
+    title: Les arts
+    kind: notion
+    body: |
+      En Italie puis en Europe : perspective, étude du corps ; **Léonard de Vinci**, **Michel-Ange**.
+  - id: la-diffusion
+    title: La diffusion
+    kind: notion
+    body: |
+      L'**imprimerie** (Gutenberg, vers 1450).
+  - id: les-reformes
+    title: Les réformes
+    kind: notion
+    body: |
+      **Luther** (95 thèses, 1517), **Calvin** ; réforme catholique au **concile de Trente**.
+  - id: la-violence
+    title: La violence
+    kind: notion
+    body: |
+      Guerres de Religion ; **édit de Nantes** (1598).
+questions:
+  - id: histgeo2de.renaissance-humanisme-et-reformes.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « L'Éloge de la folie » ?
+    choices:
+      - Érasme
+      - Luther
+      - Machiavel
+    answer: 0
+    explanation: Un humaniste.
+  - id: histgeo2de.renaissance-humanisme-et-reformes.q2
+    type: mcq
+    origin: redige
+    prompt: En quelle année Luther publie-t-il ses thèses ?
+    choices:
+      - "1453"
+      - "1517"
+      - "1598"
+    answer: 1
+    explanation: Contre les indulgences.
+  - id: histgeo2de.renaissance-humanisme-et-reformes.q3
+    type: mcq
+    origin: redige
+    prompt: Qui a peint le plafond de la chapelle Sixtine ?
+    choices:
+      - Léonard de Vinci
+      - Raphaël
+      - Michel-Ange
+    answer: 2
+    explanation: Début du XVIe siècle.
+  - id: histgeo2de.renaissance-humanisme-et-reformes.q4
+    type: tf
+    origin: redige
+    prompt: L'imprimerie accélère la diffusion des idées.
+    answer: true
+    explanation: Des livres plus nombreux et moins chers.
+  - id: histgeo2de.renaissance-humanisme-et-reformes.q5
+    type: mcq
+    origin: redige
+    prompt: Le concile de Trente organise…
+    choices:
+      - la Réforme luthérienne
+      - la réforme catholique
+      - les croisades
+    answer: 1
+    explanation: 1545-1563.
+exercises:
+  - id: histgeo2de.renaissance-humanisme-et-reformes.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Invention de l'imprimerie par Gutenberg
+          - Publication des thèses de Luther
+          - Ouverture du concile de Trente
+          - Édit de Nantes
+    solution: |
+      Vers 1450, 1517, 1545, 1598.

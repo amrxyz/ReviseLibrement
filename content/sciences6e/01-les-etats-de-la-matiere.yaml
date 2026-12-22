@@ -1,0 +1,69 @@
+id: sciences6e.les-etats-de-la-matiere
+subject: sciences6e
+title: Les états de la matière et les mélanges
+abstract: Solide, liquide, gaz, changements d'état et séparation des mélanges.
+order: 1
+part: Chapitre 1
+objectives:
+  - Nommer les états et les changements d'état.
+sections:
+  - id: les-trois-etats
+    title: Les trois états
+    kind: notion
+    body: |
+      - **Solide** : forme propre.
+      - **Liquide** : prend la forme du récipient, surface libre horizontale au repos.
+      - **Gaz** : occupe tout l'espace disponible.
+  - id: les-changements-d-etat
+    title: Les changements d'état
+    kind: formule
+    body: |
+      Fusion (solide → liquide), solidification (liquide → solide), vaporisation (liquide → gaz), liquéfaction (gaz → liquide). L'eau pure fond à **0 °C** et bout à **100 °C** à pression normale.
+  - id: separer-un-melange
+    title: Séparer un mélange
+    kind: methode
+    body: |
+      La **décantation** laisse les solides se déposer ; la **filtration** les retient ; l'**évaporation** de l'eau récupère une matière dissoute comme le sel.
+questions:
+  - id: sciences6e.les-etats-de-la-matiere.q1
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on le passage de l'état solide à l'état liquide ?
+    choices:
+      - La fusion
+      - La solidification
+      - La vaporisation
+    answer: 0
+    explanation: "La glace fond : c'est la fusion."
+  - id: sciences6e.les-etats-de-la-matiere.q2
+    type: numeric
+    origin: redige
+    prompt: À quelle température l'eau pure bout-elle à pression normale, en °C ?
+    answer: 100
+    unit: °C
+    explanation: 100 °C.
+  - id: sciences6e.les-etats-de-la-matiere.q3
+    type: tf
+    origin: redige
+    prompt: La filtration permet de retirer le sel dissous dans l'eau.
+    answer: false
+    explanation: Le sel dissous traverse le filtre ; il faut évaporer l'eau.
+exercises:
+  - id: sciences6e.les-etats-de-la-matiere.ex1
+    title: Récupérer le sel
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: On a un mélange d'eau, de sel et de sable. Comment obtenir le sel seul ?
+    tasks:
+      - id: t1
+        type: order
+        prompt: Remets les étapes dans l'ordre.
+        items:
+          - Laisser décanter le mélange
+          - Filtrer pour retirer le sable
+          - Faire évaporer l'eau
+          - Récupérer le sel
+    solution: |
+      On retire le sable par décantation puis filtration ; l'évaporation de l'eau laisse le sel.

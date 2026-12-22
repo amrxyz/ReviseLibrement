@@ -1,0 +1,120 @@
+id: maths4e.pythagore
+subject: maths4e
+title: "Le théorème de Pythagore"
+abstract: "Calculer une longueur dans un triangle rectangle et démontrer qu'un triangle est rectangle."
+order: 1
+part: "Chapitre 1"
+objectives:
+  - "Repérer l'hypoténuse."
+  - "Calculer une longueur avec le théorème de Pythagore."
+  - "Utiliser la réciproque pour savoir si un triangle est rectangle."
+sections:
+  - id: hypotenuse
+    title: "L'hypoténuse"
+    body: |
+      Dans un triangle rectangle, l'**hypoténuse** est le côté **en face de l'angle droit**. C'est toujours le plus long des trois côtés.
+  - id: theoreme
+    title: "Le théorème de Pythagore"
+    kind: formule
+    body: |
+      Si le triangle $ABC$ est rectangle en $A$, alors :
+
+      $$BC^2 = AB^2 + AC^2$$
+
+      Le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.
+  - id: calculer
+    title: "Calculer une longueur"
+    kind: methode
+    body: |
+      1. Dire que le triangle est rectangle, et en quel point.
+      2. Écrire l'égalité de Pythagore.
+      3. Remplacer par les longueurs connues.
+      4. Calculer, puis prendre la **racine carrée**.
+
+      Pour un côté de l'angle droit, on **soustrait** : $AB^2 = BC^2 - AC^2$.
+  - id: reciproque
+    title: "La réciproque"
+    kind: formule
+    body: |
+      Si, dans un triangle, le carré du plus grand côté est égal à la somme des carrés des deux autres, alors le triangle est rectangle. Sinon, il ne l'est pas.
+  - id: piege-carre
+    title: "Ne pas additionner les longueurs"
+    kind: piege
+    body: |
+      $\sqrt{AB^2 + AC^2}$ n'est **pas** égal à $AB + AC$. Avec 3 et 4, on trouve 5 et non 7.
+questions:
+  - id: maths4e.pythagore.q1
+    type: numeric
+    origin: redige
+    prompt: "Un triangle rectangle a des côtés de l'angle droit de 3 cm et 4 cm. Combien mesure l'hypoténuse (en cm) ?"
+    answer: 5
+    unit: cm
+    explanation: "3² + 4² = 9 + 16 = 25, et la racine carrée de 25 est 5."
+  - id: maths4e.pythagore.q2
+    type: mcq
+    origin: redige
+    prompt: "$EFG$ est rectangle en $F$. Quel côté est l'hypoténuse ?"
+    choices: ["$[EF]$", "$[FG]$", "$[EG]$"]
+    answer: 2
+    explanation: "C'est le côté en face de l'angle droit, qui ne touche pas F."
+  - id: maths4e.pythagore.q3
+    type: tf
+    origin: redige
+    prompt: "Un triangle de côtés 6, 8 et 11 cm est rectangle."
+    answer: false
+    explanation: "11² = 121 alors que 6² + 8² = 100."
+exercises:
+  - id: maths4e.pythagore.ex1
+    title: "Calculer l'hypoténuse"
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: "Le triangle $ABC$ est rectangle en $A$, avec $AB = 6$ cm et $AC = 8$ cm. Calcule $BC$."
+    aids:
+      - kind: formule
+        body: "$BC^2 = AB^2 + AC^2$"
+    guide:
+      - q: "1"
+        title: "Calculer BC"
+        steps:
+          - do: "Écris l'égalité de Pythagore pour le triangle rectangle en A."
+            check: "$BC^2 = AB^2 + AC^2$"
+          - do: "Remplace puis calcule la somme des carrés."
+            check: "Tu dois trouver 100."
+          - do: "Prends la racine carrée."
+            check: "Tu dois trouver 10 cm."
+    tasks:
+      - id: etapes
+        type: order
+        prompt: "Remets la rédaction dans l'ordre."
+        items:
+          - "Le triangle ABC est rectangle en A."
+          - "D'après le théorème de Pythagore, BC² = AB² + AC²."
+          - "BC² = 36 + 64 = 100."
+          - "BC = 10 cm."
+    solution: |
+      $ABC$ est rectangle en $A$, donc $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$. Ainsi $BC = \sqrt{100} = 10$ cm.
+    final: "BC = 10 cm"
+  - id: maths4e.pythagore.ex2
+    title: "L'échelle contre le mur"
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 10
+    statement: "Une échelle de 5 m est posée contre un mur vertical. Son pied est à 1,4 m du mur, sur un sol horizontal. À quelle hauteur touche-t-elle le mur ?"
+    hints: ["Fais un dessin : l'échelle est l'hypoténuse."]
+    tasks:
+      - id: hauteur
+        type: fill
+        prompt: "Complète les calculs."
+        language: text
+        code: |
+          hauteur² = 5² − 1,4² = {{1}}
+          hauteur = {{2}} m
+        blanks:
+          - answers: ["23,04", "23.04"]
+          - answers: ["4,8", "4.8"]
+    solution: |
+      Le mur et le sol forment un angle droit et l'échelle est l'hypoténuse : $h^2 = 5^2 - 1{,}4^2 = 25 - 1{,}96 = 23{,}04$, donc $h = 4{,}8$ m.
+    final: "4,8 m"

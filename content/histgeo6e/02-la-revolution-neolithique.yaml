@@ -1,0 +1,76 @@
+id: histgeo6e.la-revolution-neolithique
+subject: histgeo6e
+title: La révolution néolithique
+abstract: Le passage d'une vie de chasseurs-cueilleurs à l'agriculture et aux villages.
+order: 2
+part: Chapitre 2
+objectives:
+  - Expliquer ce qui change au Néolithique.
+sections:
+  - id: avant-le-paleolithique
+    title: "Avant : le Paléolithique"
+    kind: notion
+    body: |
+      Les humains sont **nomades** : ils vivent de la chasse, de la pêche et de la cueillette et se déplacent selon les ressources.
+  - id: la-revolution-neolithique
+    title: La révolution néolithique
+    kind: notion
+    body: |
+      Vers **10 000 ans avant notre ère**, au Proche-Orient (le **Croissant fertile**), des groupes commencent à **cultiver** des plantes (blé, orge) et à **élever** des animaux (chèvres, moutons). Le changement se diffuse ou apparaît ailleurs à des dates différentes, sur plusieurs milliers d'années.
+  - id: les-consequences
+    title: Les conséquences
+    kind: notion
+    body: |
+      Les populations deviennent **sédentaires**, construisent des villages, fabriquent des poteries et des outils en pierre polie, stockent des réserves. La population augmente.
+questions:
+  - id: histgeo6e.la-revolution-neolithique.q1
+    type: mcq
+    origin: redige
+    prompt: Que veut dire « sédentaire » ?
+    choices:
+      - Qui se déplace sans cesse
+      - Qui vit dans une grotte
+      - Qui vit au même endroit toute l'année
+    answer: 2
+    explanation: Les agriculteurs restent près de leurs champs.
+  - id: histgeo6e.la-revolution-neolithique.q2
+    type: mcq
+    origin: redige
+    prompt: Où l'agriculture apparaît-elle en premier ?
+    choices:
+      - Dans le Croissant fertile
+      - En Scandinavie
+      - En Amérique du Nord
+    answer: 0
+    explanation: Le Proche-Orient est l'un des premiers foyers.
+  - id: histgeo6e.la-revolution-neolithique.q3
+    type: tf
+    origin: redige
+    prompt: Les humains du Paléolithique étaient agriculteurs.
+    answer: false
+    explanation: Ils chassaient, pêchaient et cueillaient.
+exercises:
+  - id: histgeo6e.la-revolution-neolithique.ex1
+    title: Avant et après
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Associe chaque élément à son époque.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Paléolithique ou Néolithique ?
+        pairs:
+          - left: Chasse et cueillette
+            right: Paléolithique
+          - left: Premiers champs
+            right: Néolithique
+          - left: Mode de vie nomade
+            right: Paléolithique
+          - left: Villages permanents
+            right: Néolithique
+          - left: Élevage
+            right: Néolithique
+    solution: |
+      Paléolithique : chasse, cueillette, nomadisme. Néolithique : champs, élevage, villages.

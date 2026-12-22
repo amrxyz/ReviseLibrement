@@ -1,0 +1,101 @@
+id: maths2de.droites-et-systemes
+subject: maths2de
+title: Droites et systèmes
+abstract: Équations de droites et intersections.
+order: 5
+part: Chapitre 5
+objectives:
+  - Déterminer l'équation d'une droite.
+  - Résoudre un système de deux équations.
+sections:
+  - id: equation-reduite
+    title: Équation réduite
+    kind: formule
+    body: |
+      $y = mx + p$ (droite non verticale) ; $m$ est la **pente**, $p$ l'ordonnée à l'origine. Une droite verticale a pour équation $x = c$.
+  - id: la-pente
+    title: La pente
+    kind: formule
+    body: |
+      $$m = \dfrac{y_B - y_A}{x_B - x_A}$$
+  - id: positions
+    title: Positions
+    kind: formule
+    body: |
+      Même pente : droites **parallèles** ; pentes différentes : **sécantes**.
+  - id: systeme
+    title: Système
+    kind: methode
+    body: |
+      Résoudre par **substitution** ou par **combinaison**. La solution est le point d'intersection.
+  - id: equation-cartesienne
+    title: Équation cartésienne
+    kind: notion
+    body: |
+      $ax + by + c = 0$, avec $a$ et $b$ non tous deux nuls.
+questions:
+  - id: maths2de.droites-et-systemes.q1
+    type: numeric
+    origin: redige
+    prompt: Pente de la droite passant par (1 ; 2) et (3 ; 8) ?
+    answer: 3
+    explanation: 6 ÷ 2.
+  - id: maths2de.droites-et-systemes.q2
+    type: mcq
+    origin: redige
+    prompt: Les droites y = 2x + 1 et y = 2x − 5 sont…
+    choices:
+      - sécantes
+      - confondues
+      - parallèles
+    answer: 2
+    explanation: Même pente, ordonnées différentes.
+  - id: maths2de.droites-et-systemes.q3
+    type: mcq
+    origin: redige
+    prompt: La droite x = 4 est…
+    choices:
+      - verticale
+      - horizontale
+      - oblique
+    answer: 0
+    explanation: Tous les points d'abscisse 4.
+  - id: maths2de.droites-et-systemes.q4
+    type: tf
+    origin: redige
+    prompt: Le point (2 ; 5) est sur la droite y = 2x + 1.
+    answer: true
+    explanation: 2 × 2 + 1 = 5.
+  - id: maths2de.droites-et-systemes.q5
+    type: mcq
+    origin: redige
+    prompt: "Solution de x + y = 10 et x − y = 4 :"
+    choices:
+      - (3 ; 7)
+      - (6 ; 4)
+      - (7 ; 3)
+    answer: 2
+    explanation: "On additionne : 2x = 14."
+exercises:
+  - id: maths2de.droites-et-systemes.ex1
+    title: L'intersection
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Droites d'équations y = 3x − 4 et y = x + 2.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les coordonnées du point d'intersection.
+        language: phrase
+        code: |
+          x = {{1}}
+          y = {{2}}
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "5"
+    solution: |
+      $3x - 4 = x + 2$ donne $x = 3$, puis $y = 5$.

@@ -1,0 +1,15 @@
+id: emc5e
+name: Enseignement moral et civique 5e
+short: EMC 5e
+code: EMC5
+level: 5e
+order: 103
+color: "#8a7b5a"
+summary: Égalité, discriminations et solidarité.
+topics:
+  - L'égalité entre les femmes et les hommes
+  - Les discriminations
+  - La solidarité et la sécurité sociale
+  - Les médias et l'information
+  - L'engagement associatif
+  - La solidarité face aux risques

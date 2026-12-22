@@ -1,0 +1,107 @@
+id: sestle.le-commerce-international
+subject: sestle
+title: Le commerce international
+abstract: Spécialisation, gains et débats.
+order: 2
+part: Chapitre 2
+objectives:
+  - Expliquer l'avantage comparatif.
+sections:
+  - id: ricardo
+    title: Ricardo
+    kind: formule
+    body: |
+      Un pays gagne à se spécialiser là où son **avantage comparatif** est le plus grand (coût relatif le plus faible), même sans avantage absolu.
+  - id: aujourd-hui
+    title: Aujourd'hui
+    kind: notion
+    body: |
+      Commerce **intra-branche**, différenciation des produits, **firmes transnationales**, chaînes de valeur.
+  - id: la-competitivite
+    title: La compétitivité
+    kind: formule
+    body: |
+      **Prix** et **hors-prix** (qualité, innovation) ; la **productivité** y contribue.
+  - id: les-effets
+    title: Les effets
+    kind: formule
+    body: |
+      Baisse des prix et plus de variété, mais des perdants dans certains secteurs.
+  - id: protectionnisme
+    title: Protectionnisme
+    kind: formule
+    body: |
+      Droits de douane, quotas, normes ; l'**OMC** encadre les échanges.
+questions:
+  - id: sestle.le-commerce-international.q1
+    type: mcq
+    origin: redige
+    prompt: L'avantage comparatif repose sur…
+    choices:
+      - le coût absolu seulement
+      - la taille du pays
+      - le coût relatif
+    answer: 2
+    explanation: Coût d'opportunité.
+  - id: sestle.le-commerce-international.q2
+    type: mcq
+    origin: redige
+    prompt: Un droit de douane est…
+    choices:
+      - une taxe sur les importations
+      - une subvention aux importations
+      - un salaire
+    answer: 0
+    explanation: Instrument protectionniste.
+  - id: sestle.le-commerce-international.q3
+    type: mcq
+    origin: redige
+    prompt: L'échange de voitures contre des voitures entre deux pays est un commerce…
+    choices:
+      - inter-branche
+      - intra-branche
+      - illégal
+    answer: 1
+    explanation: Différenciation.
+  - id: sestle.le-commerce-international.q4
+    type: tf
+    origin: redige
+    prompt: Un pays sans aucun avantage absolu peut gagner à l'échange.
+    answer: true
+    explanation: C'est l'apport de Ricardo.
+  - id: sestle.le-commerce-international.q5
+    type: tf
+    origin: redige
+    prompt: L'ouverture profite de façon identique à tous les travailleurs.
+    answer: false
+    explanation: Il y a des gagnants et des perdants.
+exercises:
+  - id: sestle.le-commerce-international.ex1
+    title: Le coût d'opportunité
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 9
+    statement: "Heures de travail par unité. Pays A : 1 drap = 2 h, 1 vin = 4 h. Pays B : 1 drap = 6 h, 1 vin = 6 h."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Dans A, un drap coûte {{1}} vin.
+          Dans B, un drap coûte {{2}} vin.
+          A doit se spécialiser dans le {{3}}.
+        blanks:
+          - answers:
+              - 0,5
+              - "0.5"
+          - answers:
+              - "1"
+          - answers:
+              - drap
+            options:
+              - drap
+              - vin
+    solution: |
+      A renonce à moins de vin que B pour produire un drap : $2/4 < 6/6$.

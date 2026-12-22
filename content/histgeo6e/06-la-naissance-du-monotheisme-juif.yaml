@@ -1,0 +1,95 @@
+id: histgeo6e.la-naissance-du-monotheisme-juif
+subject: histgeo6e
+title: La naissance du monothéisme juif
+abstract: Les Hébreux, la Bible et la croyance en un Dieu unique.
+order: 6
+part: Chapitre 6
+objectives:
+  - Situer les royaumes d'Israël et de Juda.
+  - Distinguer le récit biblique et les connaissances historiques.
+sections:
+  - id: des-royaumes
+    title: Des royaumes
+    kind: notion
+    body: |
+      Au Ier millénaire avant notre ère, les royaumes d'**Israël** (au nord) et de **Juda** (au sud, capitale **Jérusalem**) se trouvent au Proche-Orient, entre de grands empires.
+  - id: la-bible-hebraique
+    title: La Bible hébraïque
+    kind: notion
+    body: |
+      Ce recueil de textes, dont les cinq premiers forment la **Torah**, est rédigé au fil de plusieurs siècles. Il raconte Abraham, Moïse, David, Salomon. Les historiens ne trouvent pas de preuve pour tous ces récits.
+  - id: vers-le-monotheisme
+    title: Vers le monothéisme
+    kind: notion
+    body: |
+      La croyance en un **Dieu unique** s'affirme progressivement, en particulier pendant et après l'**exil à Babylone** (après 587 avant notre ère).
+  - id: la-diaspora
+    title: La diaspora
+    kind: notion
+    body: |
+      En **70**, les Romains détruisent le **Temple de Jérusalem**. Les communautés juives dispersées (la **diaspora**) gardent la Torah et se réunissent à la **synagogue**.
+questions:
+  - id: histgeo6e.la-naissance-du-monotheisme-juif.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que le monothéisme ?
+    choices:
+      - La croyance en un seul dieu
+      - La croyance en plusieurs dieux
+      - L'absence de religion
+    answer: 0
+    explanation: « Mono » signifie un seul.
+  - id: histgeo6e.la-naissance-du-monotheisme-juif.q2
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on les cinq premiers livres de la Bible hébraïque ?
+    choices:
+      - L'Énéide
+      - La Torah
+      - Les Évangiles
+    answer: 1
+    explanation: La Loi.
+  - id: histgeo6e.la-naissance-du-monotheisme-juif.q3
+    type: mcq
+    origin: redige
+    prompt: Qui détruit le Temple de Jérusalem en 70 ?
+    choices:
+      - Les Grecs
+      - Les Égyptiens
+      - Les Romains
+    answer: 2
+    explanation: Après une révolte.
+  - id: histgeo6e.la-naissance-du-monotheisme-juif.q4
+    type: tf
+    origin: redige
+    prompt: La Bible hébraïque a été écrite en une seule fois.
+    answer: false
+    explanation: Sa rédaction s'étale sur des siècles.
+  - id: histgeo6e.la-naissance-du-monotheisme-juif.q5
+    type: mcq
+    origin: redige
+    prompt: Que désigne la diaspora ?
+    choices:
+      - Un temple
+      - La dispersion d'un peuple hors de son pays
+      - Un roi
+    answer: 1
+    explanation: Des communautés dans tout le monde ancien.
+exercises:
+  - id: histgeo6e.la-naissance-du-monotheisme-juif.ex1
+    title: La chronologie
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Royaumes d'Israël et de Juda
+          - Exil à Babylone
+          - Destruction du Temple par les Romains
+    solution: |
+      Ier millénaire, après 587 avant notre ère, puis 70 de notre ère.

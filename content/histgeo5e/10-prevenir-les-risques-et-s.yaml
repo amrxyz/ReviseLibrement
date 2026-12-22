@@ -1,0 +1,98 @@
+id: histgeo5e.prevenir-les-risques-et-s
+subject: histgeo5e
+title: Prévenir les risques et s'adapter au changement global
+abstract: Aléas, vulnérabilité et climat.
+order: 10
+part: Chapitre 10
+objectives:
+  - Définir un risque.
+  - Distinguer atténuer et s'adapter.
+sections:
+  - id: le-risque
+    title: Le risque
+    kind: formule
+    body: |
+      Un **risque** existe quand un **aléa** (un événement possible : crue, séisme) peut toucher des **enjeux** (personnes, biens). La **vulnérabilité** dépend des moyens de se protéger.
+  - id: le-changement-climatique
+    title: Le changement climatique
+    kind: notion
+    body: |
+      La température moyenne a augmenté de plus de 1 °C depuis l'ère préindustrielle, surtout à cause des gaz à effet de serre émis par les activités humaines.
+  - id: deux-reponses
+    title: Deux réponses
+    kind: notion
+    body: |
+      **Atténuer** : émettre moins. **S'adapter** : se préparer aux effets (digues, villes plus fraîches).
+  - id: cooperer
+    title: Coopérer
+    kind: notion
+    body: |
+      L'**accord de Paris** (2015) vise à contenir le réchauffement bien en dessous de 2 °C.
+questions:
+  - id: histgeo5e.prevenir-les-risques-et-s.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un aléa ?
+    choices:
+      - Une assurance
+      - Une digue
+      - Un événement qui peut se produire
+    answer: 2
+    explanation: Crue, séisme, tempête.
+  - id: histgeo5e.prevenir-les-risques-et-s.q2
+    type: mcq
+    origin: redige
+    prompt: Planter des arbres pour rafraîchir une ville est surtout…
+    choices:
+      - une adaptation
+      - un aléa
+      - un enjeu
+    answer: 0
+    explanation: On se prépare aux fortes chaleurs.
+  - id: histgeo5e.prevenir-les-risques-et-s.q3
+    type: mcq
+    origin: redige
+    prompt: En quelle année l'accord de Paris est-il adopté ?
+    choices:
+      - "1945"
+      - "2015"
+      - "1789"
+    answer: 1
+    explanation: Lors de la COP21.
+  - id: histgeo5e.prevenir-les-risques-et-s.q4
+    type: tf
+    origin: redige
+    prompt: Un même aléa a les mêmes effets partout.
+    answer: false
+    explanation: La vulnérabilité diffère.
+  - id: histgeo5e.prevenir-les-risques-et-s.q5
+    type: mcq
+    origin: redige
+    prompt: Les émissions de gaz à effet de serre viennent surtout…
+    choices:
+      - de la combustion d'énergies fossiles
+      - de la Lune
+      - des séismes
+    answer: 0
+    explanation: Charbon, pétrole, gaz.
+exercises:
+  - id: histgeo5e.prevenir-les-risques-et-s.ex1
+    title: Atténuer ou s'adapter ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Prendre le vélo plutôt que la voiture
+            right: Atténuer
+          - left: Construire une maison sur pilotis en zone inondable
+            right: S'adapter
+          - left: Développer l'éolien
+            right: Atténuer les émissions
+    solution: |
+      Agir sur la cause (atténuer) ou sur les effets (s'adapter).

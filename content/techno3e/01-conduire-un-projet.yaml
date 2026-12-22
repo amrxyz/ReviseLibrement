@@ -1,0 +1,97 @@
+id: techno3e.conduire-un-projet
+subject: techno3e
+title: Conduire un projet
+abstract: Du besoin au prototype.
+order: 1
+part: Chapitre 1
+objectives:
+  - Organiser les étapes d'un projet.
+sections:
+  - id: le-besoin
+    title: Le besoin
+    kind: notion
+    body: |
+      On le formule, puis on rédige un **cahier des charges** : fonctions, critères, niveaux attendus, contraintes.
+  - id: la-recherche
+    title: La recherche
+    kind: notion
+    body: |
+      Plusieurs solutions, croquis, choix argumenté.
+  - id: l-organisation
+    title: L'organisation
+    kind: notion
+    body: |
+      Répartition des rôles, **planning** (diagramme de Gantt).
+  - id: le-prototype
+    title: Le prototype
+    kind: notion
+    body: |
+      On le fabrique, on le **teste**, on compare au cahier des charges, on améliore.
+  - id: la-revue-de-projet
+    title: La revue de projet
+    kind: notion
+    body: |
+      Présenter l'avancement.
+questions:
+  - id: techno3e.conduire-un-projet.q1
+    type: mcq
+    origin: redige
+    prompt: Que contient un cahier des charges ?
+    choices:
+      - Les fonctions et critères attendus
+      - Le salaire des élèves
+      - La liste des films
+    answer: 0
+    explanation: Il sert à vérifier le résultat.
+  - id: techno3e.conduire-un-projet.q2
+    type: mcq
+    origin: redige
+    prompt: Un diagramme de Gantt représente…
+    choices:
+      - la forme d'un objet
+      - le planning des tâches dans le temps
+      - un circuit
+    answer: 1
+    explanation: Des barres sur un calendrier.
+  - id: techno3e.conduire-un-projet.q3
+    type: tf
+    origin: redige
+    prompt: On teste un prototype pour le comparer au cahier des charges.
+    answer: true
+    explanation: Puis on corrige.
+  - id: techno3e.conduire-un-projet.q4
+    type: mcq
+    origin: redige
+    prompt: Si un critère n'est pas respecté, on…
+    choices:
+      - améliore la solution
+      - cache le résultat
+      - change le besoin sans le dire
+    answer: 0
+    explanation: Itération.
+  - id: techno3e.conduire-un-projet.q5
+    type: tf
+    origin: redige
+    prompt: La première idée est toujours la meilleure.
+    answer: false
+    explanation: Il faut comparer des solutions.
+exercises:
+  - id: techno3e.conduire-un-projet.ex1
+    title: Les étapes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Exprimer le besoin
+          - Rédiger le cahier des charges
+          - Chercher et choisir une solution
+          - Fabriquer un prototype
+          - Tester et améliorer
+    solution: |
+      La démarche de projet.

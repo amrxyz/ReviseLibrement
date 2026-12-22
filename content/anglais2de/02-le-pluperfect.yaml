@@ -1,0 +1,111 @@
+id: anglais2de.le-pluperfect
+subject: anglais2de
+title: Le pluperfect
+abstract: L'antériorité dans le passé.
+order: 2
+part: Chapitre 2
+objectives:
+  - Former et employer le past perfect.
+sections:
+  - id: la-forme
+    title: La forme
+    kind: formule
+    body: |
+      **had + participe passé** : *She had left.*
+  - id: l-emploi
+    title: L'emploi
+    kind: notion
+    body: |
+      Une action **antérieure** à une autre action passée : *When we arrived, the film had started.*
+  - id: avec-after-before-already
+    title: Avec after, before, already
+    kind: formule
+    body: |
+      *After he had finished, he went out.*
+  - id: forme-en-ing
+    title: Forme en -ing
+    kind: formule
+    body: |
+      *had been + -ing* : une durée avant un moment passé : *I had been waiting for an hour.*
+  - id: situer
+    title: Situer
+    kind: methode
+    body: |
+      Deux actions passées : la plus ancienne au pluperfect.
+questions:
+  - id: anglais2de.le-pluperfect.q1
+    type: mcq
+    origin: redige
+    prompt: When I got to the station, the train ___.
+    choices:
+      - had left
+      - has left
+      - leaves
+    answer: 0
+    explanation: Parti avant mon arrivée.
+  - id: anglais2de.le-pluperfect.q2
+    type: mcq
+    origin: redige
+    prompt: She was tired because she ___ all night.
+    choices:
+      - works
+      - had worked
+      - has worked
+    answer: 1
+    explanation: Antérieur à la fatigue.
+  - id: anglais2de.le-pluperfect.q3
+    type: mcq
+    origin: redige
+    prompt: "Negative of « they had seen » :"
+    choices:
+      - they didn't had seen
+      - they haven't saw
+      - they hadn't seen
+    answer: 2
+    explanation: had not.
+  - id: anglais2de.le-pluperfect.q4
+    type: tf
+    origin: redige
+    prompt: Le past perfect se forme avec had pour toutes les personnes.
+    answer: true
+    explanation: I had, she had…
+  - id: anglais2de.le-pluperfect.q5
+    type: mcq
+    origin: redige
+    prompt: He had ___ the letter before she came.
+    choices:
+      - wrote
+      - written
+      - write
+    answer: 1
+    explanation: Participe passé.
+exercises:
+  - id: anglais2de.le-pluperfect.ex1
+    title: Avant quoi ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          When we arrived, the party {{1}} (finish).
+          I recognised him because I {{2}} (meet) him before.
+          By 8 o'clock, she {{3}} for ten hours.
+        blanks:
+          - answers:
+              - had finished
+          - answers:
+              - had met
+          - answers:
+              - had been working
+            options:
+              - had been working
+              - has been working
+              - was work
+    solution: |
+      had finished, had met, had been working.

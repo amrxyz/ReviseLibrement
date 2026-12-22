@@ -1,0 +1,99 @@
+id: espagnoltle.fictions-et-realites
+subject: espagnoltle
+title: Fictions et réalités
+abstract: Quand la fiction interroge le réel.
+order: 4
+part: Chapitre 4
+objectives:
+  - Présenter une œuvre du monde hispanique.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Mythes, héros, réalisme magique, informations trompeuses.
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      **Cervantes**, *Don Quijote* (1605) : un lecteur prend les romans pour le réel. **García Márquez** et le **réalisme magique** (*Cien años de soledad*). **Borges** et ses labyrinthes.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *la trama, el personaje, el narrador, el relato, la realidad, lo maravilloso, confundir*.
+  - id: presenter
+    title: Présenter
+    kind: formule
+    body: |
+      *La obra cuenta la historia de… / El autor nos invita a reflexionar sobre…*
+questions:
+  - id: espagnoltle.fictions-et-realites.q1
+    type: mcq
+    origin: redige
+    prompt: ¿Quién escribió « Don Quijote »?
+    choices:
+      - Borges
+      - Lorca
+      - Cervantes
+    answer: 2
+    explanation: Publié en 1605 puis 1615.
+  - id: espagnoltle.fictions-et-realites.q2
+    type: mcq
+    origin: redige
+    prompt: « Cien años de soledad » est de…
+    choices:
+      - García Márquez
+      - Vargas Llosa
+      - Neruda
+    answer: 0
+    explanation: "1967."
+  - id: espagnoltle.fictions-et-realites.q3
+    type: mcq
+    origin: redige
+    prompt: Le réalisme magique mêle…
+    choices:
+      - les chiffres et le droit
+      - le merveilleux et le quotidien
+      - la science et la cuisine
+    answer: 1
+    explanation: Sans s'en étonner.
+  - id: espagnoltle.fictions-et-realites.q4
+    type: tf
+    origin: redige
+    prompt: Don Quichotte confond les géants et les moulins.
+    answer: true
+    explanation: Épisode célèbre.
+  - id: espagnoltle.fictions-et-realites.q5
+    type: mcq
+    origin: redige
+    prompt: "« L'intrigue » :"
+    choices:
+      - la trama
+      - el drama solo
+      - la trampa
+    answer: 0
+    explanation: "Trampa : piège."
+exercises:
+  - id: espagnoltle.fictions-et-realites.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Don Quijote
+            right: Cervantes
+          - left: Cien años de soledad
+            right: García Márquez
+          - left: Ficciones
+            right: Borges
+          - left: La casa de Bernarda Alba
+            right: Lorca
+    solution: |
+      Quatre grandes références.

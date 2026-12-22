@@ -1,0 +1,106 @@
+id: espagnol3e.l-obligation
+subject: espagnol3e
+title: L'obligation
+abstract: Nuancer devoir, falloir et avoir besoin.
+order: 5
+part: Chapitre 5
+objectives:
+  - Choisir la tournure d'obligation.
+sections:
+  - id: les-tournures
+    title: Les tournures
+    kind: formule
+    body: |
+      *tener que + inf.* (personnelle), *hay que + inf.* (générale), *deber + inf.* (devoir), *es necesario / hace falta + inf.*
+  - id: avec-un-sujet-precis
+    title: Avec un sujet précis
+    kind: formule
+    body: |
+      *Es necesario **que** + subjonctif* : *Es necesario que estudies.*
+  - id: interdire-ou-dispenser
+    title: Interdire ou dispenser
+    kind: formule
+    body: |
+      *No se puede*, *no hay que*, *no hace falta* (ce n'est pas la peine).
+  - id: besoin
+    title: Besoin
+    kind: notion
+    body: |
+      *necesitar + nom ou infinitif*.
+questions:
+  - id: espagnol3e.l-obligation.q1
+    type: mcq
+    origin: redige
+    prompt: "« Il faut que tu dormes » :"
+    choices:
+      - Es necesario que duermas.
+      - Hay que duermes.
+      - Es necesario que duermes.
+    answer: 0
+    explanation: Que + subjonctif.
+  - id: espagnol3e.l-obligation.q2
+    type: mcq
+    origin: redige
+    prompt: "« Ce n'est pas la peine de venir » :"
+    choices:
+      - No hay venir.
+      - No hace falta venir.
+      - No debe de venir.
+    answer: 1
+    explanation: Hacer falta.
+  - id: espagnol3e.l-obligation.q3
+    type: mcq
+    origin: redige
+    prompt: Nosotros ___ que reciclar.
+    choices:
+      - hay
+      - debemos que
+      - tenemos
+    answer: 2
+    explanation: Tener que.
+  - id: espagnol3e.l-obligation.q4
+    type: mcq
+    origin: redige
+    prompt: "« On doit protéger la nature » (général) :"
+    choices:
+      - Hay que proteger la naturaleza.
+      - Tiene proteger la naturaleza.
+      - Es proteger.
+    answer: 0
+    explanation: Impersonnel.
+  - id: espagnol3e.l-obligation.q5
+    type: tf
+    origin: redige
+    prompt: « Hay que » est suivi d'un infinitif.
+    answer: true
+    explanation: Toujours.
+exercises:
+  - id: espagnol3e.l-obligation.ex1
+    title: Les obligations
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Es necesario que {{1}} (estudiar, tú).
+          {{2}} que respetar a los demás.
+          No hace {{3}} traer el libro.
+        blanks:
+          - answers:
+              - estudies
+          - answers:
+              - Hay
+            options:
+              - Hay
+              - Tiene
+              - Es
+          - answers:
+              - falta
+    solution: |
+      estudies, Hay, falta.

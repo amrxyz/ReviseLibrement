@@ -1,0 +1,100 @@
+id: histgeotle.decolonisation-et-tiers-monde
+subject: histgeotle
+title: Décolonisation et tiers monde
+abstract: La fin des empires coloniaux.
+order: 4
+part: Chapitre 4
+objectives:
+  - Comparer des voies vers l'indépendance.
+sections:
+  - id: les-facteurs
+    title: Les facteurs
+    kind: notion
+    body: |
+      Affaiblissement des métropoles, mouvements nationaux, soutien de l'ONU, des États-Unis et de l'URSS.
+  - id: en-asie
+    title: En Asie
+    kind: notion
+    body: |
+      **Inde** et Pakistan (**1947**) ; guerre d'Indochine (1946-1954).
+  - id: en-afrique
+    title: En Afrique
+    kind: notion
+    body: |
+      Guerre d'**Algérie** (1954-1962, accords d'Évian) ; indépendances d'Afrique subsaharienne autour de **1960**.
+  - id: le-tiers-monde
+    title: Le tiers monde
+    kind: notion
+    body: |
+      Conférence de **Bandung** (1955) ; mouvement des **non-alignés** (1961).
+  - id: les-defis
+    title: Les défis
+    kind: notion
+    body: |
+      Construction des États, développement, dépendance économique.
+questions:
+  - id: histgeotle.decolonisation-et-tiers-monde.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année l'Inde devient-elle indépendante ?
+    choices:
+      - "1947"
+      - "1955"
+      - "1962"
+    answer: 0
+    explanation: Avec la partition.
+  - id: histgeotle.decolonisation-et-tiers-monde.q2
+    type: mcq
+    origin: redige
+    prompt: Quels accords mettent fin à la guerre d'Algérie ?
+    choices:
+      - Les accords de Munich
+      - Les accords d'Évian
+      - Les accords de Genève de 1864
+    answer: 1
+    explanation: Mars 1962.
+  - id: histgeotle.decolonisation-et-tiers-monde.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle conférence de 1955 réunit des pays d'Asie et d'Afrique ?
+    choices:
+      - Yalta
+      - Potsdam
+      - Bandung
+    answer: 2
+    explanation: En Indonésie.
+  - id: histgeotle.decolonisation-et-tiers-monde.q4
+    type: tf
+    origin: redige
+    prompt: Toutes les indépendances ont été obtenues sans violence.
+    answer: false
+    explanation: Des guerres ont eu lieu.
+  - id: histgeotle.decolonisation-et-tiers-monde.q5
+    type: mcq
+    origin: redige
+    prompt: Le non-alignement vise à…
+    choices:
+      - rejoindre l'OTAN
+      - ne rejoindre aucun des deux blocs
+      - rétablir les empires
+    answer: 1
+    explanation: Une troisième voie.
+exercises:
+  - id: histgeotle.decolonisation-et-tiers-monde.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Indépendance de l'Inde
+          - Fin de la guerre d'Indochine
+          - Conférence de Bandung
+          - Indépendance de l'Algérie
+    solution: |
+      1947, 1954, 1955, 1962.

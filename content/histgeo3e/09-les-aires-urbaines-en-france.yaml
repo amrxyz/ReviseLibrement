@@ -1,0 +1,102 @@
+id: histgeo3e.les-aires-urbaines-en-france
+subject: histgeo3e
+title: Les aires urbaines en France
+abstract: Une France majoritairement urbaine.
+order: 9
+part: Chapitre 9
+objectives:
+  - Décrire l'organisation d'une aire urbaine.
+sections:
+  - id: le-constat
+    title: Le constat
+    kind: notion
+    body: |
+      Environ **8 habitants sur 10** vivent dans une ville ou son aire d'influence.
+  - id: l-organisation
+    title: L'organisation
+    kind: formule
+    body: |
+      **Ville-centre**, **banlieues**, **couronne périurbaine**. L'INSEE parle aujourd'hui d'**aire d'attraction d'une ville**.
+  - id: la-periurbanisation
+    title: La périurbanisation
+    kind: notion
+    body: |
+      La ville s'étale ; les **mobilités pendulaires** (domicile-travail) augmentent.
+  - id: la-hierarchie
+    title: La hiérarchie
+    kind: notion
+    body: |
+      **Paris** domine ; puis de grandes métropoles (Lyon, Marseille, Toulouse, Lille, Bordeaux, Nantes…).
+  - id: des-inegalites
+    title: Des inégalités
+    kind: notion
+    body: |
+      Entre quartiers et entre territoires.
+questions:
+  - id: histgeo3e.les-aires-urbaines-en-france.q1
+    type: mcq
+    origin: redige
+    prompt: Que sont les mobilités pendulaires ?
+    choices:
+      - Les allers-retours quotidiens domicile-travail
+      - Les vacances d'été
+      - Les migrations définitives
+    answer: 0
+    explanation: Comme un pendule.
+  - id: histgeo3e.les-aires-urbaines-en-france.q2
+    type: mcq
+    origin: redige
+    prompt: La couronne autour de la ville et de sa banlieue est…
+    choices:
+      - la ville-centre
+      - la couronne périurbaine
+      - le littoral
+    answer: 1
+    explanation: Espace qui s'urbanise.
+  - id: histgeo3e.les-aires-urbaines-en-france.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle est la première aire urbaine de France ?
+    choices:
+      - Lyon
+      - Marseille
+      - Paris
+    answer: 2
+    explanation: De très loin.
+  - id: histgeo3e.les-aires-urbaines-en-france.q4
+    type: tf
+    origin: redige
+    prompt: La majorité de la population française vit à la campagne loin de toute ville.
+    answer: false
+    explanation: La France est très urbanisée.
+  - id: histgeo3e.les-aires-urbaines-en-france.q5
+    type: mcq
+    origin: redige
+    prompt: L'étalement urbain grignote surtout…
+    choices:
+      - des océans
+      - des terres agricoles
+      - des montagnes élevées
+    answer: 1
+    explanation: Aux marges des villes.
+exercises:
+  - id: histgeo3e.les-aires-urbaines-en-france.ex1
+    title: La ville
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Ville-centre
+            right: Cœur historique et économique
+          - left: Banlieue
+            right: Communes qui touchent la ville-centre
+          - left: Couronne périurbaine
+            right: Espace mêlant campagne et lotissements
+    solution: |
+      Une organisation en auréoles.

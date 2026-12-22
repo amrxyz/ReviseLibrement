@@ -1,0 +1,12 @@
+{
+  "nom": "ReviseLibre",
+  "accroche": "Cours, exercices et QCM gratuits, du collège au lycée.",
+  "intro": "Du collège au lycée.",
+  "programmes": true,
+  "avertissement": "Les fiches d'exemple ont été écrites par une IA (Claude, d'Anthropic) et aucun enseignant ne les a relues. Elles peuvent contenir des erreurs : en cas de doute, ton cours et ton professeur font foi.",
+  "visite": {
+    "matiere": "maths4e",
+    "fiche": "maths4e.pythagore",
+    "exercice": "maths4e.pythagore.ex1"
+  }
+}

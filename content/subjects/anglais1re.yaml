@@ -1,0 +1,15 @@
+id: anglais1re
+name: Anglais 1re
+short: Anglais 1re
+code: ANG1
+level: 1re
+order: 504
+color: "#3d8fb0"
+summary: Comprendre et débattre.
+topics:
+  - Le discours indirect au passé
+  - Les conditionnelles
+  - Les modaux au passé
+  - Identités et échanges
+  - Art et pouvoir
+  - Innovations scientifiques et responsabilité

@@ -1,0 +1,107 @@
+id: anglaistle.territoire-et-memoire
+subject: anglaistle
+title: Territoire et mémoire
+abstract: Lieux, histoire et identité.
+order: 5
+part: Chapitre 5
+objectives:
+  - Parler de la trace du passé dans un territoire.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Monuments, commémorations, statues contestées, peuples autochtones, frontières.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *landmark, memorial, to commemorate, heritage, settlers, native peoples, to remove a statue, legacy*.
+  - id: parler-du-passe
+    title: Parler du passé
+    kind: formule
+    body: |
+      *used to, past perfect, ago, since, for*.
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      Les mémoriaux de guerre, le mur de Berlin, les débats sur les statues.
+  - id: since-et-for
+    title: Since et for
+    kind: piege
+    body: |
+      *since* + point de départ ; *for* + durée.
+questions:
+  - id: anglaistle.territoire-et-memoire.q1
+    type: mcq
+    origin: redige
+    prompt: "« Commémorer » :"
+    choices:
+      - to commemorate
+      - to remind of only
+      - to memorise
+    answer: 0
+    explanation: "Memorise : apprendre par cœur."
+  - id: anglaistle.territoire-et-memoire.q2
+    type: mcq
+    origin: redige
+    prompt: The museum has been open ___ 1990.
+    choices:
+      - for
+      - since
+      - during
+    answer: 1
+    explanation: Point de départ.
+  - id: anglaistle.territoire-et-memoire.q3
+    type: mcq
+    origin: redige
+    prompt: They have lived here ___ three generations.
+    choices:
+      - since
+      - from
+      - for
+    answer: 2
+    explanation: Durée.
+  - id: anglaistle.territoire-et-memoire.q4
+    type: tf
+    origin: redige
+    prompt: « Legacy » désigne un héritage laissé par le passé.
+    answer: true
+    explanation: Matériel ou moral.
+  - id: anglaistle.territoire-et-memoire.q5
+    type: mcq
+    origin: redige
+    prompt: "« Les peuples autochtones » :"
+    choices:
+      - naive people
+      - native peoples
+      - national crowds
+    answer: 1
+    explanation: Aussi indigenous peoples.
+exercises:
+  - id: anglaistle.territoire-et-memoire.ex1
+    title: Since ou for
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          The memorial has stood there {{1}} a century.
+          Debates have grown {{2}} 2020.
+          The war ended many years {{3}}.
+        blanks:
+          - answers:
+              - for
+          - answers:
+              - since
+          - answers:
+              - ago
+    solution: |
+      for, since, ago.

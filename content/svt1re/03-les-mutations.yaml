@@ -1,0 +1,98 @@
+id: svt1re.les-mutations
+subject: svt1re
+title: Les mutations
+abstract: Origine, réparation et conséquences.
+order: 3
+part: Chapitre 3
+objectives:
+  - Classer les mutations et leurs effets.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Une modification de la séquence de l'ADN : **substitution**, **addition**, **délétion**.
+  - id: les-causes
+    title: Les causes
+    kind: formule
+    body: |
+      Erreurs de réplication ; agents mutagènes (UV, certaines substances, rayonnements).
+  - id: la-reparation
+    title: La réparation
+    kind: formule
+    body: |
+      Des enzymes corrigent la plupart des erreurs.
+  - id: la-transmission
+    title: La transmission
+    kind: formule
+    body: |
+      **Germinale** (transmise à la descendance) ou **somatique** (non transmise, peut mener à un cancer).
+  - id: la-diversite
+    title: La diversité
+    kind: notion
+    body: |
+      Les mutations créent de nouveaux **allèles**.
+questions:
+  - id: svt1re.les-mutations.q1
+    type: mcq
+    origin: redige
+    prompt: Le remplacement d'un nucléotide par un autre est…
+    choices:
+      - une substitution
+      - une délétion
+      - une addition
+    answer: 0
+    explanation: Une base change.
+  - id: svt1re.les-mutations.q2
+    type: mcq
+    origin: redige
+    prompt: Quel agent peut provoquer des mutations de la peau ?
+    choices:
+      - L'eau pure
+      - Les UV
+      - Le diazote
+    answer: 1
+    explanation: D'où la protection solaire.
+  - id: svt1re.les-mutations.q3
+    type: mcq
+    origin: redige
+    prompt: Une mutation d'une cellule de la peau est…
+    choices:
+      - germinale
+      - héréditaire à coup sûr
+      - somatique
+    answer: 2
+    explanation: Elle n'est pas transmise.
+  - id: svt1re.les-mutations.q4
+    type: tf
+    origin: redige
+    prompt: Toutes les mutations ont des effets visibles.
+    answer: false
+    explanation: Beaucoup sont neutres.
+  - id: svt1re.les-mutations.q5
+    type: tf
+    origin: redige
+    prompt: Les mutations sont à l'origine de nouveaux allèles.
+    answer: true
+    explanation: Source de diversité.
+exercises:
+  - id: svt1re.les-mutations.ex1
+    title: Lire la mutation
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: "Séquence de départ : ATG CCA."
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: ATG CGA
+            right: Substitution
+          - left: ATG CCCA
+            right: Addition
+          - left: ATG CA
+            right: Délétion
+    solution: |
+      On compare avec la séquence de départ.

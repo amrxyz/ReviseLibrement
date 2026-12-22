@@ -1,0 +1,119 @@
+id: espagnol2de.la-concordance-des-temps
+subject: espagnol2de
+title: La concordance des temps
+abstract: Accorder le temps de la subordonnée.
+order: 4
+part: Chapitre 4
+objectives:
+  - Choisir le temps du subjonctif après un verbe principal.
+sections:
+  - id: principale-au-present-ou-au
+    title: Principale au présent ou au futur
+    kind: formule
+    body: |
+      Subjonctif **présent** : *Quiero que vengas.*
+  - id: principale-au-passe-ou-au
+    title: Principale au passé ou au conditionnel
+    kind: formule
+    body: |
+      Subjonctif **imparfait** : *Quería que vinieras. Me gustaría que vinieras.*
+  - id: former-l-imparfait-du-subjonctif
+    title: Former l'imparfait du subjonctif
+    kind: formule
+    body: |
+      À partir de la 3e personne du pluriel du prétérit : *hablaron → hablara ; tuvieron → tuviera ; fueron → fuera*.
+  - id: deux-formes
+    title: Deux formes
+    kind: notion
+    body: |
+      *-ra* et *-se* : *hablara / hablase*.
+  - id: si
+    title: Si
+    kind: piege
+    body: |
+      *Si tuviera dinero, viajaría.*
+questions:
+  - id: espagnol2de.la-concordance-des-temps.q1
+    type: mcq
+    origin: redige
+    prompt: Quería que tú ___. (venir)
+    choices:
+      - vengas
+      - vinieras
+      - vienes
+    answer: 1
+    explanation: Principale au passé.
+  - id: espagnol2de.la-concordance-des-temps.q2
+    type: mcq
+    origin: redige
+    prompt: Es necesario que ___ (nosotros, salir).
+    choices:
+      - saliéramos
+      - salimos
+      - salgamos
+    answer: 2
+    explanation: Principale au présent.
+  - id: espagnol2de.la-concordance-des-temps.q3
+    type: mcq
+    origin: redige
+    prompt: Si ___ rico, ayudaría a todos.
+    choices:
+      - fuera
+      - soy
+      - sea
+    answer: 0
+    explanation: Hypothèse.
+  - id: espagnol2de.la-concordance-des-temps.q4
+    type: tf
+    origin: redige
+    prompt: Après « me gustaría que », on emploie l'imparfait du subjonctif.
+    answer: true
+    explanation: Conditionnel dans la principale.
+  - id: espagnol2de.la-concordance-des-temps.q5
+    type: mcq
+    origin: redige
+    prompt: "Imparfait du subjonctif de « tener » (yo) :"
+    choices:
+      - tenga
+      - tenía
+      - tuviera
+    answer: 2
+    explanation: De « tuvieron ».
+exercises:
+  - id: espagnol2de.la-concordance-des-temps.ex1
+    title: La concordance
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Me pidió que le {{1}}.
+          Te pido que me {{2}}.
+          Si {{3}} tiempo, iría al cine.
+        blanks:
+          - answers:
+              - ayudara
+            options:
+              - ayudara
+              - ayudase
+              - ayude
+          - answers:
+              - ayudes
+            options:
+              - ayudes
+              - ayudaras
+              - ayudas
+          - answers:
+              - tuviera
+            options:
+              - tuviera
+              - tengo
+              - tenga
+    solution: |
+      ayudara (ou ayudase), ayudes, tuviera.

@@ -1,0 +1,19 @@
+id: francais5e
+name: Français 5e
+short: Français 5e
+code: FR5
+level: 5e
+order: 100
+color: "#b478be"
+summary: Grammaire, conjugaison, lecture et écriture.
+topics:
+  - L'accord du participe passé
+  - L'imparfait et le passé simple
+  - Les compléments du verbe
+  - L'attribut du sujet
+  - "Devenir héroïne ou héros : destins romanesques"
+  - Voyager en poésie
+  - Expérimenter et jouer au théâtre
+  - "Imaginer, sentir, raisonner : des histoires pour plaire et instruire"
+  - La phrase simple et ses constituants
+  - Le conditionnel

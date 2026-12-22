@@ -1,0 +1,97 @@
+id: anglais6e.l-heure-et-la-routine
+subject: anglais6e
+title: L'heure et la routine quotidienne
+abstract: Dire l'heure et raconter sa journée.
+order: 7
+part: Chapitre 7
+objectives:
+  - Lire l'heure en anglais.
+  - Décrire sa routine au présent simple.
+sections:
+  - id: l-heure
+    title: L'heure
+    kind: formule
+    body: |
+      *It's eight o'clock* (8 h). *It's quarter past eight* (8 h 15). *It's half past eight* (8 h 30). *It's quarter to nine* (8 h 45).
+  - id: past-et-to
+    title: Past et to
+    kind: formule
+    body: |
+      **past** jusqu'à la demie (après l'heure), **to** ensuite (avant l'heure suivante).
+  - id: la-routine
+    title: La routine
+    kind: formule
+    body: |
+      *I wake up, I get up, I have breakfast, I go to school, I have lunch, I do my homework, I go to bed.*
+  - id: les-prepositions
+    title: Les prépositions
+    kind: piege
+    body: |
+      *at seven o'clock, on Monday, in the morning.*
+questions:
+  - id: anglais6e.l-heure-et-la-routine.q1
+    type: mcq
+    origin: redige
+    prompt: « Half past six » signifie…
+    choices:
+      - 5 h 30
+      - 6 h 30
+      - 6 h 15
+    answer: 1
+    explanation: Une demi-heure après six heures.
+  - id: anglais6e.l-heure-et-la-routine.q2
+    type: mcq
+    origin: redige
+    prompt: « Quarter to five » signifie…
+    choices:
+      - 5 h 15
+      - 5 h 45
+      - 4 h 45
+    answer: 2
+    explanation: Un quart d'heure avant cinq heures.
+  - id: anglais6e.l-heure-et-la-routine.q3
+    type: mcq
+    origin: redige
+    prompt: I get up ___ seven o'clock.
+    choices:
+      - at
+      - on
+      - in
+    answer: 0
+    explanation: At devant une heure.
+  - id: anglais6e.l-heure-et-la-routine.q4
+    type: mcq
+    origin: redige
+    prompt: I play football ___ Wednesday.
+    choices:
+      - at
+      - on
+      - in
+    answer: 1
+    explanation: On devant un jour.
+  - id: anglais6e.l-heure-et-la-routine.q5
+    type: tf
+    origin: redige
+    prompt: « breakfast » est le repas de midi.
+    answer: false
+    explanation: C'est le petit déjeuner.
+exercises:
+  - id: anglais6e.l-heure-et-la-routine.ex1
+    title: La journée de Max
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets la journée dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Max wakes up.
+          - He has breakfast.
+          - He goes to school.
+          - He does his homework.
+          - He goes to bed.
+    solution: |
+      Réveil, petit déjeuner, école, devoirs, coucher.

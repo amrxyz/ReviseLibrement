@@ -1,0 +1,101 @@
+id: mathstle.limites-de-fonctions
+subject: mathstle
+title: Limites de fonctions
+abstract: Asymptotes et croissances comparées.
+order: 3
+part: Chapitre 3
+objectives:
+  - Lever une indétermination et interpréter une limite.
+sections:
+  - id: asymptotes
+    title: Asymptotes
+    kind: formule
+    body: |
+      Si $f(x) \to \ell$ quand $x \to \pm\infty$, la droite $y = \ell$ est asymptote. Si $f(x) \to \pm\infty$ quand $x \to a$, la droite $x = a$ est asymptote.
+  - id: a-l-infini
+    title: À l'infini
+    kind: methode
+    body: |
+      Pour un quotient de polynômes, factoriser par les termes de plus haut degré.
+  - id: croissances-comparees
+    title: Croissances comparées
+    kind: formule
+    body: |
+      $$\lim_{x\to+\infty} \dfrac{e^x}{x^n} = +\infty \qquad \lim_{x\to-\infty} x^n e^x = 0$$
+  - id: composition
+    title: Composition
+    kind: formule
+    body: |
+      Si $u(x) \to b$ et $g(X) \to \ell$ quand $X \to b$, alors $g(u(x)) \to \ell$.
+  - id: le-signe
+    title: Le signe
+    kind: piege
+    body: |
+      Autour d'une valeur interdite, étudier le signe du dénominateur.
+questions:
+  - id: mathstle.limites-de-fonctions.q1
+    type: numeric
+    origin: redige
+    prompt: Limite en +∞ de (2x² + 1)/(x² − 3) ?
+    answer: 2
+    explanation: Rapport des coefficients dominants.
+  - id: mathstle.limites-de-fonctions.q2
+    type: mcq
+    origin: redige
+    prompt: "Limite en +∞ de eˣ/x² :"
+    choices:
+      - "0"
+      - "1"
+      - +∞
+    answer: 2
+    explanation: L'exponentielle l'emporte.
+  - id: mathstle.limites-de-fonctions.q3
+    type: mcq
+    origin: redige
+    prompt: "Limite en −∞ de eˣ :"
+    choices:
+      - "0"
+      - −∞
+      - "1"
+    answer: 0
+    explanation: La courbe longe l'axe.
+  - id: mathstle.limites-de-fonctions.q4
+    type: mcq
+    origin: redige
+    prompt: Si f(x) → +∞ quand x → 3, la courbe admet…
+    choices:
+      - l'asymptote y = 3
+      - l'asymptote x = 3
+      - aucun comportement particulier
+    answer: 1
+    explanation: Asymptote verticale.
+  - id: mathstle.limites-de-fonctions.q5
+    type: tf
+    origin: redige
+    prompt: ∞ − ∞ est une forme indéterminée.
+    answer: true
+    explanation: Il faut transformer.
+exercises:
+  - id: mathstle.limites-de-fonctions.ex1
+    title: Deux limites
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: f(x) = (3x − 1)/(x + 2).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Limite en +∞ : {{1}}
+          Asymptote verticale : x = {{2}}
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "-2"
+              - −2
+    solution: |
+      On factorise par $x$ ; le dénominateur s'annule en $-2$.

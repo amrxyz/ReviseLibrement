@@ -1,0 +1,99 @@
+id: mathstle.vecteurs-droites-et-plans-de
+subject: mathstle
+title: Vecteurs, droites et plans de l'espace
+abstract: Se repérer en trois dimensions.
+order: 9
+part: Chapitre 9
+objectives:
+  - Écrire une représentation paramétrique.
+  - Étudier des positions relatives.
+sections:
+  - id: coplanarite
+    title: Coplanarité
+    kind: formule
+    body: |
+      Trois vecteurs sont **coplanaires** si l'un est combinaison linéaire des deux autres (non colinéaires).
+  - id: base-et-repere
+    title: Base et repère
+    kind: formule
+    body: |
+      Trois vecteurs non coplanaires forment une **base** de l'espace.
+  - id: droite
+    title: Droite
+    kind: formule
+    body: |
+      Passant par $A$, dirigée par $\vec{u}(a;b;c)$ : $x = x_A + at$, $y = y_A + bt$, $z = z_A + ct$.
+  - id: plan
+    title: Plan
+    kind: formule
+    body: |
+      Un point et deux vecteurs non colinéaires.
+  - id: positions
+    title: Positions
+    kind: methode
+    body: |
+      Deux droites : parallèles, sécantes ou **non coplanaires**.
+questions:
+  - id: mathstle.vecteurs-droites-et-plans-de.q1
+    type: mcq
+    origin: redige
+    prompt: Dans l'espace, deux droites non parallèles…
+    choices:
+      - peuvent ne pas se couper
+      - se coupent toujours
+      - sont confondues
+    answer: 0
+    explanation: Droites non coplanaires.
+  - id: mathstle.vecteurs-droites-et-plans-de.q2
+    type: mcq
+    origin: redige
+    prompt: Un plan est défini par un point et…
+    choices:
+      - un seul vecteur
+      - deux vecteurs non colinéaires
+      - deux vecteurs colinéaires
+    answer: 1
+    explanation: Ils donnent deux directions.
+  - id: mathstle.vecteurs-droites-et-plans-de.q3
+    type: numeric
+    origin: redige
+    prompt: Droite x = 1 + 2t, y = 3 − t, z = 4t. Valeur de x pour t = 3 ?
+    answer: 7
+    explanation: 1 + 6.
+  - id: mathstle.vecteurs-droites-et-plans-de.q4
+    type: tf
+    origin: redige
+    prompt: Trois points non alignés définissent un plan.
+    answer: true
+    explanation: Exactement un.
+  - id: mathstle.vecteurs-droites-et-plans-de.q5
+    type: tf
+    origin: redige
+    prompt: Deux droites orthogonales de l'espace sont forcément sécantes.
+    answer: false
+    explanation: Elles peuvent ne pas être coplanaires.
+exercises:
+  - id: mathstle.vecteurs-droites-et-plans-de.ex1
+    title: Sur la droite
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: Droite x = 2 + t, y = 1 + 2t, z = 5 − t.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Pour le point d'abscisse 5, le paramètre t vaut {{1}}.
+          Ses coordonnées sont (5 ; {{2}} ; {{3}}).
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "7"
+          - answers:
+              - "2"
+    solution: |
+      $2 + t = 5$ donne $t = 3$.

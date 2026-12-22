@@ -1,0 +1,95 @@
+id: physique5e.la-lumiere-et-les-ombres
+subject: physique5e
+title: La lumière et les ombres
+abstract: Comment la lumière se propage.
+order: 4
+part: Chapitre 4
+objectives:
+  - Utiliser la propagation en ligne droite.
+sections:
+  - id: les-sources
+    title: Les sources
+    kind: notion
+    body: |
+      Une source **primaire** produit sa lumière (Soleil, lampe) ; un objet **diffusant** renvoie celle qu'il reçoit (Lune, feuille).
+  - id: la-propagation
+    title: La propagation
+    kind: formule
+    body: |
+      Dans un milieu transparent et homogène, la lumière se propage **en ligne droite**, à environ **300 000 km/s** dans le vide.
+  - id: les-ombres
+    title: Les ombres
+    kind: notion
+    body: |
+      Un objet **opaque** crée une **ombre propre** (sur lui) et une **ombre portée** (sur un écran).
+  - id: les-eclipses
+    title: Les éclipses
+    kind: notion
+    body: |
+      **De Soleil** : la Lune passe entre le Soleil et la Terre. **De Lune** : la Terre passe entre le Soleil et la Lune.
+questions:
+  - id: physique5e.la-lumiere-et-les-ombres.q1
+    type: mcq
+    origin: redige
+    prompt: La Lune est…
+    choices:
+      - une source primaire
+      - une étoile
+      - un objet diffusant
+    answer: 2
+    explanation: Elle renvoie la lumière du Soleil.
+  - id: physique5e.la-lumiere-et-les-ombres.q2
+    type: mcq
+    origin: redige
+    prompt: Lors d'une éclipse de Soleil, qui est au milieu ?
+    choices:
+      - La Lune
+      - La Terre
+      - Le Soleil
+    answer: 0
+    explanation: Elle cache le Soleil.
+  - id: physique5e.la-lumiere-et-les-ombres.q3
+    type: tf
+    origin: redige
+    prompt: La lumière se propage en ligne droite dans l'air homogène.
+    answer: true
+    explanation: On représente les rayons par des droites.
+  - id: physique5e.la-lumiere-et-les-ombres.q4
+    type: mcq
+    origin: redige
+    prompt: "Vitesse de la lumière dans le vide : environ…"
+    choices:
+      - 340 m/s
+      - 300 km/h
+      - 300 000 km/s
+    answer: 2
+    explanation: 340 m/s est la vitesse du son dans l'air.
+  - id: physique5e.la-lumiere-et-les-ombres.q5
+    type: tf
+    origin: redige
+    prompt: Il ne faut jamais regarder le Soleil directement.
+    answer: true
+    explanation: Cela abîme les yeux.
+exercises:
+  - id: physique5e.la-lumiere-et-les-ombres.ex1
+    title: Sources et objets
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Soleil
+            right: Source primaire
+          - left: Lune
+            right: Objet diffusant
+          - left: Flamme d'une bougie
+            right: Source primaire aussi
+          - left: Page d'un livre
+            right: Diffuse la lumière reçue
+    solution: |
+      On se demande si l'objet produit lui-même la lumière.

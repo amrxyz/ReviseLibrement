@@ -1,0 +1,103 @@
+id: francais5e.le-conditionnel
+subject: francais5e
+title: Le conditionnel
+abstract: Former et employer le conditionnel présent.
+order: 10
+part: Chapitre 10
+objectives:
+  - Conjuguer au conditionnel.
+  - Exprimer une hypothèse.
+sections:
+  - id: la-formation
+    title: La formation
+    kind: formule
+    body: |
+      **Radical du futur + terminaisons de l'imparfait** : *je chanterais, tu finirais, il serait, nous aurions, vous iriez, ils viendraient*.
+  - id: les-emplois
+    title: Les emplois
+    kind: notion
+    body: |
+      L'**hypothèse** (*Si j'avais le temps, je lirais*), la **politesse** (*Je voudrais un pain*), une information **non confirmée** (*Il y aurait des blessés*).
+  - id: les-si-et-les-rais
+    title: Les « si » et les « -rais »
+    kind: piege
+    body: |
+      Après **si** d'hypothèse, on met l'**imparfait**, pas le conditionnel : *si j'étais riche* (et non *si je serais*).
+  - id: futur-ou-conditionnel
+    title: Futur ou conditionnel ?
+    kind: methode
+    body: |
+      On met *il* : *je viendrai → il viendra* (futur) ; *je viendrais → il viendrait* (conditionnel).
+questions:
+  - id: francais5e.le-conditionnel.q1
+    type: mcq
+    origin: redige
+    prompt: « Si tu venais, nous ___ au parc. »
+    choices:
+      - irons
+      - allons
+      - irions
+    answer: 2
+    explanation: "Hypothèse : conditionnel."
+  - id: francais5e.le-conditionnel.q2
+    type: mcq
+    origin: redige
+    prompt: « Si j'___ grand, je toucherais le plafond. »
+    choices:
+      - étais
+      - serais
+      - suis
+    answer: 0
+    explanation: "Après si : imparfait."
+  - id: francais5e.le-conditionnel.q3
+    type: mcq
+    origin: redige
+    prompt: « Pourriez-vous m'aider ? » exprime…
+    choices:
+      - un ordre brutal
+      - la politesse
+      - un passé
+    answer: 1
+    explanation: Le conditionnel adoucit la demande.
+  - id: francais5e.le-conditionnel.q4
+    type: tf
+    origin: redige
+    prompt: Le conditionnel se forme avec le radical du futur.
+    answer: true
+    explanation: Et les terminaisons de l'imparfait.
+  - id: francais5e.le-conditionnel.q5
+    type: mcq
+    origin: redige
+    prompt: "« voir », 1re personne du singulier au conditionnel :"
+    choices:
+      - je verrais
+      - je voirais
+      - je verrai
+    answer: 0
+    explanation: "Radical du futur : verr-."
+exercises:
+  - id: francais5e.le-conditionnel.ex1
+    title: Hypothèses
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète avec le verbe entre parenthèses.
+        language: phrase
+        code: |
+          S'il pleuvait, je {{1}} (rester) à la maison.
+          Si nous avions un jardin, nous {{2}} (planter) des tomates.
+          Si tu voulais, tu {{3}} (pouvoir) venir.
+        blanks:
+          - answers:
+              - resterais
+          - answers:
+              - planterions
+          - answers:
+              - pourrais
+    solution: |
+      resterais, planterions, pourrais.

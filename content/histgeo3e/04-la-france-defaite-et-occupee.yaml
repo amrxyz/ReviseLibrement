@@ -1,0 +1,97 @@
+id: histgeo3e.la-france-defaite-et-occupee
+subject: histgeo3e
+title: La France défaite et occupée
+abstract: Vichy, collaboration et Résistance.
+order: 4
+part: Chapitre 4
+objectives:
+  - Distinguer collaboration et Résistance.
+sections:
+  - id: la-defaite
+    title: La défaite
+    kind: notion
+    body: |
+      En juin **1940**, le maréchal **Pétain** demande l'armistice. La France est en partie occupée.
+  - id: le-regime-de-vichy
+    title: Le régime de Vichy
+    kind: notion
+    body: |
+      L'« État français » met fin à la République, mène la **Révolution nationale**, **collabore** avec l'Allemagne, promulgue des lois **antisémites** et participe à la déportation des Juifs (rafle du Vél' d'Hiv, juillet 1942).
+  - id: la-resistance
+    title: La Résistance
+    kind: notion
+    body: |
+      Le **18 juin 1940**, **de Gaulle** appelle de Londres à poursuivre le combat. **Jean Moulin** unifie la Résistance ; le **Conseil national de la Résistance** est fondé en 1943.
+  - id: la-liberation
+    title: La Libération
+    kind: notion
+    body: |
+      Paris est libéré en **août 1944**. Les femmes obtiennent le droit de vote (1944).
+questions:
+  - id: histgeo3e.la-france-defaite-et-occupee.q1
+    type: mcq
+    origin: redige
+    prompt: Qui lance l'appel du 18 juin 1940 ?
+    choices:
+      - Le maréchal Pétain
+      - Le général de Gaulle
+      - Jean Moulin
+    answer: 1
+    explanation: Depuis Londres.
+  - id: histgeo3e.la-france-defaite-et-occupee.q2
+    type: mcq
+    origin: redige
+    prompt: Qui unifie les mouvements de Résistance ?
+    choices:
+      - Léon Blum
+      - Pierre Laval
+      - Jean Moulin
+    answer: 2
+    explanation: Envoyé par de Gaulle.
+  - id: histgeo3e.la-france-defaite-et-occupee.q3
+    type: mcq
+    origin: redige
+    prompt: La rafle du Vél' d'Hiv a lieu en…
+    choices:
+      - juillet 1942
+      - juin 1940
+      - août 1944
+    answer: 0
+    explanation: Menée par la police française.
+  - id: histgeo3e.la-france-defaite-et-occupee.q4
+    type: tf
+    origin: redige
+    prompt: Le régime de Vichy a collaboré avec l'Allemagne nazie.
+    answer: true
+    explanation: Collaboration d'État.
+  - id: histgeo3e.la-france-defaite-et-occupee.q5
+    type: mcq
+    origin: redige
+    prompt: Que signifie CNR ?
+    choices:
+      - Comité des nations réunies
+      - Centre national de recherche militaire
+      - Conseil national de la Résistance
+    answer: 2
+    explanation: Fondé en 1943.
+exercises:
+  - id: histgeo3e.la-france-defaite-et-occupee.ex1
+    title: Collaboration ou Résistance ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Appel du 18 juin
+            right: Refus de la défaite
+          - left: Entrevue de Montoire
+            right: Collaboration
+          - left: Sabotage d'une voie ferrée
+            right: Acte de Résistance
+    solution: |
+      On distingue les choix faits sous l'Occupation.

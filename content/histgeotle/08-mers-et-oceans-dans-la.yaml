@@ -1,0 +1,100 @@
+id: histgeotle.mers-et-oceans-dans-la
+subject: histgeotle
+title: Mers et océans dans la mondialisation
+abstract: Espaces de circulation, de ressources et de rivalités.
+order: 8
+part: Chapitre 8
+objectives:
+  - Expliquer les enjeux maritimes.
+sections:
+  - id: les-routes
+    title: Les routes
+    kind: notion
+    body: |
+      La grande majorité des marchandises passe par la mer ; **détroits** (Malacca, Ormuz) et **canaux** (Suez, Panama).
+  - id: les-ressources
+    title: Les ressources
+    kind: notion
+    body: |
+      Pêche, hydrocarbures, minerais, câbles sous-marins.
+  - id: le-droit
+    title: Le droit
+    kind: formule
+    body: |
+      Convention de Montego Bay : eaux territoriales, **ZEE**, haute mer.
+  - id: les-tensions
+    title: Les tensions
+    kind: notion
+    body: |
+      Mer de Chine méridionale, piraterie.
+  - id: la-france
+    title: La France
+    kind: notion
+    body: |
+      L'un des plus vastes domaines maritimes du monde, grâce à l'outre-mer.
+questions:
+  - id: histgeotle.mers-et-oceans-dans-la.q1
+    type: mcq
+    origin: redige
+    prompt: Quel canal relie la Méditerranée à la mer Rouge ?
+    choices:
+      - Panama
+      - Kiel
+      - Suez
+    answer: 2
+    explanation: En Égypte.
+  - id: histgeotle.mers-et-oceans-dans-la.q2
+    type: mcq
+    origin: redige
+    prompt: Quel détroit est un passage majeur du pétrole du Golfe ?
+    choices:
+      - Ormuz
+      - Béring
+      - Gibraltar seulement
+    answer: 0
+    explanation: Très surveillé.
+  - id: histgeotle.mers-et-oceans-dans-la.q3
+    type: mcq
+    origin: redige
+    prompt: La France doit son vaste domaine maritime surtout…
+    choices:
+      - à ses fleuves
+      - à ses territoires d'outre-mer
+      - à ses lacs
+    answer: 1
+    explanation: Océans Pacifique et Indien.
+  - id: histgeotle.mers-et-oceans-dans-la.q4
+    type: tf
+    origin: redige
+    prompt: Les câbles sous-marins transportent l'essentiel des données intercontinentales.
+    answer: true
+    explanation: Bien plus que les satellites.
+  - id: histgeotle.mers-et-oceans-dans-la.q5
+    type: tf
+    origin: redige
+    prompt: La haute mer appartient à l'État le plus proche.
+    answer: false
+    explanation: Elle n'est la propriété d'aucun État.
+exercises:
+  - id: histgeotle.mers-et-oceans-dans-la.ex1
+    title: Les passages
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Suez
+            right: Méditerranée et mer Rouge
+          - left: Panama
+            right: Atlantique et Pacifique
+          - left: Malacca
+            right: Océan Indien et mer de Chine
+          - left: Ormuz
+            right: Sortie du golfe Persique
+    solution: |
+      Des points de passage stratégiques.

@@ -1,0 +1,72 @@
+id: hlp1re.les-pouvoirs-de-la-parole
+subject: hlp1re
+title: "Les pouvoirs de la parole : l'art de la parole"
+abstract: La rhétorique, de l'Antiquité à nos jours.
+order: 1
+part: Chapitre 1
+objectives:
+  - Distinguer les moyens de persuasion.
+sections:
+  - id: selon-aristote
+    title: Selon Aristote
+    kind: formule
+    body: |
+      **Ethos** (l'image de l'orateur), **pathos** (les émotions de l'auditoire), **logos** (le raisonnement).
+  - id: sophistes-et-platon
+    title: Sophistes et Platon
+    kind: notion
+    body: |
+      Les sophistes enseignent à persuader ; **Platon** leur reproche de préférer la persuasion à la vérité.
+  - id: les-parties-du-discours
+    title: Les parties du discours
+    kind: formule
+    body: |
+      Invention, disposition, élocution, mémoire, action.
+questions:
+  - id: hlp1re.les-pouvoirs-de-la-parole.q1
+    type: mcq
+    origin: redige
+    prompt: « Faites-moi confiance, je suis médecin » relève de…
+    choices:
+      - l'ethos
+      - le pathos
+      - le logos
+    answer: 0
+    explanation: L'orateur met en avant ce qu'il est.
+  - id: hlp1re.les-pouvoirs-de-la-parole.q2
+    type: mcq
+    origin: redige
+    prompt: Un raisonnement chiffré relève de…
+    choices:
+      - le pathos
+      - le logos
+      - l'ethos
+    answer: 1
+    explanation: Il vise la raison.
+  - id: hlp1re.les-pouvoirs-de-la-parole.q3
+    type: tf
+    origin: redige
+    prompt: Platon fait l'éloge sans réserve des sophistes.
+    answer: false
+    explanation: Il les critique.
+exercises:
+  - id: hlp1re.les-pouvoirs-de-la-parole.ex1
+    title: Les trois moyens
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Raconter une histoire émouvante
+            right: Pathos
+          - left: Rappeler son expérience
+            right: Ethos
+          - left: Enchaîner des preuves
+            right: Logos
+    solution: |
+      Pathos, ethos, logos.

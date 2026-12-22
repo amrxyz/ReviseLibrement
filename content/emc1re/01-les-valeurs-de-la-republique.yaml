@@ -1,0 +1,100 @@
+id: emc1re.les-valeurs-de-la-republique
+subject: emc1re
+title: Les valeurs de la République et la cohésion sociale
+abstract: Vivre ensemble dans la diversité.
+order: 1
+part: Chapitre 1
+objectives:
+  - Relier principes républicains et cohésion.
+sections:
+  - id: les-principes
+    title: Les principes
+    kind: formule
+    body: |
+      La République est **indivisible, laïque, démocratique et sociale** (article 1er de la Constitution). Devise : liberté, égalité, fraternité.
+  - id: la-cohesion-sociale
+    title: La cohésion sociale
+    kind: formule
+    body: |
+      La capacité d'une société à tenir ensemble : liens, confiance, sentiment d'appartenance.
+  - id: des-epreuves
+    title: Des épreuves
+    kind: notion
+    body: |
+      Inégalités, discriminations, défiance, territoires délaissés.
+  - id: des-leviers
+    title: Des leviers
+    kind: notion
+    body: |
+      École, services publics, protection sociale, associations.
+  - id: debattre
+    title: Débattre
+    kind: methode
+    body: |
+      Distinguer faits, valeurs et intérêts ; écouter les arguments.
+questions:
+  - id: emc1re.les-valeurs-de-la-republique.q1
+    type: mcq
+    origin: redige
+    prompt: Selon l'article 1er, la République est indivisible, laïque, démocratique et…
+    choices:
+      - royale
+      - sociale
+      - fédérale
+    answer: 1
+    explanation: Texte de 1958.
+  - id: emc1re.les-valeurs-de-la-republique.q2
+    type: mcq
+    origin: redige
+    prompt: La cohésion sociale désigne…
+    choices:
+      - l'uniformité des opinions
+      - la force de l'armée
+      - la capacité d'une société à rester unie
+    answer: 2
+    explanation: Elle n'exclut pas la diversité.
+  - id: emc1re.les-valeurs-de-la-republique.q3
+    type: mcq
+    origin: redige
+    prompt: Quel service public contribue à transmettre des valeurs communes ?
+    choices:
+      - L'école
+      - Une salle de cinéma privée
+      - Un réseau social
+    answer: 0
+    explanation: Elle accueille tous les enfants.
+  - id: emc1re.les-valeurs-de-la-republique.q4
+    type: tf
+    origin: redige
+    prompt: La diversité des opinions est incompatible avec la démocratie.
+    answer: false
+    explanation: Le pluralisme en est un principe.
+  - id: emc1re.les-valeurs-de-la-republique.q5
+    type: tf
+    origin: redige
+    prompt: La défiance envers les institutions peut fragiliser la cohésion.
+    answer: true
+    explanation: Elle affaiblit le lien civique.
+exercises:
+  - id: emc1re.les-valeurs-de-la-republique.ex1
+    title: Les principes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe chaque qualificatif à son sens.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Indivisible
+            right: La même loi s'applique sur tout le territoire
+          - left: Laïque
+            right: L'État est séparé des religions
+          - left: Démocratique
+            right: Le peuple est souverain
+          - left: Sociale
+            right: La solidarité protège contre les risques
+    solution: |
+      Les quatre qualificatifs de la République.

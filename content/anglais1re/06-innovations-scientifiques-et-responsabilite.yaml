@@ -1,0 +1,115 @@
+id: anglais1re.innovations-scientifiques-et-responsabilite
+subject: anglais1re
+title: Innovations scientifiques et responsabilité
+abstract: Progrès, risques et éthique.
+order: 6
+part: Chapitre 6
+objectives:
+  - Argumenter sur une innovation.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Intelligence artificielle, génétique, espace : que peut-on faire, et que doit-on faire ?
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *breakthrough, research, ethics, privacy, safety, to regulate, to tamper with, side effect*.
+  - id: exprimer-un-avis
+    title: Exprimer un avis
+    kind: formule
+    body: |
+      *In my opinion… / I am convinced that… / It is questionable whether…*
+  - id: le-futur
+    title: Le futur
+    kind: formule
+    body: |
+      *will* (prévision), *be about to* (imminent), *be likely to* (probable).
+  - id: hypothese
+    title: Hypothèse
+    kind: formule
+    body: |
+      *If we don't regulate it, problems will arise.*
+questions:
+  - id: anglais1re.innovations-scientifiques-et-responsabilite.q1
+    type: mcq
+    origin: redige
+    prompt: "« Une avancée majeure » :"
+    choices:
+      - a breakdown
+      - a breakthrough
+      - a break-in
+    answer: 1
+    explanation: "Breakdown : panne."
+  - id: anglais1re.innovations-scientifiques-et-responsabilite.q2
+    type: mcq
+    origin: redige
+    prompt: AI is likely ___ many jobs.
+    choices:
+      - changing
+      - change
+      - to change
+    answer: 2
+    explanation: be likely to + base.
+  - id: anglais1re.innovations-scientifiques-et-responsabilite.q3
+    type: mcq
+    origin: redige
+    prompt: "« La vie privée » :"
+    choices:
+      - privacy
+      - private life rights only
+      - secrecy of state
+    answer: 0
+    explanation: Terme courant.
+  - id: anglais1re.innovations-scientifiques-et-responsabilite.q4
+    type: tf
+    origin: redige
+    prompt: « Side effect » signifie effet secondaire.
+    answer: true
+    explanation: D'un traitement, par exemple.
+  - id: anglais1re.innovations-scientifiques-et-responsabilite.q5
+    type: mcq
+    origin: redige
+    prompt: If we ___ it, problems will arise.
+    choices:
+      - won't regulate
+      - regulated not
+      - don't regulate
+    answer: 2
+    explanation: Présent après if.
+exercises:
+  - id: anglais1re.innovations-scientifiques-et-responsabilite.ex1
+    title: Donner un avis
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          In my {{1}}, research needs rules.
+          The rocket is {{2}} to take off.
+          If scientists {{3}} careful, the risks will be limited.
+        blanks:
+          - answers:
+              - opinion
+          - answers:
+              - about
+            options:
+              - about
+              - likely
+              - going
+          - answers:
+              - are
+            options:
+              - are
+              - will be
+              - would be
+    solution: |
+      opinion, about, are.

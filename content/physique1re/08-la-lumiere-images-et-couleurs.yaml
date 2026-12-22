@@ -1,0 +1,101 @@
+id: physique1re.la-lumiere-images-et-couleurs
+subject: physique1re
+title: "La lumière : images et couleurs"
+abstract: Lentilles, synthèses et photons.
+order: 8
+part: Chapitre 8
+objectives:
+  - Utiliser la relation de conjugaison.
+sections:
+  - id: lentille-convergente
+    title: Lentille convergente
+    kind: formule
+    body: |
+      $$\dfrac{1}{\overline{OA'}} - \dfrac{1}{\overline{OA}} = \dfrac{1}{f'}$$
+  - id: grandissement
+    title: Grandissement
+    kind: formule
+    body: |
+      $$\gamma = \dfrac{\overline{A'B'}}{\overline{AB}} = \dfrac{\overline{OA'}}{\overline{OA}}$$
+  - id: les-couleurs
+    title: Les couleurs
+    kind: formule
+    body: |
+      **Synthèse additive** (lumières rouge, verte, bleue) ; **soustractive** (cyan, magenta, jaune). Un objet a la couleur de la lumière qu'il renvoie.
+  - id: le-spectre
+    title: Le spectre
+    kind: formule
+    body: |
+      $\lambda = \dfrac{c}{\nu}$ ; visible d'environ 400 à 800 nm.
+  - id: le-photon
+    title: Le photon
+    kind: formule
+    body: |
+      Énergie $E = h\,\nu$.
+questions:
+  - id: physique1re.la-lumiere-images-et-couleurs.q1
+    type: mcq
+    origin: redige
+    prompt: Lumières rouge et verte superposées donnent…
+    choices:
+      - du cyan
+      - du jaune
+      - du noir
+    answer: 1
+    explanation: Synthèse additive.
+  - id: physique1re.la-lumiere-images-et-couleurs.q2
+    type: mcq
+    origin: redige
+    prompt: Un objet rouge éclairé en lumière bleue pure paraît…
+    choices:
+      - rouge
+      - blanc
+      - noir
+    answer: 2
+    explanation: Il n'a pas de rouge à diffuser.
+  - id: physique1re.la-lumiere-images-et-couleurs.q3
+    type: mcq
+    origin: redige
+    prompt: L'énergie d'un photon augmente quand la fréquence…
+    choices:
+      - augmente
+      - diminue
+      - reste fixe
+    answer: 0
+    explanation: E = hν.
+  - id: physique1re.la-lumiere-images-et-couleurs.q4
+    type: tf
+    origin: redige
+    prompt: Le domaine visible s'étend environ de 400 à 800 nm.
+    answer: true
+    explanation: Du violet au rouge.
+  - id: physique1re.la-lumiere-images-et-couleurs.q5
+    type: numeric
+    origin: redige
+    prompt: Grandissement si OA = −20 cm et OA′ = 40 cm ?
+    answer: -2
+    explanation: "40 ÷ (−20) : image renversée."
+exercises:
+  - id: physique1re.la-lumiere-images-et-couleurs.ex1
+    title: L'image
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 10
+    statement: Lentille de distance focale 10 cm ; objet placé à 15 cm devant (OA = −15 cm).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          OA′ = {{1}} cm
+          Grandissement : {{2}}
+        blanks:
+          - answers:
+              - "30"
+          - answers:
+              - "-2"
+              - −2
+    solution: |
+      $\dfrac{1}{OA'} = \dfrac{1}{10} - \dfrac{1}{15} = \dfrac{1}{30}$, puis $\gamma = 30 / (-15) = -2$.

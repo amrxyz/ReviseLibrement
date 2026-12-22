@@ -1,0 +1,100 @@
+id: svttle.de-la-plante-sauvage-a
+subject: svttle
+title: De la plante sauvage à la plante domestiquée
+abstract: Organisation, reproduction et sélection.
+order: 4
+part: Chapitre 4
+objectives:
+  - Relier structure et fonction chez une plante à fleurs.
+sections:
+  - id: les-organes
+    title: Les organes
+    kind: formule
+    body: |
+      **Racines** (absorption), tiges, **feuilles** (photosynthèse) ; poils absorbants et mycorhizes augmentent la surface.
+  - id: les-vaisseaux
+    title: Les vaisseaux
+    kind: formule
+    body: |
+      **Xylème** : sève brute (eau, sels minéraux) ; **phloème** : sève élaborée (sucres).
+  - id: les-stomates
+    title: Les stomates
+    kind: formule
+    body: |
+      Ils règlent les échanges de gaz et la transpiration.
+  - id: se-reproduire
+    title: Se reproduire
+    kind: formule
+    body: |
+      Fleur, **pollinisation**, fécondation, fruit et graine ; aussi multiplication végétative.
+  - id: la-domestication
+    title: La domestication
+    kind: notion
+    body: |
+      Sélection par l'être humain de caractères utiles, qui réduit souvent la diversité génétique.
+questions:
+  - id: svttle.de-la-plante-sauvage-a.q1
+    type: mcq
+    origin: redige
+    prompt: Quel tissu transporte la sève brute ?
+    choices:
+      - Le xylème
+      - Le phloème
+      - L'épiderme
+    answer: 0
+    explanation: Eau et ions.
+  - id: svttle.de-la-plante-sauvage-a.q2
+    type: mcq
+    origin: redige
+    prompt: Les stomates permettent…
+    choices:
+      - la fécondation
+      - les échanges gazeux
+      - l'ancrage au sol
+    answer: 1
+    explanation: Ouverture réglable.
+  - id: svttle.de-la-plante-sauvage-a.q3
+    type: mcq
+    origin: redige
+    prompt: Après la fécondation, l'ovule devient…
+    choices:
+      - une racine
+      - un pétale
+      - une graine
+    answer: 2
+    explanation: Et l'ovaire, un fruit.
+  - id: svttle.de-la-plante-sauvage-a.q4
+    type: tf
+    origin: redige
+    prompt: La domestication réduit souvent la diversité génétique.
+    answer: true
+    explanation: Sélection d'un petit nombre de plants.
+  - id: svttle.de-la-plante-sauvage-a.q5
+    type: tf
+    origin: redige
+    prompt: Les plantes fabriquent leur matière organique par la respiration.
+    answer: false
+    explanation: Par la photosynthèse.
+exercises:
+  - id: svttle.de-la-plante-sauvage-a.ex1
+    title: Les organes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Poil absorbant
+            right: Entrée de l'eau
+          - left: Feuille
+            right: Photosynthèse
+          - left: Phloème
+            right: Transport des sucres
+          - left: Étamine
+            right: Production du pollen
+    solution: |
+      À chaque structure sa fonction.

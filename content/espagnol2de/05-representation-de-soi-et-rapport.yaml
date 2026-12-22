@@ -1,0 +1,104 @@
+id: espagnol2de.representation-de-soi-et-rapport
+subject: espagnol2de
+title: Représentation de soi et rapport à autrui
+abstract: Identité, portrait et regard des autres.
+order: 5
+part: Chapitre 5
+objectives:
+  - Se décrire et parler des relations.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Portraits, réseaux sociaux, amitié, mode : comment on se montre et comment on est vu.
+  - id: le-caractere
+    title: Le caractère
+    kind: formule
+    body: |
+      *tímido, abierto, generoso, egoísta, terco, gracioso, de confianza*.
+  - id: les-relations
+    title: Les relations
+    kind: formule
+    body: |
+      *llevarse bien con, enfadarse, parecerse a, caer bien / mal*.
+  - id: decrire-un-tableau
+    title: Décrire un tableau
+    kind: formule
+    body: |
+      *En primer plano… al fondo… El pintor quiere mostrar que…*
+  - id: des-autoportraits
+    title: Des autoportraits
+    kind: exemple
+    body: |
+      **Velázquez** se représente dans *Las Meninas* (1656) ; **Frida Kahlo** a peint de nombreux autoportraits.
+questions:
+  - id: espagnol2de.representation-de-soi-et-rapport.q1
+    type: mcq
+    origin: redige
+    prompt: "« S'entendre bien avec » :"
+    choices:
+      - caer con
+      - parecerse bien
+      - llevarse bien con
+    answer: 2
+    explanation: Verbe pronominal.
+  - id: espagnol2de.representation-de-soi-et-rapport.q2
+    type: mcq
+    origin: redige
+    prompt: "« Têtu » :"
+    choices:
+      - terco
+      - tímido
+      - gracioso
+    answer: 0
+    explanation: "Gracioso : drôle."
+  - id: espagnol2de.representation-de-soi-et-rapport.q3
+    type: mcq
+    origin: redige
+    prompt: « Me cae bien » signifie…
+    choices:
+      - il tombe bien par terre
+      - il me plaît, je l'apprécie
+      - il me ressemble
+    answer: 1
+    explanation: Caer bien.
+  - id: espagnol2de.representation-de-soi-et-rapport.q4
+    type: tf
+    origin: redige
+    prompt: « Parecerse a » signifie ressembler à.
+    answer: true
+    explanation: Me parezco a mi madre.
+  - id: espagnol2de.representation-de-soi-et-rapport.q5
+    type: mcq
+    origin: redige
+    prompt: ¿Quién pintó « Las Meninas »?
+    choices:
+      - Velázquez
+      - Goya
+      - Picasso
+    answer: 0
+    explanation: Au XVIIe siècle.
+exercises:
+  - id: espagnol2de.representation-de-soi-et-rapport.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: al fondo
+            right: à l'arrière-plan
+          - left: en primer plano
+            right: au premier plan
+          - left: el autorretrato
+            right: l'autoportrait
+          - left: de confianza
+            right: digne de confiance
+    solution: |
+      Pour commenter un portrait.

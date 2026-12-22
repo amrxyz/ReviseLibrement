@@ -1,0 +1,104 @@
+id: nsi1re.les-algorithmes-de-tri-et
+subject: nsi1re
+title: Les algorithmes de tri et la recherche
+abstract: Sélection, insertion et dichotomie.
+order: 8
+part: Chapitre 8
+objectives:
+  - Dérouler un tri et comparer des coûts.
+sections:
+  - id: tri-par-selection
+    title: Tri par sélection
+    kind: formule
+    body: |
+      Chercher le plus petit élément restant et le placer à sa position.
+  - id: tri-par-insertion
+    title: Tri par insertion
+    kind: formule
+    body: |
+      Insérer chaque élément à sa place dans la partie déjà triée.
+  - id: cout
+    title: Coût
+    kind: formule
+    body: |
+      Ces deux tris demandent un nombre de comparaisons **quadratique** dans le pire cas.
+  - id: dichotomie
+    title: Dichotomie
+    kind: formule
+    body: |
+      Dans un tableau **trié**, on compare au milieu et l'on élimine la moitié : coût **logarithmique**.
+  - id: prouver
+    title: Prouver
+    kind: methode
+    body: |
+      Un **invariant** montre la correction ; un **variant** montre la terminaison.
+questions:
+  - id: nsi1re.les-algorithmes-de-tri-et.q1
+    type: mcq
+    origin: redige
+    prompt: La recherche dichotomique exige un tableau…
+    choices:
+      - trié
+      - vide
+      - de chaînes uniquement
+    answer: 0
+    explanation: Sinon on ne peut pas éliminer une moitié.
+  - id: nsi1re.les-algorithmes-de-tri-et.q2
+    type: mcq
+    origin: redige
+    prompt: Si la taille double, le coût d'un tri quadratique est environ…
+    choices:
+      - multiplié par 2
+      - multiplié par 4
+      - inchangé
+    answer: 1
+    explanation: n² devient 4n².
+  - id: nsi1re.les-algorithmes-de-tri-et.q3
+    type: numeric
+    origin: redige
+    prompt: Nombre maximal de valeurs examinées par dichotomie dans un tableau trié de 1 000 éléments ?
+    answer: 10
+    explanation: 2¹⁰ = 1024.
+  - id: nsi1re.les-algorithmes-de-tri-et.q4
+    type: tf
+    origin: redige
+    prompt: Un invariant de boucle reste vrai à chaque tour.
+    answer: true
+    explanation: Il sert à prouver la correction.
+  - id: nsi1re.les-algorithmes-de-tri-et.q5
+    type: mcq
+    origin: redige
+    prompt: Après la 1re étape du tri par sélection de [5, 2, 4], on obtient…
+    choices:
+      - "[2, 4, 5]"
+      - "[2, 5, 4]"
+      - "[5, 2, 4]"
+    answer: 1
+    explanation: Le minimum passe en tête.
+exercises:
+  - id: nsi1re.les-algorithmes-de-tri-et.ex1
+    title: Le tri par insertion
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 9
+    statement: On trie [7, 3, 5] par insertion.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les états successifs.
+        language: phrase
+        code: |
+          Après insertion du 3 : [ {{1}} , {{2}} , 5 ]
+          Après insertion du 5 : [ 3 , {{3}} , {{4}} ]
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "7"
+          - answers:
+              - "5"
+          - answers:
+              - "7"
+    solution: |
+      Chaque valeur est placée dans la partie triée.

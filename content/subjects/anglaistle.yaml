@@ -1,0 +1,17 @@
+id: anglaistle
+name: Anglais Tle
+short: Anglais Tle
+code: ANGT
+level: Tle
+order: 604
+color: "#3d8fb0"
+summary: Nuancer, synthétiser et débattre.
+topics:
+  - Le passif avancé
+  - L'emphase et l'inversion
+  - La modalité
+  - Espace privé et espace public
+  - Territoire et mémoire
+  - Fictions et réalités
+  - Enjeux et formes de la communication
+  - Citoyenneté et mondes virtuels

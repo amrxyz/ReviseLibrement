@@ -1,0 +1,102 @@
+id: physique2de.la-lumiere
+subject: physique2de
+title: La lumière
+abstract: Réfraction, spectres et lentilles.
+order: 9
+part: Chapitre 9
+objectives:
+  - Appliquer les lois de la réflexion et de la réfraction.
+sections:
+  - id: vitesse
+    title: Vitesse
+    kind: formule
+    body: |
+      Dans le vide $c \approx 3{,}00 \times 10^8$ m/s.
+  - id: reflexion-et-refraction
+    title: Réflexion et réfraction
+    kind: formule
+    body: |
+      L'angle de réflexion égale l'angle d'incidence. Réfraction : $n_1 \sin i_1 = n_2 \sin i_2$.
+  - id: spectres
+    title: Spectres
+    kind: formule
+    body: |
+      Un corps chaud émet un spectre **continu** ; un gaz excité, des **raies** qui identifient les éléments.
+  - id: lentille-convergente
+    title: Lentille convergente
+    kind: formule
+    body: |
+      Elle fait converger des rayons parallèles au **foyer image**.
+  - id: l-il
+    title: L'œil
+    kind: notion
+    body: |
+      Le cristallin joue le rôle de lentille, la rétine celui d'écran.
+questions:
+  - id: physique2de.la-lumiere.q1
+    type: mcq
+    origin: redige
+    prompt: Que permet d'identifier un spectre de raies ?
+    choices:
+      - Des éléments chimiques
+      - Une masse
+      - Une vitesse du son
+    answer: 0
+    explanation: Chaque élément a ses raies.
+  - id: physique2de.la-lumiere.q2
+    type: mcq
+    origin: redige
+    prompt: L'angle d'incidence vaut 30°. L'angle de réflexion vaut…
+    choices:
+      - 60°
+      - 30°
+      - 0°
+    answer: 1
+    explanation: Ils sont égaux.
+  - id: physique2de.la-lumiere.q3
+    type: mcq
+    origin: redige
+    prompt: Quand la lumière change de milieu et dévie, c'est…
+    choices:
+      - la réflexion totale toujours
+      - la diffusion du son
+      - la réfraction
+    answer: 2
+    explanation: Changement d'indice.
+  - id: physique2de.la-lumiere.q4
+    type: tf
+    origin: redige
+    prompt: Une lentille convergente fait converger des rayons parallèles en son foyer image.
+    answer: true
+    explanation: Définition.
+  - id: physique2de.la-lumiere.q5
+    type: mcq
+    origin: redige
+    prompt: Dans l'œil, l'image se forme sur…
+    choices:
+      - la pupille
+      - la rétine
+      - la paupière
+    answer: 1
+    explanation: Elle joue le rôle d'écran.
+exercises:
+  - id: physique2de.la-lumiere.ex1
+    title: L'œil modèle
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Cristallin
+            right: Lentille convergente
+          - left: Rétine
+            right: Écran
+          - left: Iris
+            right: Diaphragme
+    solution: |
+      Le modèle réduit de l'œil.

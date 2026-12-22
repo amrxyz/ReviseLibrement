@@ -1,0 +1,104 @@
+id: emc3e.l-information-a-l-ere
+subject: emc3e
+title: L'information à l'ère du numérique
+abstract: S'informer entre réseaux, algorithmes et intelligence artificielle.
+order: 5
+part: Chapitre 5
+objectives:
+  - Repérer une fausse information.
+sections:
+  - id: les-sources
+    title: Les sources
+    kind: notion
+    body: |
+      Médias professionnels, institutions, réseaux sociaux.
+  - id: les-algorithmes
+    title: Les algorithmes
+    kind: notion
+    body: |
+      Ils choisissent les contenus affichés selon nos habitudes : risque de **bulle** qui enferme dans les mêmes opinions.
+  - id: la-desinformation
+    title: La désinformation
+    kind: notion
+    body: |
+      Fausse information diffusée pour tromper ; les **deepfakes** imitent des visages et des voix.
+  - id: les-reflexes
+    title: Les réflexes
+    kind: methode
+    body: |
+      Identifier la source, croiser, dater, rechercher l'image d'origine, se méfier des émotions fortes.
+  - id: les-droits
+    title: Les droits
+    kind: notion
+    body: |
+      La loi protège les **données personnelles** (RGPD, 2018) ; en France, la CNIL veille.
+questions:
+  - id: emc3e.l-information-a-l-ere.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une « bulle » créée par un algorithme ?
+    choices:
+      - Un bug d'écran
+      - Une publicité unique
+      - Ne voir que des contenus proches de ses opinions
+    answer: 2
+    explanation: Elle limite la diversité.
+  - id: emc3e.l-information-a-l-ere.q2
+    type: mcq
+    origin: redige
+    prompt: Un « deepfake » est…
+    choices:
+      - un faux contenu fabriqué par intelligence artificielle
+      - un journal officiel
+      - une preuve certaine
+    answer: 0
+    explanation: Il peut imiter une voix.
+  - id: emc3e.l-information-a-l-ere.q3
+    type: mcq
+    origin: redige
+    prompt: Quel organisme veille à la protection des données en France ?
+    choices:
+      - La RATP
+      - La CNIL
+      - L'INSEE
+    answer: 1
+    explanation: Commission nationale de l'informatique et des libertés.
+  - id: emc3e.l-information-a-l-ere.q4
+    type: tf
+    origin: redige
+    prompt: Plus une information est partagée, plus elle est vraie.
+    answer: false
+    explanation: La popularité ne prouve rien.
+  - id: emc3e.l-information-a-l-ere.q5
+    type: mcq
+    origin: redige
+    prompt: Devant une nouvelle choquante, le bon réflexe est de…
+    choices:
+      - vérifier avant de partager
+      - partager immédiatement
+      - ajouter un commentaire inventé
+    answer: 0
+    explanation: On croise les sources.
+exercises:
+  - id: emc3e.l-information-a-l-ere.ex1
+    title: Vérifier
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque réflexe à ce qu'il permet.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Repérer qui publie
+            right: Juger la fiabilité de la source
+          - left: Chercher la date
+            right: Écarter une vieille nouvelle présentée comme récente
+          - left: Comparer plusieurs sources
+            right: Confirmer les faits
+          - left: Retrouver l'image d'origine
+            right: Voir si elle a été détournée
+    solution: |
+      On vérifie avant de diffuser.

@@ -1,0 +1,119 @@
+id: espagnol2de.preterit-et-imparfait
+subject: espagnol2de
+title: Prétérit et imparfait
+abstract: "Raconter : les actions et le décor."
+order: 2
+part: Chapitre 2
+objectives:
+  - Choisir entre les deux temps du passé.
+sections:
+  - id: l-imparfait
+    title: L'imparfait
+    kind: formule
+    body: |
+      Description, habitude, action en cours : *Hacía sol. Siempre jugábamos en el parque.*
+  - id: le-preterit
+    title: Le prétérit
+    kind: formule
+    body: |
+      Action ponctuelle et terminée : *Ayer llegó mi tío.*
+  - id: ensemble
+    title: Ensemble
+    kind: formule
+    body: |
+      *Dormía cuando sonó el teléfono.*
+  - id: les-marqueurs
+    title: Les marqueurs
+    kind: notion
+    body: |
+      *siempre, a menudo, cada verano* → imparfait ; *ayer, de repente, en 2019* → prétérit.
+  - id: le-sens-change
+    title: Le sens change
+    kind: piege
+    body: |
+      *conocía* (je connaissais) / *conocí* (j'ai fait la connaissance).
+questions:
+  - id: espagnol2de.preterit-et-imparfait.q1
+    type: mcq
+    origin: redige
+    prompt: Cuando era niño, ___ al fútbol cada día.
+    choices:
+      - jugué
+      - juego
+      - jugaba
+    answer: 2
+    explanation: Habitude.
+  - id: espagnol2de.preterit-et-imparfait.q2
+    type: mcq
+    origin: redige
+    prompt: De repente, ___ un ruido.
+    choices:
+      - oí
+      - oía
+      - oigo
+    answer: 0
+    explanation: Action soudaine.
+  - id: espagnol2de.preterit-et-imparfait.q3
+    type: mcq
+    origin: redige
+    prompt: Mientras yo leía, mi madre ___.
+    choices:
+      - cocinó ayer de repente
+      - cocinaba
+      - cocinará
+    answer: 1
+    explanation: Deux actions en cours.
+  - id: espagnol2de.preterit-et-imparfait.q4
+    type: tf
+    origin: redige
+    prompt: « Ayer comí paella » emploie le prétérit.
+    answer: true
+    explanation: Action terminée.
+  - id: espagnol2de.preterit-et-imparfait.q5
+    type: mcq
+    origin: redige
+    prompt: « Hacía frío y llovía » est…
+    choices:
+      - une description
+      - une action soudaine
+      - un ordre
+    answer: 0
+    explanation: Le décor.
+exercises:
+  - id: espagnol2de.preterit-et-imparfait.ex1
+    title: Le récit
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          {{1}} una noche tranquila.
+          Los niños {{2}}.
+          De pronto, alguien {{3}} a la puerta.
+        blanks:
+          - answers:
+              - Era
+            options:
+              - Era
+              - Fue
+              - Es
+          - answers:
+              - dormían
+            options:
+              - dormían
+              - durmieron
+              - duermen
+          - answers:
+              - llamó
+            options:
+              - llamó
+              - llamaba
+              - llama
+    solution: |
+      Era, dormían, llamó.

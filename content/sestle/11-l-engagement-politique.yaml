@@ -1,0 +1,100 @@
+id: sestle.l-engagement-politique
+subject: sestle
+title: L'engagement politique
+abstract: Pourquoi et comment agir collectivement.
+order: 11
+part: Chapitre 11
+objectives:
+  - Expliquer le paradoxe de l'action collective.
+sections:
+  - id: des-formes
+    title: Des formes
+    kind: notion
+    body: |
+      Vote, militantisme, syndicalisme, manifestation, boycott, consommation engagée.
+  - id: le-paradoxe-d-olson
+    title: Le paradoxe d'Olson
+    kind: formule
+    body: |
+      Un individu rationnel peut profiter d'une action sans y participer (**passager clandestin**).
+  - id: pourquoi-agir-quand-meme
+    title: Pourquoi agir quand même
+    kind: formule
+    body: |
+      **Incitations sélectives**, rétributions symboliques, identité, valeurs.
+  - id: les-conditions
+    title: Les conditions
+    kind: formule
+    body: |
+      **Structure des opportunités** politiques, ressources, réseaux.
+  - id: des-variables
+    title: Des variables
+    kind: notion
+    body: |
+      Catégorie sociale, âge et génération, sexe.
+questions:
+  - id: sestle.l-engagement-politique.q1
+    type: mcq
+    origin: redige
+    prompt: Qui formule le paradoxe de l'action collective ?
+    choices:
+      - Max Weber
+      - Mancur Olson
+      - John Rawls
+    answer: 1
+    explanation: Logique de l'action collective.
+  - id: sestle.l-engagement-politique.q2
+    type: mcq
+    origin: redige
+    prompt: Un avantage réservé à ceux qui participent est…
+    choices:
+      - une externalité
+      - un droit de douane
+      - une incitation sélective
+    answer: 2
+    explanation: Elle contrecarre le passager clandestin.
+  - id: sestle.l-engagement-politique.q3
+    type: mcq
+    origin: redige
+    prompt: Refuser d'acheter un produit pour protester, c'est…
+    choices:
+      - un boycott
+      - une grève
+      - un référendum
+    answer: 0
+    explanation: Consommation engagée.
+  - id: sestle.l-engagement-politique.q4
+    type: tf
+    origin: redige
+    prompt: La participation politique ne passe que par le vote.
+    answer: false
+    explanation: Elle a de multiples formes.
+  - id: sestle.l-engagement-politique.q5
+    type: tf
+    origin: redige
+    prompt: L'engagement varie selon l'âge et le milieu social.
+    answer: true
+    explanation: Variables sociales.
+exercises:
+  - id: sestle.l-engagement-politique.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Profiter sans participer
+            right: Passager clandestin
+          - left: Fierté d'appartenir au groupe
+            right: Rétribution symbolique
+          - left: Contexte politique favorable
+            right: Structure des opportunités
+          - left: Tarif réservé aux adhérents
+            right: Incitation sélective
+    solution: |
+      Le vocabulaire de l'action collective.

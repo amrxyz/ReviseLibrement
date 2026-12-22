@@ -1,0 +1,266 @@
+/* ==========================================================================
+   Liquid glass : lentille qui glisse, lumière sous le doigt, barre de titre à l'iOS, transitions d'écran.
+   Tout est décoratif et se coupe avec « réduire les animations ».
+   ========================================================================== */
+
+html { -webkit-tap-highlight-color: transparent; }
+button, .btn, .dock__item { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+
+/* ───────── La lentille de verre : un seul élément qui voyage entre les onglets ───────── */
+.segmented, .tabs, .shub__tabs { position: relative; }
+.has-glass-thumb > :not(.glass-thumb) { position: relative; z-index: 1; }
+
+.glass-thumb {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  width: 0;
+  height: 0;
+  border-radius: var(--r-pill);
+  pointer-events: none;
+  opacity: 0;
+  background:
+    linear-gradient(180deg, color-mix(in oklab, var(--blue) 24%, var(--glass-strong)), color-mix(in oklab, var(--blue) 11%, var(--glass-strong)));
+  box-shadow:
+    0 1px 0 var(--glass-line) inset,
+    0 -1px 0 oklch(0 0 0 / 0.1) inset,
+    0 10px 26px -12px color-mix(in oklab, var(--blue) 70%, transparent);
+  will-change: transform, width, height;
+}
+/* Reflet spéculaire : la bande claire qui donne l'impression d'une goutte de verre */
+.glass-thumb::after {
+  content: '';
+  position: absolute;
+  inset: 2px 10px auto;
+  height: 42%;
+  border-radius: inherit;
+  background: linear-gradient(180deg, oklch(1 0 0 / 0.5), oklch(1 0 0 / 0));
+  opacity: 0.55;
+}
+.glass-thumb[data-on='1'] { opacity: 1; }
+.glass-thumb[data-ready='1'] {
+  transition: transform 560ms var(--ease-spring), width 560ms var(--ease-spring), height 560ms var(--ease-spring), opacity 200ms;
+}
+.glass-thumb.is-moving { animation: lg-squish 560ms var(--ease-out); }
+@keyframes lg-squish {
+  28% { scale: 1.12 0.88; }
+  62% { scale: 0.97 1.05; }
+}
+.shub__tabs .glass-thumb {
+  background: linear-gradient(180deg, color-mix(in oklab, var(--subject, var(--blue)) 18%, var(--glass-strong)), var(--glass-strong));
+  box-shadow: 0 1px 0 var(--glass-line) inset, 0 6px 16px -10px var(--subject-glow, oklch(0.2 0.05 265 / 0.6)), 0 -2px 0 var(--subject, var(--blue)) inset;
+}
+.segmented .glass-thumb, .tabs .glass-thumb {
+  background: linear-gradient(180deg, color-mix(in oklab, var(--blue) 10%, var(--glass-strong)), var(--glass-strong));
+  box-shadow: 0 1px 0 var(--glass-line) inset, 0 6px 16px -10px oklch(0.2 0.05 265 / 0.6);
+}
+
+/* Avec la lentille, l'onglet choisi n'a plus de fond propre : c'est elle qui le porte */
+.has-glass-thumb .dock__item[aria-current='page'],
+.has-glass-thumb .dock__item[aria-expanded='true'],
+.has-glass-thumb.segmented button[aria-selected='true'],
+.has-glass-thumb.segmented button[aria-pressed='true'],
+.has-glass-thumb.segmented button[aria-checked='true'],
+.has-glass-thumb.tabs button[aria-selected='true'],
+.has-glass-thumb .shub__tab[aria-current='page'] { background: transparent; box-shadow: none; }
+
+/* L'icône de l'onglet qui vient d'être choisi rebondit */
+.dock__item[aria-current='page'] .icon,
+.dock__item[aria-expanded='true'] .icon { animation: lg-pop 560ms var(--ease-spring); }
+@keyframes lg-pop {
+  0% { transform: scale(0.8) translateY(2px); }
+  55% { transform: scale(1.18) translateY(-2px); }
+  100% { transform: none; }
+}
+
+/* ───────── Pression : on s'enfonce, puis le ressort relâche ───────── */
+.btn, .dock__item, .segmented button, .tabs button, .shub__tab, .panel__link, .identity__btn {
+  transition: transform 460ms var(--ease-spring), background-color var(--dur-1), color var(--dur-1), box-shadow var(--dur-2);
+}
+.btn:active, .segmented button:active, .tabs button:active, .shub__tab:active, .panel__link:active, .identity__btn:active { transform: scale(0.95); transition-duration: 90ms; }
+.dock__item:active { transform: scale(0.9); transition-duration: 90ms; }
+
+/* Lumière qui naît sous le doigt */
+.lg-host { position: relative; }
+.lg-ripple {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+}
+.lg-ripple i {
+  position: absolute;
+  width: var(--d);
+  height: var(--d);
+  margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2);
+  border-radius: 50%;
+  background: radial-gradient(circle, oklch(1 0 0 / 0.55), oklch(1 0 0 / 0.18) 38%, transparent 66%);
+  mix-blend-mode: soft-light;
+  transform: scale(0.1);
+  opacity: 0.95;
+  animation: lg-ripple 680ms var(--ease-out) forwards;
+}
+@keyframes lg-ripple {
+  to { transform: scale(1); opacity: 0; }
+}
+
+/* ───────── Transition d'écran : le nouvel écran se pose en douceur ───────── */
+/* `backwards` et non `both` : avec `both`, l'état final de l'animation restait appliqué (un `transform` identité, rendu « matrix(1,0,0,1,0,0) »),
+   et un élément transformé devient le repère des enfants en `position: fixed`. Les boîtes de dialogue (« Ajouter un créneau », etc.) s'ouvraient
+   alors dans toute la hauteur de la page, pas dans l'écran, et la page défilait vers le bas pour les atteindre. */
+.route-view { animation: lg-route 420ms var(--ease-out) backwards; }
+/* Pas de `filter: blur()` : avec `both`, le dernier état (« blur(0) ») restait appliqué à tout l'écran pour toujours, et un flou animé sur
+   une page entière est l'effet le plus coûteux de l'interface. L'arrivée reste la même : fondu, léger glissement et zoom. */
+@keyframes lg-route {
+  from { opacity: 0; transform: translateY(16px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ───────── Barre de titre à l'iOS (téléphone et tablette) ───────── */
+.topbar { display: none; }
+@media (max-width: 999px) {
+  .topbar {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 35;
+    display: grid;
+    grid-template-columns: minmax(84px, auto) minmax(0, 1fr) minmax(84px, auto);
+    align-items: center;
+    height: calc(env(safe-area-inset-top) + 46px);
+    padding: env(safe-area-inset-top) 10px 0;
+    pointer-events: none;
+  }
+  .topbar__bg {
+    position: absolute;
+    inset: 0;
+    background: var(--glass);
+    -webkit-backdrop-filter: blur(var(--blur-chrome)) saturate(190%);
+    backdrop-filter: blur(var(--blur-chrome)) saturate(190%);
+    border-bottom: 1px solid var(--glass-edge);
+    opacity: 0;
+    transition: opacity 280ms var(--ease-out);
+  }
+  .topbar[data-scrolled='true'] .topbar__bg { opacity: 1; }
+  .topbar__side { position: relative; display: flex; align-items: center; }
+  .topbar__title {
+    position: relative;
+    margin: 0;
+    text-align: center;
+    font-size: var(--t-base);
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    opacity: 0;
+    transform: translateY(10px) scale(0.94);
+    transition: opacity 240ms var(--ease-out), transform 520ms var(--ease-spring);
+  }
+  .topbar[data-scrolled='true'] .topbar__title { opacity: 1; transform: none; }
+  .topbar__back {
+    position: relative;
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    height: 34px;
+    padding: 0 12px 0 6px;
+    font: inherit;
+    font-weight: 600;
+    color: var(--blue);
+    background: var(--glass);
+    -webkit-backdrop-filter: blur(var(--blur-chrome)) saturate(190%);
+    backdrop-filter: blur(var(--blur-chrome)) saturate(190%);
+    border: 1px solid var(--glass-edge);
+    border-radius: var(--r-pill);
+    box-shadow: 0 1px 0 var(--glass-line) inset, 0 8px 20px -14px oklch(0.2 0.05 265 / 0.7);
+    cursor: pointer;
+    animation: lg-back-in 520ms var(--ease-spring) both;
+  }
+  .topbar__back .icon { width: 20px; height: 20px; }
+  .topbar__back:active { transform: scale(0.94); }
+  @keyframes lg-back-in { from { opacity: 0; transform: translateX(-10px) scale(0.9); } }
+  /* Quand la flèche de retour est là, le contenu commence sous la barre */
+  /* Les barres collantes (chrono d'épreuve, séance de cartes…) se rangent sous la barre de titre, pas dessous */
+  .app[data-back='true'] { --top-inset: calc(env(safe-area-inset-top) + 46px); padding-top: calc(env(safe-area-inset-top) + 46px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-view, .topbar__back, .dock__item .icon { animation: none !important; }
+  .glass-thumb, .glass-thumb[data-ready='1'] { transition: none; animation: none; }
+  .lg-ripple { display: none; }
+}
+
+
+/* ==========================================================================
+   Typographie d'application : police système d'Apple (SF Pro), grands titres, sous-titres courts.
+   ========================================================================== */
+@supports (font: -apple-system-body) {
+  :root { --font-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Source Sans 3 Variable', system-ui, sans-serif; }
+}
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+@media (max-width: 999px) {
+  .page__head { margin-bottom: var(--s-4); gap: var(--s-3); }
+  /* Le grand titre à l'iOS : gras, serré, sans fioriture */
+  .page__head h1 { font-size: 2.125rem; font-weight: 700; letter-spacing: -0.022em; line-height: 1.07; }
+  /* Le sous-titre : une ou deux lignes, discret ; le reste se déplie d'un toucher */
+  .page__lede { margin-top: 6px; font-size: 1rem; line-height: 1.35; color: var(--ink-3); max-width: none; }
+  .page__lede.is-clamped { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+  .lede-more[hidden] { display: none; }
+  .lede-more {
+    display: inline-block;
+    margin-top: 2px;
+    padding: 4px 0;
+    font: inherit;
+    font-size: var(--t-sm);
+    font-weight: 600;
+    color: var(--blue);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .page__head .meta-line, .subject-meta { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .subject-meta > span {
+    padding: 4px 10px;
+    font-size: var(--t-xs);
+    font-weight: 600;
+    color: var(--ink-2);
+    background: var(--glass-well);
+    border: 1px solid var(--glass-edge);
+    border-radius: var(--r-pill);
+  }
+  /* Les titres de section ressemblent à ceux d'une liste iOS groupée : plus sobres, plus gras */
+  .sheet__head h2 { font-size: 1.0625rem; font-weight: 650; letter-spacing: -0.01em; }
+}
+
+
+/* ==========================================================================
+   Dans l'espace d'une matière, la couleur d'accent EST celle de la matière :
+   boutons principaux, filtres, lentille de verre, anneaux de focus.
+   (Les jetons dérivés sont recalculés ici : ils sont figés à la racine sinon.)
+   ========================================================================== */
+.shub, .shub-bar {
+  --blue: var(--subject);
+  --blue-wash: color-mix(in oklab, var(--subject) 12%, var(--sheet));
+  --glow: 0 0 0 1px color-mix(in oklab, var(--subject) 22%, transparent), 0 8px 24px -10px color-mix(in oklab, var(--subject) 55%, transparent);
+  --ring: 0 0 0 3px color-mix(in oklab, var(--subject) 30%, transparent);
+}
+.shub .segmented button[aria-checked='true'],
+.shub .segmented button[aria-pressed='true'],
+.shub .tabs button[aria-selected='true'] { color: var(--ink); }
+
+/* Filtres et segments dans une matière : la lentille prend franchement la couleur de la matière */
+.shub .segmented .glass-thumb, .shub .tabs .glass-thumb {
+  background: linear-gradient(180deg, color-mix(in oklab, var(--subject) 34%, var(--glass-strong)), color-mix(in oklab, var(--subject) 18%, var(--glass-strong)));
+  box-shadow:
+    0 1px 0 var(--glass-line) inset,
+    0 0 0 1.5px color-mix(in oklab, var(--subject) 55%, transparent) inset,
+    0 10px 22px -12px var(--subject-glow);
+}
+.shub .segmented button[aria-checked='true'],
+.shub .segmented button[aria-pressed='true'],
+.shub .tabs button[aria-selected='true'] { color: color-mix(in oklab, var(--subject) 72%, var(--ink)); }

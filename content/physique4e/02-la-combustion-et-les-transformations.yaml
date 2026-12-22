@@ -1,0 +1,95 @@
+id: physique4e.la-combustion-et-les-transformations
+subject: physique4e
+title: La combustion et les transformations chimiques
+abstract: Des réactifs disparaissent, des produits apparaissent.
+order: 2
+part: Chapitre 2
+objectives:
+  - Identifier réactifs et produits.
+sections:
+  - id: la-transformation-chimique
+    title: La transformation chimique
+    kind: notion
+    body: |
+      Des **réactifs** se transforment en **produits** : de nouvelles substances apparaissent.
+  - id: le-triangle-du-feu
+    title: Le triangle du feu
+    kind: formule
+    body: |
+      Il faut un **combustible**, un **comburant** (le dioxygène) et une **énergie** de départ.
+  - id: la-combustion-du-carbone
+    title: La combustion du carbone
+    kind: exemple
+    body: |
+      carbone + dioxygène → dioxyde de carbone
+  - id: la-masse
+    title: La masse
+    kind: formule
+    body: |
+      La masse totale se **conserve**.
+  - id: le-monoxyde-de-carbone
+    title: Le monoxyde de carbone
+    kind: piege
+    body: |
+      Une combustion **incomplète** (manque de dioxygène) produit ce gaz invisible, inodore et mortel.
+questions:
+  - id: physique4e.la-combustion-et-les-transformations.q1
+    type: mcq
+    origin: redige
+    prompt: Dans une combustion, le dioxygène est…
+    choices:
+      - le combustible
+      - le produit
+      - le comburant
+    answer: 2
+    explanation: Il permet de brûler.
+  - id: physique4e.la-combustion-et-les-transformations.q2
+    type: mcq
+    origin: redige
+    prompt: Quel gaz toxique se forme quand la combustion manque de dioxygène ?
+    choices:
+      - Le monoxyde de carbone
+      - L'azote
+      - L'hélium
+    answer: 0
+    explanation: Il faut aérer et entretenir les appareils.
+  - id: physique4e.la-combustion-et-les-transformations.q3
+    type: tf
+    origin: redige
+    prompt: La masse se conserve au cours d'une transformation chimique.
+    answer: true
+    explanation: Les atomes sont conservés.
+  - id: physique4e.la-combustion-et-les-transformations.q4
+    type: numeric
+    origin: redige
+    prompt: 12 g de carbone réagissent avec 32 g de dioxygène. Masse de dioxyde de carbone formée, en g ?
+    answer: 44
+    unit: g
+    explanation: 12 + 32.
+  - id: physique4e.la-combustion-et-les-transformations.q5
+    type: tf
+    origin: redige
+    prompt: La fusion de la glace est une transformation chimique.
+    answer: false
+    explanation: "C'est un changement d'état : la substance reste de l'eau."
+exercises:
+  - id: physique4e.la-combustion-et-les-transformations.ex1
+    title: Le triangle du feu
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque méthode à l'élément supprimé.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Comment éteindre un feu ?
+        pairs:
+          - left: Couvrir une poêle avec un couvercle
+            right: On prive de dioxygène
+          - left: Couper l'arrivée du gaz
+            right: On retire le combustible
+          - left: Arroser un feu de bois
+            right: On refroidit
+    solution: |
+      Supprimer un côté du triangle arrête la combustion.

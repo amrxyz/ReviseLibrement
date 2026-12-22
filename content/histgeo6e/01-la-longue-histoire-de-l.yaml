@@ -1,0 +1,96 @@
+id: histgeo6e.la-longue-histoire-de-l
+subject: histgeo6e
+title: La longue histoire de l'humanité et des migrations
+abstract: Les débuts de l'humanité en Afrique et le peuplement de la Terre.
+order: 1
+part: Chapitre 1
+objectives:
+  - Situer les débuts de l'humanité.
+  - Comprendre que les premiers humains se sont déplacés sur de longues durées.
+sections:
+  - id: les-debuts-en-afrique
+    title: Les débuts en Afrique
+    kind: notion
+    body: |
+      Les plus anciens fossiles de la lignée humaine sont africains. **Toumaï** (Tchad) a environ 7 millions d'années ; **Lucy** (Éthiopie), une australopithèque, environ 3,2 millions d'années. Le genre **Homo** apparaît il y a un peu moins de 3 millions d'années.
+  - id: homo-sapiens
+    title: Homo sapiens
+    kind: notion
+    body: |
+      Notre espèce, **Homo sapiens**, est présente en Afrique il y a environ **300 000 ans**.
+  - id: le-peuplement-de-la-terre
+    title: Le peuplement de la Terre
+    kind: notion
+    body: |
+      Parti d'Afrique, Homo sapiens gagne peu à peu l'Asie, l'Australie, l'Europe puis l'Amérique, en plusieurs vagues, sur des dizaines de milliers d'années. Il côtoie d'autres humains, comme **Néandertal**.
+  - id: comment-le-sait-on
+    title: Comment le sait-on ?
+    kind: methode
+    body: |
+      Grâce à l'**archéologie** (fouilles, outils), à l'étude des **fossiles** et à la génétique. Les dates restent discutées et évoluent avec les découvertes.
+questions:
+  - id: histgeo6e.la-longue-histoire-de-l.q1
+    type: mcq
+    origin: redige
+    prompt: Sur quel continent l'humanité apparaît-elle ?
+    choices:
+      - L'Europe
+      - L'Afrique
+      - L'Amérique
+    answer: 1
+    explanation: Les plus anciens fossiles y sont.
+  - id: histgeo6e.la-longue-histoire-de-l.q2
+    type: mcq
+    origin: redige
+    prompt: Quel est le nom de notre espèce ?
+    choices:
+      - Homo erectus
+      - Néandertal
+      - Homo sapiens
+    answer: 2
+    explanation: « Homme qui sait ».
+  - id: histgeo6e.la-longue-histoire-de-l.q3
+    type: mcq
+    origin: redige
+    prompt: Qui étudie les traces du passé par des fouilles ?
+    choices:
+      - L'archéologue
+      - L'astronome
+      - Le géographe
+    answer: 0
+    explanation: Il fouille le sol.
+  - id: histgeo6e.la-longue-histoire-de-l.q4
+    type: tf
+    origin: redige
+    prompt: Les humains de la préhistoire vivaient en même temps que les dinosaures non aviens.
+    answer: false
+    explanation: Ces dinosaures ont disparu il y a environ 66 millions d'années.
+  - id: histgeo6e.la-longue-histoire-de-l.q5
+    type: mcq
+    origin: redige
+    prompt: Néandertal est…
+    choices:
+      - un dinosaure
+      - un roi
+      - une autre espèce ou forme humaine
+    answer: 2
+    explanation: Il a vécu notamment en Europe.
+exercises:
+  - id: histgeo6e.la-longue-histoire-de-l.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range du plus ancien au plus récent.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Toumaï
+          - Lucy
+          - Premiers Homo sapiens
+          - Débuts de l'agriculture
+    solution: |
+      Environ 7 millions, 3,2 millions, 300 000 et 12 000 ans.

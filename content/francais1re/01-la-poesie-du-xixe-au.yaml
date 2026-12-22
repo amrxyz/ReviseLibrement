@@ -1,0 +1,110 @@
+id: francais1re.la-poesie-du-xixe-au
+subject: francais1re
+title: La poésie du XIXe au XXIe siècle
+abstract: Du romantisme à la poésie contemporaine.
+order: 1
+part: Chapitre 1
+objectives:
+  - Situer les grands mouvements poétiques.
+  - Analyser le renouvellement des formes.
+sections:
+  - id: les-mouvements
+    title: Les mouvements
+    kind: notion
+    body: |
+      **Romantisme** (Lamartine, Hugo), **Parnasse** (l'art pour l'art), **symbolisme** (Verlaine, Mallarmé), **surréalisme** (Breton, Éluard), poésie contemporaine.
+  - id: des-ruptures
+    title: Des ruptures
+    kind: notion
+    body: |
+      **Baudelaire**, *Les Fleurs du mal* (1857) ; **Rimbaud** ; **Apollinaire**, *Alcools* (1913), sans ponctuation.
+  - id: les-formes-libres
+    title: Les formes libres
+    kind: formule
+    body: |
+      **Poème en prose** (sans vers), **vers libre** (sans mètre ni rime réguliers), **calligramme** (le texte dessine).
+  - id: des-figures
+    title: Des figures
+    kind: formule
+    body: |
+      Métaphore, comparaison, synesthésie, allégorie, anaphore ; allitération et assonance.
+  - id: l-explication-lineaire
+    title: L'explication linéaire
+    kind: methode
+    body: |
+      Suivre le mouvement du poème, citer, nommer le procédé, interpréter.
+  - id: les-uvres
+    title: Les œuvres
+    kind: notion
+    body: |
+      Les œuvres au programme changent selon les années : se référer à la liste donnée par le professeur.
+questions:
+  - id: francais1re.la-poesie-du-xixe-au.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Les Fleurs du mal » ?
+    choices:
+      - Lamartine
+      - Éluard
+      - Baudelaire
+    answer: 2
+    explanation: Publié en 1857.
+  - id: francais1re.la-poesie-du-xixe-au.q2
+    type: mcq
+    origin: redige
+    prompt: Un poème dont la disposition forme un dessin est…
+    choices:
+      - un calligramme
+      - un sonnet
+      - une ballade
+    answer: 0
+    explanation: Apollinaire en a composé.
+  - id: francais1re.la-poesie-du-xixe-au.q3
+    type: mcq
+    origin: redige
+    prompt: Quel mouvement est animé par André Breton ?
+    choices:
+      - Le Parnasse
+      - Le surréalisme
+      - Le classicisme
+    answer: 1
+    explanation: Manifeste de 1924.
+  - id: francais1re.la-poesie-du-xixe-au.q4
+    type: tf
+    origin: redige
+    prompt: Un poème en prose est écrit en vers réguliers.
+    answer: false
+    explanation: Il n'est pas écrit en vers.
+  - id: francais1re.la-poesie-du-xixe-au.q5
+    type: mcq
+    origin: redige
+    prompt: La répétition d'une consonne s'appelle…
+    choices:
+      - une allitération
+      - une assonance
+      - une allégorie
+    answer: 0
+    explanation: L'assonance répète une voyelle.
+exercises:
+  - id: francais1re.la-poesie-du-xixe-au.ex1
+    title: Mouvements et poètes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Romantisme
+            right: Lamartine
+          - left: Symbolisme
+            right: Mallarmé
+          - left: Surréalisme
+            right: Breton
+          - left: Recueil « Alcools »
+            right: Apollinaire
+    solution: |
+      Des repères pour situer un texte.

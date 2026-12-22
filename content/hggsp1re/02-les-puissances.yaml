@@ -1,0 +1,104 @@
+id: hggsp1re.les-puissances
+subject: hggsp1re
+title: Les puissances
+abstract: Ce qui fait la puissance d'un État.
+order: 2
+part: Chapitre 2
+objectives:
+  - Distinguer les formes de puissance.
+sections:
+  - id: la-puissance
+    title: La puissance
+    kind: formule
+    body: |
+      La capacité d'un acteur à **imposer sa volonté** ou à **influencer** les autres.
+  - id: hard-et-soft-power
+    title: Hard et soft power
+    kind: formule
+    body: |
+      **Hard power** : contrainte militaire et économique. **Soft power** (Joseph Nye) : attraction culturelle et valeurs.
+  - id: des-trajectoires
+    title: Des trajectoires
+    kind: notion
+    body: |
+      Empire ottoman (apogée puis démantèlement) ; renouveau de la puissance russe depuis 1991.
+  - id: des-formes-nouvelles
+    title: Des formes nouvelles
+    kind: notion
+    body: |
+      Maîtrise des voies de communication, du numérique, des câbles et des données (GAFAM, BATX).
+  - id: les-etats-unis
+    title: Les États-Unis
+    kind: notion
+    body: |
+      Une puissance complète, contestée par la Chine.
+questions:
+  - id: hggsp1re.les-puissances.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a forgé la notion de « soft power » ?
+    choices:
+      - Karl Marx
+      - Max Weber
+      - Joseph Nye
+    answer: 2
+    explanation: À la fin des années 1980.
+  - id: hggsp1re.les-puissances.q2
+    type: mcq
+    origin: redige
+    prompt: Envoyer une flotte de guerre relève du…
+    choices:
+      - hard power
+      - soft power
+      - multilatéralisme
+    answer: 0
+    explanation: Contrainte.
+  - id: hggsp1re.les-puissances.q3
+    type: mcq
+    origin: redige
+    prompt: Le succès mondial d'une industrie culturelle renforce le…
+    choices:
+      - hard power
+      - soft power
+      - protectionnisme
+    answer: 1
+    explanation: Attraction.
+  - id: hggsp1re.les-puissances.q4
+    type: tf
+    origin: redige
+    prompt: La puissance se réduit à la force militaire.
+    answer: false
+    explanation: Elle a plusieurs dimensions.
+  - id: hggsp1re.les-puissances.q5
+    type: mcq
+    origin: redige
+    prompt: Quand l'Empire ottoman disparaît-il ?
+    choices:
+      - Après la Première Guerre mondiale
+      - En 1453
+      - En 1991
+    answer: 0
+    explanation: La Turquie naît en 1923.
+exercises:
+  - id: hggsp1re.les-puissances.ex1
+    title: Les instruments
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Porte-avions
+            right: Hard power militaire
+          - left: Sanctions commerciales
+            right: Hard power économique
+          - left: Instituts culturels à l'étranger
+            right: Soft power
+          - left: Câbles sous-marins
+            right: Maîtrise des communications
+    solution: |
+      La puissance combine ces leviers.

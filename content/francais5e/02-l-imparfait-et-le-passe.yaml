@@ -1,0 +1,121 @@
+id: francais5e.l-imparfait-et-le-passe
+subject: francais5e
+title: L'imparfait et le passé simple
+abstract: Les deux temps du récit au passé.
+order: 2
+part: Chapitre 2
+objectives:
+  - Conjuguer les deux temps.
+  - Distinguer l'arrière-plan et le premier plan.
+sections:
+  - id: l-imparfait
+    title: L'imparfait
+    kind: formule
+    body: |
+      **-ais, -ais, -ait, -ions, -iez, -aient** : *je courais, nous finissions, vous étiez*.
+  - id: le-passe-simple
+    title: Le passé simple
+    kind: formule
+    body: |
+      - -er : *-ai, -as, -a, -âmes, -âtes, -èrent* ;
+      - finir, partir, prendre : *-is, -is, -it, -îmes, -îtes, -irent* ;
+      - avoir, être, vouloir : *-us, -us, -ut, -ûmes, -ûtes, -urent* ;
+      - venir, tenir : *je vins, ils vinrent*.
+  - id: dans-le-recit
+    title: Dans le récit
+    kind: methode
+    body: |
+      L'**imparfait** donne l'**arrière-plan** (description, habitude, action en cours). Le **passé simple** donne le **premier plan** (actions soudaines et successives).
+  - id: une-lettre-qui-change-tout
+    title: Une lettre qui change tout
+    kind: piege
+    body: |
+      *Je chantai* (passé simple) se distingue de *je chantais* (imparfait). On vérifie en mettant *il* : *il chanta* ou *il chantait*.
+questions:
+  - id: francais5e.l-imparfait-et-le-passe.q1
+    type: mcq
+    origin: redige
+    prompt: « Le chevalier ___ son épée et s'élança. »
+    choices:
+      - tirait
+      - tire
+      - tira
+    answer: 2
+    explanation: Action soudaine, suivie d'une autre.
+  - id: francais5e.l-imparfait-et-le-passe.q2
+    type: mcq
+    origin: redige
+    prompt: « La forêt ___ immense et silencieuse. »
+    choices:
+      - était
+      - fut soudain
+      - est
+    answer: 0
+    explanation: Une description.
+  - id: francais5e.l-imparfait-et-le-passe.q3
+    type: mcq
+    origin: redige
+    prompt: "Passé simple de « venir », 3e personne du pluriel :"
+    choices:
+      - ils venèrent
+      - ils vinrent
+      - ils venaient
+    answer: 1
+    explanation: Vint, vinrent.
+  - id: francais5e.l-imparfait-et-le-passe.q4
+    type: tf
+    origin: redige
+    prompt: « Je marchai » est au passé simple.
+    answer: true
+    explanation: L'imparfait serait « je marchais ».
+  - id: francais5e.l-imparfait-et-le-passe.q5
+    type: mcq
+    origin: redige
+    prompt: "Passé simple de « avoir », 3e personne du singulier :"
+    choices:
+      - il eut
+      - il avait
+      - il aurait
+    answer: 0
+    explanation: Eut.
+exercises:
+  - id: francais5e.l-imparfait-et-le-passe.ex1
+    title: Arrière-plan ou premier plan
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète le récit.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          La nuit {{1}} sur le château.
+          Les gardes {{2}} depuis des heures.
+          Tout à coup, une ombre {{3}} la muraille.
+          Elle {{4}} vers la tour.
+        blanks:
+          - answers:
+              - tombait
+            options:
+              - tombait
+              - tomba
+          - answers:
+              - dormaient
+            options:
+              - dormaient
+              - dormirent
+          - answers:
+              - franchit
+            options:
+              - franchit
+              - franchissait
+          - answers:
+              - courut
+            options:
+              - courut
+              - courait
+    solution: |
+      Imparfait pour le décor (*tombait, dormaient*), passé simple pour les actions (*franchit, courut*).

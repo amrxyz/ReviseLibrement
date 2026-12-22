@@ -1,0 +1,98 @@
+id: physique3e.les-signaux-lumineux-et-sonores
+subject: physique3e
+title: Les signaux lumineux et sonores
+abstract: Vitesses, fréquences et usages.
+order: 6
+part: Chapitre 6
+objectives:
+  - Comparer les deux types de signaux.
+sections:
+  - id: les-vitesses
+    title: Les vitesses
+    kind: formule
+    body: |
+      Lumière : environ **300 000 km/s** dans le vide. Son : environ **340 m/s** dans l'air.
+  - id: le-milieu
+    title: Le milieu
+    kind: formule
+    body: |
+      La lumière se propage aussi dans le vide ; le son **non**.
+  - id: les-frequences-sonores
+    title: Les fréquences sonores
+    kind: formule
+    body: |
+      Infrasons sous 20 Hz, audibles de 20 à 20 000 Hz, ultrasons au-dessus.
+  - id: la-lumiere-invisible
+    title: La lumière invisible
+    kind: notion
+    body: |
+      **Infrarouge** (télécommandes) et **ultraviolet** (dont il faut se protéger).
+  - id: des-usages
+    title: Des usages
+    kind: notion
+    body: |
+      Échographie et sonar (ultrasons), fibre optique (lumière).
+questions:
+  - id: physique3e.les-signaux-lumineux-et-sonores.q1
+    type: mcq
+    origin: redige
+    prompt: Lequel traverse le vide ?
+    choices:
+      - Le son
+      - Les deux
+      - La lumière
+    answer: 2
+    explanation: Le son a besoin de matière.
+  - id: physique3e.les-signaux-lumineux-et-sonores.q2
+    type: mcq
+    origin: redige
+    prompt: Les télécommandes utilisent souvent…
+    choices:
+      - l'infrarouge
+      - les ultrasons audibles
+      - les rayons X
+    answer: 0
+    explanation: Lumière invisible.
+  - id: physique3e.les-signaux-lumineux-et-sonores.q3
+    type: mcq
+    origin: redige
+    prompt: L'échographie utilise…
+    choices:
+      - des infrarouges
+      - des ultrasons
+      - des sons graves audibles
+    answer: 1
+    explanation: Ils se réfléchissent dans le corps.
+  - id: physique3e.les-signaux-lumineux-et-sonores.q4
+    type: numeric
+    origin: redige
+    prompt: Distance parcourue par le son dans l'air en 5 s, à 340 m/s, en mètres ?
+    answer: 1700
+    unit: m
+    explanation: 340 × 5.
+  - id: physique3e.les-signaux-lumineux-et-sonores.q5
+    type: tf
+    origin: redige
+    prompt: Les ultraviolets peuvent abîmer la peau et les yeux.
+    answer: true
+    explanation: D'où les protections.
+exercises:
+  - id: physique3e.les-signaux-lumineux-et-sonores.ex1
+    title: La distance
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Un sonar reçoit l'écho d'un ultrason 0,2 s après l'émission, dans l'eau à 1 500 m/s.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Distance de l'obstacle : {{1}} m
+        blanks:
+          - answers:
+              - "150"
+    solution: |
+      Aller-retour : $1500 \times 0{,}2 = 300$ m, donc 150 m.

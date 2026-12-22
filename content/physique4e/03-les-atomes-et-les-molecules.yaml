@@ -1,0 +1,98 @@
+id: physique4e.les-atomes-et-les-molecules
+subject: physique4e
+title: Les atomes et les molécules
+abstract: Les briques de la matière.
+order: 3
+part: Chapitre 3
+objectives:
+  - Lire une formule chimique.
+  - Équilibrer une réaction simple.
+sections:
+  - id: l-atome
+    title: L'atome
+    kind: notion
+    body: |
+      La matière est faite d'**atomes**, désignés par un symbole : H (hydrogène), C (carbone), O (oxygène), N (azote).
+  - id: la-molecule
+    title: La molécule
+    kind: notion
+    body: |
+      Un assemblage d'atomes : $H_2O$ (eau), $CO_2$ (dioxyde de carbone), $O_2$ (dioxygène), $CH_4$ (méthane).
+  - id: l-equation
+    title: L'équation
+    kind: formule
+    body: |
+      Les atomes sont **conservés** : $CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O$.
+  - id: equilibrer
+    title: Équilibrer
+    kind: methode
+    body: |
+      On ajuste les **coefficients** devant les formules, jamais les indices.
+questions:
+  - id: physique4e.les-atomes-et-les-molecules.q1
+    type: mcq
+    origin: redige
+    prompt: Combien d'atomes contient une molécule d'eau ?
+    choices:
+      - "2"
+      - "3"
+      - "1"
+    answer: 1
+    explanation: Deux H et un O.
+  - id: physique4e.les-atomes-et-les-molecules.q2
+    type: mcq
+    origin: redige
+    prompt: Quel est le symbole du carbone ?
+    choices:
+      - Ca
+      - Co
+      - C
+    answer: 2
+    explanation: Ca est le calcium, Co le cobalt.
+  - id: physique4e.les-atomes-et-les-molecules.q3
+    type: numeric
+    origin: redige
+    prompt: Nombre d'atomes d'oxygène dans 2 molécules de CO₂ ?
+    answer: 4
+    explanation: 2 × 2.
+  - id: physique4e.les-atomes-et-les-molecules.q4
+    type: tf
+    origin: redige
+    prompt: Au cours d'une réaction, des atomes peuvent disparaître.
+    answer: false
+    explanation: Ils se réarrangent.
+  - id: physique4e.les-atomes-et-les-molecules.q5
+    type: mcq
+    origin: redige
+    prompt: La formule du dioxygène est…
+    choices:
+      - O
+      - 2O
+      - O₂
+    answer: 2
+    explanation: Deux atomes liés.
+exercises:
+  - id: physique4e.les-atomes-et-les-molecules.ex1
+    title: Équilibrer
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: "Équation : carbone + dioxygène, puis dihydrogène + dioxygène."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les coefficients.
+        language: phrase
+        code: |
+          {{1}} H₂ + O₂ → {{2}} H₂O
+          C + O₂ → {{3}} CO₂
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "2"
+          - answers:
+              - "1"
+    solution: |
+      $2\,H_2 + O_2 \rightarrow 2\,H_2O$ et $C + O_2 \rightarrow CO_2$.

@@ -1,0 +1,85 @@
+id: anglais5e.le-preterit-simple
+subject: anglais5e
+title: Le prétérit simple
+abstract: Raconter des faits passés et terminés.
+order: 1
+part: Chapitre 1
+objectives:
+  - Former le prétérit des verbes réguliers et connaître quelques irréguliers.
+sections:
+  - id: verbes-reguliers
+    title: Verbes réguliers
+    kind: formule
+    body: |
+      On ajoute **-ed** : *play → played*, *study → studied*, *stop → stopped*. Même forme à toutes les personnes.
+  - id: negation-et-question
+    title: Négation et question
+    kind: formule
+    body: |
+      On utilise **did** + base verbale : *I didn't play.* *Did you play?*
+  - id: quelques-irreguliers
+    title: Quelques irréguliers
+    kind: notion
+    body: |
+      go → went, see → saw, eat → ate, have → had, take → took, buy → bought.
+  - id: apres-did
+    title: Après did
+    kind: piege
+    body: |
+      Le verbe reste à la base : *Did he go?* (et non *Did he went?*).
+questions:
+  - id: anglais5e.le-preterit-simple.q1
+    type: mcq
+    origin: redige
+    prompt: Yesterday we ___ to the cinema.
+    choices:
+      - go
+      - goed
+      - went
+    answer: 2
+    explanation: "Go est irrégulier : went."
+  - id: anglais5e.le-preterit-simple.q2
+    type: mcq
+    origin: redige
+    prompt: Did she ___ the film?
+    choices:
+      - like
+      - liked
+      - likes
+    answer: 0
+    explanation: Après did, base verbale.
+  - id: anglais5e.le-preterit-simple.q3
+    type: tf
+    origin: redige
+    prompt: « I didn't saw him » est correct.
+    answer: false
+    explanation: On dit « I didn't see him ».
+exercises:
+  - id: anglais5e.le-preterit-simple.ex1
+    title: Mon week-end
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Mets les verbes au prétérit.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète avec le verbe entre parenthèses.
+        language: phrase
+        code: |
+          On Saturday I {{1}} (play) football.
+          Then I {{2}} (eat) a pizza.
+          My sister {{3}} (study) all day.
+          We didn't {{4}} (watch) TV.
+        blanks:
+          - answers:
+              - played
+          - answers:
+              - ate
+          - answers:
+              - studied
+          - answers:
+              - watch
+    solution: |
+      played, ate, studied, watch.

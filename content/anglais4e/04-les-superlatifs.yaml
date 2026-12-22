@@ -1,0 +1,102 @@
+id: anglais4e.les-superlatifs
+subject: anglais4e
+title: Les superlatifs
+abstract: Dire « le plus » et « le moins ».
+order: 4
+part: Chapitre 4
+objectives:
+  - Former le superlatif.
+sections:
+  - id: adjectifs-courts
+    title: Adjectifs courts
+    kind: formule
+    body: |
+      **the + adjectif + -est** : *the tallest, the biggest, the easiest*.
+  - id: adjectifs-longs
+    title: Adjectifs longs
+    kind: formule
+    body: |
+      **the most + adjectif** : *the most interesting*. Infériorité : **the least**.
+  - id: irreguliers
+    title: Irréguliers
+    kind: notion
+    body: |
+      good → **the best** ; bad → **the worst** ; far → the farthest ou furthest.
+  - id: in-ou-of
+    title: In ou of
+    kind: piege
+    body: |
+      *the tallest **in** the class* (groupe ou lieu), *the best **of** all*.
+questions:
+  - id: anglais4e.les-superlatifs.q1
+    type: mcq
+    origin: redige
+    prompt: Everest is ___ mountain on Earth above sea level.
+    choices:
+      - the most high
+      - the highest
+      - higher
+    answer: 1
+    explanation: Superlatif court.
+  - id: anglais4e.les-superlatifs.q2
+    type: mcq
+    origin: redige
+    prompt: This is ___ film I've ever seen.
+    choices:
+      - the boringest
+      - more boring
+      - the most boring
+    answer: 2
+    explanation: Adjectif long.
+  - id: anglais4e.les-superlatifs.q3
+    type: mcq
+    origin: redige
+    prompt: "Superlatif de « bad » :"
+    choices:
+      - the worst
+      - the baddest
+      - the most bad
+    answer: 0
+    explanation: Irrégulier.
+  - id: anglais4e.les-superlatifs.q4
+    type: tf
+    origin: redige
+    prompt: « the most biggest » est correct.
+    answer: false
+    explanation: the biggest.
+  - id: anglais4e.les-superlatifs.q5
+    type: mcq
+    origin: redige
+    prompt: She is the fastest runner ___ the school.
+    choices:
+      - of
+      - than
+      - in
+    answer: 2
+    explanation: Un lieu ou un groupe.
+exercises:
+  - id: anglais4e.les-superlatifs.ex1
+    title: Records
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          The blue whale is {{1}} (large) animal.
+          It's {{2}} (expensive) watch in the shop.
+          Today was {{3}} (good) day of the year.
+        blanks:
+          - answers:
+              - the largest
+          - answers:
+              - the most expensive
+          - answers:
+              - the best
+    solution: |
+      the largest, the most expensive, the best.

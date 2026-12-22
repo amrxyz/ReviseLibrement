@@ -1,0 +1,103 @@
+id: anglais6e.le-present-en-be-ing
+subject: anglais6e
+title: Le présent en be + -ing
+abstract: Dire ce qui est en train de se passer.
+order: 8
+part: Chapitre 8
+objectives:
+  - Former et employer le présent en be + -ing.
+sections:
+  - id: la-forme
+    title: La forme
+    kind: formule
+    body: |
+      **am / is / are + verbe-ing** : *I am reading. She is running. They are playing.*
+  - id: orthographe
+    title: Orthographe
+    kind: formule
+    body: |
+      *make → making* (on enlève le e), *run → running* (on double la consonne), *lie → lying*.
+  - id: negation-et-question
+    title: Négation et question
+    kind: formule
+    body: |
+      *He isn't sleeping. Are you listening?*
+  - id: simple-ou-ing
+    title: Simple ou -ing ?
+    kind: piege
+    body: |
+      *I play tennis on Fridays* (habitude) ; *I am playing tennis now* (en ce moment).
+questions:
+  - id: anglais6e.le-present-en-be-ing.q1
+    type: mcq
+    origin: redige
+    prompt: Look! It ___.
+    choices:
+      - rains
+      - is raining
+      - rain
+    answer: 1
+    explanation: En ce moment.
+  - id: anglais6e.le-present-en-be-ing.q2
+    type: mcq
+    origin: redige
+    prompt: "« run » en -ing :"
+    choices:
+      - runing
+      - runeing
+      - running
+    answer: 2
+    explanation: On double le n.
+  - id: anglais6e.le-present-en-be-ing.q3
+    type: mcq
+    origin: redige
+    prompt: We ___ TV at the moment.
+    choices:
+      - are watching
+      - watch
+      - is watching
+    answer: 0
+    explanation: Sujet pluriel, action en cours.
+  - id: anglais6e.le-present-en-be-ing.q4
+    type: tf
+    origin: redige
+    prompt: « I am go to school now » est correct.
+    answer: false
+    explanation: I am going.
+  - id: anglais6e.le-present-en-be-ing.q5
+    type: mcq
+    origin: redige
+    prompt: « Every day » s'emploie plutôt avec…
+    choices:
+      - le présent en be + -ing
+      - le passé
+      - le présent simple
+    answer: 2
+    explanation: C'est une habitude.
+exercises:
+  - id: anglais6e.le-present-en-be-ing.ex1
+    title: En ce moment
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète avec le verbe entre parenthèses.
+        language: phrase
+        code: |
+          Listen! Someone {{1}} (sing).
+          The children {{2}} (swim) in the pool.
+          I {{3}} (write) an email.
+        blanks:
+          - answers:
+              - is singing
+          - answers:
+              - are swimming
+          - answers:
+              - am writing
+              - "'m writing"
+    solution: |
+      is singing ; are swimming ; am writing.

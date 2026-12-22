@@ -1,0 +1,105 @@
+id: emc3e.la-constitution-socle-de-la
+subject: emc3e
+title: La Constitution, socle de la démocratie
+abstract: La loi suprême qui organise les pouvoirs et garantit les droits.
+order: 6
+part: Chapitre 6
+objectives:
+  - Dire ce que fait la Constitution.
+  - Identifier les trois pouvoirs.
+sections:
+  - id: la-norme-supreme
+    title: La norme suprême
+    kind: formule
+    body: |
+      La **Constitution** du **4 octobre 1958** est au sommet des règles : les lois doivent la respecter.
+  - id: les-pouvoirs
+    title: Les pouvoirs
+    kind: formule
+    body: |
+      **Exécutif** (président de la République, Gouvernement), **législatif** (Parlement : Assemblée nationale et Sénat), **autorité judiciaire** (les juges).
+  - id: la-separation
+    title: La séparation
+    kind: formule
+    body: |
+      Aucun ne doit concentrer tous les pouvoirs.
+  - id: la-controler
+    title: La contrôler
+    kind: notion
+    body: |
+      Le **Conseil constitutionnel** vérifie que les lois respectent la Constitution. Depuis 2010, la **QPC** (question prioritaire de constitutionnalité) permet à un justiciable de contester une loi au cours d'un procès.
+  - id: une-constitution-vivante
+    title: Une Constitution vivante
+    kind: notion
+    body: |
+      Elle peut être **révisée** (élection directe du président en 1962, quinquennat en 2000, liberté de recourir à l'IVG en 2024).
+questions:
+  - id: emc3e.la-constitution-socle-de-la.q1
+    type: mcq
+    origin: redige
+    prompt: Qui vérifie que les lois respectent la Constitution ?
+    choices:
+      - Le Conseil constitutionnel
+      - Le Sénat seul
+      - Le maire
+    answer: 0
+    explanation: Il peut censurer une loi.
+  - id: emc3e.la-constitution-socle-de-la.q2
+    type: mcq
+    origin: redige
+    prompt: Le Parlement détient surtout le pouvoir…
+    choices:
+      - judiciaire
+      - législatif
+      - militaire
+    answer: 1
+    explanation: Il vote la loi.
+  - id: emc3e.la-constitution-socle-de-la.q3
+    type: mcq
+    origin: redige
+    prompt: Que signifie QPC ?
+    choices:
+      - Question pour le citoyen
+      - Quorum parlementaire central
+      - Question prioritaire de constitutionnalité
+    answer: 2
+    explanation: Ouverte aux justiciables.
+  - id: emc3e.la-constitution-socle-de-la.q4
+    type: tf
+    origin: redige
+    prompt: Une loi peut contredire la Constitution sans conséquence.
+    answer: false
+    explanation: Elle peut être censurée.
+  - id: emc3e.la-constitution-socle-de-la.q5
+    type: mcq
+    origin: redige
+    prompt: En quelle année est inscrite la liberté de recourir à l'IVG dans la Constitution ?
+    choices:
+      - "1958"
+      - "2024"
+      - "1975"
+    answer: 1
+    explanation: 1975 est la loi Veil.
+exercises:
+  - id: emc3e.la-constitution-socle-de-la.ex1
+    title: Les pouvoirs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Assemblée nationale
+            right: Vote la loi
+          - left: Gouvernement
+            right: Conduit la politique de la nation
+          - left: Tribunaux
+            right: Jugent les litiges
+          - left: Conseil constitutionnel
+            right: Contrôle la constitutionnalité
+    solution: |
+      Chaque institution a son rôle.

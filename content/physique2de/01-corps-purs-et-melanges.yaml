@@ -1,0 +1,102 @@
+id: physique2de.corps-purs-et-melanges
+subject: physique2de
+title: Corps purs et mélanges
+abstract: Identifier une espèce chimique.
+order: 1
+part: Chapitre 1
+objectives:
+  - Distinguer corps pur et mélange.
+  - Utiliser des tests et des grandeurs caractéristiques.
+sections:
+  - id: definitions
+    title: Définitions
+    kind: formule
+    body: |
+      **Corps pur** : une seule espèce chimique. **Mélange** : plusieurs.
+  - id: identifier
+    title: Identifier
+    kind: formule
+    body: |
+      Températures de **changement d'état**, **masse volumique**, **chromatographie**, tests chimiques.
+  - id: tests
+    title: Tests
+    kind: formule
+    body: |
+      Eau : sulfate de cuivre anhydre qui bleuit. Dioxyde de carbone : trouble l'eau de chaux. Dioxygène : ravive une bûchette. Dihydrogène : détonation.
+  - id: composition
+    title: Composition
+    kind: formule
+    body: |
+      Fraction massique : $w = \dfrac{m_{espèce}}{m_{total}}$. L'air contient environ 78 % de diazote et 21 % de dioxygène (en volume).
+  - id: la-chromatographie
+    title: La chromatographie
+    kind: notion
+    body: |
+      Une espèce se repère par la hauteur à laquelle elle migre.
+questions:
+  - id: physique2de.corps-purs-et-melanges.q1
+    type: mcq
+    origin: redige
+    prompt: Quel test révèle le dioxyde de carbone ?
+    choices:
+      - L'eau de chaux qui se trouble
+      - La bûchette ravivée
+      - Le sulfate de cuivre qui bleuit
+    answer: 0
+    explanation: Précipité blanc.
+  - id: physique2de.corps-purs-et-melanges.q2
+    type: mcq
+    origin: redige
+    prompt: Le sulfate de cuivre anhydre bleuit en présence…
+    choices:
+      - de dioxygène
+      - d'eau
+      - de sel
+    answer: 1
+    explanation: Blanc devient bleu.
+  - id: physique2de.corps-purs-et-melanges.q3
+    type: numeric
+    origin: redige
+    prompt: "Un alliage de 50 g contient 5 g d'étain : fraction massique en % ?"
+    answer: 10
+    unit: "%"
+    explanation: 5 ÷ 50.
+  - id: physique2de.corps-purs-et-melanges.q4
+    type: tf
+    origin: redige
+    prompt: Une température de fusion nette est un indice de corps pur.
+    answer: true
+    explanation: Un mélange fond en général sur une plage.
+  - id: physique2de.corps-purs-et-melanges.q5
+    type: mcq
+    origin: redige
+    prompt: Le gaz le plus abondant dans l'air est…
+    choices:
+      - le dioxygène
+      - le diazote
+      - le dioxyde de carbone
+    answer: 1
+    explanation: Environ 78 %.
+exercises:
+  - id: physique2de.corps-purs-et-melanges.ex1
+    title: Les tests
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Eau
+            right: Sulfate de cuivre anhydre
+          - left: Dioxyde de carbone
+            right: Eau de chaux
+          - left: Dioxygène
+            right: Bûchette incandescente
+          - left: Dihydrogène
+            right: Flamme qui provoque une détonation
+    solution: |
+      Quatre tests à connaître.

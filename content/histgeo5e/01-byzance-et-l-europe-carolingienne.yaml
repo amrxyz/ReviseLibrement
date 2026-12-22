@@ -1,0 +1,96 @@
+id: histgeo5e.byzance-et-l-europe-carolingienne
+subject: histgeo5e
+title: Byzance et l'Europe carolingienne
+abstract: Deux héritiers de l'Empire romain.
+order: 1
+part: Chapitre 1
+objectives:
+  - Situer l'Empire byzantin et l'empire de Charlemagne.
+sections:
+  - id: byzance
+    title: Byzance
+    kind: notion
+    body: |
+      L'**Empire romain d'Orient**, capitale **Constantinople**, survit à la chute de Rome (476). On y parle surtout grec. L'empereur **Justinien** (527-565) fait rassembler les lois et bâtir **Sainte-Sophie**.
+  - id: charlemagne
+    title: Charlemagne
+    kind: notion
+    body: |
+      Roi des Francs, il étend son royaume et est **couronné empereur** à Rome par le pape **le 25 décembre 800**.
+  - id: gouverner
+    title: Gouverner
+    kind: notion
+    body: |
+      Des **comtes** administrent le territoire, surveillés par des envoyés, les *missi dominici*. L'Église soutient l'empereur.
+  - id: des-chretientes-qui-s-eloignent
+    title: Des chrétientés qui s'éloignent
+    kind: notion
+    body: |
+      En **1054**, un **schisme** sépare l'Église d'Orient (orthodoxe) et celle d'Occident (catholique). Byzance tombe en **1453**.
+questions:
+  - id: histgeo5e.byzance-et-l-europe-carolingienne.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle est la capitale de l'Empire byzantin ?
+    choices:
+      - Constantinople
+      - Rome
+      - Aix-la-Chapelle
+    answer: 0
+    explanation: L'actuelle Istanbul.
+  - id: histgeo5e.byzance-et-l-europe-carolingienne.q2
+    type: mcq
+    origin: redige
+    prompt: En quelle année Charlemagne est-il couronné empereur ?
+    choices:
+      - "476"
+      - "800"
+      - "1453"
+    answer: 1
+    explanation: Le jour de Noël.
+  - id: histgeo5e.byzance-et-l-europe-carolingienne.q3
+    type: mcq
+    origin: redige
+    prompt: Qui couronne Charlemagne ?
+    choices:
+      - L'empereur byzantin
+      - Le calife
+      - Le pape
+    answer: 2
+    explanation: Léon III.
+  - id: histgeo5e.byzance-et-l-europe-carolingienne.q4
+    type: tf
+    origin: redige
+    prompt: Sainte-Sophie est construite sous Justinien.
+    answer: true
+    explanation: Achevée en 537.
+  - id: histgeo5e.byzance-et-l-europe-carolingienne.q5
+    type: mcq
+    origin: redige
+    prompt: Que se passe-t-il en 1054 ?
+    choices:
+      - La chute de Constantinople
+      - La séparation des Églises d'Orient et d'Occident
+      - Le sacre de Charlemagne
+    answer: 1
+    explanation: Le schisme.
+exercises:
+  - id: histgeo5e.byzance-et-l-europe-carolingienne.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Chute de l'Empire romain d'Occident
+          - Règne de Justinien
+          - Couronnement de Charlemagne
+          - Schisme entre les Églises
+          - Prise de Constantinople
+    solution: |
+      476, 527-565, 800, 1054, 1453.

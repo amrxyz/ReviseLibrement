@@ -1,0 +1,16 @@
+id: svt1re
+name: Sciences de la vie et de la Terre 1re (spécialité)
+short: SVT 1re
+code: SVT1
+level: 1re
+order: 507
+color: "#5c9e4a"
+summary: Génétique, géologie et santé.
+topics:
+  - La réplication de l'ADN et les mitoses
+  - L'expression du patrimoine génétique
+  - Les mutations
+  - La dynamique interne de la Terre
+  - Les écosystèmes et les services
+  - Variation génétique et santé
+  - Le fonctionnement du système immunitaire

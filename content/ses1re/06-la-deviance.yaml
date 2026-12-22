@@ -1,0 +1,100 @@
+id: ses1re.la-deviance
+subject: ses1re
+title: La déviance
+abstract: Normes, transgressions et étiquetage.
+order: 6
+part: Chapitre 6
+objectives:
+  - Distinguer déviance et délinquance.
+sections:
+  - id: definitions
+    title: Définitions
+    kind: formule
+    body: |
+      **Déviance** : transgression d'une norme sociale. **Délinquance** : transgression d'une loi pénale.
+  - id: la-relativite
+    title: La relativité
+    kind: formule
+    body: |
+      Elle varie selon les époques, les sociétés et les groupes.
+  - id: l-etiquetage
+    title: L'étiquetage
+    kind: notion
+    body: |
+      Pour **Howard Becker**, la déviance naît aussi de la désignation par les autres ; des **entrepreneurs de morale** font créer des normes.
+  - id: la-carriere-deviante
+    title: La carrière déviante
+    kind: notion
+    body: |
+      Un parcours par étapes.
+  - id: mesurer
+    title: Mesurer
+    kind: notion
+    body: |
+      Les statistiques policières ne disent pas tout : **chiffre noir** ; enquêtes de victimation.
+questions:
+  - id: ses1re.la-deviance.q1
+    type: mcq
+    origin: redige
+    prompt: Toute délinquance est…
+    choices:
+      - une déviance
+      - une solidarité
+      - autorisée par la loi
+    answer: 0
+    explanation: Elle transgresse une norme inscrite dans la loi.
+  - id: ses1re.la-deviance.q2
+    type: mcq
+    origin: redige
+    prompt: Quel sociologue a développé la théorie de l'étiquetage dans « Outsiders » ?
+    choices:
+      - Max Weber
+      - Howard Becker
+      - Adam Smith
+    answer: 1
+    explanation: "1963."
+  - id: ses1re.la-deviance.q3
+    type: mcq
+    origin: redige
+    prompt: Le « chiffre noir » désigne…
+    choices:
+      - le budget de la police
+      - le nombre de juges
+      - les infractions non enregistrées
+    answer: 2
+    explanation: D'où les enquêtes de victimation.
+  - id: ses1re.la-deviance.q4
+    type: tf
+    origin: redige
+    prompt: Une conduite déviante l'est partout et toujours.
+    answer: false
+    explanation: La déviance est relative.
+  - id: ses1re.la-deviance.q5
+    type: tf
+    origin: redige
+    prompt: Toute déviance n'est pas un délit.
+    answer: true
+    explanation: Certaines ne violent aucune loi.
+exercises:
+  - id: ses1re.la-deviance.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Violer le Code pénal
+            right: Délinquance
+          - left: S'habiller de façon jugée choquante
+            right: Déviance non délinquante
+          - left: Militer pour faire interdire une pratique
+            right: Entrepreneur de morale
+          - left: Être réduit à une étiquette
+            right: Stigmatisation
+    solution: |
+      La norme et la réaction sociale.

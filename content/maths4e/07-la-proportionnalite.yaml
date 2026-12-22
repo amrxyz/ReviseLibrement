@@ -1,0 +1,95 @@
+id: maths4e.la-proportionnalite
+subject: maths4e
+title: La proportionnalité
+abstract: Quatrième proportionnelle, évolutions en pourcentage et graphique.
+order: 7
+part: Chapitre 7
+objectives:
+  - Utiliser le produit en croix.
+  - Appliquer une augmentation ou une baisse.
+sections:
+  - id: le-produit-en-croix
+    title: Le produit en croix
+    kind: formule
+    body: |
+      Si $\dfrac{a}{b} = \dfrac{c}{d}$ alors $a \times d = b \times c$.
+  - id: les-evolutions
+    title: Les évolutions
+    kind: formule
+    body: |
+      Augmenter de $t\ \%$ : multiplier par $1 + \dfrac{t}{100}$. Diminuer : par $1 - \dfrac{t}{100}$.
+  - id: le-graphique
+    title: Le graphique
+    kind: notion
+    body: |
+      Une situation de proportionnalité est représentée par des points **alignés avec l'origine**.
+  - id: vitesse
+    title: Vitesse
+    kind: exemple
+    body: |
+      À vitesse constante : $d = v \times t$.
+questions:
+  - id: maths4e.la-proportionnalite.q1
+    type: numeric
+    origin: redige
+    prompt: Résous 4/6 = x/15.
+    answer: 10
+    explanation: 4 × 15 ÷ 6.
+  - id: maths4e.la-proportionnalite.q2
+    type: mcq
+    origin: redige
+    prompt: Augmenter de 20 % revient à multiplier par…
+    choices:
+      - 1,2
+      - 0,2
+      - "20"
+    answer: 0
+    explanation: 1 + 0,20.
+  - id: maths4e.la-proportionnalite.q3
+    type: mcq
+    origin: redige
+    prompt: Baisser de 30 % revient à multiplier par…
+    choices:
+      - 1,3
+      - 0,7
+      - 0,3
+    answer: 1
+    explanation: 1 − 0,30.
+  - id: maths4e.la-proportionnalite.q4
+    type: tf
+    origin: redige
+    prompt: Des points alignés mais ne passant pas par l'origine traduisent une proportionnalité.
+    answer: false
+    explanation: La droite doit passer par l'origine.
+  - id: maths4e.la-proportionnalite.q5
+    type: numeric
+    origin: redige
+    prompt: "90 km/h pendant 2 h : distance en km ?"
+    answer: 180
+    unit: km
+    explanation: 90 × 2.
+exercises:
+  - id: maths4e.la-proportionnalite.ex1
+    title: Hausse puis baisse
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Un article à 50 € augmente de 10 %, puis baisse de 10 %.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Après la hausse : {{1}} €
+          Après la baisse : {{2}} €
+        blanks:
+          - answers:
+              - "55"
+          - answers:
+              - 49,5
+              - "49.5"
+              - 49,50
+    solution: |
+      $50 \times 1{,}1 = 55$ puis $55 \times 0{,}9 = 49{,}5$.

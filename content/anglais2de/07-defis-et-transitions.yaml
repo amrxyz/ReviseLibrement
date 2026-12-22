@@ -1,0 +1,115 @@
+id: anglais2de.defis-et-transitions
+subject: anglais2de
+title: Défis et transitions
+abstract: Environnement, technologies et changements de société.
+order: 7
+part: Chapitre 7
+objectives:
+  - Exposer un problème et proposer des solutions.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Les grands changements : climat, numérique, travail, santé.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *climate change, renewable energy, waste, to recycle, artificial intelligence, job market, to tackle a problem*.
+  - id: proposer
+    title: Proposer
+    kind: formule
+    body: |
+      *We should… / We could… / Why don't we…? / It's high time we acted.*
+  - id: cause-et-consequence
+    title: Cause et conséquence
+    kind: formule
+    body: |
+      *because of, due to, as a result, therefore*.
+  - id: le-passif
+    title: Le passif
+    kind: formule
+    body: |
+      *Forests are being destroyed. Measures must be taken.*
+questions:
+  - id: anglais2de.defis-et-transitions.q1
+    type: mcq
+    origin: redige
+    prompt: "« Les énergies renouvelables » :"
+    choices:
+      - reusable power plants only
+      - new energies of coal
+      - renewable energy
+    answer: 2
+    explanation: Solaire, éolien.
+  - id: anglais2de.defis-et-transitions.q2
+    type: mcq
+    origin: redige
+    prompt: "« S'attaquer à un problème » :"
+    choices:
+      - to tackle a problem
+      - to attack at a problem
+      - to tickle a problem
+    answer: 0
+    explanation: "Tickle : chatouiller."
+  - id: anglais2de.defis-et-transitions.q3
+    type: mcq
+    origin: redige
+    prompt: Which introduces a consequence?
+    choices:
+      - although
+      - as a result
+      - unless
+    answer: 1
+    explanation: En conséquence.
+  - id: anglais2de.defis-et-transitions.q4
+    type: tf
+    origin: redige
+    prompt: « Measures must be taken » est à la voix passive.
+    answer: true
+    explanation: modal + be + participe.
+  - id: anglais2de.defis-et-transitions.q5
+    type: mcq
+    origin: redige
+    prompt: "« Il est grand temps que nous agissions » : It's high time we ___."
+    choices:
+      - acted
+      - act will
+      - are acting to
+    answer: 0
+    explanation: High time + prétérit.
+exercises:
+  - id: anglais2de.defis-et-transitions.ex1
+    title: Les connecteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          The match was cancelled {{1}} the storm.
+          We pollute less if we {{2}}.
+          Temperatures are rising; {{3}} ice is melting.
+        blanks:
+          - answers:
+              - because of
+            options:
+              - because of
+              - because
+              - so
+          - answers:
+              - recycle
+          - answers:
+              - therefore
+            options:
+              - therefore
+              - although
+              - unless
+    solution: |
+      because of, recycle, therefore.

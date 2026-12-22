@@ -1,0 +1,119 @@
+id: espagnol1re.l-hypothese-avec-si
+subject: espagnol1re
+title: L'hypothèse avec si
+abstract: Réelle, imaginaire ou irréalisable.
+order: 2
+part: Chapitre 2
+objectives:
+  - Choisir les temps de la condition.
+sections:
+  - id: realisable
+    title: Réalisable
+    kind: formule
+    body: |
+      **Si + présent** de l'indicatif, futur ou présent : *Si tengo tiempo, iré.*
+  - id: peu-probable-ou-irreelle-au
+    title: Peu probable ou irréelle au présent
+    kind: formule
+    body: |
+      **Si + subjonctif imparfait**, conditionnel : *Si tuviera dinero, viajaría.*
+  - id: irreelle-au-passe
+    title: Irréelle au passé
+    kind: formule
+    body: |
+      **Si + plus-que-parfait du subjonctif**, conditionnel passé : *Si hubiera estudiado, habría aprobado.*
+  - id: jamais
+    title: Jamais
+    kind: piege
+    body: |
+      Pas de futur ni de conditionnel directement après *si* hypothétique.
+  - id: como-si
+    title: Como si
+    kind: notion
+    body: |
+      Toujours suivi du subjonctif imparfait : *como si fuera verdad*.
+questions:
+  - id: espagnol1re.l-hypothese-avec-si.q1
+    type: mcq
+    origin: redige
+    prompt: Si llueve, ___ en casa.
+    choices:
+      - me quedaré
+      - me quedaría
+      - me hubiera quedado
+    answer: 0
+    explanation: Hypothèse réalisable.
+  - id: espagnol1re.l-hypothese-avec-si.q2
+    type: mcq
+    origin: redige
+    prompt: Si yo ___ tú, no lo haría.
+    choices:
+      - soy
+      - fuera
+      - sería
+    answer: 1
+    explanation: Subjonctif imparfait.
+  - id: espagnol1re.l-hypothese-avec-si.q3
+    type: mcq
+    origin: redige
+    prompt: Si hubieras venido, lo ___.
+    choices:
+      - verás
+      - ves
+      - habrías visto
+    answer: 2
+    explanation: Irréel du passé.
+  - id: espagnol1re.l-hypothese-avec-si.q4
+    type: tf
+    origin: redige
+    prompt: « Si tendré dinero, viajaré » est correct.
+    answer: false
+    explanation: « Si tengo dinero ».
+  - id: espagnol1re.l-hypothese-avec-si.q5
+    type: mcq
+    origin: redige
+    prompt: Habla como si lo ___ todo.
+    choices:
+      - sabe
+      - supiera
+      - sabrá
+    answer: 1
+    explanation: Como si + subjonctif imparfait.
+exercises:
+  - id: espagnol1re.l-hypothese-avec-si.ex1
+    title: Compléter
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 9
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Si {{1}}, te llamaré esta noche.
+          Si {{2}} alas, volaría.
+          Si hubiera salido antes, no {{3}} el tren.
+        blanks:
+          - answers:
+              - puedo
+            options:
+              - puedo
+              - podré
+              - pudiera
+          - answers:
+              - tuviera
+            options:
+              - tuviera
+              - tengo
+              - tendría
+          - answers:
+              - habría perdido
+            options:
+              - habría perdido
+              - pierdo
+              - perderé
+    solution: |
+      puedo, tuviera, habría perdido.

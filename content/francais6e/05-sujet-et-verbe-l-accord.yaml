@@ -1,0 +1,117 @@
+id: francais6e.sujet-et-verbe-l-accord
+subject: francais6e
+title: "Sujet et verbe : l'accord"
+abstract: Trouver le sujet et accorder le verbe avec lui.
+order: 5
+part: Chapitre 5
+objectives:
+  - Identifier le sujet.
+  - Accorder le verbe en personne et en nombre.
+sections:
+  - id: trouver-le-sujet
+    title: Trouver le sujet
+    kind: methode
+    body: |
+      On pose la question **« qui est-ce qui ? »** devant le verbe, ou on encadre par **« c'est … qui »** : *Le soir, les enfants jouent.* C'est **les enfants** qui jouent.
+  - id: la-regle
+    title: La règle
+    kind: formule
+    body: |
+      Le verbe s'accorde en **personne** et en **nombre** avec son sujet, même s'il est placé après : *Au loin **brillent** les lumières.*
+  - id: cas-a-connaitre
+    title: Cas à connaître
+    kind: notion
+    body: |
+      - Deux sujets singuliers : verbe au pluriel (*Paul et Léa **arrivent***).
+      - Toi et moi → **nous** ; toi et lui → **vous**.
+      - Après **qui**, le verbe s'accorde avec l'antécédent : *C'est moi qui **ai** raison.*
+  - id: le-mot-qui-trompe
+    title: Le mot qui trompe
+    kind: piege
+    body: |
+      On n'accorde pas avec le mot le plus proche : *Le chien des voisins **aboie**.* *Je les **vois*** (le sujet est *je*).
+questions:
+  - id: francais6e.sujet-et-verbe-l-accord.q1
+    type: mcq
+    origin: redige
+    prompt: « La liste des élèves ___ affichée. »
+    choices:
+      - est
+      - sont
+      - es
+    answer: 0
+    explanation: Le sujet est « la liste ».
+  - id: francais6e.sujet-et-verbe-l-accord.q2
+    type: mcq
+    origin: redige
+    prompt: « Dans le ciel ___ des nuages. »
+    choices:
+      - passe
+      - passent
+      - passes
+    answer: 1
+    explanation: Le sujet inversé est « des nuages ».
+  - id: francais6e.sujet-et-verbe-l-accord.q3
+    type: mcq
+    origin: redige
+    prompt: « Toi et moi ___ d'accord. »
+    choices:
+      - êtes
+      - sont
+      - sommes
+    answer: 2
+    explanation: Toi et moi = nous.
+  - id: francais6e.sujet-et-verbe-l-accord.q4
+    type: tf
+    origin: redige
+    prompt: « C'est toi qui a gagné » est correct.
+    answer: false
+    explanation: On écrit « C'est toi qui as gagné ».
+  - id: francais6e.sujet-et-verbe-l-accord.q5
+    type: mcq
+    origin: redige
+    prompt: « Il les ___ chaque soir. » (appeler)
+    choices:
+      - appellent
+      - appelle
+      - appelles
+    answer: 1
+    explanation: Le sujet est « il », pas « les ».
+exercises:
+  - id: francais6e.sujet-et-verbe-l-accord.ex1
+    title: Accorde le verbe
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Choisis la bonne terminaison.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Les feuilles du grand chêne {{1}}.
+          Ta sœur et toi {{2}} ce soir.
+          C'est nous qui {{3}} fermé la porte.
+        blanks:
+          - answers:
+              - tombent
+            options:
+              - tombent
+              - tombe
+              - tombes
+          - answers:
+              - venez
+            options:
+              - venez
+              - viennent
+              - viens
+          - answers:
+              - avons
+            options:
+              - avons
+              - ont
+              - avez
+    solution: |
+      *tombent* (sujet : les feuilles), *venez* (ta sœur et toi = vous), *avons* (qui reprend nous).

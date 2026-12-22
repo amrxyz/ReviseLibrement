@@ -1,0 +1,99 @@
+id: francais5e.experimenter-et-jouer-au-theatre
+subject: francais5e
+title: Expérimenter et jouer au théâtre
+abstract: La comédie qui renverse les rôles de la société.
+order: 7
+part: Chapitre 7
+objectives:
+  - Comprendre comment la comédie critique la société.
+sections:
+  - id: le-monde-a-l-envers
+    title: Le monde à l'envers
+    kind: notion
+    body: |
+      La comédie peut **inverser les rôles** : le valet commande, le maître est ridiculisé. On rit, et l'on réfléchit à la place de chacun.
+  - id: des-pieces
+    title: Des pièces
+    kind: exemple
+    body: |
+      *Le Bourgeois gentilhomme* de **Molière** (1670) se moque d'un homme qui veut passer pour noble. Dans *L'Île des esclaves* de **Marivaux** (1725), maîtres et serviteurs échangent leurs places.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      **Réplique**, **tirade** (longue réplique), **monologue** (un personnage seul), **aparté**, **didascalie**.
+  - id: jouer
+    title: Jouer
+    kind: methode
+    body: |
+      La voix, le regard, les gestes et les déplacements font comprendre le personnage.
+questions:
+  - id: francais5e.experimenter-et-jouer-au-theatre.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « L'Île des esclaves » ?
+    choices:
+      - Molière
+      - Marivaux
+      - Racine
+    answer: 1
+    explanation: En 1725.
+  - id: francais5e.experimenter-et-jouer-au-theatre.q2
+    type: mcq
+    origin: redige
+    prompt: Une longue réplique s'appelle…
+    choices:
+      - une didascalie
+      - un aparté
+      - une tirade
+    answer: 2
+    explanation: Adressée aux autres personnages.
+  - id: francais5e.experimenter-et-jouer-au-theatre.q3
+    type: mcq
+    origin: redige
+    prompt: De quoi se moque « Le Bourgeois gentilhomme » ?
+    choices:
+      - De la vanité d'un homme qui veut paraître noble
+      - D'un avare
+      - D'un malade imaginaire
+    answer: 0
+    explanation: M. Jourdain.
+  - id: francais5e.experimenter-et-jouer-au-theatre.q4
+    type: tf
+    origin: redige
+    prompt: Un monologue est prononcé par un personnage seul en scène.
+    answer: true
+    explanation: Il se parle ou parle au public.
+  - id: francais5e.experimenter-et-jouer-au-theatre.q5
+    type: mcq
+    origin: redige
+    prompt: Le plus souvent, la comédie se termine…
+    choices:
+      - par la mort du héros
+      - sans fin
+      - heureusement
+    answer: 2
+    explanation: C'est ce qui la distingue de la tragédie.
+exercises:
+  - id: francais5e.experimenter-et-jouer-au-theatre.ex1
+    title: Les mots du théâtre
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Tirade
+            right: Longue réplique
+          - left: Monologue
+            right: Personnage seul qui parle
+          - left: Aparté
+            right: Paroles entendues du seul public
+          - left: Didascalie
+            right: Indication de jeu
+    solution: |
+      Quatre mots à connaître pour parler d'une scène.

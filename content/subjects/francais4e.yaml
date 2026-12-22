@@ -1,0 +1,20 @@
+id: francais4e
+name: Français 4e
+short: Français 4e
+code: FR4
+level: 4e
+order: 200
+color: "#b478be"
+summary: Grammaire, analyse des textes et écriture.
+topics:
+  - Les propositions et la phrase complexe
+  - Le conditionnel et ses emplois
+  - Les expansions du nom
+  - Le récit fantastique
+  - La presse et l'information
+  - Le théâtre et les conflits
+  - La poésie lyrique
+  - La ville dans la littérature
+  - Le roman réaliste
+  - Le subjonctif présent
+  - La voix active et la voix passive

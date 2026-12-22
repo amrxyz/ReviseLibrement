@@ -1,0 +1,100 @@
+id: svt1re.la-dynamique-interne-de-la
+subject: svt1re
+title: La dynamique interne de la Terre
+abstract: Séismes, structure et tectonique des plaques.
+order: 4
+part: Chapitre 4
+objectives:
+  - Relier ondes sismiques et structure ; décrire les frontières de plaques.
+sections:
+  - id: la-structure
+    title: La structure
+    kind: formule
+    body: |
+      **Croûte**, **manteau**, **noyau** (externe liquide, interne solide) ; les ondes sismiques la révèlent.
+  - id: les-enveloppes-mecaniques
+    title: Les enveloppes mécaniques
+    kind: formule
+    body: |
+      **Lithosphère** rigide sur l'**asthénosphère** ductile.
+  - id: les-dorsales
+    title: Les dorsales
+    kind: formule
+    body: |
+      Les plaques s'écartent ; la fusion partielle du manteau produit la croûte océanique.
+  - id: la-subduction
+    title: La subduction
+    kind: formule
+    body: |
+      La lithosphère océanique plonge : séismes et volcanisme.
+  - id: la-collision
+    title: La collision
+    kind: formule
+    body: |
+      Deux continents se rencontrent : chaînes de montagnes.
+questions:
+  - id: svt1re.la-dynamique-interne-de-la.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle enveloppe est liquide ?
+    choices:
+      - La croûte
+      - Le noyau interne
+      - Le noyau externe
+    answer: 2
+    explanation: Certaines ondes ne la traversent pas.
+  - id: svt1re.la-dynamique-interne-de-la.q2
+    type: mcq
+    origin: redige
+    prompt: À une dorsale océanique, les plaques…
+    choices:
+      - divergent
+      - convergent
+      - sont immobiles
+    answer: 0
+    explanation: Un nouveau plancher se forme.
+  - id: svt1re.la-dynamique-interne-de-la.q3
+    type: mcq
+    origin: redige
+    prompt: L'Himalaya résulte…
+    choices:
+      - d'une dorsale
+      - d'une collision continentale
+      - d'un point chaud sous l'océan
+    answer: 1
+    explanation: Inde et Eurasie.
+  - id: svt1re.la-dynamique-interne-de-la.q4
+    type: tf
+    origin: redige
+    prompt: La lithosphère comprend la croûte et le sommet du manteau.
+    answer: true
+    explanation: Ensemble rigide.
+  - id: svt1re.la-dynamique-interne-de-la.q5
+    type: tf
+    origin: redige
+    prompt: Les séismes se répartissent au hasard sur le globe.
+    answer: false
+    explanation: Ils soulignent les limites de plaques.
+exercises:
+  - id: svt1re.la-dynamique-interne-de-la.ex1
+    title: Les frontières
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Dorsale
+            right: Écartement des plaques
+          - left: Fosse océanique
+            right: Subduction
+          - left: Chaîne himalayenne
+            right: Collision
+          - left: Ondes sismiques
+            right: Étude de la structure interne
+    solution: |
+      Chaque frontière a ses marques.

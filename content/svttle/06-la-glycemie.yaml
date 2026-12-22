@@ -1,0 +1,70 @@
+id: svttle.la-glycemie
+subject: svttle
+title: La glycémie
+abstract: La régulation du taux de glucose dans le sang.
+order: 6
+part: Chapitre 6
+objectives:
+  - Expliquer le rôle de l'insuline et du glucagon.
+sections:
+  - id: la-valeur
+    title: La valeur
+    kind: notion
+    body: |
+      La glycémie à jeun est d'environ **1 g/L**.
+  - id: deux-hormones-du-pancreas
+    title: Deux hormones du pancréas
+    kind: formule
+    body: |
+      **Insuline** (cellules β des îlots) : fait **baisser** la glycémie en favorisant l'entrée et le stockage du glucose. **Glucagon** (cellules α) : la fait **monter** en libérant le glucose du foie.
+  - id: les-diabetes
+    title: Les diabètes
+    kind: notion
+    body: |
+      **Type 1** : destruction auto-immune des cellules β. **Type 2** : résistance à l'insuline puis épuisement de la sécrétion.
+questions:
+  - id: svttle.la-glycemie.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle hormone fait baisser la glycémie ?
+    choices:
+      - Le glucagon
+      - L'insuline
+      - L'adrénaline
+    answer: 1
+    explanation: La seule hormone hypoglycémiante.
+  - id: svttle.la-glycemie.q2
+    type: mcq
+    origin: redige
+    prompt: Quel organe libère du glucose à partir de ses réserves ?
+    choices:
+      - Le poumon
+      - La rate
+      - Le foie
+    answer: 2
+    explanation: Il dégrade le glycogène.
+  - id: svttle.la-glycemie.q3
+    type: tf
+    origin: redige
+    prompt: Le diabète de type 1 est une maladie auto-immune.
+    answer: true
+    explanation: Les cellules β sont détruites.
+exercises:
+  - id: svttle.la-glycemie.ex1
+    title: Après un repas
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Remets la régulation dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - La glycémie augmente
+          - Les cellules β sécrètent de l'insuline
+          - Le glucose entre dans les cellules et est stocké
+          - La glycémie revient vers 1 g/L
+    solution: |
+      Hausse, insuline, stockage, retour à la normale.

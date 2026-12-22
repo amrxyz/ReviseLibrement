@@ -1,0 +1,15 @@
+id: espagnol1re
+name: Espagnol 1re
+short: Espagnol 1re
+code: ESP1
+level: 1re
+order: 505
+color: "#c98a2b"
+summary: Exprimer l'hypothèse et débattre.
+topics:
+  - Le conditionnel
+  - L'hypothèse avec si
+  - Le subjonctif imparfait
+  - La voix passive
+  - Diversité et inclusion
+  - Art et pouvoir

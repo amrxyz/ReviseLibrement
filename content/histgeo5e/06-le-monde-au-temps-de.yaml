@@ -1,0 +1,99 @@
+id: histgeo5e.le-monde-au-temps-de
+subject: histgeo5e
+title: Le monde au temps de Charles Quint et Soliman
+abstract: Deux grands empires face à face au XVIe siècle.
+order: 6
+part: Chapitre 6
+objectives:
+  - Situer les deux empires.
+sections:
+  - id: charles-quint
+    title: Charles Quint
+    kind: notion
+    body: |
+      Roi d'Espagne puis **empereur** du Saint-Empire (élu en **1519**), il règne aussi sur des terres en Italie et en Amérique.
+  - id: soliman-le-magnifique
+    title: Soliman le Magnifique
+    kind: notion
+    body: |
+      Sultan de l'Empire **ottoman** de **1520 à 1566**, capitale Istanbul. Il domine le Proche-Orient, l'Afrique du Nord en partie et les Balkans.
+  - id: l-affrontement
+    title: L'affrontement
+    kind: notion
+    body: |
+      Les Ottomans battent les Hongrois à **Mohács** (1526) et assiègent **Vienne** (1529). Les deux puissances luttent aussi en Méditerranée.
+  - id: des-contacts
+    title: Des contacts
+    kind: notion
+    body: |
+      La guerre n'empêche pas le commerce ni les alliances : le roi de France **François Ier** s'entend avec Soliman.
+questions:
+  - id: histgeo5e.le-monde-au-temps-de.q1
+    type: mcq
+    origin: redige
+    prompt: Quel empire Soliman dirige-t-il ?
+    choices:
+      - L'Empire byzantin
+      - Le Saint-Empire
+      - L'Empire ottoman
+    answer: 2
+    explanation: Depuis Istanbul.
+  - id: histgeo5e.le-monde-au-temps-de.q2
+    type: mcq
+    origin: redige
+    prompt: Quelle ville les Ottomans assiègent-ils en 1529 ?
+    choices:
+      - Vienne
+      - Paris
+      - Londres
+    answer: 0
+    explanation: Sans la prendre.
+  - id: histgeo5e.le-monde-au-temps-de.q3
+    type: mcq
+    origin: redige
+    prompt: Quel roi de France s'allie à Soliman ?
+    choices:
+      - Louis IX
+      - François Ier
+      - Henri IV
+    answer: 1
+    explanation: Contre Charles Quint.
+  - id: histgeo5e.le-monde-au-temps-de.q4
+    type: tf
+    origin: redige
+    prompt: Charles Quint possède des territoires en Amérique.
+    answer: true
+    explanation: Par la couronne d'Espagne.
+  - id: histgeo5e.le-monde-au-temps-de.q5
+    type: mcq
+    origin: redige
+    prompt: En quelle année Charles Quint est-il élu empereur ?
+    choices:
+      - "1519"
+      - "1453"
+      - "1598"
+    answer: 0
+    explanation: Il a dix-neuf ans.
+exercises:
+  - id: histgeo5e.le-monde-au-temps-de.ex1
+    title: Qui est qui ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Charles Quint
+            right: Empereur et roi d'Espagne
+          - left: Soliman
+            right: Sultan ottoman
+          - left: François Ier
+            right: Roi de France
+          - left: Istanbul
+            right: Capitale ottomane
+    solution: |
+      Trois souverains et une capitale.

@@ -1,0 +1,98 @@
+id: maths6e.les-nombres-entiers-et-decimaux
+subject: maths6e
+title: Les nombres entiers et décimaux
+abstract: Lire, écrire, comparer et encadrer des nombres.
+order: 1
+part: Chapitre 1
+objectives:
+  - Donner la valeur d'un chiffre selon sa position.
+  - Comparer et encadrer des nombres décimaux.
+sections:
+  - id: la-position-des-chiffres
+    title: La position des chiffres
+    kind: notion
+    body: |
+      Dans 3 408,25 : 3 est le chiffre des **milliers**, 4 des **centaines**, 0 des **dizaines**, 8 des **unités**, 2 des **dixièmes**, 5 des **centièmes**.
+  - id: ecriture-decimale-et-fraction-decimale
+    title: Écriture décimale et fraction décimale
+    kind: formule
+    body: |
+      $$3{,}25 = 3 + \dfrac{2}{10} + \dfrac{5}{100} = \dfrac{325}{100}$$
+  - id: comparer
+    title: Comparer
+    kind: methode
+    body: |
+      On compare les parties entières, puis les dixièmes, puis les centièmes. $4{,}5 > 4{,}48$ car $4{,}50 > 4{,}48$.
+  - id: multiplier-ou-diviser-par-10
+    title: Multiplier ou diviser par 10, 100, 1 000
+    kind: formule
+    body: |
+      Multiplier par 10 donne à chaque chiffre une valeur 10 fois plus grande : $4{,}7 \times 10 = 47$. Diviser par 100 : $47 \div 100 = 0{,}47$.
+  - id: encadrer
+    title: Encadrer
+    kind: notion
+    body: |
+      $a \leq x \leq b$ se lit « x est compris entre a et b ». Au dixième près : $7{,}2 \leq 7{,}26 \leq 7{,}3$. Les symboles $\leq$ et $\geq$ signifient « inférieur ou égal » et « supérieur ou égal ».
+questions:
+  - id: maths6e.les-nombres-entiers-et-decimaux.q1
+    type: mcq
+    origin: redige
+    prompt: Quel est le chiffre des dixièmes de 52,86 ?
+    choices:
+      - "6"
+      - "8"
+      - "5"
+    answer: 1
+    explanation: Le premier chiffre après la virgule.
+  - id: maths6e.les-nombres-entiers-et-decimaux.q2
+    type: mcq
+    origin: redige
+    prompt: Lequel est le plus grand ?
+    choices:
+      - 6,39
+      - 6,099
+      - 6,4
+    answer: 2
+    explanation: 6,40 > 6,39.
+  - id: maths6e.les-nombres-entiers-et-decimaux.q3
+    type: numeric
+    origin: redige
+    prompt: Calcule 3,07 × 100.
+    answer: 307
+    explanation: Chaque chiffre vaut 100 fois plus.
+  - id: maths6e.les-nombres-entiers-et-decimaux.q4
+    type: tf
+    origin: redige
+    prompt: 0,5 et 0,50 désignent le même nombre.
+    answer: true
+    explanation: 5 dixièmes, c'est 50 centièmes.
+  - id: maths6e.les-nombres-entiers-et-decimaux.q5
+    type: mcq
+    origin: redige
+    prompt: Quel nombre vaut 7 + 3/100 ?
+    choices:
+      - 7,3
+      - 7,003
+      - 7,03
+    answer: 2
+    explanation: Trois centièmes.
+exercises:
+  - id: maths6e.les-nombres-entiers-et-decimaux.ex1
+    title: Ranger des nombres
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Range ces nombres dans l'ordre croissant.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus petit au plus grand.
+        items:
+          - 2,09
+          - 2,1
+          - 2,19
+          - 2,9
+          - 3,01
+    solution: |
+      En écrivant des centièmes : 2,09 ; 2,10 ; 2,19 ; 2,90 ; 3,01.

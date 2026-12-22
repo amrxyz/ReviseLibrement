@@ -1,0 +1,109 @@
+id: maths1re.les-suites-numeriques
+subject: maths1re
+title: Les suites numériques
+abstract: Suites arithmétiques, géométriques et comportement.
+order: 2
+part: Chapitre 2
+objectives:
+  - Calculer un terme et une somme.
+  - Modéliser une évolution.
+sections:
+  - id: deux-definitions
+    title: Deux définitions
+    kind: formule
+    body: |
+      **Explicite** : $u_n = f(n)$. **Par récurrence** : $u_{n+1} = f(u_n)$ avec $u_0$ donné.
+  - id: suites-arithmetiques
+    title: Suites arithmétiques
+    kind: formule
+    body: |
+      $u_{n+1} = u_n + r$, donc $u_n = u_0 + nr$. Évolution **linéaire**.
+  - id: suites-geometriques
+    title: Suites géométriques
+    kind: formule
+    body: |
+      $v_{n+1} = q\,v_n$, donc $v_n = v_0 \, q^n$. Évolution **exponentielle**.
+  - id: les-sommes
+    title: Les sommes
+    kind: formule
+    body: |
+      $$1 + 2 + \dots + n = \dfrac{n(n+1)}{2}$$
+      $$1 + q + \dots + q^n = \dfrac{1 - q^{n+1}}{1 - q} \quad (q \neq 1)$$
+  - id: sens-de-variation
+    title: Sens de variation
+    kind: notion
+    body: |
+      Étudier le signe de $u_{n+1} - u_n$.
+  - id: limites
+    title: Limites
+    kind: methode
+    body: |
+      Certaines suites tendent vers un nombre, d'autres vers l'infini, d'autres n'ont **pas de limite** (par exemple $(-1)^n$).
+questions:
+  - id: maths1re.les-suites-numeriques.q1
+    type: numeric
+    origin: redige
+    prompt: "u₀ = 5 et r = 3 : u₁₀ ="
+    answer: 35
+    explanation: 5 + 10 × 3.
+  - id: maths1re.les-suites-numeriques.q2
+    type: numeric
+    origin: redige
+    prompt: "v₀ = 2 et q = 3 : v₄ ="
+    answer: 162
+    explanation: 2 × 81.
+  - id: maths1re.les-suites-numeriques.q3
+    type: numeric
+    origin: redige
+    prompt: 1 + 2 + … + 100 =
+    answer: 5050
+    explanation: 100 × 101 ÷ 2.
+  - id: maths1re.les-suites-numeriques.q4
+    type: mcq
+    origin: redige
+    prompt: La suite (−1)ⁿ…
+    choices:
+      - tend vers 1
+      - tend vers 0
+      - n'a pas de limite
+    answer: 2
+    explanation: Elle alterne entre −1 et 1.
+  - id: maths1re.les-suites-numeriques.q5
+    type: mcq
+    origin: redige
+    prompt: Une hausse de 5 % par an donne une suite…
+    choices:
+      - géométrique de raison 1,05
+      - arithmétique de raison 5
+      - géométrique de raison 0,05
+    answer: 0
+    explanation: On multiplie par 1,05.
+exercises:
+  - id: maths1re.les-suites-numeriques.ex1
+    title: Placement
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: On place 1 000 € à 10 % par an, intérêts composés.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Raison : {{1}}
+          Capital après 2 ans : {{2}} €
+          Capital après 3 ans : {{3}} €
+        blanks:
+          - answers:
+              - 1,1
+              - "1.1"
+          - answers:
+              - "1210"
+              - 1 210
+          - answers:
+              - "1331"
+              - 1 331
+    solution: |
+      $1000 \times 1{,}1^2 = 1210$ et $1000 \times 1{,}1^3 = 1331$.

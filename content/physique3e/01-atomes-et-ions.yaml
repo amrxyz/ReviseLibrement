@@ -1,0 +1,96 @@
+id: physique3e.atomes-et-ions
+subject: physique3e
+title: Atomes et ions
+abstract: La structure de l'atome.
+order: 1
+part: Chapitre 1
+objectives:
+  - Décrire un atome et un ion.
+sections:
+  - id: l-atome
+    title: L'atome
+    kind: formule
+    body: |
+      Un **noyau** (protons positifs, neutrons neutres) entouré d'**électrons** négatifs. Il est électriquement **neutre** : autant de protons que d'électrons.
+  - id: le-numero-atomique
+    title: Le numéro atomique
+    kind: formule
+    body: |
+      $Z$ = nombre de protons ; il identifie l'élément.
+  - id: l-ion
+    title: L'ion
+    kind: formule
+    body: |
+      Un atome qui a **perdu** des électrons devient **positif** (cation) ; s'il en a **gagné**, **négatif** (anion).
+  - id: exemples
+    title: Exemples
+    kind: notion
+    body: |
+      $Na^+$, $Cl^-$, $Cu^{2+}$.
+  - id: la-taille
+    title: La taille
+    kind: notion
+    body: |
+      L'atome est surtout du vide ; son noyau est environ 100 000 fois plus petit.
+questions:
+  - id: physique3e.atomes-et-ions.q1
+    type: mcq
+    origin: redige
+    prompt: Quelles particules sont dans le noyau ?
+    choices:
+      - Électrons seulement
+      - Protons et électrons
+      - Protons et neutrons
+    answer: 2
+    explanation: Les électrons sont autour.
+  - id: physique3e.atomes-et-ions.q2
+    type: numeric
+    origin: redige
+    prompt: Un atome a 11 protons. Combien a-t-il d'électrons ?
+    answer: 11
+    explanation: Il est neutre.
+  - id: physique3e.atomes-et-ions.q3
+    type: mcq
+    origin: redige
+    prompt: L'ion Na⁺ s'obtient quand l'atome de sodium…
+    choices:
+      - gagne un électron
+      - perd un électron
+      - perd un proton
+    answer: 1
+    explanation: Il devient positif.
+  - id: physique3e.atomes-et-ions.q4
+    type: numeric
+    origin: redige
+    prompt: Combien d'électrons possède l'ion Cu²⁺ si le cuivre a 29 protons ?
+    answer: 27
+    explanation: 29 − 2.
+  - id: physique3e.atomes-et-ions.q5
+    type: tf
+    origin: redige
+    prompt: Un ion négatif a gagné des électrons.
+    answer: true
+    explanation: Plus de charges négatives.
+exercises:
+  - id: physique3e.atomes-et-ions.ex1
+    title: Compter
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Le chlore a 17 protons. On considère l'ion Cl⁻.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Protons de Cl⁻ : {{1}}
+          Électrons de Cl⁻ : {{2}}
+        blanks:
+          - answers:
+              - "17"
+          - answers:
+              - "18"
+    solution: |
+      Le noyau ne change pas ; l'ion a gagné un électron.

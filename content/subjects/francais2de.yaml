@@ -1,0 +1,15 @@
+id: francais2de
+name: Français 2de
+short: Français 2de
+code: FR2
+level: 2de
+order: 400
+color: "#b478be"
+summary: Les genres littéraires et la maîtrise de la langue.
+topics:
+  - La poésie du Moyen Âge au XVIIIe siècle
+  - La littérature d'idées et la presse
+  - Le roman et le récit
+  - Le théâtre
+  - La phrase complexe
+  - Méthode du commentaire

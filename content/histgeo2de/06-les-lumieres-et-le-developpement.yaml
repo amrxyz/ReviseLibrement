@@ -1,0 +1,104 @@
+id: histgeo2de.les-lumieres-et-le-developpement
+subject: histgeo2de
+title: Les Lumières et le développement des sciences
+abstract: La science et la raison au XVIIIe siècle.
+order: 6
+part: Chapitre 6
+objectives:
+  - Relier progrès scientifiques et débats publics.
+sections:
+  - id: la-revolution-scientifique
+    title: La révolution scientifique
+    kind: notion
+    body: |
+      Après **Galilée** et **Newton** (1687, gravitation), l'observation et l'expérience s'imposent.
+  - id: les-institutions
+    title: Les institutions
+    kind: notion
+    body: |
+      **Académies**, sociétés savantes, expéditions.
+  - id: la-diffusion
+    title: La diffusion
+    kind: notion
+    body: |
+      L'**Encyclopédie** de Diderot et d'Alembert, salons, cafés, journaux ; **Émilie du Châtelet** traduit Newton.
+  - id: les-idees-politiques
+    title: Les idées politiques
+    kind: notion
+    body: |
+      Montesquieu, Voltaire, Rousseau.
+  - id: les-limites
+    title: Les limites
+    kind: notion
+    body: |
+      Censure, accès inégal au savoir.
+questions:
+  - id: histgeo2de.les-lumieres-et-le-developpement.q1
+    type: mcq
+    origin: redige
+    prompt: Qui traduit les « Principia » de Newton en français ?
+    choices:
+      - Madame de Staël
+      - Olympe de Gouges
+      - Émilie du Châtelet
+    answer: 2
+    explanation: Mathématicienne et physicienne.
+  - id: histgeo2de.les-lumieres-et-le-developpement.q2
+    type: mcq
+    origin: redige
+    prompt: Quelle loi Newton formule-t-il ?
+    choices:
+      - La gravitation universelle
+      - La sélection naturelle
+      - La radioactivité
+    answer: 0
+    explanation: Publiée en 1687.
+  - id: histgeo2de.les-lumieres-et-le-developpement.q3
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que la censure ?
+    choices:
+      - Une académie
+      - Un contrôle des publications par le pouvoir
+      - Une expédition
+    answer: 1
+    explanation: L'Encyclopédie en a souffert.
+  - id: histgeo2de.les-lumieres-et-le-developpement.q4
+    type: tf
+    origin: redige
+    prompt: Les salons étaient souvent tenus par des femmes.
+    answer: true
+    explanation: Comme Madame Geoffrin.
+  - id: histgeo2de.les-lumieres-et-le-developpement.q5
+    type: mcq
+    origin: redige
+    prompt: Qui soutient l'héliocentrisme et est condamné en 1633 ?
+    choices:
+      - Galilée
+      - Newton
+      - Diderot
+    answer: 0
+    explanation: Par l'Inquisition.
+exercises:
+  - id: histgeo2de.les-lumieres-et-le-developpement.ex1
+    title: Savants et œuvres
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Galilée
+            right: Observations à la lunette
+          - left: Newton
+            right: Gravitation universelle
+          - left: Diderot
+            right: Encyclopédie
+          - left: Montesquieu
+            right: De l'esprit des lois
+    solution: |
+      Sciences et idées avancent ensemble.

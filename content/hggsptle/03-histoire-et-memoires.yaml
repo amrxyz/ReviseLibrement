@@ -1,0 +1,98 @@
+id: hggsptle.histoire-et-memoires
+subject: hggsptle
+title: Histoire et mémoires
+abstract: Se souvenir, juger, écrire l'histoire.
+order: 3
+part: Chapitre 3
+objectives:
+  - Distinguer histoire et mémoire.
+sections:
+  - id: la-distinction
+    title: La distinction
+    kind: formule
+    body: |
+      La **mémoire** est le souvenir d'un groupe, affectif et sélectif ; l'**histoire** est une enquête critique fondée sur des sources.
+  - id: la-justice
+    title: La justice
+    kind: notion
+    body: |
+      Procès de **Nuremberg** ; notions de crime contre l'humanité et de **génocide** ; au Rwanda, tribunaux **gacaca** et tribunal international.
+  - id: les-memoires-de-guerre
+    title: Les mémoires de guerre
+    kind: notion
+    body: |
+      La mémoire de la Shoah ; les mémoires plurielles de la guerre d'Algérie.
+  - id: l-historien
+    title: L'historien
+    kind: notion
+    body: |
+      Il confronte les témoignages aux archives.
+  - id: lois-memorielles
+    title: Lois mémorielles
+    kind: piege
+    body: |
+      Elles font débat.
+questions:
+  - id: hggsptle.histoire-et-memoires.q1
+    type: mcq
+    origin: redige
+    prompt: L'histoire se distingue de la mémoire par…
+    choices:
+      - des émotions plus fortes
+      - l'absence de preuves
+      - une méthode critique fondée sur des sources
+    answer: 2
+    explanation: Démarche scientifique.
+  - id: hggsptle.histoire-et-memoires.q2
+    type: mcq
+    origin: redige
+    prompt: Les tribunaux gacaca ont jugé des crimes commis…
+    choices:
+      - au Rwanda
+      - en Allemagne en 1945
+      - en Algérie
+    answer: 0
+    explanation: Après le génocide des Tutsi.
+  - id: hggsptle.histoire-et-memoires.q3
+    type: mcq
+    origin: redige
+    prompt: Le mot « génocide » désigne…
+    choices:
+      - toute guerre
+      - la destruction intentionnelle d'un groupe
+      - un traité
+    answer: 1
+    explanation: Défini en 1948 par l'ONU.
+  - id: hggsptle.histoire-et-memoires.q4
+    type: tf
+    origin: redige
+    prompt: Une même guerre peut laisser des mémoires différentes.
+    answer: true
+    explanation: Selon les groupes.
+  - id: hggsptle.histoire-et-memoires.q5
+    type: tf
+    origin: redige
+    prompt: Un témoignage n'a jamais besoin d'être recoupé.
+    answer: false
+    explanation: La critique des sources vaut pour tous.
+exercises:
+  - id: hggsptle.histoire-et-memoires.ex1
+    title: Histoire ou mémoire
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Cérémonie annuelle d'une association
+            right: Mémoire
+          - left: Étude d'archives et de sources croisées
+            right: Histoire
+          - left: Jugement de crimes contre l'humanité
+            right: Justice
+    solution: |
+      Trois façons de se rapporter au passé.

@@ -1,0 +1,100 @@
+id: histgeo5e.la-croissance-demographique-et-ses
+subject: histgeo5e
+title: La croissance démographique et ses effets
+abstract: Une population en forte hausse et un développement inégal.
+order: 8
+part: Chapitre 8
+objectives:
+  - Décrire la croissance de la population.
+  - Distinguer richesse et développement.
+sections:
+  - id: la-croissance
+    title: La croissance
+    kind: notion
+    body: |
+      Environ 1 milliard d'habitants vers 1800, **8 milliards** en 2022. La croissance ralentit, mais reste forte en Afrique subsaharienne.
+  - id: la-transition-demographique
+    title: La transition démographique
+    kind: notion
+    body: |
+      La mortalité baisse d'abord, puis la natalité : entre les deux, la population augmente vite.
+  - id: mesurer-le-developpement
+    title: Mesurer le développement
+    kind: notion
+    body: |
+      Le **PIB par habitant** mesure la richesse produite ; l'**IDH** ajoute la santé (espérance de vie) et l'éducation.
+  - id: des-defis
+    title: Des défis
+    kind: notion
+    body: |
+      Se nourrir, se loger, se soigner, s'instruire. Certaines sociétés vieillissent, d'autres sont très jeunes.
+questions:
+  - id: histgeo5e.la-croissance-demographique-et-ses.q1
+    type: mcq
+    origin: redige
+    prompt: Que mesure l'IDH ?
+    choices:
+      - Seulement la richesse
+      - La surface d'un pays
+      - La richesse, la santé et l'éducation
+    answer: 2
+    explanation: Indice de développement humain.
+  - id: histgeo5e.la-croissance-demographique-et-ses.q2
+    type: mcq
+    origin: redige
+    prompt: Au début de la transition démographique, qu'est-ce qui baisse d'abord ?
+    choices:
+      - La mortalité
+      - La natalité
+      - La surface
+    answer: 0
+    explanation: Grâce à l'hygiène, à la médecine et à l'alimentation.
+  - id: histgeo5e.la-croissance-demographique-et-ses.q3
+    type: mcq
+    origin: redige
+    prompt: Quel pays est le plus peuplé depuis 2023 ?
+    choices:
+      - La Chine
+      - L'Inde
+      - Les États-Unis
+    answer: 1
+    explanation: Elle a dépassé la Chine.
+  - id: histgeo5e.la-croissance-demographique-et-ses.q4
+    type: tf
+    origin: redige
+    prompt: Tous les pays ont une population qui augmente.
+    answer: false
+    explanation: Certains perdent des habitants.
+  - id: histgeo5e.la-croissance-demographique-et-ses.q5
+    type: mcq
+    origin: redige
+    prompt: Combien d'humains en 2022 environ ?
+    choices:
+      - 8 milliards
+      - 2 milliards
+      - 20 milliards
+    answer: 0
+    explanation: Seuil franchi en novembre.
+exercises:
+  - id: histgeo5e.la-croissance-demographique-et-ses.ex1
+    title: Les indicateurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Natalité
+            right: Nombre de naissances
+          - left: Mortalité
+            right: Nombre de décès
+          - left: Espérance de vie
+            right: Durée de vie moyenne attendue
+          - left: PIB
+            right: Richesse produite
+    solution: |
+      Ces indicateurs permettent de comparer les pays.

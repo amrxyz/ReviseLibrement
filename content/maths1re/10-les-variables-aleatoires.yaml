@@ -1,0 +1,97 @@
+id: maths1re.les-variables-aleatoires
+subject: maths1re
+title: Les variables aléatoires
+abstract: Loi, espérance et écart type.
+order: 10
+part: Chapitre 10
+objectives:
+  - Établir une loi de probabilité.
+  - Interpréter l'espérance.
+sections:
+  - id: la-loi
+    title: La loi
+    kind: formule
+    body: |
+      Les valeurs $x_i$ de $X$ et leurs probabilités $p_i$, avec $\sum p_i = 1$.
+  - id: esperance
+    title: Espérance
+    kind: formule
+    body: |
+      $$E(X) = \sum x_i\,p_i$$ C'est la moyenne attendue sur un grand nombre de répétitions.
+  - id: variance-et-ecart-type
+    title: Variance et écart type
+    kind: formule
+    body: |
+      $$V(X) = \sum p_i (x_i - E(X))^2 = E(X^2) - E(X)^2$$ et $\sigma = \sqrt{V(X)}$.
+  - id: linearite
+    title: Linéarité
+    kind: formule
+    body: |
+      $E(aX + b) = a\,E(X) + b$.
+  - id: jeu-equitable
+    title: Jeu équitable
+    kind: methode
+    body: |
+      Le gain algébrique a une espérance nulle.
+questions:
+  - id: maths1re.les-variables-aleatoires.q1
+    type: numeric
+    origin: redige
+    prompt: "X vaut 0 ou 10 avec probabilité 0,5 chacune : E(X) ="
+    answer: 5
+    explanation: 0 + 5.
+  - id: maths1re.les-variables-aleatoires.q2
+    type: mcq
+    origin: redige
+    prompt: Un jeu est équitable si l'espérance du gain vaut…
+    choices:
+      - "1"
+      - "0"
+      - "100"
+    answer: 1
+    explanation: Ni favorable ni défavorable.
+  - id: maths1re.les-variables-aleatoires.q3
+    type: numeric
+    origin: redige
+    prompt: Si E(X) = 4, E(2X + 1) =
+    answer: 9
+    explanation: Linéarité.
+  - id: maths1re.les-variables-aleatoires.q4
+    type: tf
+    origin: redige
+    prompt: La variance peut être négative.
+    answer: false
+    explanation: C'est une moyenne de carrés.
+  - id: maths1re.les-variables-aleatoires.q5
+    type: numeric
+    origin: redige
+    prompt: "E(X²) = 13 et E(X) = 3 : V(X) ="
+    answer: 4
+    explanation: 13 − 9.
+exercises:
+  - id: maths1re.les-variables-aleatoires.ex1
+    title: La roue
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: "Gain en euros : 10 avec probabilité 0,2 ; 0 avec probabilité 0,3 ; −4 avec probabilité 0,5."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          E(X) = {{1}}
+          Le jeu est {{2}}.
+        blanks:
+          - answers:
+              - "0"
+          - answers:
+              - équitable
+            options:
+              - équitable
+              - favorable
+              - défavorable
+    solution: |
+      $10 \times 0{,}2 + 0 - 4 \times 0{,}5 = 0$.

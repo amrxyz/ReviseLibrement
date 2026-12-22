@@ -1,0 +1,102 @@
+id: maths1re.second-degre
+subject: maths1re
+title: "Le second degré"
+abstract: "Discriminant, racines, forme canonique et signe d'un trinôme."
+order: 1
+part: "Chapitre 1"
+objectives:
+  - "Calculer le discriminant et les racines."
+  - "Écrire la forme canonique."
+  - "Étudier le signe d'un trinôme."
+sections:
+  - id: discriminant
+    title: "Discriminant et racines"
+    kind: formule
+    body: |
+      Pour $ax^2 + bx + c$ avec $a \neq 0$ :
+
+      $$\Delta = b^2 - 4ac$$
+
+      - $\Delta > 0$ : deux racines $x_1 = \dfrac{-b - \sqrt{\Delta}}{2a}$ et $x_2 = \dfrac{-b + \sqrt{\Delta}}{2a}$ ;
+      - $\Delta = 0$ : une racine double $x_0 = -\dfrac{b}{2a}$ ;
+      - $\Delta < 0$ : aucune racine réelle.
+  - id: forme-canonique
+    title: "Forme canonique"
+    kind: formule
+    body: |
+      $$ax^2 + bx + c = a(x - \alpha)^2 + \beta \quad \text{avec} \quad \alpha = -\dfrac{b}{2a}, \; \beta = f(\alpha)$$
+
+      Le sommet de la parabole est $(\alpha ; \beta)$ : c'est un minimum si $a > 0$, un maximum si $a < 0$.
+  - id: signe
+    title: "Signe du trinôme"
+    kind: formule
+    body: |
+      Le trinôme est **du signe de $a$**, sauf **entre les racines** quand il y en a deux.
+questions:
+  - id: maths1re.second-degre.q1
+    type: numeric
+    origin: redige
+    prompt: "Calcule le discriminant de $x^2 - 5x + 6$."
+    answer: 1
+    explanation: "Δ = 25 − 24 = 1."
+  - id: maths1re.second-degre.q2
+    type: mcq
+    origin: redige
+    prompt: "Combien de racines réelles a $x^2 + x + 1$ ?"
+    choices: ["Aucune", "Une", "Deux"]
+    answer: 0
+    explanation: "Δ = 1 − 4 = −3 < 0."
+  - id: maths1re.second-degre.q3
+    type: tf
+    origin: redige
+    prompt: "$-x^2 + 4$ est positif entre $-2$ et $2$."
+    answer: true
+    explanation: "a = −1 est négatif ; entre les racines, le trinôme est du signe opposé à a."
+exercises:
+  - id: maths1re.second-degre.ex1
+    title: "Résoudre une équation"
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 8
+    statement: 'Résous dans $\mathbb{R}$ l''équation $2x^2 - 4x - 6 = 0$.'
+    tasks:
+      - id: calcul
+        type: fill
+        prompt: "Complète."
+        language: text
+        code: |
+          Δ = {{1}}
+          Petite racine : {{2}}
+          Grande racine : {{3}}
+        blanks:
+          - answers: ["64"]
+          - answers: ["-1", "−1"]
+          - answers: ["3"]
+    solution: |
+      $\Delta = 16 + 48 = 64$, donc $x_1 = \dfrac{4 - 8}{4} = -1$ et $x_2 = \dfrac{4 + 8}{4} = 3$.
+    final: "S = {−1 ; 3}"
+  - id: maths1re.second-degre.ex2
+    title: "La hauteur d'un ballon"
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 10
+    statement: "La hauteur en mètres d'un ballon à l'instant $t$ (en secondes) est $h(t) = -5t^2 + 20t + 1$. Quelle est sa hauteur maximale, et à quel instant ?"
+    aids:
+      - kind: methode
+        body: 'Le maximum est au sommet de la parabole : $t = -\dfrac{b}{2a}$.'
+    tasks:
+      - id: sommet
+        type: fill
+        prompt: "Complète."
+        language: text
+        code: |
+          Instant du maximum : {{1}} s
+          Hauteur maximale : {{2}} m
+        blanks:
+          - answers: ["2"]
+          - answers: ["21"]
+    solution: |
+      $\alpha = -\dfrac{20}{2 \times (-5)} = 2$ et $h(2) = -20 + 40 + 1 = 21$. Le ballon monte à **21 m** au bout de **2 s**.
+    final: "21 m à t = 2 s"

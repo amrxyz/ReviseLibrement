@@ -1,0 +1,97 @@
+id: espagnol5e.l-heure-et-la-journee
+subject: espagnol5e
+title: L'heure et la journée
+abstract: Dire l'heure et raconter sa routine.
+order: 6
+part: Chapitre 6
+objectives:
+  - Dire l'heure.
+  - Employer quelques verbes pronominaux.
+sections:
+  - id: l-heure
+    title: L'heure
+    kind: formule
+    body: |
+      *Es la una.* *Son las dos.* *Son las dos y cuarto* (2 h 15). *Son las dos y media* (2 h 30). *Son las tres menos cuarto* (2 h 45).
+  - id: la-routine
+    title: La routine
+    kind: formule
+    body: |
+      *me levanto, me ducho, desayuno, voy al instituto, como, hago los deberes, me acuesto.*
+  - id: les-pronominaux
+    title: Les pronominaux
+    kind: formule
+    body: |
+      me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.
+  - id: a-quelle-heure
+    title: À quelle heure ?
+    kind: notion
+    body: |
+      *¿A qué hora? A las siete.*
+questions:
+  - id: espagnol5e.l-heure-et-la-journee.q1
+    type: mcq
+    origin: redige
+    prompt: "« Son las cinco y media » :"
+    choices:
+      - 4 h 30
+      - 5 h 15
+      - 5 h 30
+    answer: 2
+    explanation: "Media : demie."
+  - id: espagnol5e.l-heure-et-la-journee.q2
+    type: mcq
+    origin: redige
+    prompt: "« Es la una » :"
+    choices:
+      - il est une heure
+      - il est onze heures
+      - c'est le premier
+    answer: 0
+    explanation: Singulier pour une heure.
+  - id: espagnol5e.l-heure-et-la-journee.q3
+    type: mcq
+    origin: redige
+    prompt: Yo ___ a las siete. (levantarse)
+    choices:
+      - levanto
+      - me levanto
+      - se levanta
+    answer: 1
+    explanation: "Première personne : me."
+  - id: espagnol5e.l-heure-et-la-journee.q4
+    type: tf
+    origin: redige
+    prompt: « Menos cuarto » ajoute un quart d'heure.
+    answer: false
+    explanation: Il en retire un.
+  - id: espagnol5e.l-heure-et-la-journee.q5
+    type: mcq
+    origin: redige
+    prompt: "« Je me couche » :"
+    choices:
+      - me acuesto
+      - me levanto
+      - me ducho
+    answer: 0
+    explanation: Acostarse.
+exercises:
+  - id: espagnol5e.l-heure-et-la-journee.ex1
+    title: La journée
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets la journée dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Me levanto.
+          - Desayuno.
+          - Voy al instituto.
+          - Hago los deberes.
+          - Me acuesto.
+    solution: |
+      Lever, petit déjeuner, collège, devoirs, coucher.

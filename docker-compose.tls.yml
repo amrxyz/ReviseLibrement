@@ -1,0 +1,26 @@
+# HTTPS automatique (certificat Let's Encrypt) en plus de docker-compose.yml :
+#     docker compose -f docker-compose.yml -f docker-compose.tls.yml up -d
+# Prérequis : un nom de domaine qui pointe vers cette machine, et SITE_ADDRESS dans .env
+# (ex. SITE_ADDRESS=revisions.mondomaine.fr). Caddy ouvre 80 et 443, obtient le certificat
+# et renouvelle tout seul ; il ajoute X-Forwarded-For et X-Forwarded-Proto, ce qui est
+# exactement ce que TRUST_PROXY=true attend côté application.
+services:
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp" # HTTP/3
+    environment:
+      SITE_ADDRESS: "${SITE_ADDRESS:?définis SITE_ADDRESS dans .env (ex. revisions.mondomaine.fr)}"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - revise
+
+volumes:
+  caddy-data:
+  caddy-config:

@@ -1,0 +1,100 @@
+id: emc3e.l-engagement-collectif
+subject: emc3e
+title: L'engagement collectif
+abstract: Agir ensemble pour peser dans la démocratie.
+order: 9
+part: Chapitre 9
+objectives:
+  - Identifier les acteurs collectifs.
+sections:
+  - id: les-partis
+    title: Les partis
+    kind: notion
+    body: |
+      Ils proposent des projets et présentent des candidats.
+  - id: les-syndicats
+    title: Les syndicats
+    kind: notion
+    body: |
+      Ils défendent les intérêts des salariés ou des employeurs.
+  - id: les-associations
+    title: Les associations
+    kind: notion
+    body: |
+      Loi de **1901** : elles agissent dans un but non lucratif.
+  - id: les-formes-d-action
+    title: Les formes d'action
+    kind: notion
+    body: |
+      Vote, pétition, manifestation, **grève** (droit constitutionnel), bénévolat.
+  - id: au-college
+    title: Au collège
+    kind: notion
+    body: |
+      Le **conseil de la vie collégienne** et les délégués.
+questions:
+  - id: emc3e.l-engagement-collectif.q1
+    type: mcq
+    origin: redige
+    prompt: Qui présente des candidats aux élections ?
+    choices:
+      - Les tribunaux
+      - Les partis politiques
+      - Les préfectures
+    answer: 1
+    explanation: Ils portent des projets.
+  - id: emc3e.l-engagement-collectif.q2
+    type: mcq
+    origin: redige
+    prompt: Le droit de grève est…
+    choices:
+      - interdit
+      - réservé aux députés
+      - reconnu par la Constitution
+    answer: 2
+    explanation: Il s'exerce dans le cadre des lois.
+  - id: emc3e.l-engagement-collectif.q3
+    type: mcq
+    origin: redige
+    prompt: Une association loi 1901…
+    choices:
+      - ne partage pas de bénéfices
+      - est une entreprise
+      - est un tribunal
+    answer: 0
+    explanation: But non lucratif.
+  - id: emc3e.l-engagement-collectif.q4
+    type: tf
+    origin: redige
+    prompt: Un syndicat peut négocier avec les employeurs.
+    answer: true
+    explanation: C'est son rôle.
+  - id: emc3e.l-engagement-collectif.q5
+    type: tf
+    origin: redige
+    prompt: La démocratie se limite au vote tous les cinq ans.
+    answer: false
+    explanation: L'engagement est permanent.
+exercises:
+  - id: emc3e.l-engagement-collectif.ex1
+    title: Quel acteur ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Négocier les salaires
+            right: Syndicat
+          - left: Présenter un candidat
+            right: Parti
+          - left: Aider des personnes isolées
+            right: Association
+          - left: Représenter la classe
+            right: Délégué
+    solution: |
+      Des acteurs complémentaires.

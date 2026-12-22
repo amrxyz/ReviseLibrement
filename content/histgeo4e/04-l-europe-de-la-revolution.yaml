@@ -1,0 +1,99 @@
+id: histgeo4e.l-europe-de-la-revolution
+subject: histgeo4e
+title: L'Europe de la « révolution industrielle »
+abstract: Machines, usines et nouvelle société au XIXe siècle.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer les transformations économiques et sociales.
+sections:
+  - id: le-depart
+    title: Le départ
+    kind: notion
+    body: |
+      En **Grande-Bretagne** à la fin du XVIIIe siècle, puis en Europe : **machine à vapeur** (perfectionnée par James **Watt**), **charbon**, fer, textile.
+  - id: les-transports
+    title: Les transports
+    kind: notion
+    body: |
+      Le **chemin de fer** et les bateaux à vapeur accélèrent les échanges.
+  - id: une-nouvelle-societe
+    title: Une nouvelle société
+    kind: notion
+    body: |
+      **Ouvriers** des usines aux journées très longues, **bourgeoisie** industrielle, **exode rural** et croissance des villes.
+  - id: des-reponses
+    title: Des réponses
+    kind: notion
+    body: |
+      Idées **socialistes**, grèves, **syndicats** (autorisés en France en 1884), premières lois sociales (travail des enfants, 1841).
+questions:
+  - id: histgeo4e.l-europe-de-la-revolution.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle énergie alimente surtout les machines à vapeur ?
+    choices:
+      - Le pétrole
+      - Le charbon
+      - L'uranium
+    answer: 1
+    explanation: Extrait des mines.
+  - id: histgeo4e.l-europe-de-la-revolution.q2
+    type: mcq
+    origin: redige
+    prompt: Où la révolution industrielle commence-t-elle ?
+    choices:
+      - En Chine
+      - En Italie
+      - En Grande-Bretagne
+    answer: 2
+    explanation: À la fin du XVIIIe siècle.
+  - id: histgeo4e.l-europe-de-la-revolution.q3
+    type: mcq
+    origin: redige
+    prompt: L'exode rural est…
+    choices:
+      - le départ des campagnes vers les villes
+      - le retour aux champs
+      - un voyage touristique
+    answer: 0
+    explanation: Pour trouver du travail.
+  - id: histgeo4e.l-europe-de-la-revolution.q4
+    type: tf
+    origin: redige
+    prompt: Les syndicats sont autorisés en France en 1884.
+    answer: true
+    explanation: Loi Waldeck-Rousseau.
+  - id: histgeo4e.l-europe-de-la-revolution.q5
+    type: mcq
+    origin: redige
+    prompt: Une usine se distingue d'un atelier artisanal par…
+    choices:
+      - l'absence d'outils
+      - le travail à domicile
+      - ses machines et ses nombreux ouvriers
+    answer: 2
+    explanation: La production est concentrée.
+exercises:
+  - id: histgeo4e.l-europe-de-la-revolution.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Prolétaire
+            right: Ouvrier qui ne possède que sa force de travail
+          - left: Capital
+            right: Argent et machines investis
+          - left: Grève
+            right: Arrêt collectif du travail
+          - left: Exode rural
+            right: Départ vers la ville
+    solution: |
+      Les mots d'une société nouvelle.

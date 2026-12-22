@@ -1,0 +1,95 @@
+id: francais5e.participe-passe
+subject: francais5e
+title: "L'accord du participe passé"
+abstract: "Avec être, avec avoir, et le cas du complément d'objet direct placé avant."
+order: 1
+part: "Chapitre 1"
+objectives:
+  - "Accorder le participe passé employé avec être."
+  - "Accorder le participe passé employé avec avoir quand le COD est placé avant."
+sections:
+  - id: avec-etre
+    title: "Avec l'auxiliaire être"
+    kind: formule
+    body: |
+      Le participe passé s'accorde **avec le sujet**, en genre et en nombre.
+
+      - Il est parti. / Elle est parti**e**.
+      - Ils sont parti**s**. / Elles sont parti**es**.
+  - id: avec-avoir
+    title: "Avec l'auxiliaire avoir"
+    kind: formule
+    body: |
+      Le participe passé **ne s'accorde pas avec le sujet**.
+
+      - Elles ont mang**é** une pomme.
+
+      Il s'accorde avec le **complément d'objet direct (COD)** seulement si celui-ci est placé **avant** le verbe.
+
+      - La pomme que j'ai mang**ée**. (COD : « que », mis pour « la pomme »)
+      - Ces fleurs, je les ai cueilli**es**. (COD : « les »)
+  - id: methode
+    title: "La méthode en trois questions"
+    kind: methode
+    body: |
+      1. Quel est l'auxiliaire : **être** ou **avoir** ?
+      2. Avec **être** : qui est le sujet ? On accorde avec lui.
+      3. Avec **avoir** : où est le COD ? On pose « j'ai mangé **quoi** ? ». S'il est avant le verbe, on accorde ; sinon, on n'accorde pas.
+  - id: piege-pronominaux
+    title: "À voir plus tard : les verbes pronominaux"
+    kind: piege
+    body: |
+      Les verbes comme « se laver » ou « se parler » suivent des règles particulières, qui ne sont pas traitées dans cette fiche.
+questions:
+  - id: francais5e.participe-passe.q1
+    type: mcq
+    origin: redige
+    prompt: "Complète : « Mes sœurs sont ___ hier soir. »"
+    choices: ["arrivé", "arrivés", "arrivées", "arrivée"]
+    answer: 2
+    explanation: "Auxiliaire être : accord avec le sujet « mes sœurs », féminin pluriel."
+  - id: francais5e.participe-passe.q2
+    type: mcq
+    origin: redige
+    prompt: "Complète : « Nous avons ___ la télévision. »"
+    choices: ["regardé", "regardés", "regardée", "regarder"]
+    answer: 0
+    explanation: "Auxiliaire avoir et COD placé après : pas d'accord."
+  - id: francais5e.participe-passe.q3
+    type: tf
+    origin: redige
+    prompt: "Dans « Les lettres que tu as écrites », « écrites » s'accorde avec « lettres »."
+    answer: true
+    explanation: "Le COD « que », mis pour « les lettres », est placé avant le verbe."
+exercises:
+  - id: francais5e.participe-passe.ex1
+    title: "Accorde les participes"
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: "Choisis la bonne terminaison dans chaque phrase."
+    tasks:
+      - id: terminaisons
+        type: fill
+        prompt: "Ajoute la terminaison qui convient."
+        language: text
+        code: |
+          Les filles sont parti{{1}} tôt.
+          Elles ont mang{{2}} une glace.
+          Les pommes que j'ai cueilli{{3}} sont mûres.
+          Ma mère est rentr{{4}}.
+        blanks:
+          - answers: ["es"]
+            options: ["es", "s", "e"]
+          - answers: ["é"]
+            options: ["é", "ées", "és"]
+          - answers: ["es"]
+            options: ["es", "e", "s"]
+          - answers: ["ée"]
+            options: ["é", "ée", "ées"]
+    solution: |
+      1. Les filles sont parti**es** : être, accord avec le sujet.
+      2. Elles ont mang**é** : avoir, COD après.
+      3. Les pommes que j'ai cueilli**es** : avoir, COD « que » avant.
+      4. Ma mère est rentr**ée** : être, accord avec le sujet.

@@ -1,0 +1,95 @@
+id: sciences6e.classer-le-vivant
+subject: sciences6e
+title: Classer le vivant
+abstract: Regrouper les êtres vivants selon les caractères qu'ils partagent.
+order: 4
+part: Chapitre 4
+objectives:
+  - Utiliser des caractères pour former des groupes.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: notion
+    body: |
+      On classe selon ce que les êtres vivants **ont** (des attributs), pas selon ce qu'ils n'ont pas ni selon leur milieu de vie. Partager un caractère indique une **parenté**.
+  - id: des-groupes-emboites
+    title: Des groupes emboîtés
+    kind: notion
+    body: |
+      Les **vertébrés** ont un squelette interne avec une colonne vertébrale. Parmi eux, les **mammifères** ont des poils et des mamelles ; les **oiseaux**, des plumes.
+  - id: les-arthropodes
+    title: Les arthropodes
+    kind: notion
+    body: |
+      Squelette externe et pattes articulées. Les **insectes** ont 6 pattes, les **arachnides** 8.
+  - id: l-habit-ne-fait-pas
+    title: L'habit ne fait pas le poisson
+    kind: piege
+    body: |
+      La baleine et le dauphin sont des mammifères, pas des poissons.
+questions:
+  - id: sciences6e.classer-le-vivant.q1
+    type: mcq
+    origin: redige
+    prompt: Quel caractère définit les mammifères ?
+    choices:
+      - Des mamelles et des poils
+      - Des plumes
+      - Huit pattes
+    answer: 0
+    explanation: Les femelles allaitent.
+  - id: sciences6e.classer-le-vivant.q2
+    type: numeric
+    origin: redige
+    prompt: Combien de pattes a un insecte ?
+    answer: 6
+    explanation: Trois paires.
+  - id: sciences6e.classer-le-vivant.q3
+    type: tf
+    origin: redige
+    prompt: Le dauphin est un poisson.
+    answer: false
+    explanation: C'est un mammifère.
+  - id: sciences6e.classer-le-vivant.q4
+    type: mcq
+    origin: redige
+    prompt: Une araignée est…
+    choices:
+      - un arachnide
+      - un insecte
+      - un vertébré
+    answer: 0
+    explanation: Huit pattes.
+  - id: sciences6e.classer-le-vivant.q5
+    type: mcq
+    origin: redige
+    prompt: Sur quoi fonde-t-on la classification ?
+    choices:
+      - La couleur préférée
+      - Les caractères partagés
+      - Le seul lieu de vie
+    answer: 1
+    explanation: Ils traduisent une parenté.
+exercises:
+  - id: sciences6e.classer-le-vivant.ex1
+    title: Qui est qui ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Chauve-souris
+            right: Mammifère
+          - left: Moineau
+            right: Oiseau
+          - left: Coccinelle
+            right: Insecte
+          - left: Truite
+            right: Vertébré à nageoires à rayons
+    solution: |
+      La chauve-souris vole mais elle a des poils et allaite.

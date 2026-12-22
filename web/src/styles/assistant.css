@@ -1,0 +1,526 @@
+/* ───────── Assistante vocale : un bouton micro, et un panneau de conversation ───────── */
+
+/* Le bouton flotte en bas à droite. Sur téléphone il se pose au-dessus de la barre de navigation ; sur grand écran, quand le PDF
+   est ouvert à droite, il se décale pour ne pas passer dessous. */
+.va-fab {
+  position: fixed;
+  z-index: 56;
+  right: calc(var(--s-4) + env(safe-area-inset-right));
+  bottom: calc(var(--dock-h) + var(--dock-bottom) + 14px);
+  width: 56px; height: 56px;
+  display: grid; place-items: center;
+  border-radius: var(--r-pill);
+  border: 1px solid color-mix(in oklab, var(--blue) 60%, transparent);
+  background: var(--blue);
+  color: white;
+  box-shadow: var(--shadow-pop);
+  cursor: pointer;
+  transition: transform var(--dur-2) var(--ease-out), background var(--dur-2);
+}
+.va-fab .icon { width: 26px; height: 26px; }
+.va-fab:hover { transform: scale(1.05); }
+.va-fab:active { transform: scale(0.97); }
+.va-fab--listening { background: var(--red); border-color: var(--red); animation: va-pulse 1.4s ease-in-out infinite; }
+@keyframes va-pulse { 0%, 100% { box-shadow: var(--shadow-pop), 0 0 0 0 color-mix(in oklab, var(--red) 45%, transparent); } 50% { box-shadow: var(--shadow-pop), 0 0 0 14px color-mix(in oklab, var(--red) 0%, transparent); } }
+
+@media (min-width: 1000px) {
+  .va-fab { bottom: calc(var(--s-5) + env(safe-area-inset-bottom)); right: calc(var(--s-5) + env(safe-area-inset-right)); }
+}
+@media (min-width: 1400px) {
+  body.has-source-panel .va-fab { right: calc(var(--s-5) + var(--source-w, 0px)); }
+}
+/* Sous 1400 px le PDF recouvre la page : l'assistante s'efface derrière lui. */
+@media (max-width: 1399px) { body.has-source-panel .va-fab, body.has-source-panel .va-panel, body.has-source-panel .advice { visibility: hidden; } }
+
+.va-panel {
+  position: fixed;
+  z-index: 58;
+  left: max(10px, env(safe-area-inset-left));
+  right: max(10px, env(safe-area-inset-right));
+  bottom: calc(var(--dock-bottom) + 4px);
+  max-height: min(78dvh, 620px);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-pop);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+  overflow: hidden;
+  animation: va-in var(--dur-3) var(--ease-out) both;
+}
+@keyframes va-in { from { opacity: 0; transform: translateY(16px) scale(0.98); } }
+/* Tablette : une feuille de largeur raisonnable, calée à droite, plutôt qu'une bande sur tout l'écran. */
+@media (min-width: 600px) and (max-width: 999px) {
+  .va-panel { left: auto; width: min(480px, calc(100vw - 20px)); }
+}
+@media (min-width: 1000px) {
+  .va-panel {
+    left: auto;
+    right: calc(var(--s-5) + env(safe-area-inset-right));
+    bottom: calc(var(--s-5) + 56px + 12px + env(safe-area-inset-bottom));
+    width: min(420px, calc(100vw - 48px));
+    max-height: min(640px, calc(100dvh - 160px));
+  }
+}
+@media (min-width: 1400px) {
+  body.has-source-panel .va-panel { right: calc(var(--s-5) + var(--source-w, 0px)); }
+}
+
+.va-head { display: flex; align-items: center; gap: var(--s-2); padding: var(--s-3) var(--s-3) var(--s-3) var(--s-4); border-bottom: 1px solid var(--glass-edge); }
+.va-head__title { min-width: 0; flex: 1; display: grid; }
+.va-head__title strong { font-size: var(--t-md); }
+.va-head__title span { font-size: var(--t-xs); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.va-log { overflow-y: auto; overscroll-behavior: contain; padding: var(--s-4); display: flex; flex-direction: column; gap: var(--s-3); min-height: 120px; }
+.va-empty p { margin: 0 0 var(--s-3); color: var(--ink-2); line-height: 1.5; }
+.va-examples { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.va-example { font: inherit; font-size: var(--t-sm); padding: 8px 12px; border-radius: var(--r-pill); border: 1px solid var(--glass-edge); background: var(--blue-wash); color: var(--ink); cursor: pointer; text-align: left; }
+.va-example:hover { border-color: var(--blue); }
+
+.va-msg { margin: 0; max-width: 92%; line-height: 1.5; font-size: var(--t-md); overflow-wrap: anywhere; }
+.va-msg--user { align-self: flex-end; padding: 8px 14px; border-radius: var(--r-lg) var(--r-lg) var(--r-xs) var(--r-lg); background: var(--blue); color: white; }
+.va-msg--live { opacity: 0.65; }
+.va-msg--bot { align-self: flex-start; max-width: 100%; }
+.va-msg--bot > .md > :first-child { margin-top: 0; }
+.va-msg--bot > .md > :last-child { margin-bottom: 0; }
+.va-msg--bot .katex-display { overflow-x: auto; overflow-y: hidden; padding-block: 4px; }
+
+.va-dots { display: inline-flex; gap: 5px; padding: 8px 0; }
+.va-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--ink-3); animation: va-dot 1s ease-in-out infinite; }
+.va-dots i:nth-child(2) { animation-delay: 0.15s; }
+.va-dots i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes va-dot { 0%, 80%, 100% { opacity: 0.25; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+
+.va-reread { display: inline-flex; align-items: center; gap: 6px; margin-top: var(--s-2); padding: 4px 8px; border: 0; background: none; color: var(--ink-3); font: inherit; font-size: var(--t-xs); cursor: pointer; border-radius: var(--r-sm); }
+.va-reread:hover { color: var(--blue); background: var(--blue-wash); }
+.va-reread .icon { width: 14px; height: 14px; }
+
+.va-speed { margin: var(--s-2) 0 0; font-size: var(--t-xs); line-height: 1.4; font-variant-numeric: tabular-nums; }
+.va-sources { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-2); }
+.va-source { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; font-size: var(--t-xs); }
+.va-source > a { color: var(--ink-2); text-decoration: none; padding: 3px 8px; border-radius: var(--r-sm); background: var(--blue-wash); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 220px; }
+.va-source > a:hover { color: var(--blue); }
+
+.va-error { margin: 0; padding: 10px 12px; border-radius: var(--r-md); background: color-mix(in oklab, var(--red) 12%, var(--sheet)); color: var(--ink); font-size: var(--t-sm); line-height: 1.45; }
+
+.va-foot { display: grid; gap: var(--s-2); padding: var(--s-3) var(--s-4) calc(var(--s-3) + env(safe-area-inset-bottom)); border-top: 1px solid var(--glass-edge); }
+.va-mic { display: flex; align-items: center; justify-content: center; gap: var(--s-3); width: 100%; min-height: 52px; padding: 10px 16px; border: 0; border-radius: var(--r-pill); background: var(--blue); color: white; font: inherit; font-weight: 600; cursor: pointer; transition: background var(--dur-2); }
+.va-mic__icon { display: grid; place-items: center; width: 28px; height: 28px; }
+.va-mic .icon { width: 22px; height: 22px; }
+.va-mic--listening { background: var(--red); animation: va-pulse 1.4s ease-in-out infinite; }
+.va-mic--thinking { background: var(--ink-3); }
+.va-mic--speaking { background: var(--green); }
+.va-type { display: flex; gap: var(--s-2); align-items: center; }
+.va-type input { flex: 1; min-width: 0; font: inherit; font-size: 1rem; padding: 9px 12px; border-radius: var(--r-pill); border: 1px solid var(--glass-edge); background: var(--sheet); color: var(--ink); }
+.va-type input:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .va-fab--listening, .va-mic--listening, .va-dots i, .va-panel { animation: none; }
+}
+
+/* Le modèle tourne sur l'appareil : téléchargement la première fois, puis réveil à chaque visite. */
+.va-brain { margin: 0 0 var(--s-3); padding: 12px 14px; border-radius: var(--r-md); background: color-mix(in oklab, var(--accent) 8%, var(--sheet)); font-size: var(--t-sm); line-height: 1.5; display: grid; gap: 10px; justify-items: start; }
+.va-brain p { margin: 0; }
+.va-brain progress { width: 100%; height: 6px; accent-color: var(--accent); }
+.va-brain__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.va-brain__detail { font-size: var(--t-xs); overflow-wrap: anywhere; user-select: text; }
+
+/* « Mon ordinateur » : l'adresse du PC qui fait tourner le modèle. 16 px : en dessous, iOS zoome sur le champ. */
+.va-remote input:not([type='radio']):not([type='checkbox']), .va-remote select { width: 100%; font-size: 16px; padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--glass-edge); background: var(--sheet); color: var(--ink); }
+.va-remote__tabs { display: grid; gap: 6px; }
+.va-remote__tabs label, .va-remote__consent { display: flex; gap: 8px; align-items: flex-start; font-size: var(--t-sm); }
+.va-remote__tabs input, .va-remote__consent input { flex: none; margin-top: 3px; }
+.va-remote__help { font-size: var(--t-sm); }
+.va-remote__help ol { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.va-remote__help code { font-size: 0.85em; overflow-wrap: anywhere; }
+.va-remote__toggle { justify-self: start; text-align: left; white-space: normal; }
+.va-fab--error { background: var(--red); border-color: var(--red); font-size: 22px; font-weight: 700; }
+
+/* Guide pas à pas : l'étape en cours, ses boutons, la vérification du résultat. */
+.gw { margin: 0 0 var(--s-3); padding: 12px 14px; border-radius: var(--r-md); background: color-mix(in oklab, var(--blue) 7%, var(--sheet)); display: grid; gap: 10px; }
+.gw--idle { background: none; padding: 0; }
+.gw__head { display: flex; align-items: center; gap: 8px; }
+.gw__q { font-size: var(--t-xs); padding: 2px 8px; border-radius: var(--r-sm); background: var(--blue-wash); color: var(--blue); }
+.gw__n { font-size: var(--t-xs); color: var(--ink-2); flex: 1; }
+.gw__title { margin: 0; font-weight: 600; font-size: var(--t-sm); }
+.gw__step { font-size: var(--t-sm); line-height: 1.5; }
+.gw__step > :first-child { margin-top: 0; }
+.gw__step > :last-child { margin-bottom: 0; }
+.gw__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.gw__check { display: grid; gap: 8px; justify-items: start; }
+.gw__verify { display: flex; gap: 8px; width: 100%; }
+.gw__verify input { flex: 1; min-width: 0; font-size: 16px; padding: 8px 10px; border-radius: var(--r-md); border: 1px solid var(--glass-edge); background: var(--sheet); color: var(--ink); }
+.gw__verdict { margin: 0; font-size: var(--t-sm); }
+.gw__verdict--ok { color: var(--green, #2a9d5c); }
+.gw__verdict--no { color: var(--red); }
+.gw__expect { padding: 8px 12px; border-radius: var(--r-md); background: var(--sheet); font-size: var(--t-sm); display: grid; gap: 8px; justify-items: start; }
+.gw__expect > :first-child { margin-top: 0; }
+.gw__done { margin: 0; }
+
+/* Rappel de cours : la section de la fiche, le passage utile surligné. */
+.gw__recall { display: grid; gap: 6px; padding: 8px 10px; border-radius: var(--r-md); border: 1px solid var(--glass-edge); background: var(--sheet); font-size: var(--t-sm); margin: 0; }
+.gw__recall-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.gw__recall-head b { flex: 1 1 8ch; min-width: 0; }
+.gw__recall-body { max-height: 260px; overflow-y: auto; display: grid; gap: 6px; padding-right: 2px; }
+.gw__recall-body > div > :first-child { margin-top: 0; }
+.gw__recall-body > div > :last-child { margin-bottom: 0; }
+.gw__hit { padding: 4px 8px; border-radius: var(--r-md); background: color-mix(in oklab, var(--amber, #e0a100) 18%, transparent); box-shadow: inset 3px 0 0 var(--amber, #e0a100); }
+
+/* Leçon guidée : la formule regardée, et la question de vérification. */
+.lw__tex { padding: 6px 10px; border-radius: var(--r-md); background: var(--sheet); overflow-x: auto; font-size: var(--t-sm); }
+.lw__tex .katex-display { margin: 0.3em 0; }
+.lw__check { display: grid; gap: 10px; }
+.lw__check .question, .lw__check .choice { font-size: var(--t-sm); }
+
+/* ───────── Réponses du modèle : aérées, avec des cadres et des formules en couleur ───────── */
+.va-msg--bot { line-height: 1.6; }
+.va-msg--bot .md p { margin: 0 0 0.75em; }
+.va-msg--bot .md > :last-child { margin-bottom: 0; }
+/* Une formule en bloc : un cadre violet comme les encadrés « Formule » des fiches. */
+.va-msg--bot .katex-display {
+  margin: 0.9em 0;
+  padding: 10px 14px;
+  border-radius: var(--r-md);
+  border: 1px solid color-mix(in oklab, var(--formula, oklch(0.55 0.19 295)) 32%, var(--glass-edge));
+  border-left: 5px solid var(--formula, oklch(0.55 0.19 295));
+  background: linear-gradient(100deg, color-mix(in oklab, var(--formula, oklch(0.55 0.19 295)) 14%, transparent), color-mix(in oklab, var(--formula, oklch(0.55 0.19 295)) 4%, transparent) 80%), var(--glass-well);
+  color: light-dark(oklch(0.38 0.17 295), oklch(0.86 0.1 295));
+}
+.va-msg--bot { --formula: light-dark(oklch(0.55 0.19 295), oklch(0.77 0.14 295)); }
+/* Une formule dans une phrase : un fond léger et la couleur des formules. */
+.va-msg--bot .md p .katex, .va-msg--bot .md li .katex { color: var(--formula); }
+.va-msg--bot .md strong { color: var(--blue); font-weight: 650; }
+/* Les encadrés des fiches, en plus compact dans la conversation. */
+.va-msg--bot .callout { margin: 0.9em 0; padding: 10px 14px 10px 12px; font-size: var(--t-sm); }
+.va-msg--bot .callout .katex-display { margin: 0.5em 0; border: 0; border-left: 0; background: none; padding: 0; color: inherit; }
+.lw__auto { display: flex; align-items: center; gap: 8px; font-size: var(--t-xs); color: var(--ink-2); cursor: pointer; }
+
+/* « Continuer la réponse » : sous une réponse que la limite de longueur a coupée. */
+.va-continue { margin-top: var(--s-2); }
+
+/* Les étapes d'une méthode : une carte par étape, son numéro dans une pastille à gauche, et un fil qui relie les pastilles d'une étape à la suivante. */
+.va-msg--bot .md ol { list-style: none; counter-reset: step; margin: 0.8em 0 0.8em 4px; padding: 0 0 0 38px; display: grid; gap: 10px; }
+.va-msg--bot .md ol > li {
+  counter-increment: step;
+  position: relative;
+  padding: 8px 12px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--glass-edge);
+  background: var(--glass-well);
+  line-height: 1.5;
+}
+/* la pastille est hors de la carte, sur le fil */
+.va-msg--bot .md ol > li::before {
+  content: counter(step);
+  position: absolute; left: -38px; top: 6px;
+  display: grid; place-items: center;
+  width: 26px; height: 26px; border-radius: 50%;
+  font: 700 var(--t-xs) / 1 var(--font-ui);
+  color: #fff; background: var(--step, var(--blue));
+}
+/* le fil va du bas d'une pastille au haut de la suivante : il traverse l'espace entre les cartes, pas les cartes */
+.va-msg--bot .md ol > li:not(:last-child)::after {
+  content: ''; position: absolute; left: -25px; top: 34px; width: 2px; height: calc(100% - 20px);
+  transform: translateX(-1px);
+  background: color-mix(in oklab, var(--step, var(--blue)) 45%, transparent);
+  border-radius: 1px;
+}
+.va-msg--bot .md ol > li > p { margin: 0; }
+/* Les étapes prennent la couleur de la matière de la réponse (`.subj` sur le message), bleu à défaut. */
+.va-msg--bot { --step: var(--subject, var(--blue)); }
+.va-msg--bot .md ul > li::marker { color: var(--step); }
+/* L'encadré « Méthode » : la couleur de la matière, et un cadre intérieur qui porte les étapes. */
+.va-msg--bot .callout--methode { --kind: var(--subject, light-dark(oklch(0.55 0.2 350), oklch(0.78 0.15 350))); --step: var(--kind); }
+.va-msg--bot .callout--methode .callout__body > ol {
+  margin: 6px 0 2px;
+  padding: 14px 14px 14px 54px;
+  border-radius: var(--r-md);
+  border: 1px solid color-mix(in oklab, var(--kind) 20%, var(--glass-edge));
+  background: color-mix(in oklab, var(--sheet, #fff) 78%, transparent);
+}
+.va-msg--bot .callout--methode ol > li { border-color: color-mix(in oklab, var(--kind) 26%, transparent); background: color-mix(in oklab, var(--kind) 8%, var(--sheet, #fff)); }
+.va-msg--bot .callout--methode .callout__body > p:empty { display: none; }
+
+/* « Pour continuer » : des questions qui prolongent la réponse, sous elle. */
+.va-follow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin-top: var(--s-3); }
+.va-follow__label { flex-basis: 100%; font-size: var(--t-xs); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-3, var(--ink-2)); }
+
+/* ───────── Connexion « mon ordinateur » : une carte façon Réglages iOS, la même des deux côtés ───────── */
+.rl {
+  --tone-ok: var(--green, #30b455);
+  --tone-wait: var(--amber, #f0a000);
+  margin: 0;
+  overflow: hidden;
+}
+/* En-tête de la fenêtre : l'état en une phrase, et l'interrupteur sur l'ordinateur. */
+.rl__bar { display: flex; align-items: center; gap: 12px; padding: 14px 16px 4px; }
+.rl__bar-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.rl__bar-text strong { font-size: var(--t-md, 1rem); font-weight: 700; }
+.rl__bar-state { font-size: var(--t-xs); color: var(--ink-2); line-height: 1.35; }
+.rl__bar-state--ok { color: color-mix(in oklab, var(--tone-ok) 72%, var(--ink)); font-weight: 600; }
+.rl__bar-state--wait { color: color-mix(in oklab, var(--tone-wait) 70%, var(--ink)); font-weight: 600; }
+.rl__body { display: grid; gap: 10px; padding: 12px 16px 16px; }
+.rl__about { margin: 0; text-align: center; font-size: var(--t-xs); color: var(--ink-3, var(--ink-2)); line-height: 1.4; }
+.rl__row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(40px, 0.7fr) minmax(0, 1fr); align-items: start; }
+.rl__node { display: grid; justify-items: center; gap: 3px; min-width: 0; text-align: center; }
+.rl__icon {
+  position: relative;
+  display: grid; place-items: center;
+  width: 50px; height: 50px;
+  border-radius: 15px;
+  color: #fff;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.4) inset, 0 8px 16px -9px rgb(0 0 0 / 0.5);
+  transition: filter 0.4s, opacity 0.4s;
+}
+.rl__icon--pc { background: linear-gradient(160deg, #62a8ff, #3a4bd6); }
+.rl__icon--phone { background: linear-gradient(160deg, #62dcae, #1d9f78); }
+.rl__icon--off { filter: grayscale(1); opacity: 0.55; }
+.rl__icon--wait { animation: rl-breathe 1.8s ease-in-out infinite; }
+.rl__badge {
+  position: absolute; right: -6px; top: -6px;
+  display: grid; place-items: center;
+  width: 19px; height: 19px; border-radius: 50%;
+  color: #fff; font-size: 11px; line-height: 1;
+  border: 2px solid var(--paper, #fff);
+}
+.rl__badge b { font-weight: 800; }
+.rl__badge--ok { background: var(--tone-ok); }
+.rl__badge--warn { background: var(--tone-wait); }
+.rl__badge--wait { background: var(--tone-wait); }
+.rl__badge--wait i { width: 8px; height: 8px; border-radius: 50%; border: 2px solid #fff; border-top-color: transparent; animation: rl-spin 0.8s linear infinite; }
+.rl__badge--off { display: none; }
+.rl__name { font-size: var(--t-sm); font-weight: 650; }
+.rl__state { font-size: var(--t-xs); color: var(--ink-2); }
+.rl__state--ok { color: color-mix(in oklab, var(--tone-ok) 72%, var(--ink)); font-weight: 600; }
+.rl__state--wait, .rl__state--warn { color: color-mix(in oklab, var(--tone-wait) 70%, var(--ink)); font-weight: 600; }
+
+/* Le fil : plein et vert quand c'est connecté, un point qui va et vient pendant la connexion, des pointillés gris quand c'est coupé. */
+.rl__wire { position: relative; height: 50px; display: grid; place-items: center; }
+.rl__wire-line { position: absolute; left: 0; right: 0; top: 50%; height: 3px; transform: translateY(-50%); border-radius: 2px; transition: background 0.4s; }
+.rl--ok .rl__wire-line { background: linear-gradient(90deg, #3a4bd6, var(--tone-ok) 40%, var(--tone-ok) 60%, #1d9f78); box-shadow: 0 0 10px -2px var(--tone-ok); }
+.rl--wait .rl__wire-line { background: repeating-linear-gradient(90deg, color-mix(in oklab, var(--tone-wait) 55%, transparent) 0 6px, transparent 6px 12px); }
+.rl--wait .rl__wire-line::after {
+  content: ''; position: absolute; top: -3px; left: 0;
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--tone-wait);
+  animation: rl-travel 1.4s ease-in-out infinite alternate;
+}
+.rl--off .rl__wire-line { background: repeating-linear-gradient(90deg, color-mix(in oklab, var(--ink-3, #8e8e93) 60%, transparent) 0 4px, transparent 4px 10px); }
+.rl__wire-dot {
+  position: relative;
+  display: grid; place-items: center;
+  width: 21px; height: 21px; border-radius: 50%;
+  color: #fff; background: var(--tone-ok);
+  border: 2px solid var(--paper, #fff);
+}
+.rl--wait .rl__wire-dot { display: none; }
+.rl--off .rl__wire-dot { background: var(--ink-3, #8e8e93); }
+
+.rl__summary { margin: 0; text-align: center; font-size: var(--t-sm); font-weight: 600; }
+.rl__hint { margin: -4px 0 0; text-align: center; font-size: var(--t-xs); color: var(--ink-2); }
+
+.rl__switch {
+  position: relative; flex: none;
+  width: 51px; height: 31px; padding: 0;
+  border: 0; border-radius: 999px;
+  background: rgb(120 120 128 / 0.34);
+  cursor: pointer;
+  transition: background 0.25s;
+}
+.rl__switch.is-on { background: var(--tone-ok); }
+.rl__switch:focus-visible { outline: 3px solid color-mix(in oklab, var(--blue) 45%, transparent); outline-offset: 2px; }
+.rl__knob {
+  position: absolute; top: 2px; left: 2px;
+  width: 27px; height: 27px; border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 0.3);
+  transition: transform 0.28s cubic-bezier(0.3, 1.35, 0.5, 1);
+}
+.rl__switch.is-on .rl__knob { transform: translateX(20px); }
+
+@keyframes rl-spin { to { transform: rotate(360deg); } }
+@keyframes rl-breathe { 50% { transform: scale(0.95); } }
+@keyframes rl-travel { to { left: calc(100% - 9px); } }
+@media (prefers-reduced-motion: reduce) {
+  .rl__icon--wait, .rl--wait .rl__wire-line::after, .rl__badge--wait i { animation: none; }
+}
+
+/* Le bouton de l'en-tête et sa fenêtre : la connexion ne prend de place que si on la demande. */
+/* La fenêtre s'accroche à l'en-tête, pas au bouton : le bouton est au milieu de la ligne, et une fenêtre alignée sur lui sortait du panneau. */
+.va-head { position: relative; }
+.va-linkbtn { position: relative; }
+.va-linkbtn__dot {
+  position: absolute; right: 3px; top: 3px;
+  width: 10px; height: 10px; border-radius: 50%;
+  border: 2px solid var(--paper, #fff);
+  background: var(--ink-3, #8e8e93);
+}
+.va-linkbtn__dot--ok { background: var(--green, #30b455); }
+.va-linkbtn__dot--wait { background: var(--amber, #f0a000); animation: rl-pulse 1.2s ease-in-out infinite; }
+.va-linkbtn__dot--warn { background: var(--amber, #f0a000); }
+.va-link__pop {
+  position: absolute; left: 12px; right: 12px; top: calc(100% + 4px); z-index: 6;
+  max-width: 420px; margin-inline: auto;
+  border-radius: 20px;
+  border: 1px solid var(--glass-edge);
+  /* opaque : le panneau et la page restent lisibles derrière, mais ne doivent pas transparaître dans la fenêtre */
+  background: var(--paper, #fff);
+  box-shadow: 0 18px 44px -14px rgb(0 0 0 / 0.38), 0 2px 6px rgb(0 0 0 / 0.08);
+  animation: rl-pop 0.18s var(--ease-out, ease-out) both;
+}
+.va-link__pop .va-brain__detail { margin: 0; padding: 0 16px 14px; }
+@keyframes rl-pop { from { opacity: 0; transform: translateY(-6px) scale(0.97); } }
+@keyframes rl-pulse { 50% { transform: scale(0.7); opacity: 0.6; } }
+@media (prefers-reduced-motion: reduce) { .va-linkbtn__dot--wait, .va-link__pop { animation: none; } }
+
+/* ───────── L'orbe de l'agent : un noyau et deux anneaux, qui disent ce qu'il fait ───────── */
+.orb { display: block; overflow: visible; }
+.orb circle { fill: none; stroke: currentColor; transform-box: fill-box; transform-origin: center; }
+.orb__ring { stroke-width: 2.4; }
+.orb__ring--out { opacity: 0.5; }
+.orb__core { fill: currentColor !important; stroke: none !important; }
+.orb__wave, .orb__arc { opacity: 0; stroke-width: 2; }
+.orb__arc { stroke-linecap: round; stroke-dasharray: 22 92; }
+
+/*
+ * Au repos : il respire, quelques fois, puis il se pose. Une animation sans fin sur des éléments SVG redessine l'écran 60 fois par seconde
+ * pendant des heures (mesuré : c'était presque tout le temps de processeur d'une page laissée ouverte, 40 fois plus que le reste).
+ * Il respire à nouveau dès qu'on le survole ou qu'on le focalise (ce sont deux animations de même forme : changer de nom la relance).
+ */
+.orb--idle .orb__core { animation: orb-breathe 3.6s ease-in-out 3; }
+.orb--idle .orb__ring--out { animation: orb-ring 3.6s ease-in-out 3; }
+.va-fab:hover .orb--idle .orb__core, .va-fab:focus-visible .orb--idle .orb__core { animation-name: orb-breathe-again; animation-iteration-count: 2; }
+.va-fab:hover .orb--idle .orb__ring--out, .va-fab:focus-visible .orb--idle .orb__ring--out { animation-name: orb-ring-again; animation-iteration-count: 2; }
+@keyframes orb-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+@keyframes orb-breathe-again { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+@keyframes orb-ring { 0%, 100% { opacity: 0.5; transform: scale(1); } 50% { opacity: 0.25; transform: scale(1.06); } }
+@keyframes orb-ring-again { 0%, 100% { opacity: 0.5; transform: scale(1); } 50% { opacity: 0.25; transform: scale(1.06); } }
+
+/* Il écoute : des ondes partent du noyau. */
+.orb--listening .orb__core { animation: orb-breathe 1s ease-in-out infinite; }
+.orb--listening .orb__wave { animation: orb-wave 1.5s ease-out infinite; }
+.orb--listening .orb__wave--late { animation-delay: 0.75s; }
+@keyframes orb-wave { 0% { opacity: 0.8; transform: scale(0.45); } 100% { opacity: 0; transform: scale(1.55); } }
+
+/* Il réfléchit : un arc tourne autour du noyau. */
+.orb--thinking .orb__arc { opacity: 1; animation: orb-spin 1.1s linear infinite; }
+.orb--thinking .orb__ring--out { opacity: 0.25; }
+@keyframes orb-spin { to { transform: rotate(360deg); } }
+
+/* Il parle : les anneaux battent l'un après l'autre. */
+.orb--speaking .orb__core { animation: orb-beat 0.7s ease-in-out infinite; }
+.orb--speaking .orb__ring--mid { animation: orb-beat 0.7s ease-in-out 0.12s infinite; }
+.orb--speaking .orb__ring--out { animation: orb-beat 0.7s ease-in-out 0.24s infinite; }
+@keyframes orb-beat { 0%, 100% { transform: scale(1); } 40% { transform: scale(1.22); } }
+
+/* Il veut te conseiller : le noyau s'allume, un anneau s'élargit (le bouton porte `body[data-agent-advice]`). */
+body[data-agent-advice] .va-fab:not(.is-open) .orb__core { animation: orb-beat 0.9s ease-in-out 8; }
+body[data-agent-advice] .va-fab:not(.is-open) .orb__wave { animation: orb-wave 1.8s ease-out 4; }
+body[data-agent-advice] .va-fab:not(.is-open) .orb__wave--late { animation-delay: 0.9s; }
+body[data-agent-advice] .va-fab:not(.is-open) { box-shadow: var(--shadow-pop), 0 0 0 4px color-mix(in oklab, var(--blue) 28%, transparent); }
+
+/* Dans l'en-tête du panneau : le même orbe, sur un rond bleu. */
+.va-head__orb { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--blue); color: white; }
+.va-head__orb--listening { background: var(--red); }
+.va-head__orb--speaking { background: var(--green); }
+.va-head__orb--thinking { background: var(--ink-3); }
+
+/* Ce que fait l'agent, à côté du bouton fermé. */
+.va-fab__state {
+  position: fixed; z-index: 56;
+  right: calc(var(--s-4) + 56px + 10px + env(safe-area-inset-right));
+  bottom: calc(var(--dock-h) + var(--dock-bottom) + 14px + 14px);
+  padding: 6px 12px; border-radius: var(--r-pill); font-size: var(--t-sm); font-weight: 600;
+  background: var(--glass-strong); border: 1px solid var(--glass-edge); box-shadow: var(--shadow-pop); color: var(--ink);
+  backdrop-filter: blur(var(--blur-chrome)) saturate(180%);
+}
+@media (min-width: 1000px) {
+  .va-fab__state { right: calc(var(--s-5) + 56px + 10px + env(safe-area-inset-right)); bottom: calc(var(--s-5) + 14px + env(safe-area-inset-bottom)); }
+}
+
+/* La bulle de conseil, au-dessus du bouton : un en-tête (l'orbe et le genre de conseil), le message, deux boutons, et une petite queue vers le bouton. */
+.advice {
+  position: fixed; z-index: 57;
+  right: calc(var(--s-4) + env(safe-area-inset-right));
+  bottom: calc(var(--dock-h) + var(--dock-bottom) + 14px + 56px + 16px);
+  width: min(344px, calc(100vw - 2 * var(--s-4)));
+  display: grid; gap: var(--s-3);
+  padding: var(--s-4) var(--s-4) var(--s-3);
+  border-radius: 22px;
+  --tone: var(--blue);
+  background: color-mix(in oklab, var(--tone) 7%, var(--paper));
+  border: 1px solid color-mix(in oklab, var(--tone) 28%, var(--glass-edge));
+  box-shadow: var(--shadow-pop), 0 0 0 4px color-mix(in oklab, var(--tone) 10%, transparent);
+  transform-origin: 90% 100%;
+  animation: advice-in 0.42s cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+  overflow: visible;
+}
+.advice--warn { --tone: var(--amber, #d98e04); }
+.advice--good { --tone: var(--green); }
+/* La queue : un losange tourné qui pointe vers le bouton. */
+.advice::after {
+  content: ''; position: absolute; right: 22px; bottom: -8px; width: 16px; height: 16px;
+  background: color-mix(in oklab, var(--tone) 7%, var(--paper));
+  border: solid color-mix(in oklab, var(--tone) 28%, var(--glass-edge)); border-width: 0 1px 1px 0;
+  border-radius: 0 0 5px 0; transform: rotate(45deg);
+}
+.advice__head { display: flex; align-items: center; gap: 10px; }
+.advice__orb { display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--tone); color: white; }
+.advice__kind { flex: 1; min-width: 0; display: grid; line-height: 1.2; }
+.advice__kind b { font-size: var(--t-sm); color: var(--ink); }
+.advice__kind span { font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.03em; text-transform: uppercase; color: color-mix(in oklab, var(--tone) 78%, var(--ink)); }
+.advice__x { display: grid; place-items: center; width: 28px; height: 28px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); cursor: pointer; }
+.advice__x:hover { background: color-mix(in oklab, var(--tone) 14%, transparent); color: var(--ink); }
+.advice__x .icon { width: 16px; height: 16px; }
+.advice__text { margin: 0; line-height: 1.5; font-size: var(--t-md); color: var(--ink); text-wrap: pretty; }
+.advice__actions { display: flex; align-items: center; gap: var(--s-2); }
+.advice__yes {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border: 0; border-radius: var(--r-pill);
+  background: var(--tone); color: white; font: inherit; font-size: var(--t-sm); font-weight: 650; cursor: pointer;
+  box-shadow: 0 2px 8px color-mix(in oklab, var(--tone) 38%, transparent);
+  transition: transform var(--dur-1, 0.12s), filter var(--dur-1, 0.12s);
+}
+.advice__yes:hover { filter: brightness(1.07); transform: translateY(-1px); }
+.advice__yes:active { transform: scale(0.97); }
+.advice__yes .icon { width: 15px; height: 15px; }
+.advice__later { padding: 9px 12px; border: 0; border-radius: var(--r-pill); background: transparent; color: var(--ink-2); font: inherit; font-size: var(--t-sm); font-weight: 600; cursor: pointer; }
+.advice__later:hover { background: color-mix(in oklab, var(--tone) 10%, transparent); color: var(--ink); }
+.advice__off { justify-self: start; padding: 0; border: 0; background: none; font: inherit; font-size: var(--t-xs); color: var(--ink-3); cursor: pointer; }
+.advice__off:hover { color: var(--ink); text-decoration: underline; }
+/* Un filet qui se vide : la bulle s'efface seule quand il est vide (AdviceHost : SHOWN_MS). Il avance par pas de 0,2 s (150 pas) : 60 images par seconde pendant 30 s pour 3 pixels de large n'apportaient rien. L'appel d'attention de l'orbe dure 7 s, puis il se pose. */
+.advice__timer { position: absolute; left: 22px; right: 22px; bottom: 0; height: 3px; border-radius: 3px; background: color-mix(in oklab, var(--tone) 22%, transparent); overflow: hidden; }
+.advice__timer i { display: block; height: 100%; background: var(--tone); transform-origin: left; animation: advice-timer 30s steps(150, end) both; }
+.advice:hover .advice__timer i, .advice:focus-within .advice__timer i { animation-play-state: paused; }
+@keyframes advice-timer { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@keyframes advice-in { from { opacity: 0; transform: translateY(14px) scale(0.92); } }
+@media (min-width: 1000px) {
+  .advice { right: calc(var(--s-5) + env(safe-area-inset-right)); bottom: calc(var(--s-5) + 56px + 16px + env(safe-area-inset-bottom)); }
+}
+/* Panneau du PDF ouvert (grand écran) : la bulle suit le bouton, qui se décale à gauche du PDF. */
+@media (min-width: 1400px) {
+  body.has-source-panel .advice { right: calc(var(--s-5) + var(--source-w, 0px) + env(safe-area-inset-right)); }
+}
+.switch-row { display: flex; align-items: center; gap: 10px; font-weight: 600; cursor: pointer; }
+.switch-row input { width: 18px; height: 18px; accent-color: var(--blue); }
+
+@media (prefers-reduced-motion: reduce) {
+  .orb *, .advice, .advice__timer i { animation: none !important; }
+}
+.orb--advice .orb__core { animation: orb-beat 0.9s ease-in-out 8; }
+.orb--advice .orb__wave { animation: orb-wave 1.8s ease-out 4; }
+.orb--advice .orb__wave--late { animation-delay: 0.9s; }
+
+/* Réglage en un clic de l'agent (BridgeAgents.tsx) : une ligne par agent, le choix se fait d'un clic sur la ligne. */
+.va-agents { display: grid; gap: var(--s-2); }
+.va-agents__list { display: grid; gap: 6px; }
+.va-agent { display: flex; align-items: center; gap: var(--s-2); padding: 8px 10px; border: 1px solid var(--glass-edge); border-radius: var(--r-md); background: var(--sheet); cursor: pointer; }
+.va-agent.is-selected { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue) inset; }
+.va-agent.is-missing { cursor: default; opacity: 0.85; }
+.va-agent__text { display: grid; flex: 1; min-width: 0; font-size: var(--t-sm); }
+.va-agent__text .muted { overflow-wrap: anywhere; }
+.va-agents__model { display: grid; gap: 6px; }
+.va-agents__off { display: grid; gap: 6px; justify-items: start; font-size: var(--t-sm); }
+.va-agents__off p { margin: 0; }
+.va-agents__cmd { padding: 6px 10px; border-radius: var(--r-sm, 8px); background: var(--glass-well); font-size: 0.9em; }
+.va-remote__help input { margin-top: 8px; }

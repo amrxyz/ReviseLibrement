@@ -1,0 +1,98 @@
+id: sestle.la-structure-sociale
+subject: sestle
+title: La structure sociale
+abstract: Classes, catégories et stratification.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire les critères de différenciation.
+sections:
+  - id: des-criteres
+    title: Des critères
+    kind: formule
+    body: |
+      Profession, revenu, diplôme, mais aussi âge, sexe, lieu.
+  - id: les-pcs
+    title: Les PCS
+    kind: formule
+    body: |
+      L'Insee classe en **professions et catégories socioprofessionnelles**.
+  - id: des-evolutions
+    title: Des évolutions
+    kind: notion
+    body: |
+      Salarisation, tertiarisation, hausse des qualifications, féminisation.
+  - id: marx-et-weber
+    title: Marx et Weber
+    kind: notion
+    body: |
+      Classes définies par les rapports de production ; chez Weber, ordre économique, prestige et pouvoir.
+  - id: un-debat
+    title: Un débat
+    kind: notion
+    body: |
+      Moyennisation (**Mendras**) ou retour des classes ?
+questions:
+  - id: sestle.la-structure-sociale.q1
+    type: mcq
+    origin: redige
+    prompt: Les PCS sont établies par…
+    choices:
+      - l'ONU
+      - la BCE
+      - l'Insee
+    answer: 2
+    explanation: Nomenclature française.
+  - id: sestle.la-structure-sociale.q2
+    type: mcq
+    origin: redige
+    prompt: La tertiarisation désigne…
+    choices:
+      - la montée des emplois de services
+      - le retour à l'agriculture
+      - la disparition du salariat
+    answer: 0
+    explanation: Secteur tertiaire.
+  - id: sestle.la-structure-sociale.q3
+    type: mcq
+    origin: redige
+    prompt: Pour Marx, les classes se définissent d'abord par…
+    choices:
+      - la couleur des yeux
+      - la place dans la production
+      - l'âge
+    answer: 1
+    explanation: Propriété des moyens de production.
+  - id: sestle.la-structure-sociale.q4
+    type: tf
+    origin: redige
+    prompt: Weber retient plusieurs ordres de stratification.
+    answer: true
+    explanation: Économique, social, politique.
+  - id: sestle.la-structure-sociale.q5
+    type: tf
+    origin: redige
+    prompt: Le salariat a reculé en France depuis 1950.
+    answer: false
+    explanation: Il est devenu très majoritaire.
+exercises:
+  - id: sestle.la-structure-sociale.ex1
+    title: Les auteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Lutte entre propriétaires et prolétaires
+            right: Marx
+          - left: Classes, groupes de statut et partis
+            right: Weber
+          - left: Moyennisation de la société
+            right: Mendras
+    solution: |
+      Trois analyses de la stratification.

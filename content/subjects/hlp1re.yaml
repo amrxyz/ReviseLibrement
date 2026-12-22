@@ -1,0 +1,15 @@
+id: hlp1re
+name: Humanités, littérature et philosophie 1re (spécialité)
+short: HLP 1re
+code: HLP1
+level: 1re
+order: 515
+color: "#8c6a9e"
+summary: La parole et les représentations du monde.
+topics:
+  - "Les pouvoirs de la parole : l'art de la parole"
+  - L'autorité de la parole
+  - Les séductions de la parole
+  - "Les représentations du monde : découverte et pluralité des cultures"
+  - Décrire, figurer, imaginer
+  - L'homme et l'animal

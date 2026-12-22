@@ -1,0 +1,99 @@
+id: histgeo6e.habiter-les-littoraux
+subject: histgeo6e
+title: Habiter les littoraux
+abstract: Vivre au contact de la terre et de la mer.
+order: 11
+part: Chapitre 11
+objectives:
+  - Décrire les activités d'un littoral.
+  - Expliquer les risques et les protections.
+sections:
+  - id: le-littoral
+    title: Le littoral
+    kind: notion
+    body: |
+      C'est la zone de contact entre la **terre** et la **mer**. Beaucoup d'êtres humains vivent près des côtes.
+  - id: deux-grands-types
+    title: Deux grands types
+    kind: notion
+    body: |
+      - **Littoraux industrialo-portuaires** : ports, conteneurs, usines (Rotterdam, Shanghai).
+      - **Littoraux touristiques** : plages, hôtels, ports de plaisance.
+  - id: d-autres-activites
+    title: D'autres activités
+    kind: notion
+    body: |
+      Pêche, aquaculture, salines.
+  - id: des-risques
+    title: Des risques
+    kind: notion
+    body: |
+      Érosion, tempêtes, submersions, montée du niveau de la mer, pollution. On protège par des digues, des règles de construction, des espaces naturels préservés.
+questions:
+  - id: histgeo6e.habiter-les-littoraux.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'un littoral ?
+    choices:
+      - La zone de contact entre la terre et la mer
+      - Le fond de l'océan
+      - Une montagne
+    answer: 0
+    explanation: La côte.
+  - id: histgeo6e.habiter-les-littoraux.q2
+    type: mcq
+    origin: redige
+    prompt: Que trouve-t-on surtout dans un port industriel ?
+    choices:
+      - Des pistes de ski
+      - Des conteneurs et des usines
+      - Des oasis
+    answer: 1
+    explanation: Les marchandises arrivent par bateau.
+  - id: histgeo6e.habiter-les-littoraux.q3
+    type: tf
+    origin: redige
+    prompt: La montée du niveau de la mer menace certains littoraux.
+    answer: true
+    explanation: Les côtes basses surtout.
+  - id: histgeo6e.habiter-les-littoraux.q4
+    type: mcq
+    origin: redige
+    prompt: L'aquaculture est…
+    choices:
+      - l'élevage d'animaux ou de plantes aquatiques
+      - la pêche au large
+      - un sport
+    answer: 0
+    explanation: Huîtres, saumons, algues.
+  - id: histgeo6e.habiter-les-littoraux.q5
+    type: mcq
+    origin: redige
+    prompt: Une digue sert à…
+    choices:
+      - pêcher
+      - protéger contre la mer
+      - produire du sel
+    answer: 1
+    explanation: Elle retient l'eau.
+exercises:
+  - id: histgeo6e.habiter-les-littoraux.ex1
+    title: Quel littoral ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Grues et conteneurs
+            right: Littoral industrialo-portuaire
+          - left: Plages et hôtels
+            right: Littoral touristique
+          - left: Parcs à huîtres
+            right: Aquaculture
+    solution: |
+      Des usages différents d'un même type d'espace.

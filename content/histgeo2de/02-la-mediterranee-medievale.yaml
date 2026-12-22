@@ -1,0 +1,97 @@
+id: histgeo2de.la-mediterranee-medievale
+subject: histgeo2de
+title: La Méditerranée médiévale
+abstract: Un espace d'échanges et de conflits entre trois civilisations.
+order: 2
+part: Chapitre 2
+objectives:
+  - Situer chrétienté latine, monde byzantin et monde musulman.
+sections:
+  - id: trois-ensembles
+    title: Trois ensembles
+    kind: notion
+    body: |
+      La **chrétienté latine**, l'**Empire byzantin** et le monde **musulman**.
+  - id: des-conflits
+    title: Des conflits
+    kind: notion
+    body: |
+      Les **croisades** (première en 1096-1099, prise de Jérusalem) ; la **Reconquista** dans la péninsule Ibérique, achevée en **1492**.
+  - id: des-echanges
+    title: Des échanges
+    kind: notion
+    body: |
+      Marchands de **Venise** et de **Gênes**, traductions de textes savants à **Tolède**, coexistence en **Sicile** et en al-Andalus.
+  - id: des-savoirs
+    title: Des savoirs
+    kind: notion
+    body: |
+      Les chiffres dits arabes, d'origine indienne, arrivent en Europe par ce monde.
+questions:
+  - id: histgeo2de.la-mediterranee-medievale.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la première croisade prend-elle Jérusalem ?
+    choices:
+      - "1492"
+      - "800"
+      - "1099"
+    answer: 2
+    explanation: Après l'appel d'Urbain II en 1095.
+  - id: histgeo2de.la-mediterranee-medievale.q2
+    type: mcq
+    origin: redige
+    prompt: Que désigne la Reconquista ?
+    choices:
+      - La reconquête chrétienne de la péninsule Ibérique
+      - La prise de Constantinople
+      - Une route commerciale
+    answer: 0
+    explanation: Achevée avec Grenade.
+  - id: histgeo2de.la-mediterranee-medievale.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle cité italienne domine une part du commerce ?
+    choices:
+      - Milan seulement
+      - Venise
+      - Oslo
+    answer: 1
+    explanation: Avec Gênes.
+  - id: histgeo2de.la-mediterranee-medievale.q4
+    type: tf
+    origin: redige
+    prompt: Les contacts entre ces mondes se limitaient à la guerre.
+    answer: false
+    explanation: Ils commerçaient et traduisaient aussi.
+  - id: histgeo2de.la-mediterranee-medievale.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle ville d'Espagne est un grand centre de traduction ?
+    choices:
+      - Tolède
+      - Londres
+      - Kiev
+    answer: 0
+    explanation: Au XIIe siècle.
+exercises:
+  - id: histgeo2de.la-mediterranee-medievale.ex1
+    title: Guerre ou échange ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Croisade
+            right: Conflit religieux et militaire
+          - left: Comptoir vénitien
+            right: Échange commercial
+          - left: Traductions de Tolède
+            right: Transmission des savoirs
+    solution: |
+      La Méditerranée sépare et relie à la fois.

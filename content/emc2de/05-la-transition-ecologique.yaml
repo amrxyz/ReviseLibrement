@@ -1,0 +1,98 @@
+id: emc2de.la-transition-ecologique
+subject: emc2de
+title: La transition écologique
+abstract: Agir en citoyen, entre droits et responsabilités.
+order: 5
+part: Chapitre 5
+objectives:
+  - Relier environnement et démocratie.
+sections:
+  - id: la-charte-de-l-environnement
+    title: La Charte de l'environnement
+    kind: formule
+    body: |
+      De valeur constitutionnelle depuis **2005** : droit à un environnement sain, devoir de le préserver, **principe de précaution**, droit à l'information et à la participation.
+  - id: les-acteurs
+    title: Les acteurs
+    kind: notion
+    body: |
+      État, collectivités, entreprises, associations, citoyens.
+  - id: la-participation
+    title: La participation
+    kind: notion
+    body: |
+      Enquêtes publiques, débats, conventions citoyennes (**Convention citoyenne pour le climat**, 2019-2020).
+  - id: les-debats
+    title: Les débats
+    kind: notion
+    body: |
+      Justice sociale, coût, urgence, liberté.
+  - id: argumenter
+    title: Argumenter
+    kind: methode
+    body: |
+      Distinguer les faits scientifiques des choix politiques.
+questions:
+  - id: emc2de.la-transition-ecologique.q1
+    type: mcq
+    origin: redige
+    prompt: Depuis quand la Charte de l'environnement a-t-elle valeur constitutionnelle ?
+    choices:
+      - "2005"
+      - "1958"
+      - "2018"
+    answer: 0
+    explanation: Intégrée à la Constitution.
+  - id: emc2de.la-transition-ecologique.q2
+    type: mcq
+    origin: redige
+    prompt: Le principe de précaution s'applique quand…
+    choices:
+      - tout est certain
+      - un risque grave est incertain
+      - il n'y a aucun risque
+    answer: 1
+    explanation: Agir sans attendre la certitude complète.
+  - id: emc2de.la-transition-ecologique.q3
+    type: mcq
+    origin: redige
+    prompt: La Convention citoyenne pour le climat réunissait…
+    choices:
+      - des ministres uniquement
+      - des entreprises uniquement
+      - des citoyens tirés au sort
+    answer: 2
+    explanation: 150 personnes.
+  - id: emc2de.la-transition-ecologique.q4
+    type: tf
+    origin: redige
+    prompt: Les citoyens ont un droit à l'information sur l'environnement.
+    answer: true
+    explanation: Inscrit dans la Charte.
+  - id: emc2de.la-transition-ecologique.q5
+    type: tf
+    origin: redige
+    prompt: La science décide seule des politiques à mener.
+    answer: false
+    explanation: Elle éclaire des choix démocratiques.
+exercises:
+  - id: emc2de.la-transition-ecologique.ex1
+    title: Fait ou choix ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: La température moyenne mondiale a augmenté
+            right: Fait scientifique
+          - left: Il faut taxer davantage le carburant
+            right: Choix politique discutable
+          - left: Je préfère le vélo
+            right: Choix personnel
+    solution: |
+      On ne débat pas de la même manière d'un fait et d'un choix.

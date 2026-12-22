@@ -1,0 +1,93 @@
+id: physique5e.l-energie-et-ses-formes
+subject: physique5e
+title: L'énergie et ses formes
+abstract: Sources, formes et conversions de l'énergie.
+order: 8
+part: Chapitre 8
+objectives:
+  - Identifier les formes d'énergie et leurs conversions.
+sections:
+  - id: les-formes
+    title: Les formes
+    kind: notion
+    body: |
+      Cinétique (mouvement), thermique, chimique, électrique, lumineuse, de position.
+  - id: la-conservation
+    title: La conservation
+    kind: formule
+    body: |
+      L'énergie ne se crée pas et ne disparaît pas : elle se **transfère** ou se **convertit**. L'unité est le **joule** (J).
+  - id: les-sources
+    title: Les sources
+    kind: notion
+    body: |
+      Renouvelables (Soleil, vent, eau, biomasse, géothermie) et non renouvelables (fossiles, uranium).
+  - id: les-pertes
+    title: Les pertes
+    kind: piege
+    body: |
+      Une partie de l'énergie devient souvent de la chaleur non utilisée.
+questions:
+  - id: physique5e.l-energie-et-ses-formes.q1
+    type: mcq
+    origin: redige
+    prompt: L'unité de l'énergie est…
+    choices:
+      - le newton
+      - le hertz
+      - le joule
+    answer: 2
+    explanation: Notée J.
+  - id: physique5e.l-energie-et-ses-formes.q2
+    type: mcq
+    origin: redige
+    prompt: Une pile stocke de l'énergie…
+    choices:
+      - chimique
+      - cinétique
+      - sonore
+    answer: 0
+    explanation: Convertie en énergie électrique.
+  - id: physique5e.l-energie-et-ses-formes.q3
+    type: mcq
+    origin: redige
+    prompt: Une dynamo convertit une énergie…
+    choices:
+      - électrique en aliments
+      - de mouvement en électricité
+      - lumineuse en son
+    answer: 1
+    explanation: En roulant.
+  - id: physique5e.l-energie-et-ses-formes.q4
+    type: tf
+    origin: redige
+    prompt: L'énergie peut disparaître totalement.
+    answer: false
+    explanation: Elle se transforme ou se transfère.
+  - id: physique5e.l-energie-et-ses-formes.q5
+    type: tf
+    origin: redige
+    prompt: Une voiture en mouvement possède de l'énergie cinétique.
+    answer: true
+    explanation: Liée à sa vitesse.
+exercises:
+  - id: physique5e.l-energie-et-ses-formes.ex1
+    title: Les chaînes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Barrage
+            right: Énergie de l'eau en électricité
+          - left: Radiateur électrique
+            right: Électricité en chaleur
+          - left: Muscle
+            right: Énergie chimique en mouvement
+    solution: |
+      Chaque système convertit une forme en une autre.

@@ -1,0 +1,107 @@
+id: francais2de.la-phrase-complexe
+subject: francais2de
+title: La phrase complexe
+abstract: Juxtaposition, coordination et subordination.
+order: 5
+part: Chapitre 5
+objectives:
+  - Découper une phrase en propositions.
+  - Identifier les subordonnées relatives et conjonctives.
+sections:
+  - id: la-proposition
+    title: La proposition
+    kind: notion
+    body: |
+      Une proposition s'organise autour d'un verbe. Une phrase **complexe** en compte plusieurs.
+  - id: trois-liaisons
+    title: Trois liaisons
+    kind: formule
+    body: |
+      - **Juxtaposition** : virgule, point-virgule, deux-points.
+      - **Coordination** : *mais, ou, et, donc, or, ni, car*.
+      - **Subordination** : une proposition dépend d'une autre.
+  - id: les-subordonnees
+    title: Les subordonnées
+    kind: formule
+    body: |
+      **Relative** (complète un nom), **conjonctive complétive** (*je sais que…*), **conjonctive circonstancielle** (*quand, parce que…*), **interrogative indirecte** (*je demande si…*).
+  - id: que-relatif-ou-conjonction
+    title: « Que » relatif ou conjonction ?
+    kind: piege
+    body: |
+      Le **pronom relatif** reprend un nom ; la **conjonction** ne reprend rien.
+  - id: compter
+    title: Compter
+    kind: methode
+    body: |
+      Un verbe conjugué = en principe une proposition.
+questions:
+  - id: francais2de.la-phrase-complexe.q1
+    type: mcq
+    origin: redige
+    prompt: "« Je lis, il dort. » : les propositions sont…"
+    choices:
+      - coordonnées
+      - subordonnées
+      - juxtaposées
+    answer: 2
+    explanation: Une simple virgule.
+  - id: francais2de.la-phrase-complexe.q2
+    type: mcq
+    origin: redige
+    prompt: Dans « Le film que j'ai vu était long », la subordonnée est…
+    choices:
+      - relative
+      - complétive
+      - circonstancielle
+    answer: 0
+    explanation: « que » reprend « le film ».
+  - id: francais2de.la-phrase-complexe.q3
+    type: mcq
+    origin: redige
+    prompt: Dans « Je pense que tu as raison », la subordonnée est…
+    choices:
+      - relative
+      - conjonctive complétive
+      - circonstancielle
+    answer: 1
+    explanation: Complément de « pense ».
+  - id: francais2de.la-phrase-complexe.q4
+    type: mcq
+    origin: redige
+    prompt: "« Il est parti, car il était tard. » : la liaison est…"
+    choices:
+      - la subordination
+      - la juxtaposition
+      - la coordination
+    answer: 2
+    explanation: « car ».
+  - id: francais2de.la-phrase-complexe.q5
+    type: tf
+    origin: redige
+    prompt: « Je me demande s'il viendra » contient une interrogative indirecte.
+    answer: true
+    explanation: Introduite par « si ».
+exercises:
+  - id: francais2de.la-phrase-complexe.ex1
+    title: Classer les subordonnées
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie chaque subordonnée soulignée à sa nature.
+        pairs:
+          - left: La maison où je vis
+            right: Relative
+          - left: J'espère que tout va bien
+            right: Complétive
+          - left: Je partirai dès qu'il arrivera
+            right: Circonstancielle
+          - left: Dis-moi quand tu viens
+            right: Interrogative indirecte
+    solution: |
+      On regarde ce que la subordonnée complète.

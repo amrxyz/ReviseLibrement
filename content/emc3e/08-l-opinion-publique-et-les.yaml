@@ -1,0 +1,100 @@
+id: emc3e.l-opinion-publique-et-les
+subject: emc3e
+title: L'opinion publique et les sondages
+abstract: Un acteur du jeu démocratique, à lire avec recul.
+order: 8
+part: Chapitre 8
+objectives:
+  - Lire un sondage de façon critique.
+sections:
+  - id: l-opinion-publique
+    title: L'opinion publique
+    kind: notion
+    body: |
+      L'ensemble des jugements dominants dans une société à un moment donné. Elle s'exprime par le vote, les manifestations, les pétitions, les médias, les réseaux.
+  - id: le-sondage
+    title: Le sondage
+    kind: formule
+    body: |
+      Il interroge un **échantillon** censé représenter la population. Il donne une **photographie** à un instant, avec une **marge d'erreur**.
+  - id: verifier-un-sondage
+    title: Vérifier un sondage
+    kind: methode
+    body: |
+      Qui l'a commandé ? Quel échantillon ? Quelle question exacte ? À quelle date ?
+  - id: manipulations
+    title: Manipulations
+    kind: notion
+    body: |
+      **Désinformation**, images fabriquées par l'intelligence artificielle, comptes automatisés : l'opinion peut être influencée.
+  - id: sondage-et-vote
+    title: Sondage et vote
+    kind: piege
+    body: |
+      Un sondage n'est pas un résultat d'élection.
+questions:
+  - id: emc3e.l-opinion-publique-et-les.q1
+    type: mcq
+    origin: redige
+    prompt: Un sondage interroge en général…
+    choices:
+      - toute la population
+      - une seule personne
+      - un échantillon de la population
+    answer: 2
+    explanation: Choisi pour être représentatif.
+  - id: emc3e.l-opinion-publique-et-les.q2
+    type: mcq
+    origin: redige
+    prompt: La marge d'erreur indique…
+    choices:
+      - l'incertitude du résultat
+      - le prix du sondage
+      - le nombre de questions
+    answer: 0
+    explanation: Le chiffre n'est pas exact.
+  - id: emc3e.l-opinion-publique-et-les.q3
+    type: tf
+    origin: redige
+    prompt: Un sondage prédit avec certitude le résultat d'une élection.
+    answer: false
+    explanation: Il donne une tendance à un instant.
+  - id: emc3e.l-opinion-publique-et-les.q4
+    type: mcq
+    origin: redige
+    prompt: La formulation d'une question peut…
+    choices:
+      - n'avoir aucun effet
+      - remplacer l'échantillon
+      - influencer les réponses
+    answer: 2
+    explanation: D'où l'intérêt de la lire.
+  - id: emc3e.l-opinion-publique-et-les.q5
+    type: tf
+    origin: redige
+    prompt: Une image générée par intelligence artificielle peut servir à tromper l'opinion.
+    answer: true
+    explanation: Il faut vérifier la source.
+exercises:
+  - id: emc3e.l-opinion-publique-et-les.ex1
+    title: Lire un sondage
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe chaque question à ce qu'elle vérifie.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Qui l'a commandé ?
+            right: Un intérêt possible
+          - left: Combien de personnes ?
+            right: La taille de l'échantillon
+          - left: Quelle date ?
+            right: L'actualité du résultat
+          - left: Quelle question ?
+            right: La formulation
+    solution: |
+      Un bon lecteur questionne le chiffre.

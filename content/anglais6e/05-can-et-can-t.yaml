@@ -1,0 +1,112 @@
+id: anglais6e.can-et-can-t
+subject: anglais6e
+title: Can et can't
+abstract: Dire ce qu'on sait ou peut faire, demander la permission.
+order: 5
+part: Chapitre 5
+objectives:
+  - Employer can à toutes les personnes.
+sections:
+  - id: la-forme
+    title: La forme
+    kind: formule
+    body: |
+      **can** + base verbale, identique à toutes les personnes : *I can swim, she can swim.* Négation : **can't** (cannot). Question : *Can you swim?*
+  - id: les-emplois
+    title: Les emplois
+    kind: notion
+    body: |
+      Une **capacité** (*I can play the piano*), une **permission** (*Can I go out?*), une **demande** (*Can you help me?*).
+  - id: repondre
+    title: Répondre
+    kind: formule
+    body: |
+      *Yes, I can. / No, I can't.*
+  - id: sans-s-et-sans-to
+    title: Sans -s et sans to
+    kind: piege
+    body: |
+      On ne dit pas *she cans* ni *can to swim*.
+questions:
+  - id: anglais6e.can-et-can-t.q1
+    type: mcq
+    origin: redige
+    prompt: She ___ speak three languages.
+    choices:
+      - cans
+      - can to
+      - can
+    answer: 2
+    explanation: Invariable.
+  - id: anglais6e.can-et-can-t.q2
+    type: mcq
+    origin: redige
+    prompt: « Puis-je ouvrir la fenêtre ? »
+    choices:
+      - Can I open the window?
+      - Do I can open the window?
+      - I can open the window?
+    answer: 0
+    explanation: Can avant le sujet.
+  - id: anglais6e.can-et-can-t.q3
+    type: mcq
+    origin: redige
+    prompt: Can you ride a bike? — Yes, ___.
+    choices:
+      - I do
+      - I can
+      - I am
+    answer: 1
+    explanation: On reprend can.
+  - id: anglais6e.can-et-can-t.q4
+    type: tf
+    origin: redige
+    prompt: « He can sings » est correct.
+    answer: false
+    explanation: "Base verbale : he can sing."
+  - id: anglais6e.can-et-can-t.q5
+    type: mcq
+    origin: redige
+    prompt: "La forme négative de can :"
+    choices:
+      - can't
+      - don't can
+      - can no
+    answer: 0
+    explanation: Can't ou cannot.
+exercises:
+  - id: anglais6e.can-et-can-t.ex1
+    title: Capacités
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          A fish {{1}} swim.
+          A dog {{2}} read a book.
+          Can you {{3}} me, please?
+        blanks:
+          - answers:
+              - can
+            options:
+              - can
+              - can't
+          - answers:
+              - can't
+            options:
+              - can
+              - can't
+          - answers:
+              - help
+            options:
+              - help
+              - helps
+              - to help
+    solution: |
+      can ; can't ; help.

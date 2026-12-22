@@ -1,0 +1,17 @@
+id: physique5e
+name: Physique-chimie 5e
+short: Physique-chimie 5e
+code: PC5
+level: 5e
+order: 108
+color: "#d08a3c"
+summary: La matière, les signaux et les circuits.
+topics:
+  - La masse et le volume
+  - Mélanges et solutions
+  - Le circuit électrique
+  - La lumière et les ombres
+  - Le son
+  - Le mouvement
+  - L'univers
+  - L'énergie et ses formes

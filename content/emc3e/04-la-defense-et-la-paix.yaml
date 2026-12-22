@@ -1,0 +1,98 @@
+id: emc3e.la-defense-et-la-paix
+subject: emc3e
+title: La Défense et la paix
+abstract: Protéger la nation et agir avec les autres.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer la défense et la sécurité collective.
+sections:
+  - id: la-defense-nationale
+    title: La Défense nationale
+    kind: notion
+    body: |
+      Protéger le territoire, la population et les intérêts du pays ; elle concerne aussi les citoyens (parcours citoyen, recensement, journée défense et citoyenneté).
+  - id: de-nouvelles-menaces
+    title: De nouvelles menaces
+    kind: notion
+    body: |
+      Terrorisme, cyberattaques, désinformation.
+  - id: la-securite-collective
+    title: La sécurité collective
+    kind: formule
+    body: |
+      L'**ONU** (1945) et son **Conseil de sécurité** ; **OTAN** ; politique de défense de l'Union européenne.
+  - id: la-france
+    title: La France
+    kind: notion
+    body: |
+      Membre **permanent** du Conseil de sécurité, dotée de l'arme nucléaire (dissuasion).
+  - id: les-operations-exterieures
+    title: Les opérations extérieures
+    kind: notion
+    body: |
+      Sous mandat ou à la demande d'États.
+questions:
+  - id: emc3e.la-defense-et-la-paix.q1
+    type: mcq
+    origin: redige
+    prompt: La France est au Conseil de sécurité de l'ONU…
+    choices:
+      - invitée de temps en temps
+      - membre permanent
+      - jamais membre
+    answer: 1
+    explanation: Avec droit de veto.
+  - id: emc3e.la-defense-et-la-paix.q2
+    type: numeric
+    origin: redige
+    prompt: Combien de membres permanents compte le Conseil de sécurité ?
+    answer: 5
+    explanation: États-Unis, Russie, Chine, Royaume-Uni, France.
+  - id: emc3e.la-defense-et-la-paix.q3
+    type: mcq
+    origin: redige
+    prompt: Une attaque contre des réseaux informatiques est…
+    choices:
+      - une cyberattaque
+      - un référendum
+      - une opération humanitaire
+    answer: 0
+    explanation: Une menace nouvelle.
+  - id: emc3e.la-defense-et-la-paix.q4
+    type: tf
+    origin: redige
+    prompt: La défense ne concerne que les militaires.
+    answer: false
+    explanation: Elle implique toute la nation.
+  - id: emc3e.la-defense-et-la-paix.q5
+    type: mcq
+    origin: redige
+    prompt: La dissuasion repose notamment sur…
+    choices:
+      - le vote
+      - la publicité
+      - l'arme nucléaire
+    answer: 2
+    explanation: Dissuader toute attaque majeure.
+exercises:
+  - id: emc3e.la-defense-et-la-paix.ex1
+    title: Les organisations
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: ONU
+            right: Paix et coopération mondiales
+          - left: OTAN
+            right: Alliance militaire
+          - left: Union européenne
+            right: Politique de sécurité commune
+    solution: |
+      La paix se construit à plusieurs.

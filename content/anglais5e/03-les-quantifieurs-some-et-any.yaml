@@ -1,0 +1,118 @@
+id: anglais5e.les-quantifieurs-some-et-any
+subject: anglais5e
+title: Les quantifieurs some et any
+abstract: Parler d'une quantité non précisée.
+order: 3
+part: Chapitre 3
+objectives:
+  - Choisir entre some et any.
+  - Distinguer dénombrable et indénombrable.
+sections:
+  - id: la-regle-de-base
+    title: La règle de base
+    kind: formule
+    body: |
+      **some** dans les phrases affirmatives (*There is some milk.*) ; **any** dans les négations et les questions (*I haven't got any money. Is there any bread?*).
+  - id: offrir-et-demander
+    title: Offrir et demander
+    kind: notion
+    body: |
+      Dans une offre ou une demande polie, on emploie **some** : *Would you like some tea?*
+  - id: denombrable-ou-non
+    title: Dénombrable ou non
+    kind: notion
+    body: |
+      *apples* se compte ; *water, bread, money* ne se comptent pas.
+  - id: combien
+    title: Combien ?
+    kind: formule
+    body: |
+      **How many** + pluriel ; **How much** + indénombrable. *A lot of* convient aux deux.
+questions:
+  - id: anglais5e.les-quantifieurs-some-et-any.q1
+    type: mcq
+    origin: redige
+    prompt: There is ___ juice in the fridge.
+    choices:
+      - any
+      - many
+      - some
+    answer: 2
+    explanation: Affirmation.
+  - id: anglais5e.les-quantifieurs-some-et-any.q2
+    type: mcq
+    origin: redige
+    prompt: We haven't got ___ eggs.
+    choices:
+      - any
+      - some
+      - much
+    answer: 0
+    explanation: Négation.
+  - id: anglais5e.les-quantifieurs-some-et-any.q3
+    type: mcq
+    origin: redige
+    prompt: Would you like ___ cake?
+    choices:
+      - any
+      - some
+      - many
+    answer: 1
+    explanation: Une offre.
+  - id: anglais5e.les-quantifieurs-some-et-any.q4
+    type: mcq
+    origin: redige
+    prompt: How ___ water do you drink?
+    choices:
+      - many
+      - some
+      - much
+    answer: 2
+    explanation: Water ne se compte pas.
+  - id: anglais5e.les-quantifieurs-some-et-any.q5
+    type: tf
+    origin: redige
+    prompt: "« bread » se compte : one bread, two breads."
+    answer: false
+    explanation: On dit « a slice of bread ».
+exercises:
+  - id: anglais5e.les-quantifieurs-some-et-any.ex1
+    title: Dans la cuisine
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          I've got {{1}} apples.
+          Is there {{2}} butter left?
+          How {{3}} bananas do you want?
+          There isn't {{4}} sugar.
+        blanks:
+          - answers:
+              - some
+            options:
+              - some
+              - any
+          - answers:
+              - any
+            options:
+              - any
+              - some
+          - answers:
+              - many
+            options:
+              - many
+              - much
+          - answers:
+              - any
+            options:
+              - any
+              - some
+    solution: |
+      some, any, many, any.

@@ -1,0 +1,93 @@
+id: snt2de.internet
+subject: snt2de
+title: Internet
+abstract: Des réseaux interconnectés et des protocoles.
+order: 1
+part: Chapitre 1
+objectives:
+  - Expliquer le routage et le rôle des protocoles.
+sections:
+  - id: un-reseau-de-reseaux
+    title: Un réseau de réseaux
+    kind: notion
+    body: |
+      Internet relie des réseaux du monde entier.
+  - id: les-protocoles
+    title: Les protocoles
+    kind: formule
+    body: |
+      **IP** adresse et achemine les **paquets** ; **TCP** vérifie leur arrivée et les remet dans l'ordre.
+  - id: adresses
+    title: Adresses
+    kind: formule
+    body: |
+      Une **adresse IP** identifie une machine ; le **DNS** associe un nom à cette adresse.
+  - id: routeurs
+    title: Routeurs
+    kind: formule
+    body: |
+      Ils transmettent les paquets de proche en proche.
+  - id: l-infrastructure
+    title: L'infrastructure
+    kind: notion
+    body: |
+      Câbles sous-marins, fibre, ondes, centres de données.
+questions:
+  - id: snt2de.internet.q1
+    type: mcq
+    origin: redige
+    prompt: Quel protocole garantit la réception complète des données ?
+    choices:
+      - TCP
+      - IP seul
+      - DNS
+    answer: 0
+    explanation: Il renvoie les paquets perdus.
+  - id: snt2de.internet.q2
+    type: mcq
+    origin: redige
+    prompt: Que fait le DNS ?
+    choices:
+      - Il chiffre les disques
+      - Il associe un nom de domaine à une adresse IP
+      - Il dessine les pages
+    answer: 1
+    explanation: Un annuaire.
+  - id: snt2de.internet.q3
+    type: numeric
+    origin: redige
+    prompt: Combien d'octets compte une adresse IPv4 ?
+    answer: 4
+    explanation: 32 bits.
+  - id: snt2de.internet.q4
+    type: tf
+    origin: redige
+    prompt: Les paquets d'un même message peuvent suivre des chemins différents.
+    answer: true
+    explanation: Le routage s'adapte.
+  - id: snt2de.internet.q5
+    type: tf
+    origin: redige
+    prompt: Internet et le Web sont la même chose.
+    answer: false
+    explanation: Le Web est un service d'internet.
+exercises:
+  - id: snt2de.internet.ex1
+    title: Une requête
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Saisie du nom de domaine
+          - Résolution de l'adresse par le DNS
+          - Découpage de la demande en paquets
+          - Acheminement par les routeurs
+          - Réception et réassemblage
+    solution: |
+      Du nom à la réponse.

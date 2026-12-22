@@ -1,0 +1,108 @@
+id: anglais1re.le-discours-indirect-au-passe
+subject: anglais1re
+title: Le discours indirect au passé
+abstract: Rapporter des paroles.
+order: 1
+part: Chapitre 1
+objectives:
+  - Transposer temps et repères.
+sections:
+  - id: le-recul-des-temps
+    title: Le recul des temps
+    kind: formule
+    body: |
+      Après *said / told* : présent → **prétérit** ; prétérit et present perfect → **past perfect** ; *will* → **would** ; *can* → **could**.
+  - id: les-reperes
+    title: Les repères
+    kind: formule
+    body: |
+      *today → that day* ; *tomorrow → the next day* ; *yesterday → the day before* ; *here → there*.
+  - id: les-questions
+    title: Les questions
+    kind: formule
+    body: |
+      Pas d'inversion : *She asked where I lived.* Question fermée : *if / whether*.
+  - id: les-ordres
+    title: Les ordres
+    kind: formule
+    body: |
+      *He told me to wait. / not to wait.*
+  - id: say-ou-tell
+    title: Say ou tell
+    kind: piege
+    body: |
+      *say something (to someone)* ; *tell someone something*.
+questions:
+  - id: anglais1re.le-discours-indirect-au-passe.q1
+    type: mcq
+    origin: redige
+    prompt: '"I am tired." He said he ___ tired.'
+    choices:
+      - was
+      - is being
+      - has
+    answer: 0
+    explanation: Recul au prétérit.
+  - id: anglais1re.le-discours-indirect-au-passe.q2
+    type: mcq
+    origin: redige
+    prompt: '"Where do you live?" She asked me where I ___.'
+    choices:
+      - do live
+      - lived
+      - did I live
+    answer: 1
+    explanation: Pas d'inversion.
+  - id: anglais1re.le-discours-indirect-au-passe.q3
+    type: mcq
+    origin: redige
+    prompt: "\"Don't move!\" He told me ___."
+    choices:
+      - to not moving
+      - don't move
+      - not to move
+    answer: 2
+    explanation: not to + base.
+  - id: anglais1re.le-discours-indirect-au-passe.q4
+    type: tf
+    origin: redige
+    prompt: « She told that she was busy » est correct.
+    answer: false
+    explanation: « She said that » ou « she told me that ».
+  - id: anglais1re.le-discours-indirect-au-passe.q5
+    type: mcq
+    origin: redige
+    prompt: '"I will call tomorrow." He said he would call ___.'
+    choices:
+      - tomorrow before
+      - the next day
+      - yesterday
+    answer: 1
+    explanation: Le repère change.
+exercises:
+  - id: anglais1re.le-discours-indirect-au-passe.ex1
+    title: Rapporter
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          "I can swim." → She said she {{1}} swim.
+          "I have finished." → He said he {{2}}.
+          "Are you ready?" → She asked me {{3}} I was ready.
+        blanks:
+          - answers:
+              - could
+          - answers:
+              - had finished
+          - answers:
+              - if
+              - whether
+    solution: |
+      could, had finished, if (ou whether).

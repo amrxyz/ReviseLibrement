@@ -1,0 +1,99 @@
+id: maths6e.organisation-et-gestion-de-donnees
+subject: maths6e
+title: Organisation et gestion de données
+abstract: Lire et construire tableaux et graphiques.
+order: 10
+part: Chapitre 10
+objectives:
+  - Lire un tableau et un diagramme.
+  - Choisir une représentation adaptée.
+sections:
+  - id: recueillir-et-ranger
+    title: Recueillir et ranger
+    kind: notion
+    body: |
+      L'**effectif** d'une catégorie est le nombre de fois qu'elle apparaît. L'**effectif total** est la somme des effectifs.
+  - id: les-representations
+    title: Les représentations
+    kind: notion
+    body: |
+      - **Tableau** : ranger des valeurs.
+      - **Diagramme en bâtons** : comparer des catégories.
+      - **Diagramme circulaire** : montrer des parts d'un tout.
+      - **Graphique** (courbe) : montrer une évolution.
+  - id: lire-un-graphique
+    title: Lire un graphique
+    kind: methode
+    body: |
+      Lire le **titre**, les **axes** et les **unités** avant les valeurs.
+  - id: l-axe-qui-ne-part
+    title: L'axe qui ne part pas de zéro
+    kind: piege
+    body: |
+      Il peut exagérer visuellement les différences.
+questions:
+  - id: maths6e.organisation-et-gestion-de-donnees.q1
+    type: numeric
+    origin: redige
+    prompt: Une classe compte 12 piétons, 9 cyclistes et 7 passagers de bus. Effectif total ?
+    answer: 28
+    explanation: 12 + 9 + 7.
+  - id: maths6e.organisation-et-gestion-de-donnees.q2
+    type: mcq
+    origin: redige
+    prompt: Quel graphique montre le mieux l'évolution d'une température dans la journée ?
+    choices:
+      - Un diagramme circulaire
+      - Une liste
+      - Une courbe
+    answer: 2
+    explanation: Il suit le temps.
+  - id: maths6e.organisation-et-gestion-de-donnees.q3
+    type: mcq
+    origin: redige
+    prompt: Sur un diagramme circulaire, un demi-disque représente…
+    choices:
+      - 50 %
+      - 25 %
+      - 100 %
+    answer: 0
+    explanation: La moitié du tout.
+  - id: maths6e.organisation-et-gestion-de-donnees.q4
+    type: tf
+    origin: redige
+    prompt: Un axe qui ne commence pas à zéro peut tromper le lecteur.
+    answer: true
+    explanation: Les écarts paraissent plus grands.
+  - id: maths6e.organisation-et-gestion-de-donnees.q5
+    type: mcq
+    origin: redige
+    prompt: L'effectif d'une catégorie est…
+    choices:
+      - son pourcentage
+      - son nom
+      - le nombre d'éléments de cette catégorie
+    answer: 2
+    explanation: C'est un comptage.
+exercises:
+  - id: maths6e.organisation-et-gestion-de-donnees.ex1
+    title: Les sports préférés
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: "Sur 30 élèves : 12 préfèrent le football, 9 la natation, les autres le basket."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre d'élèves préférant le basket : {{1}}
+          Part de la classe qui préfère la natation : {{2}} %
+        blanks:
+          - answers:
+              - "9"
+          - answers:
+              - "30"
+    solution: |
+      $30 - 12 - 9 = 9$, et $9$ sur $30$ font $30\ \%$.

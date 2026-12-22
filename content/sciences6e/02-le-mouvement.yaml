@@ -1,0 +1,99 @@
+id: sciences6e.le-mouvement
+subject: sciences6e
+title: Le mouvement
+abstract: Décrire une trajectoire et une vitesse.
+order: 2
+part: Chapitre 2
+objectives:
+  - Reconnaître le type de trajectoire.
+  - Calculer une vitesse.
+sections:
+  - id: la-trajectoire
+    title: La trajectoire
+    kind: notion
+    body: |
+      C'est l'ensemble des positions successives d'un objet : **rectiligne** (droite), **circulaire** (cercle) ou **curviligne** (courbe).
+  - id: le-point-de-vue
+    title: Le point de vue
+    kind: notion
+    body: |
+      Un mouvement se décrit **par rapport à un repère** : un passager assis est immobile par rapport au train, en mouvement par rapport au quai.
+  - id: la-vitesse
+    title: La vitesse
+    kind: formule
+    body: |
+      $$v = \dfrac{d}{t}$$
+
+      distance divisée par la durée, par exemple en m/s ou en km/h.
+  - id: sa-variation
+    title: Sa variation
+    kind: notion
+    body: |
+      Le mouvement peut être **accéléré**, **ralenti** ou **uniforme** (vitesse constante).
+questions:
+  - id: sciences6e.le-mouvement.q1
+    type: mcq
+    origin: redige
+    prompt: La trajectoire de la pointe d'une aiguille de montre est…
+    choices:
+      - rectiligne
+      - circulaire
+      - immobile
+    answer: 1
+    explanation: Elle décrit un cercle.
+  - id: sciences6e.le-mouvement.q2
+    type: numeric
+    origin: redige
+    prompt: Un vélo parcourt 30 km en 2 h. Vitesse en km/h ?
+    answer: 15
+    unit: km/h
+    explanation: 30 ÷ 2.
+  - id: sciences6e.le-mouvement.q3
+    type: tf
+    origin: redige
+    prompt: Un passager assis dans un train qui roule est immobile par rapport au quai.
+    answer: false
+    explanation: Il est immobile par rapport au train.
+  - id: sciences6e.le-mouvement.q4
+    type: mcq
+    origin: redige
+    prompt: Une vitesse constante correspond à un mouvement…
+    choices:
+      - accéléré
+      - uniforme
+      - ralenti
+    answer: 1
+    explanation: Elle ne change pas.
+  - id: sciences6e.le-mouvement.q5
+    type: mcq
+    origin: redige
+    prompt: Une bille qui tombe verticalement a une trajectoire…
+    choices:
+      - circulaire
+      - en zigzag
+      - rectiligne
+    answer: 2
+    explanation: Une ligne droite.
+exercises:
+  - id: sciences6e.le-mouvement.ex1
+    title: La course
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Une élève parcourt 60 m en 12 s.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Sa vitesse moyenne est de {{1}} m/s.
+          À cette vitesse, en 20 s elle parcourrait {{2}} m.
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "100"
+    solution: |
+      $60 \div 12 = 5$ m/s, puis $5 \times 20 = 100$ m.

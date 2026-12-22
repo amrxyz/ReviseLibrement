@@ -1,0 +1,92 @@
+id: emc6e.le-harcelement
+subject: emc6e
+title: Le harcèlement
+abstract: Le reconnaître, réagir et demander de l'aide.
+order: 6
+part: Chapitre 6
+objectives:
+  - Identifier une situation de harcèlement.
+  - Savoir qui prévenir.
+sections:
+  - id: le-reconnaitre
+    title: Le reconnaître
+    kind: notion
+    body: |
+      Des violences (moqueries, insultes, coups, mise à l'écart) **répétées**, contre une personne qui a du mal à se défendre, souvent par un groupe.
+  - id: le-cyberharcelement
+    title: Le cyberharcèlement
+    kind: notion
+    body: |
+      Il passe par les messages et les réseaux : il peut se poursuivre jour et nuit.
+  - id: la-loi
+    title: La loi
+    kind: notion
+    body: |
+      Le harcèlement scolaire est un **délit** depuis la loi du 2 mars 2022.
+  - id: reagir
+    title: Réagir
+    kind: methode
+    body: |
+      Ne pas rester seul, en parler à un adulte, garder les preuves (captures d'écran), ne pas partager les messages blessants. Le **3018** est gratuit et confidentiel.
+questions:
+  - id: emc6e.le-harcelement.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qui caractérise le harcèlement ?
+    choices:
+      - Un désaccord unique
+      - La répétition des violences
+      - Une note basse
+    answer: 1
+    explanation: Des faits qui reviennent.
+  - id: emc6e.le-harcelement.q2
+    type: mcq
+    origin: redige
+    prompt: Quel numéro peut-on appeler ?
+    choices:
+      - "3615"
+      - "1234"
+      - "3018"
+    answer: 2
+    explanation: Gratuit et confidentiel.
+  - id: emc6e.le-harcelement.q3
+    type: tf
+    origin: redige
+    prompt: Un témoin qui rit et partage participe au problème.
+    answer: true
+    explanation: Il amplifie la violence.
+  - id: emc6e.le-harcelement.q4
+    type: mcq
+    origin: redige
+    prompt: Que faire d'un message d'insulte reçu ?
+    choices:
+      - Le repartager
+      - Le conserver comme preuve et en parler
+      - Répondre par une insulte
+    answer: 1
+    explanation: La capture d'écran aide les adultes à agir.
+  - id: emc6e.le-harcelement.q5
+    type: tf
+    origin: redige
+    prompt: La victime est responsable de ce qui lui arrive.
+    answer: false
+    explanation: Jamais.
+exercises:
+  - id: emc6e.le-harcelement.ex1
+    title: Que faire ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets les réflexes dans l'ordre quand on est témoin.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Ne pas rire ni partager
+          - Soutenir la personne visée
+          - Alerter un adulte du collège
+          - Suivre la situation avec l'adulte
+    solution: |
+      Ne pas alimenter, soutenir, alerter, ne pas lâcher.

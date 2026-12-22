@@ -1,0 +1,92 @@
+id: physique5e.l-univers
+subject: physique5e
+title: L'univers
+abstract: Du système solaire aux galaxies.
+order: 7
+part: Chapitre 7
+objectives:
+  - Situer la Terre dans l'Univers.
+sections:
+  - id: notre-adresse
+    title: Notre adresse
+    kind: notion
+    body: |
+      La Terre est une planète du **système solaire** ; le Soleil est une **étoile** parmi des centaines de milliards d'étoiles de notre galaxie, la **Voie lactée** ; il existe de très nombreuses galaxies.
+  - id: l-annee-lumiere
+    title: L'année-lumière
+    kind: formule
+    body: |
+      C'est une **distance** : celle que parcourt la lumière en un an, environ 9 460 milliards de km.
+  - id: voir-le-passe
+    title: Voir le passé
+    kind: notion
+    body: |
+      La lumière d'une étoile lointaine a mis longtemps à nous parvenir.
+  - id: la-gravitation
+    title: La gravitation
+    kind: notion
+    body: |
+      Elle maintient les planètes autour du Soleil.
+questions:
+  - id: physique5e.l-univers.q1
+    type: mcq
+    origin: redige
+    prompt: L'année-lumière mesure…
+    choices:
+      - une distance
+      - une durée
+      - une masse
+    answer: 0
+    explanation: Malgré son nom.
+  - id: physique5e.l-univers.q2
+    type: mcq
+    origin: redige
+    prompt: Comment s'appelle notre galaxie ?
+    choices:
+      - Andromède
+      - La Voie lactée
+      - Orion
+    answer: 1
+    explanation: Andromède est une voisine.
+  - id: physique5e.l-univers.q3
+    type: tf
+    origin: redige
+    prompt: Le Soleil est une étoile.
+    answer: true
+    explanation: La plus proche de la Terre.
+  - id: physique5e.l-univers.q4
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qui retient les planètes autour du Soleil ?
+    choices:
+      - La gravitation
+      - Le vent
+      - Le son
+    answer: 0
+    explanation: Une attraction due aux masses.
+  - id: physique5e.l-univers.q5
+    type: tf
+    origin: redige
+    prompt: La Lune est une galaxie.
+    answer: false
+    explanation: C'est le satellite de la Terre.
+exercises:
+  - id: physique5e.l-univers.ex1
+    title: Du plus petit au plus grand
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus petit au plus grand.
+        items:
+          - La Lune
+          - La Terre
+          - Le Soleil
+          - Le système solaire
+          - La Voie lactée
+    solution: |
+      Chaque échelle englobe ou dépasse la précédente.

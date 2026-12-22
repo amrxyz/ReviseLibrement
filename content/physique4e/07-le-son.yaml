@@ -1,0 +1,92 @@
+id: physique4e.le-son
+subject: physique4e
+title: Le son
+abstract: Fréquence, propagation et écho.
+order: 7
+part: Chapitre 7
+objectives:
+  - Calculer une distance à partir d'un écho.
+sections:
+  - id: propagation
+    title: Propagation
+    kind: notion
+    body: |
+      Dans un milieu matériel : environ **340 m/s** dans l'air, environ 1 500 m/s dans l'eau.
+  - id: la-frequence
+    title: La fréquence
+    kind: formule
+    body: |
+      En hertz. **Infrasons** : sous 20 Hz ; **sons audibles** : de 20 à 20 000 Hz ; **ultrasons** : au-dessus.
+  - id: l-echo-et-le-sonar
+    title: L'écho et le sonar
+    kind: formule
+    body: |
+      Le signal fait un **aller-retour** : $d = \dfrac{v \times t}{2}$.
+  - id: l-audition
+    title: L'audition
+    kind: piege
+    body: |
+      Les dommages de l'oreille interne sont irréversibles.
+questions:
+  - id: physique4e.le-son.q1
+    type: mcq
+    origin: redige
+    prompt: Un son de 40 000 Hz est…
+    choices:
+      - un ultrason
+      - un infrason
+      - audible par l'être humain
+    answer: 0
+    explanation: Au-delà de 20 000 Hz.
+  - id: physique4e.le-son.q2
+    type: tf
+    origin: redige
+    prompt: Le son va plus vite dans l'eau que dans l'air.
+    answer: true
+    explanation: Environ quatre fois.
+  - id: physique4e.le-son.q3
+    type: numeric
+    origin: redige
+    prompt: Un écho revient en 2 s à 340 m/s. Distance de la paroi, en m ?
+    answer: 340
+    unit: m
+    explanation: 340 × 2 ÷ 2.
+  - id: physique4e.le-son.q4
+    type: mcq
+    origin: redige
+    prompt: L'unité de la fréquence est…
+    choices:
+      - le hertz
+      - le mètre
+      - le décibel
+    answer: 0
+    explanation: Nombre de vibrations par seconde.
+  - id: physique4e.le-son.q5
+    type: tf
+    origin: redige
+    prompt: Les dommages auditifs dus au bruit se réparent toujours.
+    answer: false
+    explanation: Les cellules de l'oreille ne repoussent pas.
+exercises:
+  - id: physique4e.le-son.ex1
+    title: Le sonar
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Un bateau émet un signal qui revient après 0,4 s. Dans l'eau, le son va à 1 500 m/s.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Distance aller-retour : {{1}} m
+          Profondeur : {{2}} m
+        blanks:
+          - answers:
+              - "600"
+          - answers:
+              - "300"
+    solution: |
+      $1500 \times 0{,}4 = 600$ m, soit $300$ m de profondeur.

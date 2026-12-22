@@ -1,0 +1,19 @@
+id: histgeo5e
+name: Histoire-géographie 5e
+short: Histoire-géo 5e
+code: HG5
+level: 5e
+order: 102
+color: "#c0605a"
+summary: Moyen Âge, Renaissance et développement durable.
+topics:
+  - Byzance et l'Europe carolingienne
+  - La naissance de l'islam
+  - Seigneurs et paysans au Moyen Âge
+  - L'émergence d'une nouvelle société urbaine
+  - L'affirmation de l'État monarchique
+  - Le monde au temps de Charles Quint et Soliman
+  - Humanisme, réformes et conflits religieux
+  - La croissance démographique et ses effets
+  - Des ressources limitées à gérer
+  - Prévenir les risques et s'adapter au changement global

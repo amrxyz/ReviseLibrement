@@ -1,0 +1,20 @@
+id: histgeo3e
+name: Histoire-géographie 3e
+short: Histoire-géo 3e
+code: HG3
+level: 3e
+order: 302
+color: "#c0605a"
+summary: Le monde depuis 1914 et la France dans le monde.
+topics:
+  - Civils et militaires dans la Première Guerre mondiale
+  - Démocraties et régimes totalitaires
+  - La Seconde Guerre mondiale
+  - La France défaite et occupée
+  - Indépendances et nouveaux États
+  - La guerre froide
+  - La construction européenne
+  - La Ve République
+  - Les aires urbaines en France
+  - Les espaces productifs
+  - La France et l'Union européenne

@@ -1,0 +1,101 @@
+id: histgeo1re.la-revolution-francaise-et-l
+subject: histgeo1re
+title: La Révolution française et l'Empire
+abstract: Une nouvelle conception de la nation (1789-1815).
+order: 1
+part: Chapitre 1
+objectives:
+  - Expliquer les ruptures de la période.
+sections:
+  - id: "1789"
+    title: "1789"
+    kind: notion
+    body: |
+      Les États généraux deviennent Assemblée nationale ; prise de la Bastille ; **abolition des privilèges** (4 août) ; **Déclaration des droits de l'homme et du citoyen** (26 août).
+  - id: la-monarchie-puis-la-republique
+    title: La monarchie puis la République
+    kind: notion
+    body: |
+      Constitution de 1791 ; chute de la monarchie et **République** (septembre 1792) ; exécution de Louis XVI (janvier 1793).
+  - id: la-terreur
+    title: La Terreur
+    kind: notion
+    body: |
+      1793-1794, dans un contexte de guerre extérieure et civile ; chute de **Robespierre** en thermidor an II.
+  - id: le-consulat-et-l-empire
+    title: Le Consulat et l'Empire
+    kind: notion
+    body: |
+      Bonaparte prend le pouvoir en **1799** ; **Code civil** (1804) ; sacre en 1804 ; défaite de **Waterloo** (1815).
+  - id: l-europe
+    title: L'Europe
+    kind: notion
+    body: |
+      Guerres et diffusion d'idées nouvelles, qui réveillent aussi des sentiments nationaux.
+questions:
+  - id: histgeo1re.la-revolution-francaise-et-l.q1
+    type: mcq
+    origin: redige
+    prompt: Quand la Première République est-elle proclamée ?
+    choices:
+      - En 1789
+      - En 1792
+      - En 1804
+    answer: 1
+    explanation: Septembre 1792.
+  - id: histgeo1re.la-revolution-francaise-et-l.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'abolit la nuit du 4 août 1789 ?
+    choices:
+      - La République
+      - L'imprimerie
+      - Les privilèges
+    answer: 2
+    explanation: Fin de la société d'ordres.
+  - id: histgeo1re.la-revolution-francaise-et-l.q3
+    type: mcq
+    origin: redige
+    prompt: Quel texte Napoléon fait-il promulguer en 1804 ?
+    choices:
+      - Le Code civil
+      - L'édit de Nantes
+      - La loi de 1905
+    answer: 0
+    explanation: Il unifie le droit.
+  - id: histgeo1re.la-revolution-francaise-et-l.q4
+    type: tf
+    origin: redige
+    prompt: L'esclavage, aboli en 1794, est rétabli en 1802.
+    answer: true
+    explanation: Sous Bonaparte.
+  - id: histgeo1re.la-revolution-francaise-et-l.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle bataille met fin à l'Empire en 1815 ?
+    choices:
+      - Austerlitz
+      - Valmy
+      - Waterloo
+    answer: 2
+    explanation: Défaite définitive.
+exercises:
+  - id: histgeo1re.la-revolution-francaise-et-l.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Prise de la Bastille
+          - Proclamation de la République
+          - Chute de Robespierre
+          - Coup d'État du 18 Brumaire
+          - Sacre de Napoléon
+    solution: |
+      1789, 1792, 1794, 1799, 1804.

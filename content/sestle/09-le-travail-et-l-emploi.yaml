@@ -1,0 +1,100 @@
+id: sestle.le-travail-et-l-emploi
+subject: sestle
+title: Le travail et l'emploi
+abstract: Statuts, organisation et numérique.
+order: 9
+part: Chapitre 9
+objectives:
+  - Analyser les mutations du travail.
+sections:
+  - id: les-statuts
+    title: Les statuts
+    kind: formule
+    body: |
+      Salarié ou indépendant ; CDI (norme), CDD, intérim, temps partiel.
+  - id: la-precarisation
+    title: La précarisation
+    kind: notion
+    body: |
+      Développement des emplois instables et des formes intermédiaires (plateformes).
+  - id: l-organisation
+    title: L'organisation
+    kind: formule
+    body: |
+      **Taylorisme** (division et contrôle des tâches), **toyotisme**, formes participatives.
+  - id: le-numerique
+    title: Le numérique
+    kind: notion
+    body: |
+      Télétravail, automatisation, **polarisation** des emplois (hausse en haut et en bas).
+  - id: l-integration
+    title: L'intégration
+    kind: notion
+    body: |
+      Le travail procure revenu, identité et liens, inégalement selon les emplois.
+questions:
+  - id: sestle.le-travail-et-l-emploi.q1
+    type: mcq
+    origin: redige
+    prompt: La forme normale du contrat de travail est…
+    choices:
+      - le CDI
+      - l'intérim
+      - le stage
+    answer: 0
+    explanation: Contrat à durée indéterminée.
+  - id: sestle.le-travail-et-l-emploi.q2
+    type: mcq
+    origin: redige
+    prompt: La division très poussée des tâches et leur chronométrage renvoient au…
+    choices:
+      - télétravail
+      - taylorisme
+      - mercantilisme
+    answer: 1
+    explanation: Organisation scientifique du travail.
+  - id: sestle.le-travail-et-l-emploi.q3
+    type: mcq
+    origin: redige
+    prompt: La polarisation de l'emploi désigne…
+    choices:
+      - la disparition des salaires
+      - le travail au pôle Nord
+      - la croissance des emplois très et peu qualifiés au détriment des intermédiaires
+    answer: 2
+    explanation: Liée aux tâches routinières.
+  - id: sestle.le-travail-et-l-emploi.q4
+    type: tf
+    origin: redige
+    prompt: Le numérique peut créer et détruire des emplois.
+    answer: true
+    explanation: Il transforme les tâches.
+  - id: sestle.le-travail-et-l-emploi.q5
+    type: tf
+    origin: redige
+    prompt: Le travail n'a plus aucun rôle d'intégration.
+    answer: false
+    explanation: Il reste central.
+exercises:
+  - id: sestle.le-travail-et-l-emploi.ex1
+    title: Les formes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Contrat sans date de fin
+            right: CDI
+          - left: Contrat avec une date de fin
+            right: CDD
+          - left: Mission via une agence
+            right: Intérim
+          - left: Travail à son compte
+            right: Indépendant
+    solution: |
+      Les statuts d'emploi.

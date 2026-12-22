@@ -1,0 +1,100 @@
+id: maths3e.l-arithmetique
+subject: maths3e
+title: L'arithmétique
+abstract: Diviseurs communs, nombres premiers et fractions irréductibles.
+order: 1
+part: Chapitre 1
+objectives:
+  - Décomposer en facteurs premiers.
+  - Trouver le plus grand diviseur commun pour résoudre un problème.
+sections:
+  - id: la-division-euclidienne
+    title: La division euclidienne
+    kind: notion
+    body: |
+      $a = b \times q + r$ avec $0 \leq r < b$.
+  - id: decomposition
+    title: Décomposition
+    kind: formule
+    body: |
+      Tout entier supérieur à 1 est un produit de nombres premiers : $84 = 2^2 \times 3 \times 7$.
+  - id: le-plus-grand-diviseur-commun
+    title: Le plus grand diviseur commun
+    kind: formule
+    body: |
+      On garde les facteurs premiers communs, avec le plus petit exposant : $\text{PGCD}(84, 60) = 2^2 \times 3 = 12$.
+  - id: fraction-irreductible
+    title: Fraction irréductible
+    kind: formule
+    body: |
+      On divise numérateur et dénominateur par leur plus grand diviseur commun.
+  - id: les-problemes-de-partage
+    title: Les problèmes de partage
+    kind: methode
+    body: |
+      « Le plus grand nombre de lots identiques » demande le plus grand diviseur commun.
+questions:
+  - id: maths3e.l-arithmetique.q1
+    type: numeric
+    origin: redige
+    prompt: Reste de la division de 47 par 5 ?
+    answer: 2
+    explanation: 47 = 5 × 9 + 2.
+  - id: maths3e.l-arithmetique.q2
+    type: numeric
+    origin: redige
+    prompt: Plus grand diviseur commun à 24 et 36 ?
+    answer: 12
+    explanation: 12 divise les deux.
+  - id: maths3e.l-arithmetique.q3
+    type: mcq
+    origin: redige
+    prompt: La forme irréductible de 45/60 est…
+    choices:
+      - 9/12
+      - 3/4
+      - 4/3
+    answer: 1
+    explanation: On divise par 15.
+  - id: maths3e.l-arithmetique.q4
+    type: mcq
+    origin: redige
+    prompt: "Décomposition de 72 :"
+    choices:
+      - 8 × 9
+      - 2² × 18
+      - 2³ × 3²
+    answer: 2
+    explanation: Uniquement des facteurs premiers.
+  - id: maths3e.l-arithmetique.q5
+    type: tf
+    origin: redige
+    prompt: Deux nombres premiers entre eux ont 1 pour seul diviseur commun.
+    answer: true
+    explanation: C'est la définition.
+exercises:
+  - id: maths3e.l-arithmetique.ex1
+    title: Les bouquets
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Une fleuriste dispose de 60 roses et 84 tulipes. Elle veut le plus grand nombre de bouquets identiques en utilisant tout.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre de bouquets : {{1}}
+          Roses par bouquet : {{2}}
+          Tulipes par bouquet : {{3}}
+        blanks:
+          - answers:
+              - "12"
+          - answers:
+              - "5"
+          - answers:
+              - "7"
+    solution: |
+      Le plus grand diviseur commun à 60 et 84 est 12 ; $60 \div 12 = 5$ et $84 \div 12 = 7$.

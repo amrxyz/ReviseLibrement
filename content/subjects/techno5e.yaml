@@ -1,0 +1,15 @@
+id: techno5e
+name: Technologie 5e
+short: Techno 5e
+code: TEC5
+level: 5e
+order: 109
+color: "#6f7f8f"
+summary: Objets techniques, matériaux et programmation.
+topics:
+  - Le besoin et la fonction d'un objet
+  - Les matériaux
+  - La chaîne d'énergie
+  - La chaîne d'information
+  - Programmer avec des blocs
+  - Les réseaux informatiques

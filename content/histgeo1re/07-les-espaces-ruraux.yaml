@@ -1,0 +1,104 @@
+id: histgeo1re.les-espaces-ruraux
+subject: histgeo1re
+title: Les espaces ruraux
+abstract: Des campagnes aux fonctions multiples.
+order: 7
+part: Chapitre 7
+objectives:
+  - Décrire les recompositions des espaces ruraux.
+sections:
+  - id: la-diversite
+    title: La diversité
+    kind: notion
+    body: |
+      Environ 45 % de la population mondiale vit en milieu rural.
+  - id: la-multifonctionnalite
+    title: La multifonctionnalité
+    kind: formule
+    body: |
+      Agriculture, résidence, tourisme, industrie, protection de la nature.
+  - id: les-liens-avec-les-villes
+    title: Les liens avec les villes
+    kind: notion
+    body: |
+      Périurbanisation, mobilités quotidiennes, approvisionnement.
+  - id: en-france
+    title: En France
+    kind: notion
+    body: |
+      Certaines campagnes gagnent des habitants, d'autres en perdent ; la **PAC** européenne soutient l'agriculture.
+  - id: les-conflits-d-usage
+    title: Les conflits d'usage
+    kind: notion
+    body: |
+      Eau, implantations industrielles ou d'énergie, paysages.
+questions:
+  - id: histgeo1re.les-espaces-ruraux.q1
+    type: mcq
+    origin: redige
+    prompt: Que signifie la multifonctionnalité d'un espace rural ?
+    choices:
+      - Il remplit plusieurs fonctions
+      - Il ne produit que du blé
+      - Il est inhabité
+    answer: 0
+    explanation: Production, résidence, loisirs, environnement.
+  - id: histgeo1re.les-espaces-ruraux.q2
+    type: mcq
+    origin: redige
+    prompt: La PAC est la politique…
+    choices:
+      - des aéroports civils
+      - agricole commune de l'Union européenne
+      - de l'art contemporain
+    answer: 1
+    explanation: Depuis 1962.
+  - id: histgeo1re.les-espaces-ruraux.q3
+    type: mcq
+    origin: redige
+    prompt: La périurbanisation est…
+    choices:
+      - la disparition des villes
+      - la culture du riz
+      - l'extension de la ville sur les campagnes proches
+    answer: 2
+    explanation: Étalement urbain.
+  - id: histgeo1re.les-espaces-ruraux.q4
+    type: tf
+    origin: redige
+    prompt: Toutes les campagnes françaises perdent des habitants.
+    answer: false
+    explanation: Les situations sont contrastées.
+  - id: histgeo1re.les-espaces-ruraux.q5
+    type: mcq
+    origin: redige
+    prompt: Un désaccord sur l'utilisation de l'eau entre agriculteurs et habitants est…
+    choices:
+      - une chaîne de valeur
+      - un conflit d'usage
+      - un armistice
+    answer: 1
+    explanation: Des usages concurrents.
+exercises:
+  - id: histgeo1re.les-espaces-ruraux.ex1
+    title: Les fonctions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Champs de céréales
+            right: Production agricole
+          - left: Résidences secondaires
+            right: Fonction résidentielle et touristique
+          - left: Parc naturel
+            right: Protection de l'environnement
+          - left: Entrepôt logistique
+            right: Activité industrielle et de services
+    solution: |
+      Une même campagne peut cumuler ces fonctions.

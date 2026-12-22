@@ -1,0 +1,94 @@
+id: svt5e.les-ecosystemes
+subject: svt5e
+title: Les écosystèmes
+abstract: Un milieu et les êtres vivants qui l'habitent.
+order: 7
+part: Chapitre 7
+objectives:
+  - Définir un écosystème.
+  - Montrer l'effet des actions humaines.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Un **écosystème** réunit un milieu (**biotope** : sol, eau, lumière) et les êtres vivants qui l'habitent (**biocénose**), avec leurs relations.
+  - id: les-relations
+    title: Les relations
+    kind: notion
+    body: |
+      Manger, être mangé, coopérer (abeille et fleur), se faire concurrence.
+  - id: la-biodiversite
+    title: La biodiversité
+    kind: notion
+    body: |
+      La variété des milieux, des espèces et des individus.
+  - id: l-etre-humain
+    title: L'être humain
+    kind: notion
+    body: |
+      Il peut fragiliser (pollution, destruction d'habitats, espèces introduites) ou restaurer.
+questions:
+  - id: svt5e.les-ecosystemes.q1
+    type: mcq
+    origin: redige
+    prompt: Que désigne le biotope ?
+    choices:
+      - Les seuls animaux
+      - Une chaîne alimentaire
+      - Le milieu et ses conditions
+    answer: 2
+    explanation: La partie non vivante.
+  - id: svt5e.les-ecosystemes.q2
+    type: mcq
+    origin: redige
+    prompt: La pollinisation par les abeilles est…
+    choices:
+      - une relation utile aux deux
+      - une prédation
+      - une pollution
+    answer: 0
+    explanation: L'abeille se nourrit, la plante se reproduit.
+  - id: svt5e.les-ecosystemes.q3
+    type: tf
+    origin: redige
+    prompt: La disparition d'une espèce peut affecter d'autres espèces.
+    answer: true
+    explanation: Elles sont liées.
+  - id: svt5e.les-ecosystemes.q4
+    type: mcq
+    origin: redige
+    prompt: Une espèce introduite envahissante peut…
+    choices:
+      - ne jamais avoir d'effet
+      - créer un nouveau biotope sans risque
+      - concurrencer les espèces locales
+    answer: 2
+    explanation: Comme le frelon asiatique.
+  - id: svt5e.les-ecosystemes.q5
+    type: tf
+    origin: redige
+    prompt: La biodiversité désigne seulement le nombre d'animaux sauvages.
+    answer: false
+    explanation: Elle concerne tous les vivants et les milieux.
+exercises:
+  - id: svt5e.les-ecosystemes.ex1
+    title: Biotope ou biocénose ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Classe les éléments d'une mare.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: L'eau de la mare
+            right: Biotope
+          - left: Les grenouilles
+            right: Biocénose
+          - left: La lumière
+            right: Facteur du milieu
+    solution: |
+      Le milieu d'un côté, les vivants de l'autre.

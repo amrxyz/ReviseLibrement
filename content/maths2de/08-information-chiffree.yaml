@@ -1,0 +1,99 @@
+id: maths2de.information-chiffree
+subject: maths2de
+title: Information chiffrée
+abstract: Proportions, taux d'évolution et coefficients.
+order: 8
+part: Chapitre 8
+objectives:
+  - Calculer des évolutions successives et réciproques.
+sections:
+  - id: proportion
+    title: Proportion
+    kind: formule
+    body: |
+      $p = \dfrac{n_{partie}}{n_{total}}$ ; une proportion de proportion se **multiplie**.
+  - id: variations
+    title: Variations
+    kind: formule
+    body: |
+      **Absolue** : $V_f - V_i$. **Relative** : $t = \dfrac{V_f - V_i}{V_i}$.
+  - id: coefficient-multiplicateur
+    title: Coefficient multiplicateur
+    kind: formule
+    body: |
+      $c = 1 + t$ et $V_f = c \times V_i$.
+  - id: successives-et-reciproques
+    title: Successives et réciproques
+    kind: formule
+    body: |
+      On **multiplie** les coefficients. L'évolution réciproque a pour coefficient $\dfrac1c$.
+  - id: les-pourcentages-ne-s-ajoutent
+    title: Les pourcentages ne s'ajoutent pas
+    kind: piege
+    body: |
+      +20 % puis −20 % donne $1{,}2 \times 0{,}8 = 0{,}96$, soit −4 %.
+questions:
+  - id: maths2de.information-chiffree.q1
+    type: numeric
+    origin: redige
+    prompt: Coefficient multiplicateur d'une hausse de 15 % ?
+    answer: 1.15
+    explanation: 1 + 0,15.
+  - id: maths2de.information-chiffree.q2
+    type: numeric
+    origin: redige
+    prompt: 40 % de 30 % d'un total représente quel pourcentage ?
+    answer: 12
+    unit: "%"
+    explanation: 0,4 × 0,3.
+  - id: maths2de.information-chiffree.q3
+    type: mcq
+    origin: redige
+    prompt: Après +50 % puis −50 %, la valeur a…
+    choices:
+      - baissé de 25 %
+      - retrouvé sa valeur
+      - augmenté
+    answer: 0
+    explanation: 1,5 × 0,5 = 0,75.
+  - id: maths2de.information-chiffree.q4
+    type: mcq
+    origin: redige
+    prompt: Pour annuler une hausse de 25 %, il faut une baisse de…
+    choices:
+      - 25 %
+      - 20 %
+      - 30 %
+    answer: 1
+    explanation: 1 ÷ 1,25 = 0,8.
+  - id: maths2de.information-chiffree.q5
+    type: tf
+    origin: redige
+    prompt: Un coefficient de 0,7 correspond à une baisse de 70 %.
+    answer: false
+    explanation: C'est une baisse de 30 %.
+exercises:
+  - id: maths2de.information-chiffree.ex1
+    title: Deux hausses
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Un loyer de 500 € augmente de 4 %, puis de 5 %.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Loyer final : {{1}} €
+          Hausse globale : {{2}} %
+        blanks:
+          - answers:
+              - "546"
+          - answers:
+              - 9,2
+              - "9.2"
+              - 9,20
+    solution: |
+      $500 \times 1{,}04 \times 1{,}05 = 546$ ; $1{,}04 \times 1{,}05 = 1{,}092$.

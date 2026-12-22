@@ -1,0 +1,15 @@
+id: espagnol2de
+name: Espagnol 2de
+short: Espagnol 2de
+code: ESP2
+level: 2de
+order: 405
+color: "#c98a2b"
+summary: Le passé et le récit.
+topics:
+  - L'imparfait
+  - Prétérit et imparfait
+  - Le subjonctif présent
+  - La concordance des temps
+  - Représentation de soi et rapport à autrui
+  - Le passé dans le présent

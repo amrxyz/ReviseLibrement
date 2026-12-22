@@ -1,0 +1,74 @@
+id: emc5e.les-discriminations
+subject: emc5e
+title: Les discriminations
+abstract: Reconnaître une discrimination et savoir qu'elle est interdite par la loi.
+order: 2
+part: Chapitre 2
+objectives:
+  - Distinguer préjugé et discrimination.
+sections:
+  - id: definitions
+    title: Définitions
+    kind: notion
+    body: |
+      Un **préjugé** est une opinion toute faite sur une personne ou un groupe. Une **discrimination** est un **traitement défavorable** fondé sur un critère interdit : origine, sexe, handicap, religion, âge, apparence physique, orientation sexuelle, etc.
+  - id: la-loi
+    title: La loi
+    kind: notion
+    body: |
+      En droit français, discriminer (refuser un emploi, un logement, un service…) est un **délit**. Le **Défenseur des droits** peut être saisi gratuitement.
+  - id: reagir
+    title: Réagir
+    kind: methode
+    body: |
+      En parler à un adulte, garder des preuves, soutenir la victime.
+questions:
+  - id: emc5e.les-discriminations.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une discrimination ?
+    choices:
+      - Une simple opinion
+      - Une dispute entre amis
+      - Un traitement défavorable fondé sur un critère interdit
+    answer: 2
+    explanation: La discrimination est un acte.
+  - id: emc5e.les-discriminations.q2
+    type: tf
+    origin: redige
+    prompt: Refuser un emploi à quelqu'un à cause de son origine est légal.
+    answer: false
+    explanation: C'est un délit.
+  - id: emc5e.les-discriminations.q3
+    type: mcq
+    origin: redige
+    prompt: Qui peut-on saisir gratuitement ?
+    choices:
+      - Le Conseil constitutionnel
+      - Le Défenseur des droits
+      - La mairie uniquement
+    answer: 1
+    explanation: C'est l'une de ses missions.
+exercises:
+  - id: emc5e.les-discriminations.ex1
+    title: Préjugé ou discrimination ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Classe chaque situation.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Classe.
+        pairs:
+          - left: « Les filles sont nulles en maths »
+            right: Préjugé
+          - left: Refuser un logement à cause d'un nom
+            right: Discrimination
+          - left: « Les personnes âgées ne savent pas utiliser un ordinateur »
+            right: Préjugé
+          - left: Interdire l'entrée d'un lieu à un fauteuil roulant sans raison
+            right: Discrimination
+    solution: |
+      Les deux phrases sont des préjugés ; les deux refus sont des discriminations.

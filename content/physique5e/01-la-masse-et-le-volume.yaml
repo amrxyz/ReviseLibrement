@@ -1,0 +1,99 @@
+id: physique5e.la-masse-et-le-volume
+subject: physique5e
+title: La masse et le volume
+abstract: Deux grandeurs à mesurer.
+order: 1
+part: Chapitre 1
+objectives:
+  - Mesurer une masse et un volume.
+  - Convertir les unités.
+sections:
+  - id: la-masse
+    title: La masse
+    kind: notion
+    body: |
+      Elle se mesure avec une **balance** ; unité : le kilogramme (kg).
+  - id: le-volume
+    title: Le volume
+    kind: notion
+    body: |
+      C'est la place occupée ; unités : le mètre cube (m³) et le litre (L).
+  - id: conversions
+    title: Conversions
+    kind: formule
+    body: |
+      $1\ kg = 1000\ g$ ; $1\ L = 1\ dm^3$ ; $1\ mL = 1\ cm^3$.
+  - id: mesurer-un-solide-irregulier
+    title: Mesurer un solide irrégulier
+    kind: methode
+    body: |
+      Par **déplacement d'eau** dans une éprouvette : volume après moins volume avant.
+  - id: l-eau
+    title: L'eau
+    kind: exemple
+    body: |
+      1 L d'eau a une masse d'environ 1 kg.
+questions:
+  - id: physique5e.la-masse-et-le-volume.q1
+    type: numeric
+    origin: redige
+    prompt: Combien de grammes dans 2,5 kg ?
+    answer: 2500
+    unit: g
+    explanation: 2,5 × 1000.
+  - id: physique5e.la-masse-et-le-volume.q2
+    type: mcq
+    origin: redige
+    prompt: 1 mL correspond à…
+    choices:
+      - 1 dm³
+      - 1 m³
+      - 1 cm³
+    answer: 2
+    explanation: Et 1 L à 1 dm³.
+  - id: physique5e.la-masse-et-le-volume.q3
+    type: tf
+    origin: redige
+    prompt: Deux objets de même volume ont forcément la même masse.
+    answer: false
+    explanation: Un litre de plomb est bien plus lourd qu'un litre d'eau.
+  - id: physique5e.la-masse-et-le-volume.q4
+    type: mcq
+    origin: redige
+    prompt: Quel instrument mesure une masse ?
+    choices:
+      - Une éprouvette
+      - Une balance
+      - Un chronomètre
+    answer: 1
+    explanation: L'éprouvette mesure un volume.
+  - id: physique5e.la-masse-et-le-volume.q5
+    type: numeric
+    origin: redige
+    prompt: Masse approximative de 3 L d'eau, en kg ?
+    answer: 3
+    unit: kg
+    explanation: 1 L ≈ 1 kg.
+exercises:
+  - id: physique5e.la-masse-et-le-volume.ex1
+    title: Le caillou
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Une éprouvette contient 50 mL d'eau. Avec un caillou immergé, le niveau atteint 68 mL.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Volume du caillou : {{1}} mL
+          Soit {{2}} cm³
+        blanks:
+          - answers:
+              - "18"
+          - answers:
+              - "18"
+    solution: |
+      $68 - 50 = 18$ mL, et $1$ mL $= 1$ cm³.

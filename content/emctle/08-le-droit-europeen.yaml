@@ -1,0 +1,96 @@
+id: emctle.le-droit-europeen
+subject: emctle
+title: Le droit européen
+abstract: Des règles communes aux États membres.
+order: 8
+part: Chapitre 8
+objectives:
+  - Distinguer règlement et directive.
+sections:
+  - id: des-actes
+    title: Des actes
+    kind: formule
+    body: |
+      **Règlement** : applicable directement. **Directive** : fixe un objectif que chaque État **transpose** dans sa loi.
+  - id: qui-decide
+    title: Qui décide
+    kind: formule
+    body: |
+      La **Commission** propose ; le **Parlement européen** et le **Conseil** adoptent.
+  - id: la-primaute
+    title: La primauté
+    kind: formule
+    body: |
+      Le droit de l'Union prime sur les lois nationales contraires ; la **Cour de justice de l'UE** l'interprète.
+  - id: la-subsidiarite
+    title: La subsidiarité
+    kind: formule
+    body: |
+      L'Union agit seulement si l'action est plus efficace à son niveau.
+  - id: des-exemples
+    title: Des exemples
+    kind: notion
+    body: |
+      Protection des données, environnement, égalité femmes-hommes, services numériques.
+questions:
+  - id: emctle.le-droit-europeen.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une directive ?
+    choices:
+      - Un jugement
+      - Un objectif que les États transposent dans leur droit
+      - Un texte sans valeur
+    answer: 1
+    explanation: Ils choisissent les moyens.
+  - id: emctle.le-droit-europeen.q2
+    type: mcq
+    origin: redige
+    prompt: Le RGPD est…
+    choices:
+      - une directive non transposée
+      - une loi française de 1881
+      - un règlement, applicable directement
+    answer: 2
+    explanation: Depuis 2018.
+  - id: emctle.le-droit-europeen.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle institution propose en principe les textes ?
+    choices:
+      - La Commission européenne
+      - La Cour de justice
+      - La Banque centrale
+    answer: 0
+    explanation: Droit d'initiative.
+  - id: emctle.le-droit-europeen.q4
+    type: tf
+    origin: redige
+    prompt: La subsidiarité signifie que l'Union décide de tout.
+    answer: false
+    explanation: Elle limite son intervention.
+  - id: emctle.le-droit-europeen.q5
+    type: tf
+    origin: redige
+    prompt: Le Parlement européen est élu au suffrage universel direct.
+    answer: true
+    explanation: Depuis 1979.
+exercises:
+  - id: emctle.le-droit-europeen.ex1
+    title: Le chemin d'une directive
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - La Commission propose un texte
+          - Le Parlement européen et le Conseil l'adoptent
+          - La directive est publiée au Journal officiel de l'Union
+          - Chaque État la transpose dans son droit
+    solution: |
+      De la proposition à l'application nationale.

@@ -1,0 +1,114 @@
+id: anglais3e.les-pronoms-relatifs
+subject: anglais3e
+title: Les pronoms relatifs
+abstract: Who, which, that, whose, where.
+order: 4
+part: Chapitre 4
+objectives:
+  - Relier deux idées avec un relatif.
+sections:
+  - id: qui-est-repris
+    title: Qui est repris ?
+    kind: formule
+    body: |
+      **who** (personne), **which** (chose, animal), **that** (personne ou chose), **whose** (possession), **where** (lieu), **when** (moment).
+  - id: omettre-le-relatif
+    title: Omettre le relatif
+    kind: formule
+    body: |
+      Quand il est complément : *The book (that) I read is great.*
+  - id: sujet
+    title: Sujet
+    kind: piege
+    body: |
+      Quand il est sujet, on le garde : *The man **who** lives here…*
+  - id: whose
+    title: Whose
+    kind: notion
+    body: |
+      *The girl whose bag was stolen…* (dont le sac).
+questions:
+  - id: anglais3e.les-pronoms-relatifs.q1
+    type: mcq
+    origin: redige
+    prompt: The woman ___ lives next door is a nurse.
+    choices:
+      - who
+      - which
+      - whose
+    answer: 0
+    explanation: Personne, sujet.
+  - id: anglais3e.les-pronoms-relatifs.q2
+    type: mcq
+    origin: redige
+    prompt: The car ___ is parked there is mine.
+    choices:
+      - who
+      - which
+      - where
+    answer: 1
+    explanation: Chose.
+  - id: anglais3e.les-pronoms-relatifs.q3
+    type: mcq
+    origin: redige
+    prompt: The boy ___ father is a pilot…
+    choices:
+      - who's
+      - which
+      - whose
+    answer: 2
+    explanation: Possession.
+  - id: anglais3e.les-pronoms-relatifs.q4
+    type: mcq
+    origin: redige
+    prompt: This is the town ___ I was born.
+    choices:
+      - where
+      - which
+      - who
+    answer: 0
+    explanation: Lieu.
+  - id: anglais3e.les-pronoms-relatifs.q5
+    type: tf
+    origin: redige
+    prompt: Dans « The film I saw was long », le relatif a été omis.
+    answer: true
+    explanation: Il serait complément.
+exercises:
+  - id: anglais3e.les-pronoms-relatifs.ex1
+    title: Relier
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète avec who, which ou whose.
+        language: phrase
+        code: |
+          I have a friend {{1}} speaks Japanese.
+          The phone {{2}} I bought is new.
+          She is the artist {{3}} paintings I love.
+        blanks:
+          - answers:
+              - who
+            options:
+              - who
+              - which
+              - whose
+          - answers:
+              - which
+            options:
+              - which
+              - who
+              - whose
+          - answers:
+              - whose
+            options:
+              - who
+              - which
+              - whose
+    solution: |
+      who, which, whose.

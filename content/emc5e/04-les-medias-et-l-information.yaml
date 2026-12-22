@@ -1,0 +1,93 @@
+id: emc5e.les-medias-et-l-information
+subject: emc5e
+title: Les médias et l'information
+abstract: S'informer et vérifier.
+order: 4
+part: Chapitre 4
+objectives:
+  - Distinguer information, opinion et publicité.
+sections:
+  - id: les-medias
+    title: Les médias
+    kind: notion
+    body: |
+      Presse, radio, télévision, sites et réseaux.
+  - id: trois-choses-a-distinguer
+    title: Trois choses à distinguer
+    kind: formule
+    body: |
+      L'**information** rapporte des faits vérifiables ; l'**opinion** donne un avis ; la **publicité** cherche à vendre.
+  - id: la-liberte-de-la-presse
+    title: La liberté de la presse
+    kind: notion
+    body: |
+      La loi du **29 juillet 1881** la garantit, avec des limites : diffamation, injure, incitation à la haine.
+  - id: verifier
+    title: Vérifier
+    kind: methode
+    body: |
+      Qui parle ? Quelle date ? D'autres sources fiables le confirment-elles ? L'image est-elle sortie de son contexte ?
+questions:
+  - id: emc5e.les-medias-et-l-information.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle année pour la grande loi sur la liberté de la presse ?
+    choices:
+      - "1789"
+      - "1881"
+      - "1958"
+    answer: 1
+    explanation: Le 29 juillet.
+  - id: emc5e.les-medias-et-l-information.q2
+    type: mcq
+    origin: redige
+    prompt: « Ce film est formidable » est…
+    choices:
+      - un fait vérifiable
+      - une loi
+      - une opinion
+    answer: 2
+    explanation: Un avis personnel.
+  - id: emc5e.les-medias-et-l-information.q3
+    type: tf
+    origin: redige
+    prompt: La liberté d'expression autorise toutes les insultes.
+    answer: false
+    explanation: L'injure et la diffamation sont punies.
+  - id: emc5e.les-medias-et-l-information.q4
+    type: mcq
+    origin: redige
+    prompt: Avant de partager une nouvelle surprenante, il faut…
+    choices:
+      - la partager vite
+      - vérifier la source
+      - ajouter des détails
+    answer: 1
+    explanation: Pour ne pas propager une fausse information.
+  - id: emc5e.les-medias-et-l-information.q5
+    type: tf
+    origin: redige
+    prompt: Une photo authentique peut tromper si on change sa légende.
+    answer: true
+    explanation: Le contexte compte.
+exercises:
+  - id: emc5e.les-medias-et-l-information.ex1
+    title: Fait, opinion, publicité
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: La mairie a voté le budget lundi
+            right: Fait
+          - left: Je trouve ce budget injuste
+            right: Opinion
+          - left: Achetez notre montre, la meilleure !
+            right: Publicité
+    solution: |
+      On identifie d'abord l'intention de celui qui parle.

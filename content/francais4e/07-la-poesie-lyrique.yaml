@@ -1,0 +1,99 @@
+id: francais4e.la-poesie-lyrique
+subject: francais4e
+title: La poésie lyrique
+abstract: Dire les sentiments, et surtout l'amour.
+order: 7
+part: Chapitre 7
+objectives:
+  - Repérer les marques du lyrisme.
+sections:
+  - id: le-lyrisme
+    title: Le lyrisme
+    kind: notion
+    body: |
+      Le poète exprime ses **émotions** : amour, joie, regret, mélancolie. Le mot vient de la **lyre** qui accompagnait les chants.
+  - id: les-marques
+    title: Les marques
+    kind: methode
+    body: |
+      Première personne, apostrophes (*ô…*), exclamations, lexique des sentiments, images, musique des vers.
+  - id: des-poemes
+    title: Des poèmes
+    kind: exemple
+    body: |
+      **Louise Labé**, *Je vis, je meurs* (1555) ; **Ronsard**, *Mignonne, allons voir si la rose* ; **Lamartine**, *Le Lac* (1820) ; **Hugo**, *Demain, dès l'aube* (*Les Contemplations*, 1856).
+  - id: des-figures
+    title: Des figures
+    kind: formule
+    body: |
+      **Antithèse**, **métaphore**, **anaphore**, **hyperbole**.
+questions:
+  - id: francais4e.la-poesie-lyrique.q1
+    type: mcq
+    origin: redige
+    prompt: D'où vient le mot « lyrique » ?
+    choices:
+      - De la lyre, un instrument
+      - D'un fleuve
+      - D'un roi
+    answer: 0
+    explanation: La poésie était chantée.
+  - id: francais4e.la-poesie-lyrique.q2
+    type: mcq
+    origin: redige
+    prompt: « Je vis, je meurs ; je me brûle et me noie » repose sur des…
+    choices:
+      - didascalies
+      - antithèses
+      - rimes plates seulement
+    answer: 1
+    explanation: Louise Labé oppose des états contraires.
+  - id: francais4e.la-poesie-lyrique.q3
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Le Lac » ?
+    choices:
+      - Ronsard
+      - Molière
+      - Lamartine
+    answer: 2
+    explanation: Poème romantique.
+  - id: francais4e.la-poesie-lyrique.q4
+    type: tf
+    origin: redige
+    prompt: La poésie lyrique exclut la première personne.
+    answer: false
+    explanation: Elle l'emploie très souvent.
+  - id: francais4e.la-poesie-lyrique.q5
+    type: mcq
+    origin: redige
+    prompt: « Ô temps, suspends ton vol » est…
+    choices:
+      - une didascalie
+      - une apostrophe
+      - une litote
+    answer: 1
+    explanation: Le poète s'adresse au temps.
+exercises:
+  - id: francais4e.la-poesie-lyrique.ex1
+    title: Poètes et poèmes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Louise Labé
+            right: Je vis, je meurs
+          - left: Ronsard
+            right: Mignonne, allons voir si la rose
+          - left: Lamartine
+            right: Le Lac
+          - left: Victor Hugo
+            right: Demain, dès l'aube
+    solution: |
+      Quatre grands textes lyriques.

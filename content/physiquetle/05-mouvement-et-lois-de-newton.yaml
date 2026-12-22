@@ -1,0 +1,99 @@
+id: physiquetle.mouvement-et-lois-de-newton
+subject: physiquetle
+title: Mouvement et lois de Newton
+abstract: Décrire et prévoir un mouvement.
+order: 5
+part: Chapitre 5
+objectives:
+  - Appliquer la deuxième loi de Newton.
+sections:
+  - id: vitesse-et-acceleration
+    title: Vitesse et accélération
+    kind: formule
+    body: |
+      $\vec{v} = \dfrac{d\vec{OM}}{dt}$ et $\vec{a} = \dfrac{d\vec{v}}{dt}$.
+  - id: mouvement-circulaire
+    title: Mouvement circulaire
+    kind: formule
+    body: |
+      Repère de Frenet : $a_n = \dfrac{v^2}{R}$, $a_t = \dfrac{dv}{dt}$.
+  - id: les-trois-lois
+    title: Les trois lois
+    kind: formule
+    body: |
+      Inertie ; $\sum \vec{F} = m\vec{a}$ dans un référentiel **galiléen** ; actions réciproques.
+  - id: la-demarche
+    title: La démarche
+    kind: methode
+    body: |
+      Système, référentiel, bilan des forces, projection sur les axes.
+  - id: kepler
+    title: Kepler
+    kind: notion
+    body: |
+      Ellipses, loi des aires, $\dfrac{T^2}{a^3}$ constant.
+questions:
+  - id: physiquetle.mouvement-et-lois-de-newton.q1
+    type: numeric
+    origin: redige
+    prompt: "Masse 3 kg soumise à 12 N : accélération en m/s² ?"
+    answer: 4
+    unit: m/s²
+    explanation: F ÷ m.
+  - id: physiquetle.mouvement-et-lois-de-newton.q2
+    type: mcq
+    origin: redige
+    prompt: En mouvement circulaire uniforme, l'accélération est…
+    choices:
+      - tangente à la trajectoire
+      - dirigée vers le centre
+      - nulle
+    answer: 1
+    explanation: Centripète.
+  - id: physiquetle.mouvement-et-lois-de-newton.q3
+    type: numeric
+    origin: redige
+    prompt: "v = 10 m/s sur un cercle de rayon 20 m : accélération, en m/s² ?"
+    answer: 5
+    unit: m/s²
+    explanation: v² ÷ R.
+  - id: physiquetle.mouvement-et-lois-de-newton.q4
+    type: tf
+    origin: redige
+    prompt: La deuxième loi de Newton s'applique dans un référentiel galiléen.
+    answer: true
+    explanation: Condition d'application.
+  - id: physiquetle.mouvement-et-lois-de-newton.q5
+    type: mcq
+    origin: redige
+    prompt: D'après la troisième loi de Kepler, T²/a³ est…
+    choices:
+      - nul
+      - le même pour les satellites d'un même astre
+      - égal à la masse du satellite
+    answer: 1
+    explanation: Il dépend de l'astre central.
+exercises:
+  - id: physiquetle.mouvement-et-lois-de-newton.ex1
+    title: La voiture
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Une voiture passe de 0 à 27 m/s en 9 s, en ligne droite, masse 1 200 kg.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Accélération : {{1}} m/s²
+          Somme des forces : {{2}} N
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "3600"
+              - 3 600
+    solution: |
+      $a = 27/9$ et $F = ma$.

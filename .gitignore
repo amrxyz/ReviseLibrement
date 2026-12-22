@@ -1,0 +1,11 @@
+node_modules/
+dist/
+/data/
+/sources/
+.env
+*.log
+.DS_Store
+server/src/generated/
+.wrangler/
+.dev.vars
+web/dist-pages/

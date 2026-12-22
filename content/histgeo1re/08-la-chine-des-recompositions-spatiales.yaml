@@ -1,0 +1,104 @@
+id: histgeo1re.la-chine-des-recompositions-spatiales
+subject: histgeo1re
+title: "La Chine : des recompositions spatiales"
+abstract: Un pays transformé par l'ouverture et la métropolisation.
+order: 8
+part: Chapitre 8
+objectives:
+  - Décrire les contrastes du territoire chinois.
+sections:
+  - id: l-ouverture
+    title: L'ouverture
+    kind: notion
+    body: |
+      Réformes à partir de **1978** (Deng Xiaoping) ; zones économiques spéciales comme **Shenzhen**.
+  - id: le-littoral
+    title: Le littoral
+    kind: notion
+    body: |
+      Le plus riche et le plus intégré : **Shanghai**, delta de la rivière des Perles.
+  - id: l-interieur
+    title: L'intérieur
+    kind: notion
+    body: |
+      Moins développé ; politiques de rééquilibrage, grands barrages (Trois-Gorges), trains à grande vitesse.
+  - id: la-population
+    title: La population
+    kind: notion
+    body: |
+      Plus de 1,4 milliard d'habitants ; urbanisation rapide, **mingong** (travailleurs migrants venus des campagnes) ; vieillissement.
+  - id: le-rayonnement
+    title: Le rayonnement
+    kind: notion
+    body: |
+      **Nouvelles routes de la soie** (depuis 2013).
+questions:
+  - id: histgeo1re.la-chine-des-recompositions-spatiales.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle ville fut l'une des premières zones économiques spéciales ?
+    choices:
+      - Lhassa
+      - Shenzhen
+      - Harbin
+    answer: 1
+    explanation: Près de Hong Kong.
+  - id: histgeo1re.la-chine-des-recompositions-spatiales.q2
+    type: mcq
+    origin: redige
+    prompt: Qui sont les mingong ?
+    choices:
+      - Des fonctionnaires de Pékin
+      - Des touristes
+      - Des travailleurs migrants venus des campagnes
+    answer: 2
+    explanation: Ils travaillent en ville.
+  - id: histgeo1re.la-chine-des-recompositions-spatiales.q3
+    type: mcq
+    origin: redige
+    prompt: La partie la plus riche de la Chine est…
+    choices:
+      - le littoral est
+      - l'ouest montagneux
+      - le désert de Gobi
+    answer: 0
+    explanation: Ouvert au commerce maritime.
+  - id: histgeo1re.la-chine-des-recompositions-spatiales.q4
+    type: tf
+    origin: redige
+    prompt: La population chinoise vieillit.
+    answer: true
+    explanation: Faible fécondité.
+  - id: histgeo1re.la-chine-des-recompositions-spatiales.q5
+    type: mcq
+    origin: redige
+    prompt: Les « nouvelles routes de la soie » désignent…
+    choices:
+      - une collection de vêtements
+      - un traité de 1919
+      - un vaste programme d'infrastructures et d'échanges
+    answer: 2
+    explanation: Lancé en 2013.
+exercises:
+  - id: histgeo1re.la-chine-des-recompositions-spatiales.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: "1978"
+            right: Début des réformes
+          - left: Shanghai
+            right: Grande métropole littorale
+          - left: Trois-Gorges
+            right: Barrage sur le Yangzi
+          - left: Mingong
+            right: Migrants de l'intérieur
+    solution: |
+      Les clés du territoire chinois.

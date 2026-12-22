@@ -1,0 +1,93 @@
+id: physique3e.l-univers
+subject: physique3e
+title: L'Univers
+abstract: Échelles, galaxies et histoire.
+order: 7
+part: Chapitre 7
+objectives:
+  - Situer les objets de l'Univers.
+sections:
+  - id: la-structure
+    title: La structure
+    kind: notion
+    body: |
+      Système solaire, **Voie lactée**, milliards d'autres galaxies.
+  - id: l-annee-lumiere
+    title: L'année-lumière
+    kind: formule
+    body: |
+      Distance parcourue par la lumière en un an : environ $9{,}46 \times 10^{15}$ m.
+  - id: le-big-bang
+    title: Le Big Bang
+    kind: notion
+    body: |
+      L'Univers est en **expansion** ; son âge est estimé à environ **13,8 milliards d'années**.
+  - id: les-elements
+    title: Les éléments
+    kind: notion
+    body: |
+      Les atomes plus lourds que l'hydrogène et l'hélium se sont formés surtout dans les **étoiles**.
+  - id: le-soleil
+    title: Le Soleil
+    kind: notion
+    body: |
+      Une étoile d'environ 4,6 milliards d'années.
+questions:
+  - id: physique3e.l-univers.q1
+    type: numeric
+    origin: redige
+    prompt: Âge de l'Univers, en milliards d'années ?
+    answer: 13.8
+    explanation: Environ.
+  - id: physique3e.l-univers.q2
+    type: mcq
+    origin: redige
+    prompt: Une année-lumière est…
+    choices:
+      - une durée
+      - une distance
+      - une luminosité
+    answer: 1
+    explanation: Environ 9 460 milliards de km.
+  - id: physique3e.l-univers.q3
+    type: tf
+    origin: redige
+    prompt: L'Univers est en expansion.
+    answer: true
+    explanation: Les galaxies lointaines s'éloignent.
+  - id: physique3e.l-univers.q4
+    type: mcq
+    origin: redige
+    prompt: Où se sont formés le carbone et l'oxygène ?
+    choices:
+      - Dans les étoiles
+      - Dans les océans
+      - Dans la Lune
+    answer: 0
+    explanation: Par réactions nucléaires.
+  - id: physique3e.l-univers.q5
+    type: tf
+    origin: redige
+    prompt: Le Soleil est plus vieux que l'Univers.
+    answer: false
+    explanation: Il est bien plus jeune.
+exercises:
+  - id: physique3e.l-univers.ex1
+    title: La lumière d'une étoile
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Une étoile est à 40 années-lumière.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          La lumière reçue aujourd'hui est partie il y a {{1}} ans.
+        blanks:
+          - answers:
+              - "40"
+    solution: |
+      Par définition, la lumière parcourt 40 années-lumière en 40 ans.

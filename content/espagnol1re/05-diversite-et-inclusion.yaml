@@ -1,0 +1,119 @@
+id: espagnol1re.diversite-et-inclusion
+subject: espagnol1re
+title: Diversité et inclusion
+abstract: Reconnaître les différences et faire une place à chacun.
+order: 5
+part: Chapitre 5
+objectives:
+  - Débattre en espagnol d'égalité et d'inclusion.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Peuples autochtones, égalité femmes-hommes, handicap, migrations.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *la igualdad, la diversidad, integrar, excluir, los pueblos indígenas, la discriminación, el respeto*.
+  - id: exprimer-un-avis
+    title: Exprimer un avis
+    kind: formule
+    body: |
+      *En mi opinión… / Creo que + indicatif / No creo que + subjonctif.*
+  - id: reclamer
+    title: Réclamer
+    kind: formule
+    body: |
+      *Es necesario que + subjonctif* ; *hay que + infinitif*.
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      En Espagne et en Amérique latine, plusieurs langues coexistent (quechua, guarani, catalan, basque…).
+questions:
+  - id: espagnol1re.diversite-et-inclusion.q1
+    type: mcq
+    origin: redige
+    prompt: "« L'égalité » :"
+    choices:
+      - la libertad
+      - la igualdad
+      - la equivocación
+    answer: 1
+    explanation: "Equivocación : erreur."
+  - id: espagnol1re.diversite-et-inclusion.q2
+    type: mcq
+    origin: redige
+    prompt: No creo que ___ suficiente. (ser)
+    choices:
+      - es
+      - era
+      - sea
+    answer: 2
+    explanation: "Négation de l'opinion : subjonctif."
+  - id: espagnol1re.diversite-et-inclusion.q3
+    type: mcq
+    origin: redige
+    prompt: Creo que ___ razón. (tú, tener)
+    choices:
+      - tienes
+      - tengas
+      - tuvieras
+    answer: 0
+    explanation: "Opinion affirmée : indicatif."
+  - id: espagnol1re.diversite-et-inclusion.q4
+    type: tf
+    origin: redige
+    prompt: « Hay que » est suivi de l'infinitif.
+    answer: true
+    explanation: Obligation impersonnelle.
+  - id: espagnol1re.diversite-et-inclusion.q5
+    type: mcq
+    origin: redige
+    prompt: ¿Qué lengua indígena es cooficial en Paraguay?
+    choices:
+      - El catalán
+      - El vasco
+      - El guaraní
+    answer: 2
+    explanation: Avec le castillan.
+exercises:
+  - id: espagnol1re.diversite-et-inclusion.ex1
+    title: Donner son avis
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Hay que {{1}} las diferencias.
+          Es necesario que todos {{2}}.
+          No creo que {{3}} con hablar.
+        blanks:
+          - answers:
+              - respetar
+            options:
+              - respetar
+              - respete
+              - respeta
+          - answers:
+              - participen
+            options:
+              - participen
+              - participan
+              - participar
+          - answers:
+              - baste
+            options:
+              - baste
+              - basta
+              - bastará
+    solution: |
+      respetar, participen, baste.

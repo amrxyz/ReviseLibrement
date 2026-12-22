@@ -1,0 +1,97 @@
+id: nsi1re.le-web-et-les-interactions
+subject: nsi1re
+title: Le Web et les interactions
+abstract: HTTP, formulaires et JavaScript.
+order: 5
+part: Chapitre 5
+objectives:
+  - Distinguer client et serveur, GET et POST.
+sections:
+  - id: client-et-serveur
+    title: Client et serveur
+    kind: formule
+    body: |
+      Le **navigateur** envoie une requête **HTTP** ; le serveur renvoie une réponse.
+  - id: get-et-post
+    title: GET et POST
+    kind: formule
+    body: |
+      **GET** place les paramètres dans l'URL ; **POST** dans le corps de la requête.
+  - id: les-evenements
+    title: Les événements
+    kind: formule
+    body: |
+      Un clic ou une saisie déclenche une fonction **JavaScript** exécutée par le client.
+  - id: https
+    title: HTTPS
+    kind: notion
+    body: |
+      La communication est chiffrée.
+  - id: securite
+    title: Sécurité
+    kind: piege
+    body: |
+      Ne jamais faire confiance à une vérification faite seulement côté client.
+questions:
+  - id: nsi1re.le-web-et-les-interactions.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle méthode fait apparaître les paramètres dans l'URL ?
+    choices:
+      - POST
+      - GET
+      - DOM
+    answer: 1
+    explanation: Après le point d'interrogation.
+  - id: nsi1re.le-web-et-les-interactions.q2
+    type: mcq
+    origin: redige
+    prompt: Où s'exécute le JavaScript d'une page ?
+    choices:
+      - Dans le DNS
+      - Dans le câble
+      - Sur le client
+    answer: 2
+    explanation: Dans le navigateur.
+  - id: nsi1re.le-web-et-les-interactions.q3
+    type: mcq
+    origin: redige
+    prompt: Le code de réponse 404 signifie…
+    choices:
+      - ressource non trouvée
+      - succès
+      - accès chiffré
+    answer: 0
+    explanation: "200 : succès."
+  - id: nsi1re.le-web-et-les-interactions.q4
+    type: tf
+    origin: redige
+    prompt: Un mot de passe devrait être envoyé par GET.
+    answer: false
+    explanation: Il apparaîtrait dans l'URL.
+  - id: nsi1re.le-web-et-les-interactions.q5
+    type: tf
+    origin: redige
+    prompt: HTTPS chiffre les échanges entre client et serveur.
+    answer: true
+    explanation: Grâce à TLS.
+exercises:
+  - id: nsi1re.le-web-et-les-interactions.ex1
+    title: Une requête
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - L'utilisateur valide un formulaire
+          - Le navigateur envoie la requête HTTP
+          - Le serveur la traite
+          - Le serveur renvoie une réponse
+          - Le navigateur affiche la page
+    solution: |
+      Le cycle requête-réponse.

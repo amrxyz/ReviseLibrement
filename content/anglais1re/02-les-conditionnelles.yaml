@@ -1,0 +1,98 @@
+id: anglais1re.les-conditionnelles
+subject: anglais1re
+title: Les conditionnelles
+abstract: If + présent, prétérit ou pluperfect.
+order: 2
+part: Chapitre 2
+objectives:
+  - Employer les trois types de conditionnelles.
+sections:
+  - id: type-1-possible
+    title: "Type 1 : possible"
+    kind: formule
+    body: |
+      *If* + présent, **will** + base : *If it rains, I will stay.*
+  - id: type-2-irreel-du-present
+    title: "Type 2 : irréel du présent"
+    kind: formule
+    body: |
+      *If* + prétérit, **would** + base : *If I had time, I would help.*
+  - id: type-3-irreel-du-passe
+    title: "Type 3 : irréel du passé"
+    kind: formule
+    body: |
+      *If* + pluperfect, **would have** + participe : *If you had called, I would have come.*
+  - id: pas-de-will-apres-if
+    title: Pas de will après if
+    kind: piege
+    body: |
+      *If it will rain* est incorrect dans ce sens.
+questions:
+  - id: anglais1re.les-conditionnelles.q1
+    type: mcq
+    origin: redige
+    prompt: If I ___ rich, I would travel.
+    choices:
+      - were
+      - am
+      - will be
+    answer: 0
+    explanation: Type 2 ; « were » est courant à toutes les personnes.
+  - id: anglais1re.les-conditionnelles.q2
+    type: mcq
+    origin: redige
+    prompt: If she studies, she ___.
+    choices:
+      - would pass
+      - will pass
+      - passed
+    answer: 1
+    explanation: Type 1.
+  - id: anglais1re.les-conditionnelles.q3
+    type: mcq
+    origin: redige
+    prompt: If they had left earlier, they ___ the train.
+    choices:
+      - will catch
+      - would catch
+      - would have caught
+    answer: 2
+    explanation: Type 3.
+exercises:
+  - id: anglais1re.les-conditionnelles.ex1
+    title: Les trois types
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          If you heat ice, it {{1}} melt.
+          If I {{2}} the answer, I would tell you.
+          If he had been careful, he would {{3}} avoided the accident.
+        blanks:
+          - answers:
+              - will
+            options:
+              - will
+              - would
+              - had
+          - answers:
+              - knew
+            options:
+              - knew
+              - know
+              - will know
+          - answers:
+              - have
+            options:
+              - have
+              - has
+              - had
+    solution: |
+      will melt ; knew ; would have avoided.

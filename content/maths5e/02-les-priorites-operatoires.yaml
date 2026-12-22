@@ -1,0 +1,94 @@
+id: maths5e.les-priorites-operatoires
+subject: maths5e
+title: Les priorités opératoires
+abstract: Calculer dans le bon ordre.
+order: 2
+part: Chapitre 2
+objectives:
+  - Respecter les priorités dans une suite de calculs.
+sections:
+  - id: l-ordre
+    title: L'ordre
+    kind: formule
+    body: |
+      1. Les **parenthèses** (les plus intérieures d'abord).
+      2. Les **multiplications** et les **divisions**.
+      3. Les **additions** et les **soustractions**.
+
+      À priorité égale, on calcule **de gauche à droite**.
+  - id: exemple
+    title: Exemple
+    kind: exemple
+    body: |
+      $$20 - 3 \times (2 + 4) = 20 - 3 \times 6 = 20 - 18 = 2$$
+  - id: traduire-une-phrase
+    title: Traduire une phrase
+    kind: methode
+    body: |
+      « La somme de 5 et du produit de 3 par 4 » s'écrit $5 + 3 \times 4$.
+  - id: de-gauche-a-droite
+    title: De gauche à droite
+    kind: piege
+    body: |
+      $10 - 4 + 2 = 8$, et non 4.
+questions:
+  - id: maths5e.les-priorites-operatoires.q1
+    type: numeric
+    origin: redige
+    prompt: Calcule 7 + 3 × 5.
+    answer: 22
+    explanation: La multiplication d'abord.
+  - id: maths5e.les-priorites-operatoires.q2
+    type: numeric
+    origin: redige
+    prompt: Calcule (7 + 3) × 5.
+    answer: 50
+    explanation: La parenthèse d'abord.
+  - id: maths5e.les-priorites-operatoires.q3
+    type: numeric
+    origin: redige
+    prompt: Calcule 24 ÷ 4 × 2.
+    answer: 12
+    explanation: "De gauche à droite : 6 × 2."
+  - id: maths5e.les-priorites-operatoires.q4
+    type: tf
+    origin: redige
+    prompt: 10 − 4 + 2 vaut 4.
+    answer: false
+    explanation: Il vaut 8.
+  - id: maths5e.les-priorites-operatoires.q5
+    type: mcq
+    origin: redige
+    prompt: « Le produit de la somme de 2 et 3 par 4 » s'écrit…
+    choices:
+      - 2 + 3 × 4
+      - 2 × 3 + 4
+      - (2 + 3) × 4
+    answer: 2
+    explanation: La somme doit être entre parenthèses.
+exercises:
+  - id: maths5e.les-priorites-operatoires.ex1
+    title: Calcul en étapes
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: On calcule 5 + 2 × (9 − 4).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Parenthèse : {{1}}
+          Produit : {{2}}
+          Résultat : {{3}}
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "10"
+          - answers:
+              - "15"
+    solution: |
+      $9 - 4 = 5$, puis $2 \times 5 = 10$, puis $5 + 10 = 15$.

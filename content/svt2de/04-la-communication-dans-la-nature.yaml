@@ -1,0 +1,100 @@
+id: svt2de.la-communication-dans-la-nature
+subject: svt2de
+title: La communication dans la nature
+abstract: Signaux et comportements entre êtres vivants.
+order: 4
+part: Chapitre 4
+objectives:
+  - Décrire un signal, son émetteur et son récepteur.
+sections:
+  - id: la-communication
+    title: La communication
+    kind: formule
+    body: |
+      Un **émetteur** produit un **signal** qui modifie le comportement d'un **récepteur**.
+  - id: les-canaux
+    title: Les canaux
+    kind: formule
+    body: |
+      Visuel, sonore, **chimique** (phéromones), tactile.
+  - id: les-fonctions
+    title: Les fonctions
+    kind: notion
+    body: |
+      Reproduction, défense, coopération, territoire.
+  - id: intraspecifique-ou-non
+    title: Intraspécifique ou non
+    kind: notion
+    body: |
+      Au sein d'une espèce, ou entre espèces (fleur et pollinisateur).
+  - id: l-evolution
+    title: L'évolution
+    kind: notion
+    body: |
+      Les signaux sont soumis à la sélection ; certains trompent (mimétisme).
+questions:
+  - id: svt2de.la-communication-dans-la-nature.q1
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on les signaux chimiques entre individus d'une même espèce ?
+    choices:
+      - Des enzymes
+      - Des allèles
+      - Des phéromones
+    answer: 2
+    explanation: Comme chez les fourmis.
+  - id: svt2de.la-communication-dans-la-nature.q2
+    type: mcq
+    origin: redige
+    prompt: La couleur d'une fleur qui attire une abeille est une communication…
+    choices:
+      - entre espèces
+      - au sein d'une espèce
+      - sans récepteur
+    answer: 0
+    explanation: Plante et insecte.
+  - id: svt2de.la-communication-dans-la-nature.q3
+    type: mcq
+    origin: redige
+    prompt: Le chant d'un oiseau sert souvent à…
+    choices:
+      - faire la photosynthèse
+      - défendre un territoire ou attirer un partenaire
+      - digérer
+    answer: 1
+    explanation: Signal sonore.
+  - id: svt2de.la-communication-dans-la-nature.q4
+    type: tf
+    origin: redige
+    prompt: Une espèce inoffensive peut imiter les couleurs d'une espèce dangereuse.
+    answer: true
+    explanation: C'est du mimétisme.
+  - id: svt2de.la-communication-dans-la-nature.q5
+    type: tf
+    origin: redige
+    prompt: La communication suppose toujours une parole.
+    answer: false
+    explanation: De nombreux canaux existent.
+exercises:
+  - id: svt2de.la-communication-dans-la-nature.ex1
+    title: Les canaux
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Piste de fourmis
+            right: Chimique
+          - left: Brame du cerf
+            right: Sonore
+          - left: Parade du paon
+            right: Visuel
+          - left: Épouillage chez les singes
+            right: Tactile
+    solution: |
+      Chaque milieu favorise certains canaux.

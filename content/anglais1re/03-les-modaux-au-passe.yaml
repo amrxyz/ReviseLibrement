@@ -1,0 +1,119 @@
+id: anglais1re.les-modaux-au-passe
+subject: anglais1re
+title: Les modaux au passé
+abstract: Déduire et regretter.
+order: 3
+part: Chapitre 3
+objectives:
+  - Utiliser modal + have + participe passé.
+sections:
+  - id: la-deduction
+    title: La déduction
+    kind: formule
+    body: |
+      **must have + V-ed** (sûrement), **may / might have** (peut-être), **can't have** (sûrement pas).
+  - id: le-reproche-et-le-regret
+    title: Le reproche et le regret
+    kind: formule
+    body: |
+      **should have** (tu aurais dû) ; **shouldn't have** (tu n'aurais pas dû).
+  - id: la-possibilite-non-realisee
+    title: La possibilité non réalisée
+    kind: formule
+    body: |
+      **could have** : *I could have won.*
+  - id: l-inutile
+    title: L'inutile
+    kind: formule
+    body: |
+      **needn't have** : on l'a fait, mais ce n'était pas nécessaire.
+  - id: a-l-oral
+    title: À l'oral
+    kind: piege
+    body: |
+      On entend souvent « should've » ; on n'écrit jamais « should of ».
+questions:
+  - id: anglais1re.les-modaux-au-passe.q1
+    type: mcq
+    origin: redige
+    prompt: I failed. I ___ harder.
+    choices:
+      - should have worked
+      - must have worked
+      - can't have worked
+    answer: 0
+    explanation: Regret.
+  - id: anglais1re.les-modaux-au-passe.q2
+    type: mcq
+    origin: redige
+    prompt: "The lights are off: they ___ left."
+    choices:
+      - should
+      - must have
+      - can't to
+    answer: 1
+    explanation: Déduction.
+  - id: anglais1re.les-modaux-au-passe.q3
+    type: mcq
+    origin: redige
+    prompt: "He ___ done it: he was abroad."
+    choices:
+      - must have
+      - should have
+      - can't have
+    answer: 2
+    explanation: Impossible.
+  - id: anglais1re.les-modaux-au-passe.q4
+    type: tf
+    origin: redige
+    prompt: « You should of called » est correct.
+    answer: false
+    explanation: « You should have called ».
+  - id: anglais1re.les-modaux-au-passe.q5
+    type: mcq
+    origin: redige
+    prompt: "« J'aurais pu venir » :"
+    choices:
+      - I can have come.
+      - I could have come.
+      - I could came.
+    answer: 1
+    explanation: could have + participe.
+exercises:
+  - id: anglais1re.les-modaux-au-passe.ex1
+    title: Regrets et déductions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          You {{1}} at him: it was rude.
+          She isn't here yet. She {{2}} the bus.
+          There was plenty of food: you {{3}} more.
+        blanks:
+          - answers:
+              - shouldn't have shouted
+            options:
+              - shouldn't have shouted
+              - mustn't shout
+              - can't have shouted
+          - answers:
+              - might have missed
+            options:
+              - might have missed
+              - should miss
+              - might missed
+          - answers:
+              - needn't have bought
+            options:
+              - needn't have bought
+              - mustn't have bought
+              - didn't need buy
+    solution: |
+      shouldn't have shouted, might have missed, needn't have bought.

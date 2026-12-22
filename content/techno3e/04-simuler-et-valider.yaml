@@ -1,0 +1,98 @@
+id: techno3e.simuler-et-valider
+subject: techno3e
+title: Simuler et valider
+abstract: Essayer virtuellement avant de construire.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer l'intérêt et les limites d'une simulation.
+sections:
+  - id: la-simulation
+    title: La simulation
+    kind: notion
+    body: |
+      Un **modèle** numérique reproduit le comportement d'un objet ou d'un système.
+  - id: ses-avantages
+    title: Ses avantages
+    kind: notion
+    body: |
+      Moins coûteuse, plus rapide, sans danger ; on peut changer les paramètres.
+  - id: ses-limites
+    title: Ses limites
+    kind: piege
+    body: |
+      Un modèle **simplifie** la réalité : il faut le comparer à des essais réels.
+  - id: protocole-de-test
+    title: Protocole de test
+    kind: formule
+    body: |
+      Conditions, mesures, **écart** entre attendu, simulé et mesuré.
+  - id: conclure
+    title: Conclure
+    kind: methode
+    body: |
+      La solution est validée si les critères sont respectés.
+questions:
+  - id: techno3e.simuler-et-valider.q1
+    type: mcq
+    origin: redige
+    prompt: Une simulation permet…
+    choices:
+      - de tester sans fabriquer
+      - de supprimer les lois physiques
+      - d'éviter tout essai réel pour toujours
+    answer: 0
+    explanation: Elle prépare les essais.
+  - id: techno3e.simuler-et-valider.q2
+    type: tf
+    origin: redige
+    prompt: Une simulation est toujours exacte.
+    answer: false
+    explanation: Elle dépend du modèle.
+  - id: techno3e.simuler-et-valider.q3
+    type: numeric
+    origin: redige
+    prompt: "Valeur attendue 50, valeur mesurée 47 : écart ?"
+    answer: 3
+    explanation: 50 − 47.
+  - id: techno3e.simuler-et-valider.q4
+    type: mcq
+    origin: redige
+    prompt: Valider une solution, c'est vérifier…
+    choices:
+      - qu'elle respecte les critères
+      - qu'elle est jolie seulement
+      - qu'elle coûte cher
+    answer: 0
+    explanation: Le cahier des charges.
+  - id: techno3e.simuler-et-valider.q5
+    type: mcq
+    origin: redige
+    prompt: Quel avantage a la simulation d'un pont ?
+    choices:
+      - Traverser vraiment le pont
+      - Tester des charges sans danger
+      - Peindre le métal
+    answer: 1
+    explanation: On peut aller jusqu'à la rupture virtuelle.
+exercises:
+  - id: techno3e.simuler-et-valider.ex1
+    title: Comparer
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Valeur attendue
+            right: Fixée par le cahier des charges
+          - left: Valeur simulée
+            right: Calculée par le modèle
+          - left: Valeur mesurée
+            right: Obtenue sur le prototype
+    solution: |
+      Comparer les trois révèle les écarts.

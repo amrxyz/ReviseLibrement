@@ -1,0 +1,100 @@
+id: emc3e.la-vie-democratique
+subject: emc3e
+title: La vie démocratique
+abstract: Élections, partis, médias et participation.
+order: 3
+part: Chapitre 3
+objectives:
+  - Décrire les élections en France.
+sections:
+  - id: les-elections
+    title: Les élections
+    kind: notion
+    body: |
+      **Présidentielle** et **législatives** ; municipales, départementales, régionales, européennes.
+  - id: le-suffrage
+    title: Le suffrage
+    kind: formule
+    body: |
+      Il est **universel**, **égal** et **secret** (Constitution, article 3). Direct ou indirect (les sénateurs sont élus au suffrage **indirect**).
+  - id: le-referendum
+    title: Le référendum
+    kind: notion
+    body: |
+      Les électeurs répondent directement par oui ou non.
+  - id: le-pluralisme
+    title: Le pluralisme
+    kind: notion
+    body: |
+      Plusieurs partis, des médias libres, des contre-pouvoirs.
+  - id: l-abstention
+    title: L'abstention
+    kind: piege
+    body: |
+      Ne pas voter affaiblit la représentativité.
+questions:
+  - id: emc3e.la-vie-democratique.q1
+    type: mcq
+    origin: redige
+    prompt: Comment les sénateurs sont-ils élus ?
+    choices:
+      - Au suffrage universel direct
+      - Au suffrage indirect
+      - Par tirage au sort
+    answer: 1
+    explanation: Par de grands électeurs.
+  - id: emc3e.la-vie-democratique.q2
+    type: mcq
+    origin: redige
+    prompt: Une consultation où les électeurs répondent oui ou non est…
+    choices:
+      - un sondage
+      - une primaire
+      - un référendum
+    answer: 2
+    explanation: Démocratie directe.
+  - id: emc3e.la-vie-democratique.q3
+    type: tf
+    origin: redige
+    prompt: Le vote est secret en France.
+    answer: true
+    explanation: Isoloir et urne.
+  - id: emc3e.la-vie-democratique.q4
+    type: mcq
+    origin: redige
+    prompt: Qui élit les conseillers municipaux ?
+    choices:
+      - Le préfet
+      - Les électeurs de la commune
+      - Le président
+    answer: 1
+    explanation: Puis le conseil élit le maire.
+  - id: emc3e.la-vie-democratique.q5
+    type: numeric
+    origin: redige
+    prompt: À quel âge obtient-on le droit de vote ?
+    answer: 18
+    explanation: Depuis 1974.
+exercises:
+  - id: emc3e.la-vie-democratique.ex1
+    title: Les élections
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Municipales
+            right: Conseil municipal
+          - left: Législatives
+            right: Députés
+          - left: Présidentielle
+            right: Chef de l'État
+          - left: Européennes
+            right: Députés au Parlement européen
+    solution: |
+      Chaque scrutin désigne des représentants différents.

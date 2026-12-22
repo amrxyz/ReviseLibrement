@@ -1,0 +1,101 @@
+id: histgeotle.la-seconde-guerre-mondiale
+subject: histgeotle
+title: La Seconde Guerre mondiale
+abstract: Une guerre mondiale et d'anéantissement (1939-1945).
+order: 2
+part: Chapitre 2
+objectives:
+  - Caractériser la violence de guerre et le génocide.
+sections:
+  - id: les-phases
+    title: Les phases
+    kind: notion
+    body: |
+      Victoires de l'Axe (1939-1942), tournant (**Stalingrad**, El-Alamein, Midway), victoires des Alliés (1943-1945).
+  - id: la-france
+    title: La France
+    kind: notion
+    body: |
+      Défaite de 1940, **appel du 18 juin** (de Gaulle), régime de **Vichy** et collaboration ; Résistance, unifiée par **Jean Moulin**.
+  - id: l-aneantissement
+    title: L'anéantissement
+    kind: notion
+    body: |
+      La **Shoah** : environ six millions de Juifs assassinés ; génocide des Tsiganes.
+  - id: la-fin
+    title: La fin
+    kind: notion
+    body: |
+      Débarquement de Normandie (6 juin 1944), capitulation allemande (**8 mai 1945**), bombes atomiques sur **Hiroshima** et Nagasaki, capitulation japonaise (septembre).
+  - id: l-apres
+    title: L'après
+    kind: notion
+    body: |
+      Procès de **Nuremberg**, création de l'**ONU** (1945).
+questions:
+  - id: histgeotle.la-seconde-guerre-mondiale.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle bataille marque un tournant à l'Est ?
+    choices:
+      - Verdun
+      - Sedan 1870
+      - Stalingrad
+    answer: 2
+    explanation: 1942-1943.
+  - id: histgeotle.la-seconde-guerre-mondiale.q2
+    type: mcq
+    origin: redige
+    prompt: Qui unifie la Résistance intérieure française ?
+    choices:
+      - Jean Moulin
+      - Pierre Laval
+      - Philippe Pétain
+    answer: 0
+    explanation: Conseil national de la Résistance, 1943.
+  - id: histgeotle.la-seconde-guerre-mondiale.q3
+    type: mcq
+    origin: redige
+    prompt: Quel tribunal juge les principaux chefs nazis ?
+    choices:
+      - La Cour pénale internationale
+      - Le tribunal de Nuremberg
+      - La Cour de cassation
+    answer: 1
+    explanation: 1945-1946.
+  - id: histgeotle.la-seconde-guerre-mondiale.q4
+    type: tf
+    origin: redige
+    prompt: La Shoah est le génocide des Juifs d'Europe.
+    answer: true
+    explanation: Environ six millions de victimes.
+  - id: histgeotle.la-seconde-guerre-mondiale.q5
+    type: mcq
+    origin: redige
+    prompt: Quand l'Allemagne capitule-t-elle ?
+    choices:
+      - Le 8 mai 1945
+      - Le 11 novembre 1918
+      - Le 6 juin 1944
+    answer: 0
+    explanation: Fin de la guerre en Europe.
+exercises:
+  - id: histgeotle.la-seconde-guerre-mondiale.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Invasion de la Pologne
+          - Appel du 18 juin
+          - Bataille de Stalingrad
+          - Débarquement de Normandie
+          - Bombardement d'Hiroshima
+    solution: |
+      1939, 1940, 1942-1943, 1944, 1945.

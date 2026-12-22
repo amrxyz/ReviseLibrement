@@ -1,0 +1,96 @@
+id: sciences6e.developpement-et-reproduction-des-etres
+subject: sciences6e
+title: Développement et reproduction des êtres vivants
+abstract: Naître, grandir, se reproduire.
+order: 5
+part: Chapitre 5
+objectives:
+  - Décrire un cycle de vie.
+  - Situer la puberté chez l'être humain.
+sections:
+  - id: le-developpement
+    title: Le développement
+    kind: notion
+    body: |
+      Un être vivant **grandit** et change. Certains se **métamorphosent** : la chenille devient chrysalide puis papillon ; le têtard devient grenouille.
+  - id: la-reproduction-des-plantes-a
+    title: La reproduction des plantes à fleurs
+    kind: notion
+    body: |
+      Le pollen est transporté (**pollinisation**), la **fécondation** a lieu, la fleur donne un **fruit** contenant des **graines**, qui germent.
+  - id: chez-les-animaux
+    title: Chez les animaux
+    kind: notion
+    body: |
+      La reproduction sexuée unit une cellule mâle et une cellule femelle. Le petit se développe dans un œuf ou dans le ventre de la mère.
+  - id: la-puberte
+    title: La puberté
+    kind: notion
+    body: |
+      Entre l'enfance et l'âge adulte, le corps change et devient capable de se reproduire. L'âge varie beaucoup d'une personne à l'autre.
+questions:
+  - id: sciences6e.developpement-et-reproduction-des-etres.q1
+    type: mcq
+    origin: redige
+    prompt: Après la fécondation, la fleur donne…
+    choices:
+      - une nouvelle racine
+      - un œuf d'oiseau
+      - un fruit avec des graines
+    answer: 2
+    explanation: Les graines assurent la descendance.
+  - id: sciences6e.developpement-et-reproduction-des-etres.q2
+    type: mcq
+    origin: redige
+    prompt: Quel animal se métamorphose ?
+    choices:
+      - La grenouille
+      - Le chien
+      - Le moineau
+    answer: 0
+    explanation: Le têtard devient grenouille.
+  - id: sciences6e.developpement-et-reproduction-des-etres.q3
+    type: tf
+    origin: redige
+    prompt: Tout le monde commence sa puberté au même âge.
+    answer: false
+    explanation: Cela varie d'une personne à l'autre.
+  - id: sciences6e.developpement-et-reproduction-des-etres.q4
+    type: mcq
+    origin: redige
+    prompt: Le transport du pollen s'appelle…
+    choices:
+      - la germination
+      - la digestion
+      - la pollinisation
+    answer: 2
+    explanation: Par les insectes ou le vent.
+  - id: sciences6e.developpement-et-reproduction-des-etres.q5
+    type: mcq
+    origin: redige
+    prompt: Une graine qui commence à se développer…
+    choices:
+      - germe
+      - hiberne
+      - s'évapore
+    answer: 0
+    explanation: C'est la germination.
+exercises:
+  - id: sciences6e.developpement-et-reproduction-des-etres.ex1
+    title: Le cycle du papillon
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Œuf
+          - Chenille
+          - Chrysalide
+          - Papillon adulte
+    solution: |
+      Œuf, chenille, chrysalide, adulte, puis de nouveaux œufs.

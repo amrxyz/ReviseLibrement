@@ -1,0 +1,23 @@
+id: par.cm1
+subject: par
+title: "Notions de base"
+order: 1
+part: "CM1"
+kind: cours
+sections:
+  - id: theoreme
+    title: "Le théorème"
+    kind: formule
+    body: |
+      On a $a + b = b + a$.
+    origin: redige
+    src:
+      - { file: "a.pdf", page: 4 }
+questions:
+  - id: par.cm1.q1
+    type: tf
+    prompt: "Zéro est pair."
+    answer: true
+    explanation: "Oui."
+    origin: redige
+    src: [{ file: "a.pdf", page: 4 }]

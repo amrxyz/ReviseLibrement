@@ -1,0 +1,97 @@
+id: svt3e.l-evolution-des-especes
+subject: svt3e
+title: L'évolution des espèces
+abstract: Variation, sélection naturelle et hasard.
+order: 3
+part: Chapitre 3
+objectives:
+  - Expliquer l'évolution d'une population.
+sections:
+  - id: la-source
+    title: La source
+    kind: formule
+    body: |
+      Les **mutations** créent de la variation ; la reproduction sexuée la brasse.
+  - id: la-selection-naturelle
+    title: La sélection naturelle
+    kind: formule
+    body: |
+      Les individus les mieux adaptés au milieu se reproduisent davantage : leurs allèles deviennent plus fréquents.
+  - id: la-derive-genetique
+    title: La dérive génétique
+    kind: notion
+    body: |
+      Dans une petite population, le **hasard** seul peut changer la fréquence des allèles.
+  - id: la-parente
+    title: La parenté
+    kind: notion
+    body: |
+      Des **arbres de parenté** fondés sur les caractères partagés ; l'être humain est un primate, proche parent du chimpanzé.
+  - id: les-bacteries
+    title: Les bactéries
+    kind: exemple
+    body: |
+      L'usage d'antibiotiques sélectionne des bactéries résistantes.
+questions:
+  - id: svt3e.l-evolution-des-especes.q1
+    type: mcq
+    origin: redige
+    prompt: Que fait la sélection naturelle ?
+    choices:
+      - Elle crée des caractères à la demande
+      - Elle rend plus fréquents les caractères favorisant la reproduction
+      - Elle stoppe toute variation
+    answer: 1
+    explanation: Elle trie une variation existante.
+  - id: svt3e.l-evolution-des-especes.q2
+    type: mcq
+    origin: redige
+    prompt: La dérive génétique est liée surtout…
+    choices:
+      - à la volonté des individus
+      - à la température seule
+      - au hasard
+    answer: 2
+    explanation: Plus forte dans les petites populations.
+  - id: svt3e.l-evolution-des-especes.q3
+    type: tf
+    origin: redige
+    prompt: Les bactéries résistantes apparaissent « pour » survivre à l'antibiotique.
+    answer: false
+    explanation: La résistance préexiste ou survient au hasard, puis est sélectionnée.
+  - id: svt3e.l-evolution-des-especes.q4
+    type: mcq
+    origin: redige
+    prompt: Qu'indiquent des caractères partagés ?
+    choices:
+      - Un même âge
+      - Une parenté
+      - Un même régime alimentaire forcément
+    answer: 1
+    explanation: Ancêtre commun.
+  - id: svt3e.l-evolution-des-especes.q5
+    type: tf
+    origin: redige
+    prompt: L'évolution continue aujourd'hui.
+    answer: true
+    explanation: On l'observe chez les microbes.
+exercises:
+  - id: svt3e.l-evolution-des-especes.ex1
+    title: L'antibiorésistance
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Remets le mécanisme dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Quelques bactéries portent par hasard une résistance
+          - Un antibiotique est utilisé
+          - Les bactéries sensibles meurent
+          - Les résistantes se multiplient
+          - La population devient majoritairement résistante
+    solution: |
+      Variation puis sélection.

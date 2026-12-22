@@ -1,0 +1,95 @@
+id: maths3e.statistiques
+subject: maths3e
+title: Statistiques
+abstract: Indicateurs de position et de dispersion.
+order: 10
+part: Chapitre 10
+objectives:
+  - Calculer moyenne, médiane, étendue.
+  - Comparer deux séries.
+sections:
+  - id: les-indicateurs
+    title: Les indicateurs
+    kind: formule
+    body: |
+      **Moyenne** (pondérée par les effectifs), **médiane** (valeur centrale de la série rangée), **étendue** (maximum − minimum).
+  - id: comparer
+    title: Comparer
+    kind: methode
+    body: |
+      La moyenne ou la médiane disent « où » est la série ; l'étendue dit si elle est **dispersée**.
+  - id: avec-un-tableur
+    title: Avec un tableur
+    kind: notion
+    body: |
+      Les fonctions MOYENNE, MEDIANE, MIN, MAX.
+  - id: effectifs
+    title: Effectifs
+    kind: piege
+    body: |
+      Avec un tableau d'effectifs, on compte chaque valeur autant de fois qu'elle apparaît.
+questions:
+  - id: maths3e.statistiques.q1
+    type: numeric
+    origin: redige
+    prompt: "Moyenne : la note 8 (effectif 3) et la note 13 (effectif 2)."
+    answer: 10
+    explanation: (24 + 26) ÷ 5.
+  - id: maths3e.statistiques.q2
+    type: numeric
+    origin: redige
+    prompt: Médiane de 4, 4, 9, 15, 20 ?
+    answer: 9
+    explanation: La valeur du milieu.
+  - id: maths3e.statistiques.q3
+    type: mcq
+    origin: redige
+    prompt: "Deux séries de même moyenne, étendues 2 et 14 : la plus régulière a l'étendue…"
+    choices:
+      - "2"
+      - "14"
+      - aucune
+    answer: 0
+    explanation: Moins dispersée.
+  - id: maths3e.statistiques.q4
+    type: tf
+    origin: redige
+    prompt: La médiane partage la série rangée en deux moitiés.
+    answer: true
+    explanation: En effectifs.
+  - id: maths3e.statistiques.q5
+    type: mcq
+    origin: redige
+    prompt: Une très grande valeur isolée modifie beaucoup…
+    choices:
+      - la médiane
+      - le nombre de valeurs
+      - la moyenne
+    answer: 2
+    explanation: La moyenne y est sensible.
+exercises:
+  - id: maths3e.statistiques.ex1
+    title: La série
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Temps en minutes : 12, 15, 9, 20, 14, 8, 20."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Étendue : {{1}}
+          Médiane : {{2}}
+          Moyenne : {{3}}
+        blanks:
+          - answers:
+              - "12"
+          - answers:
+              - "14"
+          - answers:
+              - "14"
+    solution: |
+      Rangée : 8, 9, 12, 14, 15, 20, 20. Somme 98, soit une moyenne de 14.

@@ -1,0 +1,89 @@
+id: emc4e.l-engagement-des-citoyens
+subject: emc4e
+title: L'engagement des citoyens
+abstract: Participer à la vie de la société.
+order: 5
+part: Chapitre 5
+objectives:
+  - Donner des formes d'engagement.
+sections:
+  - id: voter
+    title: Voter
+    kind: notion
+    body: |
+      À **18 ans**, les citoyens français peuvent voter, et se présenter à des élections selon l'âge requis.
+  - id: s-engager
+    title: S'engager
+    kind: notion
+    body: |
+      Associations, partis, syndicats, pétitions, manifestations.
+  - id: servir
+    title: Servir
+    kind: notion
+    body: |
+      **Service civique** (16 à 25 ans, jusqu'à 30 ans en situation de handicap), sapeurs-pompiers volontaires, réserves.
+  - id: au-college
+    title: Au collège
+    kind: notion
+    body: |
+      Délégués, éco-délégués, conseil de la vie collégienne.
+questions:
+  - id: emc4e.l-engagement-des-citoyens.q1
+    type: numeric
+    origin: redige
+    prompt: À partir de quel âge peut-on voter en France ?
+    answer: 18
+    explanation: Et être inscrit sur les listes.
+  - id: emc4e.l-engagement-des-citoyens.q2
+    type: mcq
+    origin: redige
+    prompt: Le service civique s'adresse surtout…
+    choices:
+      - aux retraités uniquement
+      - aux jeunes
+      - aux entreprises
+    answer: 1
+    explanation: 16 à 25 ans, jusqu'à 30 ans en cas de handicap.
+  - id: emc4e.l-engagement-des-citoyens.q3
+    type: tf
+    origin: redige
+    prompt: Voter est la seule manière de s'engager.
+    answer: false
+    explanation: Associations, syndicats, bénévolat…
+  - id: emc4e.l-engagement-des-citoyens.q4
+    type: mcq
+    origin: redige
+    prompt: Un syndicat défend…
+    choices:
+      - les intérêts des travailleurs
+      - les règles d'un sport
+      - la météo
+    answer: 0
+    explanation: Il négocie et représente.
+  - id: emc4e.l-engagement-des-citoyens.q5
+    type: tf
+    origin: redige
+    prompt: Un éco-délégué agit pour l'environnement dans son établissement.
+    answer: true
+    explanation: C'est sa mission.
+exercises:
+  - id: emc4e.l-engagement-des-citoyens.ex1
+    title: Les formes d'engagement
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Glisser un bulletin dans l'urne
+            right: Vote
+          - left: Signer une demande collective
+            right: Pétition
+          - left: Éteindre des incendies sur son temps libre
+            right: Pompier volontaire
+    solution: |
+      Il y a mille façons de participer.

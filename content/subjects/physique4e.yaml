@@ -1,0 +1,17 @@
+id: physique4e
+name: Physique-chimie 4e
+short: Physique-chimie 4e
+code: PC4
+level: 4e
+order: 208
+color: "#d08a3c"
+summary: Matière, électricité, mouvement, signaux.
+topics:
+  - La loi d'Ohm
+  - La combustion et les transformations chimiques
+  - Les atomes et les molécules
+  - La masse volumique
+  - La vitesse
+  - La lumière
+  - Le son
+  - Intensité et tension

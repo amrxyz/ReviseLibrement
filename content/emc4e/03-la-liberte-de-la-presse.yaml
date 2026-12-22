@@ -1,0 +1,98 @@
+id: emc4e.la-liberte-de-la-presse
+subject: emc4e
+title: La liberté de la presse
+abstract: Informer librement, avec des responsabilités.
+order: 3
+part: Chapitre 3
+objectives:
+  - Expliquer son rôle en démocratie.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: notion
+    body: |
+      L'article 11 de la DDHC protège la libre communication des pensées ; la loi de **1881** garantit la liberté de la presse.
+  - id: son-role
+    title: Son rôle
+    kind: notion
+    body: |
+      Informer les citoyens, enquêter, permettre le débat.
+  - id: le-pluralisme
+    title: Le pluralisme
+    kind: notion
+    body: |
+      Plusieurs médias indépendants donnent des points de vue différents.
+  - id: les-limites
+    title: Les limites
+    kind: notion
+    body: |
+      Diffamation, injure, incitation à la haine, atteinte à la vie privée.
+  - id: la-proteger
+    title: La protéger
+    kind: methode
+    body: |
+      Les journalistes peuvent protéger le secret de leurs **sources**.
+questions:
+  - id: emc4e.la-liberte-de-la-presse.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle loi garantit la liberté de la presse en France ?
+    choices:
+      - La loi de 1905
+      - La loi de 1901
+      - La loi de 1881
+    answer: 2
+    explanation: Le 29 juillet 1881.
+  - id: emc4e.la-liberte-de-la-presse.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que le pluralisme ?
+    choices:
+      - La diversité des médias et des opinions
+      - Un seul journal officiel
+      - L'absence d'information
+    answer: 0
+    explanation: Il permet de comparer.
+  - id: emc4e.la-liberte-de-la-presse.q3
+    type: tf
+    origin: redige
+    prompt: Une démocratie a besoin d'une presse libre.
+    answer: true
+    explanation: Pour que les citoyens jugent en connaissance de cause.
+  - id: emc4e.la-liberte-de-la-presse.q4
+    type: mcq
+    origin: redige
+    prompt: La diffamation consiste à…
+    choices:
+      - critiquer un film
+      - publier la météo
+      - attribuer à quelqu'un un fait qui porte atteinte à son honneur
+    answer: 2
+    explanation: Elle est punie.
+  - id: emc4e.la-liberte-de-la-presse.q5
+    type: tf
+    origin: redige
+    prompt: La censure préalable est la règle en France.
+    answer: false
+    explanation: La liberté est le principe.
+exercises:
+  - id: emc4e.la-liberte-de-la-presse.ex1
+    title: Autorisé ou non ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Critiquer une décision du gouvernement
+            right: Autorisé
+          - left: Accuser quelqu'un sans preuve d'un vol
+            right: Diffamation possible
+          - left: Appeler à la haine contre un groupe
+            right: Interdit
+    solution: |
+      Liberté et responsabilité vont ensemble.

@@ -1,0 +1,89 @@
+id: anglaistle.l-emphase-et-l-inversion
+subject: anglaistle
+title: L'emphase et l'inversion
+abstract: Mettre en relief une idée.
+order: 2
+part: Chapitre 2
+objectives:
+  - Employer les structures emphatiques.
+sections:
+  - id: la-phrase-clivee
+    title: La phrase clivée
+    kind: formule
+    body: |
+      *It is education that matters.* *What I need is time.*
+  - id: l-inversion-apres-un-adverbe
+    title: L'inversion après un adverbe négatif
+    kind: formule
+    body: |
+      *Never have I seen such a thing.* *Not only did he lie, but he also stole.*
+  - id: do-d-insistance
+    title: Do d'insistance
+    kind: formule
+    body: |
+      *I do believe you.*
+questions:
+  - id: anglaistle.l-emphase-et-l-inversion.q1
+    type: mcq
+    origin: redige
+    prompt: Never ___ such a view.
+    choices:
+      - I have seen
+      - I saw
+      - have I seen
+    answer: 2
+    explanation: Inversion après never en tête.
+  - id: anglaistle.l-emphase-et-l-inversion.q2
+    type: mcq
+    origin: redige
+    prompt: ___ I need is some rest.
+    choices:
+      - What
+      - That
+      - Which
+    answer: 0
+    explanation: Pseudo-clivée avec what.
+  - id: anglaistle.l-emphase-et-l-inversion.q3
+    type: tf
+    origin: redige
+    prompt: « Not only did she sing, but she also danced » est correct.
+    answer: true
+    explanation: Inversion avec did.
+exercises:
+  - id: anglaistle.l-emphase-et-l-inversion.ex1
+    title: Mettre en relief
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          It is Tom {{1}} broke the window.
+          Rarely {{2}} we get such a chance.
+          I {{3}} call you yesterday, I promise.
+        blanks:
+          - answers:
+              - who
+            options:
+              - who
+              - what
+              - which
+          - answers:
+              - do
+            options:
+              - do
+              - are
+              - have
+          - answers:
+              - did
+            options:
+              - did
+              - do
+              - was
+    solution: |
+      who ; do ; did.

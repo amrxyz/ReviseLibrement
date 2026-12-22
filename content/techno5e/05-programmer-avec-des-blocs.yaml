@@ -1,0 +1,95 @@
+id: techno5e.programmer-avec-des-blocs
+subject: techno5e
+title: Programmer avec des blocs
+abstract: Séquences, boucles et conditions pour commander un objet.
+order: 5
+part: Chapitre 5
+objectives:
+  - Lire un programme de commande.
+sections:
+  - id: les-structures
+    title: Les structures
+    kind: formule
+    body: |
+      **Séquence** (instructions dans l'ordre), **boucle** (répéter), **condition** (si… alors… sinon), **événement** (quand le bouton est pressé).
+  - id: les-variables
+    title: Les variables
+    kind: notion
+    body: |
+      Elles gardent une valeur, par exemple un compteur.
+  - id: tester
+    title: Tester
+    kind: methode
+    body: |
+      On essaie le programme, on compare au comportement attendu, on corrige.
+  - id: portail
+    title: Portail
+    kind: exemple
+    body: |
+      Répéter indéfiniment : si la télécommande est pressée, ouvrir ; attendre ; fermer.
+questions:
+  - id: techno5e.programmer-avec-des-blocs.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle structure permet de choisir entre deux actions ?
+    choices:
+      - La séquence
+      - La condition
+      - La variable
+    answer: 1
+    explanation: Si… alors… sinon.
+  - id: techno5e.programmer-avec-des-blocs.q2
+    type: mcq
+    origin: redige
+    prompt: « Répéter indéfiniment » est…
+    choices:
+      - un événement unique
+      - un capteur
+      - une boucle
+    answer: 2
+    explanation: Le programme reste à l'écoute.
+  - id: techno5e.programmer-avec-des-blocs.q3
+    type: numeric
+    origin: redige
+    prompt: "compteur = 0 ; répéter 6 fois : ajouter 2. Valeur ?"
+    answer: 12
+    explanation: 6 × 2.
+  - id: techno5e.programmer-avec-des-blocs.q4
+    type: tf
+    origin: redige
+    prompt: Un programme ne fait que ce qu'on lui a écrit.
+    answer: true
+    explanation: D'où l'intérêt des tests.
+  - id: techno5e.programmer-avec-des-blocs.q5
+    type: mcq
+    origin: redige
+    prompt: Chercher puis corriger une erreur s'appelle…
+    choices:
+      - recycler
+      - convertir
+      - déboguer
+    answer: 2
+    explanation: Étape normale.
+exercises:
+  - id: techno5e.programmer-avec-des-blocs.ex1
+    title: Le compteur de places
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Un parking compte 10 places libres. Trois voitures entrent, puis une sort.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Après les entrées : {{1}} places libres
+          Après la sortie : {{2}} places libres
+        blanks:
+          - answers:
+              - "7"
+          - answers:
+              - "8"
+    solution: |
+      À chaque entrée on enlève 1, à chaque sortie on ajoute 1.

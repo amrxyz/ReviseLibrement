@@ -1,0 +1,100 @@
+id: sestle.la-mobilite-sociale
+subject: sestle
+title: La mobilité sociale
+abstract: Changer ou non de position d'une génération à l'autre.
+order: 7
+part: Chapitre 7
+objectives:
+  - Lire une table de mobilité.
+sections:
+  - id: definitions
+    title: Définitions
+    kind: formule
+    body: |
+      **Intergénérationnelle** (par rapport aux parents) ; **intragénérationnelle** (au cours de la vie).
+  - id: les-sens
+    title: Les sens
+    kind: formule
+    body: |
+      Ascendante, descendante, horizontale ; l'**immobilité** (reproduction).
+  - id: deux-lectures
+    title: Deux lectures
+    kind: formule
+    body: |
+      Table de **destinée** (que deviennent les enfants d'ouvriers ?) et de **recrutement** (d'où viennent les cadres ?).
+  - id: structurelle-et-fluidite
+    title: Structurelle et fluidité
+    kind: formule
+    body: |
+      Une part vient des changements de la structure des emplois ; la **fluidité sociale** mesure les chances relatives.
+  - id: les-facteurs
+    title: Les facteurs
+    kind: notion
+    body: |
+      École, famille, contexte économique.
+questions:
+  - id: sestle.la-mobilite-sociale.q1
+    type: mcq
+    origin: redige
+    prompt: La table qui montre ce que deviennent les fils d'ouvriers est la table de…
+    choices:
+      - recrutement
+      - destinée
+      - logarithmes
+    answer: 1
+    explanation: À partir de l'origine.
+  - id: sestle.la-mobilite-sociale.q2
+    type: mcq
+    origin: redige
+    prompt: Devenir cadre quand ses parents étaient employés est une mobilité…
+    choices:
+      - horizontale
+      - intragénérationnelle descendante
+      - intergénérationnelle ascendante
+    answer: 2
+    explanation: D'une génération à l'autre.
+  - id: sestle.la-mobilite-sociale.q3
+    type: mcq
+    origin: redige
+    prompt: La mobilité structurelle vient…
+    choices:
+      - de la transformation de la structure des emplois
+      - du hasard seul
+      - de la météo
+    answer: 0
+    explanation: Plus de cadres, moins d'agriculteurs.
+  - id: sestle.la-mobilite-sociale.q4
+    type: tf
+    origin: redige
+    prompt: Le déclassement est une mobilité descendante.
+    answer: true
+    explanation: Par rapport à l'origine ou au diplôme.
+  - id: sestle.la-mobilite-sociale.q5
+    type: tf
+    origin: redige
+    prompt: Une forte mobilité observée prouve toujours une plus grande égalité des chances.
+    answer: false
+    explanation: La structure a pu changer.
+exercises:
+  - id: sestle.la-mobilite-sociale.ex1
+    title: La table
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 9
+    statement: Sur 200 fils d'ouvriers, 80 sont devenus ouvriers. Il y a 100 ouvriers aujourd'hui.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Destinée : {{1}} % des fils d'ouvriers sont ouvriers.
+          Recrutement : {{2}} % des ouvriers sont fils d'ouvriers.
+        blanks:
+          - answers:
+              - "40"
+          - answers:
+              - "80"
+    solution: |
+      $80/200$ pour la destinée, $80/100$ pour le recrutement.

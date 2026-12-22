@@ -1,0 +1,120 @@
+id: francais4e.le-subjonctif-present
+subject: francais4e
+title: Le subjonctif présent
+abstract: Le mode du souhait, de l'obligation et du doute.
+order: 10
+part: Chapitre 10
+objectives:
+  - Conjuguer au subjonctif présent.
+  - Savoir quand l'employer.
+sections:
+  - id: les-terminaisons
+    title: Les terminaisons
+    kind: formule
+    body: |
+      **-e, -es, -e, -ions, -iez, -ent** : *que je chante, que nous finissions*.
+  - id: etre-et-avoir
+    title: Être et avoir
+    kind: notion
+    body: |
+      que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient. — que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient.
+  - id: irreguliers-frequents
+    title: Irréguliers fréquents
+    kind: notion
+    body: |
+      faire → *que je fasse* ; aller → *que j'aille* ; pouvoir → *que je puisse* ; savoir → *que je sache*.
+  - id: quand-l-employer
+    title: Quand l'employer
+    kind: methode
+    body: |
+      Après *il faut que, je veux que, pour que, bien que, avant que*.
+  - id: apres-que
+    title: Après que
+    kind: piege
+    body: |
+      *Après que* est suivi de l'**indicatif**.
+questions:
+  - id: francais4e.le-subjonctif-present.q1
+    type: mcq
+    origin: redige
+    prompt: « Il faut que tu ___ prudent. »
+    choices:
+      - es
+      - sois
+      - serais
+    answer: 1
+    explanation: Subjonctif d'être.
+  - id: francais4e.le-subjonctif-present.q2
+    type: mcq
+    origin: redige
+    prompt: « Je veux qu'il ___ ses devoirs. »
+    choices:
+      - fait
+      - fera
+      - fasse
+    answer: 2
+    explanation: Subjonctif de faire.
+  - id: francais4e.le-subjonctif-present.q3
+    type: mcq
+    origin: redige
+    prompt: « Bien qu'elle ___ raison, elle se tait. »
+    choices:
+      - ait
+      - a
+      - aura
+    answer: 0
+    explanation: Bien que + subjonctif.
+  - id: francais4e.le-subjonctif-present.q4
+    type: tf
+    origin: redige
+    prompt: « Que nous ayions » est la bonne orthographe.
+    answer: false
+    explanation: On écrit « que nous ayons ».
+  - id: francais4e.le-subjonctif-present.q5
+    type: mcq
+    origin: redige
+    prompt: « Pour que tu ___ venir »
+    choices:
+      - peux
+      - pourras
+      - puisses
+    answer: 2
+    explanation: Subjonctif de pouvoir.
+exercises:
+  - id: francais4e.le-subjonctif-present.ex1
+    title: Complète au subjonctif
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Choisis la bonne forme.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Il faut que nous {{1}} tôt.
+          Je souhaite que vous {{2}} bien.
+          Avant qu'il ne {{3}} trop tard.
+        blanks:
+          - answers:
+              - partions
+            options:
+              - partions
+              - partons
+              - partirons
+          - answers:
+              - alliez
+            options:
+              - alliez
+              - allez
+              - irez
+          - answers:
+              - soit
+            options:
+              - soit
+              - est
+              - sera
+    solution: |
+      partions, alliez, soit.

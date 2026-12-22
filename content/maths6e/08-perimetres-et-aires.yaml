@@ -1,0 +1,94 @@
+id: maths6e.perimetres-et-aires
+subject: maths6e
+title: Périmètres et aires
+abstract: Mesurer le contour et la surface d'une figure.
+order: 8
+part: Chapitre 8
+objectives:
+  - Calculer un périmètre et la longueur d'un cercle.
+  - Calculer l'aire d'un rectangle et d'un carré.
+sections:
+  - id: deux-grandeurs-differentes
+    title: Deux grandeurs différentes
+    kind: notion
+    body: |
+      Le **périmètre** est la longueur du contour (en cm, m). L'**aire** mesure la surface (en cm², m²).
+  - id: perimetres
+    title: Périmètres
+    kind: formule
+    body: |
+      Carré : $4 \times c$. Rectangle : $2 \times (L + l)$. Cercle : $\pi \times D$ ou $2 \times \pi \times r$, avec $\pi \approx 3{,}14$.
+  - id: aires
+    title: Aires
+    kind: formule
+    body: |
+      Rectangle : $L \times l$. Carré : $c \times c$. Pour une autre figure, on la découpe ou on compte des carrés.
+  - id: les-unites-d-aire
+    title: Les unités d'aire
+    kind: piege
+    body: |
+      $1\ m = 100\ cm$ mais $1\ m^2 = 10\,000\ cm^2$.
+questions:
+  - id: maths6e.perimetres-et-aires.q1
+    type: numeric
+    origin: redige
+    prompt: Périmètre d'un rectangle de 8 cm sur 3 cm, en cm ?
+    answer: 22
+    unit: cm
+    explanation: 2 × (8 + 3).
+  - id: maths6e.perimetres-et-aires.q2
+    type: numeric
+    origin: redige
+    prompt: Aire d'un rectangle de 8 cm sur 3 cm, en cm² ?
+    answer: 24
+    unit: cm²
+    explanation: 8 × 3.
+  - id: maths6e.perimetres-et-aires.q3
+    type: tf
+    origin: redige
+    prompt: Deux figures de même aire ont forcément le même périmètre.
+    answer: false
+    explanation: Un rectangle 1 × 16 et un carré 4 × 4 ont la même aire, pas le même périmètre.
+  - id: maths6e.perimetres-et-aires.q4
+    type: mcq
+    origin: redige
+    prompt: 1 m² vaut…
+    choices:
+      - 100 cm²
+      - 10 000 cm²
+      - 1 000 cm²
+    answer: 1
+    explanation: 100 cm × 100 cm.
+  - id: maths6e.perimetres-et-aires.q5
+    type: mcq
+    origin: redige
+    prompt: La longueur d'un cercle de diamètre 10 cm vaut environ…
+    choices:
+      - 62,8 cm
+      - 78,5 cm
+      - 31,4 cm
+    answer: 2
+    explanation: π × 10.
+exercises:
+  - id: maths6e.perimetres-et-aires.ex1
+    title: La chambre
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Une chambre rectangulaire mesure 4 m sur 3 m.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Longueur de plinthe autour de la pièce : {{1}} m
+          Surface de parquet : {{2}} m²
+        blanks:
+          - answers:
+              - "14"
+          - answers:
+              - "12"
+    solution: |
+      Périmètre : $2 \times (4 + 3) = 14$ m (sans retirer la porte). Aire : $4 \times 3 = 12$ m².

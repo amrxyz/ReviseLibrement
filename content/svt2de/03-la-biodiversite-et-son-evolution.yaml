@@ -1,0 +1,98 @@
+id: svt2de.la-biodiversite-et-son-evolution
+subject: svt2de
+title: La biodiversité et son évolution
+abstract: Trois niveaux et des forces qui la modifient.
+order: 3
+part: Chapitre 3
+objectives:
+  - Décrire les échelles de la biodiversité.
+sections:
+  - id: trois-niveaux
+    title: Trois niveaux
+    kind: formule
+    body: |
+      Diversité des **écosystèmes**, des **espèces**, **génétique** (des allèles).
+  - id: les-crises
+    title: Les crises
+    kind: notion
+    body: |
+      La Terre a connu des **crises** d'extinction ; la biodiversité actuelle diminue vite, en lien avec les activités humaines.
+  - id: les-mecanismes
+    title: Les mécanismes
+    kind: formule
+    body: |
+      **Mutations**, **sélection naturelle**, **dérive génétique**.
+  - id: l-espece
+    title: L'espèce
+    kind: formule
+    body: |
+      Des individus capables de se reproduire entre eux et d'avoir une descendance fertile (définition pratique, avec des limites).
+  - id: la-selection-sexuelle
+    title: La sélection sexuelle
+    kind: notion
+    body: |
+      Certains caractères favorisent l'accès à la reproduction.
+questions:
+  - id: svt2de.la-biodiversite-et-son-evolution.q1
+    type: mcq
+    origin: redige
+    prompt: La diversité des allèles d'une espèce est la diversité…
+    choices:
+      - des écosystèmes
+      - des climats
+      - génétique
+    answer: 2
+    explanation: À l'échelle des gènes.
+  - id: svt2de.la-biodiversite-et-son-evolution.q2
+    type: mcq
+    origin: redige
+    prompt: La dérive génétique est plus forte dans…
+    choices:
+      - les petites populations
+      - les très grandes populations
+      - aucune population
+    answer: 0
+    explanation: Le hasard y pèse davantage.
+  - id: svt2de.la-biodiversite-et-son-evolution.q3
+    type: mcq
+    origin: redige
+    prompt: La queue voyante du paon s'explique surtout par…
+    choices:
+      - la photosynthèse
+      - la sélection sexuelle
+      - l'érosion
+    answer: 1
+    explanation: Elle attire les partenaires.
+  - id: svt2de.la-biodiversite-et-son-evolution.q4
+    type: tf
+    origin: redige
+    prompt: Il y a eu des crises d'extinction avant l'apparition de l'être humain.
+    answer: true
+    explanation: Comme celle des dinosaures non aviens.
+  - id: svt2de.la-biodiversite-et-son-evolution.q5
+    type: tf
+    origin: redige
+    prompt: Une mutation est toujours nuisible.
+    answer: false
+    explanation: Elle peut être neutre ou favorable.
+exercises:
+  - id: svt2de.la-biodiversite-et-son-evolution.ex1
+    title: Les échelles
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Forêt, mare, récif
+            right: Diversité des écosystèmes
+          - left: Mésange et moineau
+            right: Diversité des espèces
+          - left: Couleurs de coquille d'une même espèce d'escargot
+            right: Diversité génétique
+    solution: |
+      Trois échelles emboîtées.

@@ -1,0 +1,2645 @@
+{
+ "source": "Programmes d’enseignement du second degré (ministère de l’Éducation nationale)",
+ "sourceUrl": "https://data.education.gouv.fr/explore/dataset/fr-en-programmes-enseignement-2nd-degre/",
+ "licence": "Licence Ouverte 2.0 (Etalab)",
+ "fetchedAt": "2026-12-19",
+ "items": [
+  {
+   "title": "Programme d'enseignement facultatif de chant choral pour les classes de collège (cycles 3 et 4)",
+   "level": "Collège",
+   "track": "",
+   "subject": "Enseignement facultatif de chant choral",
+   "reference": "arrêté du 17-7-2018 - J.O. du 21-7-2018",
+   "since": "2018",
+   "url": "https://www.education.gouv.fr/pid285/bulletin_officiel.html?cid_bo=132989"
+  },
+  {
+   "title": "Cycle des apprentissages fondamentaux (cycle 2), cycle de consolidation (cycle 3) et cycle des approfondissements (cycle 4) : modification",
+   "level": "Cycle 3",
+   "track": "",
+   "subject": "",
+   "reference": "Arrêté du 17-7-2020 et J.O. du 28-7-2020",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/31/88/7/ensel714_annexe2_1312887.pdf"
+  },
+  {
+   "title": "Enseignement moral et civique : repères annuels de progression pour le cycle 3",
+   "level": "Cycle 3",
+   "track": "",
+   "subject": "Enseignement moral et civique",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/34/7/ensel283_annexe21_1120347.pdf"
+  },
+  {
+   "title": "Français : repères annuels de progression pour le cycle 3",
+   "level": "Cycle 3",
+   "track": "",
+   "subject": "Français",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/34/3/ensel283_annexe19_1120343.pdf"
+  },
+  {
+   "title": "Mathématiques : repères annuels de progression pour le cycle 3",
+   "level": "Cycle 3",
+   "track": "",
+   "subject": "Mathématiques",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/34/5/ensel283_annexe20_1120345.pdf"
+  },
+  {
+   "title": "Français : attendus de fin de 6e",
+   "level": "6e",
+   "track": "",
+   "subject": "Français",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/33/9/ensel283_annexe17_1120339.pdf"
+  },
+  {
+   "title": "Mathématiques : attendus de fin de 6e",
+   "level": "6e",
+   "track": "",
+   "subject": "Mathématiques",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/34/1/ensel283_annexe18_1120341.pdf"
+  },
+  {
+   "title": "Cycle des apprentissages fondamentaux (cycle 2), cycle de consolidation (cycle 3) et cycle des approfondissements (cycle 4) : modification",
+   "level": "Cycle 4",
+   "track": "",
+   "subject": "",
+   "reference": "Arrêté du 17-7-2020 et J.O. du 28-7-2020",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/31/89/1/ensel714_annexe3_1312891.pdf"
+  },
+  {
+   "title": "Enseignement moral et civique : repères annuels de progression pour le cycle 4",
+   "level": "Cycle 4",
+   "track": "",
+   "subject": "Enseignement moral et civique",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/35/5/ensel283_annexe24_1120355.pdf"
+  },
+  {
+   "title": "Français : repères annuels de progression pour le cycle 4",
+   "level": "Cycle 4",
+   "track": "",
+   "subject": "Français",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/35/1/ensel283_annexe22_1120351.pdf"
+  },
+  {
+   "title": "Mathématiques : repères annuels de progression pour le cycle 4",
+   "level": "Cycle 4",
+   "track": "",
+   "subject": "Mathématiques",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/35/3/ensel283_annexe23_1120353.pdf"
+  },
+  {
+   "title": "Français : attendus de fin de 5e",
+   "level": "5e",
+   "track": "",
+   "subject": "Français",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/33/3/ensel283_annexe15_1120333.pdf"
+  },
+  {
+   "title": "Mathématiques : attendus de fin de 5e",
+   "level": "5e",
+   "track": "",
+   "subject": "Mathématiques",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/33/7/ensel283_annexe16_1120337.pdf"
+  },
+  {
+   "title": "Français : attendus de fin de 4e",
+   "level": "4e",
+   "track": "",
+   "subject": "Français",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/32/9/ensel283_annexe13_1120329.pdf"
+  },
+  {
+   "title": "Mathématiques : attendus de fin de 4e",
+   "level": "4e",
+   "track": "",
+   "subject": "Mathématiques",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/33/1/ensel283_annexe14_1120331.pdf"
+  },
+  {
+   "title": "Français : attendus de fin de 3e",
+   "level": "3e",
+   "track": "",
+   "subject": "Français",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/32/5/ensel283_annexe11_1120325.pdf"
+  },
+  {
+   "title": "Mathématiques : attendus de fin de 3e",
+   "level": "3e",
+   "track": "",
+   "subject": "Mathématiques",
+   "reference": "note de service n° 2019-072 du 28-5-2019 (BOEN n°22 du 29-5-2019)",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/20/32/7/ensel283_annexe12_1120327.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Écologie-agronomie-territoires-développement durable",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/90/0/spe572_annexe1_1062900.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'arts de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/3/spe566_annexe1CORR_1063693.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'arts de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel d'arts du cirque",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/3/spe566_annexe1CORR_1063693.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/92/1/spe574_annexe2_1062921.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de biotechnologies de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de biotechnologies",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/45/5/spe568_annexe_1062455.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de création et culture-design de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de création et culture-design",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/48/2/spe569_annexe_1062482.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de création et innovation technologiques et de sciences de l'ingénieur de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de création et innovation technologiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/1/spe570_annexe_1062531.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de culture et pratique de la danse, de la musique ou du théâtre de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de culture et pratique de la danse, de la musique ou du théâtre",
+   "reference": "arrêté du 31-7-2019 - J.O. du 14-8-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/31/99/2/ensel795_annexe_1160992.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de langues et cultures de l'Antiquité de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de langues et cultures de l'Antiquité",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/1/spe579_annexe1CORR_1063701.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de management et gestion de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de management et gestion",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/55/6/spe629_annexe_1062556.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de santé et social de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de santé et social",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/60/7/spe636_annexe_1062607.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de création et innovation technologiques et de sciences de l'ingénieur de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de sciences de l'ingénieur",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/1/spe570_annexe_1062531.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de sciences et laboratoire de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Enseignement optionnel de sciences et laboratoire",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/63/3/spe637_annexe_1062633.pdf"
+  },
+  {
+   "title": "Programme de français de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/92/8/spe575_annexe1_1062928.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Hippologie et équitation ou Autres pratiques sportives",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Programme d'histoire-géographie de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/9/spe577_annexe1CORR_1063699.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de seconde générale et technologique, enseignements commun et optionnel",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/95/2/spe585_annexe1_1062952.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/95/7/spe631_annexe_1062957.pdf"
+  },
+  {
+   "title": "Programme de physique-chimie de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Physique-chimie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/98/9/spe634_annexe_1062989.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Pratiques professionnelles",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Pratiques sociales et culturelles",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Programme de sciences de la vie et de la Terre de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Sciences de la vie et de la Terre",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/00/8/spe647_annexe_1063008.pdf"
+  },
+  {
+   "title": "Programme de sciences économiques et sociales de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Sciences économiques et sociales",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/05/3/spe638_annexe_1063053.pdf"
+  },
+  {
+   "title": "Programme de sciences numériques et technologie de seconde générale et technologique",
+   "level": "Seconde générale et technologique",
+   "track": "Générale et technologique",
+   "subject": "Sciences numériques et technologie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/08/5/spe641_annexe_1063085.pdf"
+  },
+  {
+   "title": "Programmes de français, d'histoire-géographie, d'enseignement moral et civique, de langues vivantes, d'éducation physique et sportive, de l'enseignement optionnel d'arts et de mathématiques de seconde STHR",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/51/1/spe644_annexe_1063511.pdf"
+  },
+  {
+   "title": "Programme d'économie et gestion hôtelière de la classe de seconde - série sciences et technologies de l'hôtellerie et de la restauration",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Économie et gestion hôtelière",
+   "reference": "arrêté du 11-3-2015 - J.O. du 13-3-2015",
+   "since": "2015",
+   "url": "https://cache.media.education.gouv.fr/file/14/81/1/01-ensel3256_annexe_eco-gestion_409811.pdf"
+  },
+  {
+   "title": "Programmes de français, d'histoire-géographie, d'enseignement moral et civique, de langues vivantes, d'éducation physique et sportive, de l'enseignement optionnel d'arts et de mathématiques de seconde STHR",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/51/1/spe644_annexe_1063511.pdf"
+  },
+  {
+   "title": "Programmes de français, d'histoire-géographie, d'enseignement moral et civique, de langues vivantes, d'éducation physique et sportive, de l'enseignement optionnel d'arts et de mathématiques de seconde STHR",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/51/1/spe644_annexe_1063511.pdf"
+  },
+  {
+   "title": "Programmes de français, d'histoire-géographie, d'enseignement moral et civique, de langues vivantes, d'éducation physique et sportive, de l'enseignement optionnel d'arts et de mathématiques de seconde STHR",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/51/1/spe644_annexe_1063511.pdf"
+  },
+  {
+   "title": "Programmes de français, d'histoire-géographie, d'enseignement moral et civique, de langues vivantes, d'éducation physique et sportive, de l'enseignement optionnel d'arts et de mathématiques de seconde STHR",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/51/1/spe644_annexe_1063511.pdf"
+  },
+  {
+   "title": "Programmes de français, d'histoire-géographie, d'enseignement moral et civique, de langues vivantes, d'éducation physique et sportive, de l'enseignement optionnel d'arts et de mathématiques de seconde STHR",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/51/1/spe644_annexe_1063511.pdf"
+  },
+  {
+   "title": "Programmes de français, d'histoire-géographie, d'enseignement moral et civique, de langues vivantes, d'éducation physique et sportive, de l'enseignement optionnel d'arts et de mathématiques de seconde STHR",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/51/1/spe644_annexe_1063511.pdf"
+  },
+  {
+   "title": "Programme de sciences de la classe de seconde - série sciences et technologies de l'hôtellerie et de la restauration",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Sciences",
+   "reference": "arrêté du 11-3-2015 - J.O. du 13-3-2015",
+   "since": "2015",
+   "url": "https://cache.media.education.gouv.fr/file/14/81/5/03-ensel3256_annexe_sciences_409815.pdf"
+  },
+  {
+   "title": "Programme de sciences et technologies culinaires de la classe de seconde - série sciences et technologies de l'hôtellerie et de la restauration",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Sciences et technologies culinaires",
+   "reference": "arrêté du 11-3-2015 - J.O. du 13-3-2015",
+   "since": "2015",
+   "url": "https://cache.media.education.gouv.fr/file/14/81/7/04-ensel3256_annexe_sciences_et_technologies_culinaires_409817.pdf"
+  },
+  {
+   "title": "Programme de sciences et technologies des services de la classe de seconde - série sciences et technologies de l'hôtellerie et de la restauration",
+   "level": "Seconde STHR",
+   "track": "Technologique",
+   "subject": "Sciences et technologies des services",
+   "reference": "arrêté du 11-3-2015 - J.O. du 13-3-2015",
+   "since": "2015",
+   "url": "https://cache.media.education.gouv.fr/file/14/81/9/05-ensel3256_annexe_sciences_et_technologies_services_409819.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Agronomie-Economie-Territoires",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Arrêté du 23 juillet 2019 fixant le programme d'enseignement de spécialité de biologie-écologie des classes de première et terminale de la voie générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Biologie-écologie",
+   "reference": "Arrêté du 23 juillet 2019 fixant le programme d'enseignement de spécialité de biologie-écologie des classes de première et terminale de la voie générale",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d5217262-3559-40af-89f0-fb0075ad9098/telechargement"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de spécialité d'arts de première et terminale générales",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Enseignement de spécialité d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/6/spe567_annexe_22-1_1063846.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel de langues et cultures de l'Antiquité de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Enseignement optionnel de langues et cultures de l'Antiquité",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/5/spe579_annexe2_1062855.pdf"
+  },
+  {
+   "title": "Programme d'enseignement scientifique de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Enseignement scientifique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/13/4/spe573_annexe_1063134.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Hippologie et équitation",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/9/spe577_annexe2_1062939.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie, géopolitique et sciences politiques de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Histoire-géographie, géopolitique et sciences politiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/92/5/spe576_annexe_1062925.pdf"
+  },
+  {
+   "title": "Programme d'humanités, littérature et philosophie de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Humanités, littérature et philosophie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/00/2/spe578_annexe_1063002.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères - catalan - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales -  catalan",
+   "reference": "arrêté du 28-6-2019 - J.O. du 7-7-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/28/37/6/ensel484_annexe7_1151376.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères - occitan - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales -  occitan",
+   "reference": "arrêté du 28-6-2019 - J.O. du 7-7-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/28/38/2/ensel484_annexe10_1151382.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères et régionales - allemand - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - allemand",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/11/1/spe590_annexe1_1063111.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères et régionales - anglais - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - anglais",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/0/spe590_annexe2_22-1_1063850.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères - basque - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - basque",
+   "reference": "arrêté du 28-6-2019 - J.O. du 7-7-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/28/37/0/ensel484_annexe5_1151370.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères - breton - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - breton",
+   "reference": "arrêté du 28-6-2019 - J.O. du 7-7-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/28/37/4/ensel484_annexe6_1151374.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères - corse - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - corse",
+   "reference": "arrêté du 28-6-2019 - J.O. du 7-7-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/28/37/8/ensel484_annexe8_1151378.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères - créole - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - créole",
+   "reference": "arrêté du 28-6-2019 - J.O. du 7-7-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/28/38/0/ensel484_annexe9_1151380.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères et régionales - espagnol - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - espagnol",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/2/spe590_annexe3_22-1_1063852.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères et régionales - italien - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - italien",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/4/spe590_annexe4_22-1_1063854.pdf"
+  },
+  {
+   "title": "Programme de langues, littératures et cultures étrangères - tahitien - de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - tahitien",
+   "reference": "arrêté du 28-6-2019 - J.O. du 7-7-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/28/38/4/ensel484_annexe11_1151384.pdf"
+  },
+  {
+   "title": "Programme de littérature et langues et cultures de l'Antiquité de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Littérature et langues et cultures de l'Antiquité",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/14/8/spe582_annexe_1063148.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/16/8/spe632_annexe_1063168.pdf"
+  },
+  {
+   "title": "Programme de numérique et sciences informatiques de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Numérique et sciences informatiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/26/8/spe633_annexe_1063268.pdf"
+  },
+  {
+   "title": "Programme de physique-chimie de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Physique-chimie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/43/2/spe635_annexe_1063432.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Pratiques sociales et culturelles",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Programme de sciences de l'ingénieur de première et terminale générales",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Sciences de l'ingénieur",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/43/6/spe640_annexe_1063436.pdf"
+  },
+  {
+   "title": "Programme de sciences de la vie et de la Terre de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Sciences de la vie et de la Terre",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/54/2/spe648_annexe_1063542.pdf"
+  },
+  {
+   "title": "Programme de sciences économiques et sociales de première générale",
+   "level": "Première générale",
+   "track": "Générale",
+   "subject": "Sciences économiques et sociales",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/54/4/spe639_annexe_1063544.pdf"
+  },
+  {
+   "title": "Programme d'enseignement de culture et sciences chorégraphiques, musicales ou théâtrales et de pratique chorégraphique, musicale ou théâtrale de première et terminale S2TMD",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Culture et sciences chorégraphiques, musicales ou théâtrales",
+   "reference": "arrêté du 31-7-2019 - J.O. du 14-8-2022",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/31/98/7/ensel792_annexe2_1160987.pdf"
+  },
+  {
+   "title": "Programme d'enseignement d'économie, droit et environnement du spectacle vivant de première S2TMD",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Économie, droit et environnement du spectacle vivant",
+   "reference": "arrêté du 31-7-2019 - J.O. du 14-8-2021",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/31/98/5/ensel792_annexe1_1160985.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première technologique",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme d'enseignement de culture et sciences chorégraphiques, musicales ou théâtrales et de pratique chorégraphique, musicale ou théâtrale de première et terminale S2TMD",
+   "level": "Première S2TMD",
+   "track": "Technologique",
+   "subject": "Pratique chorégraphique, musicale ou théâtrale",
+   "reference": "arrêté du 31-7-2019 - J.O. du 14-8-2023",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/31/98/7/ensel792_annexe2_1160987.pdf"
+  },
+  {
+   "title": "Programme de biologie et physiopathologie humaines de première ST2S",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Biologie et physiopathologie humaines",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/55/1/spe642_annexe1_1063551.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première technologique",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de première technologique, séries STD2A, STHR, STI2D, STL, STMG et ST2S",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/0/spe630_annexe_1063530.pdf"
+  },
+  {
+   "title": "Programme de physique-chimie pour la santé de première ST2S",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Physique-chimie pour la santé",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/55/3/spe642_annexe2_1063553.pdf"
+  },
+  {
+   "title": "Programme de sciences et techniques sanitaires et sociales de première ST2S",
+   "level": "Première ST2S",
+   "track": "Technologique",
+   "subject": "Sciences et techniques sanitaires et sociales",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/55/5/spe642_annexe3_1063555.pdf"
+  },
+  {
+   "title": "Programme de design et métiers d’art de première, d’analyse et méthode en design et de conception et création en design et métiers d’art de terminale STD2A",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Design et métiers d’art",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/8/spe643_annexe1_1063858.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première technologique",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de première technologique, séries STD2A, STHR, STI2D, STL, STMG et ST2S",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/0/spe630_annexe_1063530.pdf"
+  },
+  {
+   "title": "Programme d’outils et langages numériques de première STD2A",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Outils et langages numériques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/86/0/spe643_annexe2_22-1_1063860.pdf"
+  },
+  {
+   "title": "Programme de physique-chimie de première STD2A",
+   "level": "Première STD2A",
+   "track": "Technologique",
+   "subject": "Physique-chimie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/62/0/spe643_annexe3_1063620.pdf"
+  },
+  {
+   "title": "Programme d’économie et gestion hôtelière du cycle terminal de la série STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Économie et gestion hôtelière",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2016",
+   "url": "https://cache.media.education.gouv.fr/file/11/14/3/ensel565annexe8_551143.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programmes de mathématiques, de français, d'éducation physique et sportive, d'enseignement moral et civique et de l'enseignement optionnel d'arts de la classe de première STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programmes de mathématiques, de français, d'éducation physique et sportive, d'enseignement moral et civique et de l'enseignement optionnel d'arts de la classe de première STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programmes de mathématiques, de français, d'éducation physique et sportive, d'enseignement moral et civique et de l'enseignement optionnel d'arts de la classe de première STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l’enseignement scientifique alimentation-environnement des classes de première et terminale – série sciences et technologies de l’hôtellerie et de la restauration (STHR)",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Enseignement scientifique alimentation - environnement",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2016",
+   "url": "https://cache.media.education.gouv.fr/file/11/17/8/ensel565_annexe11_550178.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programmes de mathématiques, de français, d'éducation physique et sportive, d'enseignement moral et civique et de l'enseignement optionnel d'arts de la classe de première STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première technologique",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe de seconde générale et technologique, de la classe de première de la voie générale et de la classe de première de la voie technologique",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme d'enseignement commun et optionnel de langues vivantes de la classe de seconde générale et technologique et des classes de première et terminale des voies générale et technologique",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de première technologique, séries STD2A, STHR, STI2D, STL, STMG et ST2S",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/0/spe630_annexe_1063530.pdf"
+  },
+  {
+   "title": "Programmes de mathématiques, de français, d'éducation physique et sportive, d'enseignement moral et civique et de l'enseignement optionnel d'arts de la classe de première STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/54/0/spe600_annexe_1063540.pdf"
+  },
+  {
+   "title": "Programme de sciences et technologies culinaires du cycle terminal de la série STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Sciences et technologies culinaires",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2016",
+   "url": "https://cache.media.education.gouv.fr/file/11/17/6/ensel565_annexe10_550176.pdf"
+  },
+  {
+   "title": "Programme de sciences et technologies des services du cycle terminal de la série STHR",
+   "level": "Première STHR",
+   "track": "Technologique",
+   "subject": "Sciences et technologies des services",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2016",
+   "url": "https://cache.media.education.gouv.fr/file/11/14/5/ensel565annexe9_551145.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première technologique",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme d’innovation technologique et d’ingénierie et développement durable de première et d’ingénierie, innovation et développement durable de terminale STI2D",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Ingénierie et développement durable",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/61/0/spe591_annexe1_1063610.pdf"
+  },
+  {
+   "title": "Programme d’innovation technologique et d’ingénierie et développement durable de première et d’ingénierie, innovation et développement durable de terminale STI2D",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Innovation technologique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/61/0/spe591_annexe1_1063610.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de première technologique, séries STD2A, STHR, STI2D, STL, STMG et ST2S",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/0/spe630_annexe_1063530.pdf"
+  },
+  {
+   "title": "Programme de physique-chimie et mathématiques de première STI2D",
+   "level": "Première STI2D",
+   "track": "Technologique",
+   "subject": "Physique-chimie et mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/6/spe591_annexe2_22-1_1063856.pdf"
+  },
+  {
+   "title": "Programme de biochimie-biologie de première STL",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Biochimie-biologie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/58/4/spe645_annexe1_1063584.pdf"
+  },
+  {
+   "title": "Programme de biotechnologies de première STL",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Biotechnologies",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/86/2/spe645_annexe2_22-1_1063862.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première technologique",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de première technologique, séries STD2A, STHR, STI2D, STL, STMG et ST2S",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/0/spe630_annexe_1063530.pdf"
+  },
+  {
+   "title": "Programme de physique-chimie et mathématiques de première STL",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Physique-chimie et mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/86/4/spe645_annexe3_22-1_1063864.pdf"
+  },
+  {
+   "title": "Programme de sciences physiques et chimiques en laboratoire de première STL",
+   "level": "Première STL",
+   "track": "Technologique",
+   "subject": "Sciences physiques et chimiques en laboratoire",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/86/6/spe645_annexe4_22-1_1063866.pdf"
+  },
+  {
+   "title": "Programme de droit et économie de première STMG",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Droit et économie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/86/8/spe646_annexe1_22-1_1063868.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de première des voies générale et technologique",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/8/spe572_annexe2_22-1_1063848.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de français de première des voies générale et technologique",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Français",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/93/0/spe575_annexe2_1062930.pdf"
+  },
+  {
+   "title": "Programme d'histoire-géographie de première technologique",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/94/1/spe577_annexe3_1062941.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de management de première STMG",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Management",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/60/2/spe646_annexe2_1063602.pdf"
+  },
+  {
+   "title": "Programme de mathématiques de première technologique, séries STD2A, STHR, STI2D, STL, STMG et ST2S",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/53/0/spe630_annexe_1063530.pdf"
+  },
+  {
+   "title": "Programme de sciences de gestion et numérique de première STMG",
+   "level": "Première STMG",
+   "track": "Technologique",
+   "subject": "Sciences de gestion et numérique",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/60/6/spe646_annexe3_1063606.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Agronomie-Economie-Territoires",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Arrêté du 23 juillet 2019 fixant le programme d'enseignement de spécialité de biologie-écologie des classes de première et terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Biologie-écologie",
+   "reference": "Arrêté du 23 juillet 2019 fixant le programme d'enseignement de spécialité de biologie-écologie des classes de première et terminale de la voie générale",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d5217262-3559-40af-89f0-fb0075ad9098/telechargement"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel de droit et grands enjeux du monde contemporain de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Droit et grands enjeux du monde contemporain",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/65/0/spe266_annexe_1158650.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité d'arts des classes de première et terminale de la voie générale : modification",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Enseignement de spécialité d'arts (Arts plastiques, Cinéma-audiovisuel, Danse, Histoire des arts, Théâtre)",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/02/6/spe245_annexe_1159026.pdf"
+  },
+  {
+   "title": "Programme de spécialité d'arts de première et terminale générales",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Enseignement de spécialité d'arts (musique)",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/84/6/spe567_annexe_22-1_1063846.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Enseignement optionnel d'arts (Arts plastiques, Cinéma-audiovisuel, Danse, Histoire des arts, Théâtre)",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Enseignement optionnel d'arts (musique)",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement scientifique de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Enseignement scientifique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/84/7/spe241_annexe_1158847.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Hippologie et équitation",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/2/spe243_annexe1_1159172.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité d'histoire-géographie, géopolitique et sciences politiques de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Histoire-géographie, géopolitique et sciences politiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/18/0/spe254_annexe_1159180.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité d'humanités, littérature et philosophie de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Humanités, littérature et philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/92/0/spe255_annexe_1158920.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel de langues et cultures de l'Antiquité de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues et cultures de l'Antiquité",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/69/4/spe267_annexe_1158694.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - allemand",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/99/2/spe256_annexe1_1158992.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - anglais",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/99/9/spe256_annexe2_1158999.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - basque",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/00/5/spe256_annexe5_1159005.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - breton",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/00/7/spe256_annexe6_1159007.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - catalan",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/00/9/spe256_annexe7_1159009.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - corse",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/01/1/spe256_annexe8_1159011.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - créole",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/01/3/spe256_annexe9_1159013.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - espagnol",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/00/1/spe256_annexe3_1159001.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - italien",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/00/3/spe256_annexe4_1159003.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - occitan - langue d'oc",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/01/5/spe256_annexe10_1159015.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Langues, littératures et cultures étrangères et régionales - tahitien",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/01/7/spe256_annexe11_1159017.pdf"
+  },
+  {
+   "title": "Programme d'enseignement de spécialité de littérature et langues et cultures de l'Antiquité de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Littérature et langues et cultures de l'Antiquité",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/5/spe257_annexe_1158895.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de mathématiques de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/90/7/spe246_annexe_1158907.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel de mathématiques complémentaires de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Mathématiques complémentaires",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/13/4/spe265_annexe_1159134.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel de mathématiques expertes de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Mathématiques expertes",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/82/5/spe264_annexe_1158825.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de numérique et sciences informatiques de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Numérique et sciences informatiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/93/3/spe247_annexe_1158933.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/9/spe238_annexe1_1159159.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de physique-chimie de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Physique-chimie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/92/9/spe249_annexe_1158929.pdf"
+  },
+  {
+   "title": "instructions relatives aux enseignements facultatifs/optionnels et unités facultatives proposés dans les établissements de l’enseignement technique agricole",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Pratiques sociales et culturelles",
+   "reference": "Note de service DGER/SDPFE/2019-461 18/06/2019",
+   "since": "2019",
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2019-461/telechargement"
+  },
+  {
+   "title": "Programme de sciences de l'ingénieur de première et terminale générales",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Sciences de l'ingénieur",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/43/6/spe640_annexe_1063436.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de sciences de la vie et de la Terre de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Sciences de la vie et de la Terre",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/11/4/spe252_annexe_1159114.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de spécialité de sciences économiques et sociales de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Sciences économiques et sociales",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/82/1/spe253_annexe_1158821.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de sciences physiques, complément de l'enseignement de spécialité de sciences de l'ingénieur de la classe terminale de la voie générale",
+   "level": "Terminale générale",
+   "track": "Générale",
+   "subject": "Sciences physiques (complément de l'enseignement de spécialité de sciences de l'ingénieur)",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/03/6/spe269_annexe_1159036.pdf"
+  },
+  {
+   "title": "Programme d'enseignement de culture et sciences chorégraphiques, musicales ou théâtrales et de pratique chorégraphique, musicale ou théâtrale de première et terminale S2TMD",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Culture et sciences chorégraphiques, musicales ou théâtrales",
+   "reference": "arrêté du 31-7-2019 - J.O. du 14-8-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/31/98/7/ensel792_annexe2_1160987.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/4/spe243_annexe2_1159174.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de mathématiques de la classe terminale de la voie technologique",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/91/4/spe242_annexe_1158914.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/1/spe238_annexe2_1159161.pdf"
+  },
+  {
+   "title": "Programme d'enseignement de culture et sciences chorégraphiques, musicales ou théâtrales et de pratique chorégraphique, musicale ou théâtrale de première et terminale S2TMD",
+   "level": "Terminale S2TMD",
+   "track": "Technologique",
+   "subject": "Pratique chorégraphique, musicale ou théâtrale",
+   "reference": "arrêté du 31-7-2019 - J.O. du 14-8-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/31/98/7/ensel792_annexe2_1160987.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Arts",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité de la classe terminale conduisant au baccalauréat technologique série sciences et technologies de la santé et du social (ST2S)",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Chimie, biologie et physiopathologie humaines",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/19/6/spe258_annexe1_1159196.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/4/spe243_annexe2_1159174.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de mathématiques de la classe terminale de la voie technologique",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/91/4/spe242_annexe_1158914.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "Philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/1/spe238_annexe2_1159161.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité de la classe terminale conduisant au baccalauréat technologique série sciences et technologies de la santé et du social (ST2S)",
+   "level": "Terminale ST2S",
+   "track": "Technologique",
+   "subject": "sciences et techniques sanitaires et sociales",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/19/8/spe258_annexe2_1159198.pdf"
+  },
+  {
+   "title": "Programme de design et métiers d’art de première, d’analyse et méthode en design et de conception et création en design et métiers d’art de terminale STD2A",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Analyse et méthode en design",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/8/spe643_annexe1_1063858.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Arts",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme de design et métiers d’art de première, d’analyse et méthode en design et de conception et création en design et métiers d’art de terminale STD2A",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Conception et création en design et métiers d’art",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/85/8/spe643_annexe1_1063858.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/4/spe243_annexe2_1159174.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de mathématiques de la classe terminale de la voie technologique",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/91/4/spe242_annexe_1158914.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STD2A",
+   "track": "Technologique",
+   "subject": "Philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/1/spe238_annexe2_1159161.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "arts",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme d’économie et gestion hôtelière du cycle terminal de la série STHR",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Économie et gestion hôtelière",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2017",
+   "url": "https://cache.media.education.gouv.fr/file/11/14/3/ensel565annexe8_551143.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l’enseignement scientifique alimentation-environnement des classes de première et terminale – série sciences et technologies de l’hôtellerie et de la restauration (STHR)",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Enseignement scientifique alimentation - environnement",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2017",
+   "url": "https://cache.media.education.gouv.fr/file/11/17/8/ensel565_annexe11_550178.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/4/spe243_annexe2_1159174.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de mathématiques de la classe terminale de la voie technologique",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/91/4/spe242_annexe_1158914.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/1/spe238_annexe2_1159161.pdf"
+  },
+  {
+   "title": "Programme de sciences et technologies culinaires du cycle terminal de la série STHR",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Sciences et technologies culinaires",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2017",
+   "url": "https://cache.media.education.gouv.fr/file/11/17/6/ensel565_annexe10_550176.pdf"
+  },
+  {
+   "title": "Programme de sciences et technologies des services du cycle terminal de la série STHR",
+   "level": "Terminale STHR",
+   "track": "Technologique",
+   "subject": "Sciences et technologies des services",
+   "reference": "arrêté du 15-2-2016 - J.O. du 1-3-2016",
+   "since": "2017",
+   "url": "https://cache.media.education.gouv.fr/file/11/14/5/ensel565annexe9_551145.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Arts",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/4/spe243_annexe2_1159174.pdf"
+  },
+  {
+   "title": "Programme d’innovation technologique et d’ingénierie et développement durable de première et d’ingénierie, innovation et développement durable de terminale STI2D",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Ingénierie, innovation et développement durable",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/61/0/spe591_annexe1_1063610.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de mathématiques de la classe terminale de la voie technologique",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/91/4/spe242_annexe_1158914.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/1/spe238_annexe2_1159161.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité des classes de première et terminale conduisant au baccalauréat technologique série sciences et technologies de l'industrie et du développement durable (STI2D) : modification",
+   "level": "Terminale STI2D",
+   "track": "Technologique",
+   "subject": "Physique-chimie et mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/93/5/spe261_annexe_1158935.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Arts",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité de la classe terminale conduisant au baccalauréat technologique série sciences et technologies de laboratoire (STL)",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Biochimie, biologie et biotechnologies",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/5/spe260_annexe2_1159165.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/4/spe243_annexe2_1159174.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de mathématiques de la classe terminale de la voie technologique",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/91/4/spe242_annexe_1158914.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "Philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/1/spe238_annexe2_1159161.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité de la classe terminale conduisant au baccalauréat technologique série sciences et technologies de laboratoire (STL)",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "physique-chimie et mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/3/spe260_annexe1_1159163.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité de la classe terminale conduisant au baccalauréat technologique série sciences et technologies de laboratoire (STL)",
+   "level": "Terminale STL",
+   "track": "Technologique",
+   "subject": "sciences physiques et chimiques en laboratoire",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/7/spe260_annexe3_1159167.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement optionnel d'arts des classes de première et terminale des voies générale et technologique : modification",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Arts",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/15/4/spe263_annexe_1159154.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité de la classe terminale conduisant au baccalauréat technologique série sciences et technologies du management et de la gestion (STMG)",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Droit et économie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/13/9/spe262_annexe1_1159139.pdf"
+  },
+  {
+   "title": "Programme d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme d'enseignement moral et civique de la classe terminale des voies générale et technologique",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Enseignement moral et civique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/89/7/spe244_annexe_1158897.pdf"
+  },
+  {
+   "title": "Programme d’enseignement optionnel d'arts de première et terminale générales et technologiques",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'arts",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2019",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/69/5/spe566_annexe2CORR_1063695.pdf"
+  },
+  {
+   "title": "Programme d'enseignement optionnel d'éducation physique et sportive du lycée général et technologique",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Enseignement optionnel d'éducation physique et sportive",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/91/9/spe574_annexe1_1062919.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement d'histoire-géographie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Histoire-géographie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/17/4/spe243_annexe2_1159174.pdf"
+  },
+  {
+   "title": "Programme de langues vivantes de première et terminale générale et technologique, enseignements commun et optionnel",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Langues vivantes",
+   "reference": "arrêté du 17-1-2019 - J.O. du 20-1-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/70/3/spe585_annexe2CORR_1063703.pdf"
+  },
+  {
+   "title": "Programme des enseignements de spécialité de la classe terminale conduisant au baccalauréat technologique série sciences et technologies du management et de la gestion (STMG)",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Management, sciences de gestion et numérique",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/14/1/spe262_annexe2_1159141.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de mathématiques de la classe terminale de la voie technologique",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Mathématiques",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/91/4/spe242_annexe_1158914.pdf"
+  },
+  {
+   "title": "Programme de l'enseignement de philosophie de la classe terminale de la voie générale et de la classe terminale de la voie technologique",
+   "level": "Terminale STMG",
+   "track": "Technologique",
+   "subject": "Philosophie",
+   "reference": "arrêté du 19-7-2019 - J.O. du 23-7-2019",
+   "since": "2020",
+   "url": "https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/16/1/spe238_annexe2_1159161.pdf"
+  }
+ ]
+}

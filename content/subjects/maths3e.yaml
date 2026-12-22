@@ -1,0 +1,21 @@
+id: maths3e
+name: Mathématiques 3e
+short: Maths 3e
+code: MA3
+level: 3e
+order: 301
+color: "#4c78c2"
+summary: "Préparer le brevet : calcul, fonctions, géométrie."
+topics:
+  - L'arithmétique
+  - Le théorème de Thalès
+  - La trigonométrie
+  - Calcul littéral et identités remarquables
+  - Équations et inéquations
+  - Les fonctions linéaires et affines
+  - Les puissances et la notation scientifique
+  - Homothéties et transformations
+  - La sphère et les volumes
+  - Statistiques
+  - Les probabilités
+  - Algorithmique et programmation

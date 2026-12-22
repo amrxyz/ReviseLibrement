@@ -1,0 +1,96 @@
+id: hlptle.creation-continuites-et-ruptures
+subject: hlptle
+title: Création, continuités et ruptures
+abstract: Les modernités en art et en pensée.
+order: 4
+part: Chapitre 4
+objectives:
+  - Situer tradition et innovation.
+sections:
+  - id: la-querelle
+    title: La querelle
+    kind: notion
+    body: |
+      Les **Anciens et les Modernes**, à la fin du XVIIe siècle.
+  - id: la-modernite
+    title: La modernité
+    kind: notion
+    body: |
+      **Baudelaire** : le transitoire, le fugitif, et l'autre moitié, l'éternel.
+  - id: les-avant-gardes
+    title: Les avant-gardes
+    kind: notion
+    body: |
+      Cubisme, **futurisme**, **dada**, surréalisme : rompre avec les règles.
+  - id: les-sciences
+    title: Les sciences
+    kind: notion
+    body: |
+      Des révolutions (Darwin, Einstein) changent la vision du monde.
+  - id: rompre-n-est-pas-tout
+    title: Rompre n'est pas tout oublier
+    kind: piege
+    body: |
+      Toute rupture reprend et transforme.
+questions:
+  - id: hlptle.creation-continuites-et-ruptures.q1
+    type: mcq
+    origin: redige
+    prompt: La querelle qui oppose imitation de l'Antiquité et progrès est celle…
+    choices:
+      - des Guelfes et Gibelins
+      - des Anciens et des Modernes
+      - des Lumières et du romantisme
+    answer: 1
+    explanation: Avec Perrault et Boileau.
+  - id: hlptle.creation-continuites-et-ruptures.q2
+    type: mcq
+    origin: redige
+    prompt: Quel poète définit la modernité par le transitoire et l'éternel ?
+    choices:
+      - Racine
+      - Homère
+      - Baudelaire
+    answer: 2
+    explanation: Le Peintre de la vie moderne.
+  - id: hlptle.creation-continuites-et-ruptures.q3
+    type: mcq
+    origin: redige
+    prompt: Dada est…
+    choices:
+      - un mouvement d'avant-garde contestataire
+      - une école classique
+      - un style gothique
+    answer: 0
+    explanation: Né pendant la Première Guerre mondiale.
+  - id: hlptle.creation-continuites-et-ruptures.q4
+    type: tf
+    origin: redige
+    prompt: Le surréalisme s'intéresse au rêve et à l'inconscient.
+    answer: true
+    explanation: Influence de Freud.
+  - id: hlptle.creation-continuites-et-ruptures.q5
+    type: tf
+    origin: redige
+    prompt: Une œuvre nouvelle n'a jamais de lien avec la tradition.
+    answer: false
+    explanation: Elle dialogue avec elle.
+exercises:
+  - id: hlptle.creation-continuites-et-ruptures.ex1
+    title: La chronologie
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Querelle des Anciens et des Modernes
+          - Le romantisme
+          - Les Fleurs du mal
+          - Le surréalisme
+    solution: |
+      Fin XVIIe, début XIXe, 1857, 1924.

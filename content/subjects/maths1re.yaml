@@ -1,0 +1,19 @@
+id: maths1re
+name: Mathématiques 1re (spécialité)
+short: Maths 1re
+code: MA1
+level: 1re
+order: 501
+color: "#4c78c2"
+summary: Analyse, géométrie et probabilités.
+topics:
+  - Le second degré
+  - Les suites numériques
+  - La dérivation
+  - Variations et courbes représentatives
+  - La fonction exponentielle
+  - Les fonctions cosinus et sinus
+  - Le produit scalaire
+  - Géométrie repérée
+  - Probabilités conditionnelles et indépendance
+  - Les variables aléatoires

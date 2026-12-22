@@ -1,0 +1,91 @@
+id: techno5e.la-chaine-d-information
+subject: techno5e
+title: La chaîne d'information
+abstract: Comment un objet perçoit, décide et communique.
+order: 4
+part: Chapitre 4
+objectives:
+  - Décrire les fonctions acquérir, traiter, communiquer.
+sections:
+  - id: les-trois-fonctions
+    title: Les trois fonctions
+    kind: formule
+    body: |
+      **Acquérir** (capteur, bouton), **traiter** (microcontrôleur et programme), **communiquer** (voyant, écran, ordre envoyé à la chaîne d'énergie).
+  - id: les-signaux
+    title: Les signaux
+    kind: notion
+    body: |
+      **Logique** (deux états : ouvert ou fermé) ou **analogique** (valeurs continues : une température).
+  - id: le-lampadaire-automatique
+    title: Le lampadaire automatique
+    kind: exemple
+    body: |
+      Le capteur de lumière acquiert, la carte compare à un seuil, puis ordonne d'allumer.
+  - id: le-lien-avec-l-energie
+    title: Le lien avec l'énergie
+    kind: notion
+    body: |
+      La chaîne d'information commande la chaîne d'énergie.
+questions:
+  - id: techno5e.la-chaine-d-information.q1
+    type: mcq
+    origin: redige
+    prompt: Quel composant traite les informations ?
+    choices:
+      - La pile
+      - L'engrenage
+      - Le microcontrôleur
+    answer: 2
+    explanation: Il exécute le programme.
+  - id: techno5e.la-chaine-d-information.q2
+    type: mcq
+    origin: redige
+    prompt: Un bouton poussoir fournit une information…
+    choices:
+      - logique
+      - analogique
+      - chimique
+    answer: 0
+    explanation: Appuyé ou non.
+  - id: techno5e.la-chaine-d-information.q3
+    type: mcq
+    origin: redige
+    prompt: Un capteur de température sert à…
+    choices:
+      - convertir en mouvement
+      - acquérir
+      - transmettre une courroie
+    answer: 1
+    explanation: Il mesure.
+  - id: techno5e.la-chaine-d-information.q4
+    type: tf
+    origin: redige
+    prompt: Un voyant lumineux peut servir à communiquer une information.
+    answer: true
+    explanation: À l'utilisateur.
+  - id: techno5e.la-chaine-d-information.q5
+    type: tf
+    origin: redige
+    prompt: La chaîne d'information fournit la puissance au moteur.
+    answer: false
+    explanation: C'est la chaîne d'énergie ; l'information commande.
+exercises:
+  - id: techno5e.la-chaine-d-information.ex1
+    title: Le lampadaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Remets le fonctionnement dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Le capteur mesure la luminosité
+          - La carte compare la mesure au seuil
+          - La carte envoie l'ordre d'allumer
+          - La lampe s'allume
+    solution: |
+      Acquérir, traiter, communiquer, agir.

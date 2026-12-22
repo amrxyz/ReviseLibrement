@@ -1,0 +1,96 @@
+id: snt2de.localisation-et-cartographie
+subject: snt2de
+title: Localisation et cartographie
+abstract: GPS, cartes et protocoles.
+order: 5
+part: Chapitre 5
+objectives:
+  - Expliquer le principe du positionnement par satellites.
+sections:
+  - id: le-gps
+    title: Le GPS
+    kind: formule
+    body: |
+      Le récepteur mesure le temps mis par les signaux de plusieurs **satellites** ; il en déduit des distances puis sa position (**trilatération**). Il en faut au moins **4** en pratique.
+  - id: autres-systemes
+    title: Autres systèmes
+    kind: formule
+    body: |
+      **Galileo** (européen), GLONASS, BeiDou.
+  - id: coordonnees
+    title: Coordonnées
+    kind: formule
+    body: |
+      **Latitude** et **longitude** (et altitude).
+  - id: les-cartes-numeriques
+    title: Les cartes numériques
+    kind: notion
+    body: |
+      Des couches de données ; calcul d'itinéraires avec des graphes (**OpenStreetMap** est collaboratif).
+  - id: la-vie-privee
+    title: La vie privée
+    kind: notion
+    body: |
+      La géolocalisation révèle des habitudes.
+questions:
+  - id: snt2de.localisation-et-cartographie.q1
+    type: numeric
+    origin: redige
+    prompt: Nombre de satellites nécessaires en pratique pour se localiser ?
+    answer: 4
+    explanation: Trois distances et la correction de l'horloge.
+  - id: snt2de.localisation-et-cartographie.q2
+    type: mcq
+    origin: redige
+    prompt: Quel est le système européen de positionnement ?
+    choices:
+      - Galileo
+      - GPS
+      - GLONASS
+    answer: 0
+    explanation: Le GPS est américain.
+  - id: snt2de.localisation-et-cartographie.q3
+    type: mcq
+    origin: redige
+    prompt: Les deux coordonnées géographiques de base sont…
+    choices:
+      - hauteur et largeur
+      - latitude et longitude
+      - masse et volume
+    answer: 1
+    explanation: Elles repèrent un point.
+  - id: snt2de.localisation-et-cartographie.q4
+    type: tf
+    origin: redige
+    prompt: Un récepteur GPS envoie un signal aux satellites pour se localiser.
+    answer: false
+    explanation: Il se contente de les écouter.
+  - id: snt2de.localisation-et-cartographie.q5
+    type: mcq
+    origin: redige
+    prompt: Un itinéraire le plus court se calcule sur…
+    choices:
+      - un graphe des routes
+      - un spectre
+      - une cellule
+    answer: 0
+    explanation: Carrefours et routes.
+exercises:
+  - id: snt2de.localisation-et-cartographie.ex1
+    title: Le principe
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Les satellites émettent des signaux datés
+          - Le récepteur mesure leur temps de trajet
+          - Il calcule les distances
+          - Il en déduit sa position
+    solution: |
+      Temps, distances, position.

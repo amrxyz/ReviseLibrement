@@ -1,0 +1,101 @@
+id: histgeo1re.l-europe-entre-restauration-et
+subject: histgeo1re
+title: L'Europe entre restauration et révolution
+abstract: Ordre monarchique et aspirations nationales (1814-1848 et après).
+order: 2
+part: Chapitre 2
+objectives:
+  - Opposer le congrès de Vienne et les mouvements nationaux.
+sections:
+  - id: le-congres-de-vienne
+    title: Le congrès de Vienne
+    kind: notion
+    body: |
+      1814-1815 : les vainqueurs de Napoléon (Autriche, Russie, Prusse, Royaume-Uni) redessinent l'Europe ; **Metternich** défend l'ordre monarchique.
+  - id: en-france
+    title: En France
+    kind: notion
+    body: |
+      **Restauration** (Louis XVIII, Charles X) ; révolution de **1830** (monarchie de Juillet, Louis-Philippe).
+  - id: les-nationalites
+    title: Les nationalités
+    kind: notion
+    body: |
+      La Grèce devient indépendante (1830), la Belgique aussi.
+  - id: "1848"
+    title: "1848"
+    kind: notion
+    body: |
+      Le **Printemps des peuples** ; en France, Deuxième République, **suffrage universel masculin**, **abolition de l'esclavage** (27 avril 1848, Victor Schœlcher).
+  - id: ensuite
+    title: Ensuite
+    kind: notion
+    body: |
+      Unité de l'**Italie** (1861) et de l'**Allemagne** (1871).
+questions:
+  - id: histgeo1re.l-europe-entre-restauration-et.q1
+    type: mcq
+    origin: redige
+    prompt: Qui est le chancelier autrichien défenseur de l'ordre en 1815 ?
+    choices:
+      - Metternich
+      - Bismarck
+      - Cavour
+    answer: 0
+    explanation: Figure du congrès de Vienne.
+  - id: histgeo1re.l-europe-entre-restauration-et.q2
+    type: mcq
+    origin: redige
+    prompt: En quelle année le suffrage universel masculin est-il instauré en France ?
+    choices:
+      - "1815"
+      - "1848"
+      - "1875"
+    answer: 1
+    explanation: Deuxième République.
+  - id: histgeo1re.l-europe-entre-restauration-et.q3
+    type: mcq
+    origin: redige
+    prompt: Qu'appelle-t-on le Printemps des peuples ?
+    choices:
+      - La paix de Vienne
+      - La Commune
+      - Les révolutions de 1848
+    answer: 2
+    explanation: Dans de nombreux pays d'Europe.
+  - id: histgeo1re.l-europe-entre-restauration-et.q4
+    type: tf
+    origin: redige
+    prompt: L'unité allemande est proclamée en 1871.
+    answer: true
+    explanation: À Versailles.
+  - id: histgeo1re.l-europe-entre-restauration-et.q5
+    type: mcq
+    origin: redige
+    prompt: Qui porte l'abolition de l'esclavage de 1848 ?
+    choices:
+      - Jules Ferry
+      - Victor Schœlcher
+      - Adolphe Thiers
+    answer: 1
+    explanation: Sous-secrétaire d'État.
+exercises:
+  - id: histgeo1re.l-europe-entre-restauration-et.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Congrès de Vienne
+          - Révolution de Juillet
+          - Printemps des peuples
+          - Unité italienne
+          - Proclamation de l'Empire allemand
+    solution: |
+      1815, 1830, 1848, 1861, 1871.

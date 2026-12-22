@@ -1,0 +1,100 @@
+id: ses2de.comment-s-organise-la-vie
+subject: ses2de
+title: Comment s'organise la vie politique
+abstract: Pouvoir, institutions et élections.
+order: 5
+part: Chapitre 5
+objectives:
+  - Comprendre l'organisation du pouvoir et les modes de scrutin.
+sections:
+  - id: le-pouvoir-politique
+    title: Le pouvoir politique
+    kind: formule
+    body: |
+      Il peut **imposer** des décisions à une société ; en démocratie, il est légitime et limité.
+  - id: l-etat
+    title: L'État
+    kind: notion
+    body: |
+      Il dispose d'un territoire, d'une population et du monopole de la contrainte légitime (**Max Weber**).
+  - id: les-regimes
+    title: Les régimes
+    kind: formule
+    body: |
+      Séparation des pouvoirs ; régime **parlementaire** ou **présidentiel**.
+  - id: les-modes-de-scrutin
+    title: Les modes de scrutin
+    kind: formule
+    body: |
+      **Majoritaire** (favorise des majorités claires) ; **proportionnel** (représente la diversité).
+  - id: les-partis-et-la-participation
+    title: Les partis et la participation
+    kind: notion
+    body: |
+      Élections, partis, associations, manifestations.
+questions:
+  - id: ses2de.comment-s-organise-la-vie.q1
+    type: mcq
+    origin: redige
+    prompt: Quel sociologue définit l'État par le monopole de la violence légitime ?
+    choices:
+      - Durkheim seulement
+      - Max Weber
+      - Adam Smith
+    answer: 1
+    explanation: Une définition classique.
+  - id: ses2de.comment-s-organise-la-vie.q2
+    type: mcq
+    origin: redige
+    prompt: Quel scrutin attribue des sièges selon la part des voix ?
+    choices:
+      - Majoritaire à un tour
+      - Tirage au sort
+      - Proportionnel
+    answer: 2
+    explanation: Il représente la diversité.
+  - id: ses2de.comment-s-organise-la-vie.q3
+    type: mcq
+    origin: redige
+    prompt: Qui élit les députés en France ?
+    choices:
+      - Les citoyens, au suffrage direct
+      - Le président
+      - Les maires
+    answer: 0
+    explanation: Scrutin majoritaire à deux tours.
+  - id: ses2de.comment-s-organise-la-vie.q4
+    type: tf
+    origin: redige
+    prompt: Le scrutin majoritaire facilite la représentation des petits partis.
+    answer: false
+    explanation: La proportionnelle la favorise davantage.
+  - id: ses2de.comment-s-organise-la-vie.q5
+    type: tf
+    origin: redige
+    prompt: Dans un régime parlementaire, le Gouvernement est responsable devant le Parlement.
+    answer: true
+    explanation: Il peut être renversé.
+exercises:
+  - id: ses2de.comment-s-organise-la-vie.ex1
+    title: Les scrutins
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Une élection attribue 10 sièges à la proportionnelle. La liste A obtient 60 % des voix et la liste B 40 %.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Sièges de A : {{1}}
+          Sièges de B : {{2}}
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - "4"
+    solution: |
+      $60\,\%$ de 10 et $40\,\%$ de 10.

@@ -1,0 +1,277 @@
+/* ==========================================================================
+   Exercices interactifs (QCM, code à trous, puzzle, associations) et aides cachables.
+   Chaque nature a sa couleur : le vert dit « juste », le rouge « faux », et les aides ont les couleurs des blocs de fiche.
+   ========================================================================== */
+
+/* ── Aides ── */
+.aids { margin: var(--s-4) 0; display: grid; gap: var(--s-3); }
+.aids__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); }
+.aids__all { display: inline-flex; align-items: center; gap: 8px; font-size: var(--t-sm); color: var(--ink-2); cursor: pointer; }
+.aids__chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+
+.aid-chip, .aid { --kind: var(--blue); }
+.aid-chip--formule, .aid--formule { --kind: light-dark(oklch(0.55 0.19 295), oklch(0.77 0.14 295)); }
+.aid-chip--methode, .aid--methode { --kind: var(--green); }
+.aid-chip--piege, .aid--piege { --kind: var(--red); }
+.aid-chip--rappel, .aid--rappel { --kind: var(--blue); }
+
+.aid-chip {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px;
+  font: inherit; font-size: var(--t-sm); font-weight: 600; color: color-mix(in oklab, var(--kind) 70%, var(--ink));
+  background: color-mix(in oklab, var(--kind) 9%, var(--glass-strong));
+  border: 1.5px dashed color-mix(in oklab, var(--kind) 55%, var(--glass-edge));
+  border-radius: var(--r-pill); cursor: pointer;
+  transition: background var(--dur-2) var(--ease-out), border-color var(--dur-2) var(--ease-out), transform var(--dur-1) var(--ease-out);
+}
+.aid-chip:hover:not(:disabled) { background: color-mix(in oklab, var(--kind) 17%, var(--glass-strong)); transform: translateY(-1px); }
+.aid-chip:focus-visible { outline: none; box-shadow: var(--ring); }
+.aid-chip .icon { width: 15px; height: 15px; }
+.aid-chip__state { font-size: var(--t-xs); font-weight: 500; color: var(--ink-3); }
+.aid-chip--on { border-style: solid; background: color-mix(in oklab, var(--kind) 20%, var(--glass-strong)); }
+.aid-chip:disabled { cursor: default; opacity: 0.85; }
+
+.aid {
+  padding: var(--s-3) var(--s-4);
+  background:
+    linear-gradient(100deg, color-mix(in oklab, var(--kind) 15%, transparent), color-mix(in oklab, var(--kind) 4%, transparent) 80%),
+    var(--glass-well);
+  border: 1px solid color-mix(in oklab, var(--kind) 30%, var(--glass-edge));
+  border-left: 4px solid var(--kind);
+  border-radius: var(--r-md);
+}
+.aid__title { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-family: var(--font-ui); font-size: var(--t-sm); font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: color-mix(in oklab, var(--kind) 75%, var(--ink)); }
+.aid__title .icon { width: 15px; height: 15px; }
+.aid .md { --kind: inherit; }
+
+/* ── Correction : le prof d'un côté, l'IA de l'autre ── */
+.correction { margin: var(--s-4) 0; padding: var(--s-4); border-radius: var(--r-md); border: 1px solid var(--glass-edge); background: var(--glass-well); }
+.correction__label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 var(--s-3); font-family: var(--font-ui); font-weight: 700; }
+.correction__label .icon { width: 16px; height: 16px; }
+.correction--prof { --kind: var(--green); border: 1px solid color-mix(in oklab, var(--green) 40%, var(--glass-edge)); border-left: 5px solid var(--green); background: color-mix(in oklab, var(--green) 7%, var(--glass-well)); }
+.correction--prof .correction__label { color: color-mix(in oklab, var(--green) 70%, var(--ink)); }
+.correction--ia { border: 1.5px dashed color-mix(in oklab, var(--blue) 45%, var(--glass-edge)); background: color-mix(in oklab, var(--blue) 5%, var(--glass-well)); }
+.correction--ia .correction__label { color: var(--ink-2); }
+
+/* ── Tâches ── */
+.exo__tasks { margin: var(--s-5) 0 var(--s-3); }
+.exo__tasks-title { display: flex; align-items: center; gap: 8px; font-size: var(--t-md); margin: 0 0 var(--s-3); color: var(--blue); }
+.exo__tasks-score { margin: var(--s-3) 0 0; font-family: var(--font-ui); }
+.qtasks { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-4); }
+
+.qtask {
+  --kind: var(--blue);
+  padding: var(--s-4) var(--s-5);
+  background:
+    radial-gradient(70% 90px at 0% 0%, color-mix(in oklab, var(--kind) 14%, transparent), transparent 75%),
+    var(--glass-strong);
+  border: 1px solid color-mix(in oklab, var(--kind) 25%, var(--glass-edge));
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sheet);
+}
+.qtask--choice { --kind: var(--blue); }
+.qtask--fill { --kind: light-dark(oklch(0.55 0.19 295), oklch(0.77 0.14 295)); }
+.qtask--order { --kind: var(--amber); }
+.qtask--match { --kind: light-dark(oklch(0.6 0.12 195), oklch(0.8 0.11 195)); }
+.qtask__head { display: flex; align-items: center; gap: var(--s-2); margin-bottom: var(--s-2); }
+.qtask__n { font-size: var(--t-xs); color: var(--ink-3); }
+.qtask__kind { padding: 2px 10px; font-family: var(--font-ui); font-size: var(--t-xs); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: color-mix(in oklab, var(--kind) 75%, var(--ink)); background: color-mix(in oklab, var(--kind) 13%, transparent); border: 1px solid color-mix(in oklab, var(--kind) 35%, transparent); border-radius: var(--r-pill); }
+.qtask__score { margin-left: auto; padding: 2px 10px; font-family: var(--font-mono); font-size: var(--t-xs); font-weight: 700; border-radius: var(--r-pill); }
+.qtask__score--ok { color: var(--green); background: var(--green-wash); }
+.qtask__score--part { color: var(--amber); background: var(--amber-wash); }
+.qtask__score--ko { color: var(--red); background: var(--red-wash); }
+.qtask__actions { margin-top: var(--s-4); display: flex; gap: var(--s-2); }
+.qtask__explain { display: flex; gap: var(--s-3); margin-top: var(--s-4); padding: var(--s-3) var(--s-4); background: var(--blue-wash); border-radius: var(--r-md); border-left: 4px solid var(--blue); }
+.qtask__explain .icon { flex: none; width: 18px; height: 18px; margin-top: 3px; color: var(--blue); }
+.qtask__explain .md { font-size: var(--t-base); }
+
+/* QCM */
+.qchoices { display: grid; gap: var(--s-2); margin: var(--s-3) 0 0; padding: 0; border: 0; }
+.qchoices legend { padding: 0; margin-bottom: var(--s-2); font-size: var(--t-xs); }
+.qchoice { display: flex; align-items: flex-start; gap: var(--s-3); padding: 10px 14px; background: var(--glass-well); border: 1.5px solid var(--glass-edge); border-radius: var(--r-md); cursor: pointer; transition: background var(--dur-1), border-color var(--dur-1); }
+.qchoice:hover { border-color: color-mix(in oklab, var(--kind) 50%, var(--glass-edge)); }
+.qchoice input { position: absolute; opacity: 0; pointer-events: none; }
+.qchoice__mark { flex: none; display: grid; place-items: center; width: 22px; height: 22px; margin-top: 1px; font-size: 13px; font-weight: 800; color: var(--on-blue); background: var(--glass-strong); border: 2px solid var(--rule-strong); border-radius: 50%; }
+.qtask--choice .qchoices:has(input[type='checkbox']) .qchoice__mark { border-radius: 6px; }
+.qchoice--on { background: color-mix(in oklab, var(--kind) 12%, var(--glass-well)); border-color: var(--kind); }
+.qchoice--on .qchoice__mark { background: var(--kind); border-color: var(--kind); box-shadow: inset 0 0 0 4px var(--glass-strong); }
+.qchoice:focus-within { box-shadow: var(--ring); }
+.qchoice--right { background: var(--green-wash); border-color: var(--green); }
+.qchoice--right .qchoice__mark { background: var(--green); border-color: var(--green); box-shadow: none; }
+.qchoice--wrong { background: var(--red-wash); border-color: var(--red); }
+.qchoice--wrong .qchoice__mark { background: var(--red); border-color: var(--red); box-shadow: none; }
+.qchoice__text .md { font-size: var(--t-md); max-width: none; }
+.qchoice__text .md p { margin: 0; }
+
+/* Code à trous */
+.fill { margin: var(--s-3) 0 0; padding: var(--s-4); overflow-x: auto; font-family: var(--font-mono); font-size: 0.875rem; line-height: 2.1; background: light-dark(oklch(0.97 0.01 280), oklch(0.1 0.01 275)); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.fill code { font: inherit; background: none; border: 0; padding: 0; white-space: pre; }
+.fill__line { min-height: 1.5em; }
+.fill__hole { display: inline-flex; align-items: baseline; gap: 6px; }
+.fill__blank { font: inherit; padding: 1px 8px; color: var(--ink); background: color-mix(in oklab, var(--kind) 12%, var(--glass-strong)); border: 0; border-bottom: 2px solid var(--kind); border-radius: 6px 6px 0 0; }
+.fill__blank:focus { outline: none; box-shadow: var(--ring); background: color-mix(in oklab, var(--kind) 20%, var(--glass-strong)); }
+.fill__blank--right { border-bottom-color: var(--green); background: var(--green-wash); }
+.fill__blank--wrong { border-bottom-color: var(--red); background: var(--red-wash); }
+.fill__fix { padding: 0 8px; font-size: 0.8em; font-weight: 700; color: var(--green); background: var(--green-wash); border-radius: 6px; }
+
+/* Formule à trous : une vraie formule (fractions, exposants, indices) dont les trous sont des champs posés dans les symboles */
+.fillmath {
+  margin: var(--s-3) 0 0; padding: var(--s-2) var(--s-4); display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; min-width: 0;
+  background:
+    linear-gradient(100deg, color-mix(in oklab, var(--kind) 13%, transparent), color-mix(in oklab, var(--kind) 4%, transparent) 72%),
+    var(--glass-well);
+  border: 1px solid color-mix(in oklab, var(--kind) 28%, var(--glass-edge));
+  border-left: 4px solid var(--kind);
+  border-radius: var(--r-md);
+}
+.fillmath__line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.3em; padding-block: 0.5em; min-width: 0; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
+.fillmath__line--prose { display: block; font-family: var(--font-read); font-size: 1.0625rem; line-height: 2.2; overflow: visible; }
+.fillmath__chunk { display: inline-block; max-width: 100%; }
+.fillmath .katex { font-size: 1.15em; color: color-mix(in oklab, var(--kind) 42%, var(--ink)); }
+.fillmath--checked .fillmath__line { padding-bottom: 1.5em; }
+.fillmath__line--prose .fill__hole { margin-inline: 0.2em; }
+.fillmath__line--prose .fill__blank { padding: 3px 8px; }
+/* Le trou : une boîte de la largeur de la réponse, avec le champ posé par-dessus, un peu plus haut et plus bas que le symbole */
+.fillmath .fh { position: relative; display: inline-block; vertical-align: baseline; min-width: 3rem; }
+.fillmath .fh .fill__hole { position: absolute; left: -0.1em; right: -0.1em; bottom: -0.5rem; height: 2.1rem; display: block; }
+.fillmath .fh .fill__blank { box-sizing: border-box; width: 100%; height: 100%; padding: 0 0.2em; font: 600 0.9rem/1 var(--font-ui); text-align: center; text-align-last: center; color: var(--ink); }
+.fillmath .fh .fill__fix { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding: 1px 8px; font: 700 0.62em/1.4 var(--font-ui); white-space: nowrap; }
+
+/* Puzzle */
+.puzzle { display: grid; gap: var(--s-2); margin: var(--s-3) 0 0; padding: 0; list-style: none; }
+.puzzle__item { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s-3); padding: 8px 12px; background: var(--glass-well); border: 1.5px solid color-mix(in oklab, var(--kind) 35%, var(--glass-edge)); border-radius: var(--r-md); cursor: grab; transition: background var(--dur-1), transform var(--dur-1); }
+.puzzle__item:active { cursor: grabbing; }
+.puzzle__item--drag { opacity: 0.5; transform: scale(0.99); }
+.puzzle__rank { flex: none; width: 24px; text-align: center; font-size: var(--t-xs); font-weight: 700; color: color-mix(in oklab, var(--kind) 75%, var(--ink)); }
+.puzzle__text { flex: 1 1 200px; min-width: 0; font-size: var(--t-base); overflow-wrap: anywhere; }
+code.puzzle__text { font-family: var(--font-mono); font-size: 0.85rem; background: none; border: 0; padding: 0; white-space: pre-wrap; }
+.puzzle__ctl { display: inline-flex; gap: 4px; }
+.puzzle__item--right { background: var(--green-wash); border-color: var(--green); cursor: default; }
+.puzzle__item--wrong { background: var(--red-wash); border-color: var(--red); cursor: default; }
+.puzzle__fix { flex-basis: 100%; padding-left: 36px; font-size: var(--t-xs); font-weight: 700; color: var(--green); }
+
+/* Associations */
+.match { display: grid; gap: var(--s-2); margin: var(--s-3) 0 0; padding: 0; list-style: none; }
+.match__row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.2fr); align-items: center; gap: var(--s-3); padding: 8px 12px; background: var(--glass-well); border: 1.5px solid var(--glass-edge); border-radius: var(--r-md); }
+.match__left .md { font-size: var(--t-base); font-weight: 600; max-width: none; }
+.match__left .md p { margin: 0; }
+.match__arrow { color: color-mix(in oklab, var(--kind) 75%, var(--ink)); font-weight: 800; }
+.match__row--right { background: var(--green-wash); border-color: var(--green); }
+.match__row--wrong { background: var(--red-wash); border-color: var(--red); }
+.match__fix { grid-column: 1 / -1; font-size: var(--t-xs); font-weight: 700; color: var(--green); }
+@media (max-width: 560px) {
+  .match__row { grid-template-columns: 1fr; }
+  .match__arrow { display: none; }
+  .qtask { padding: var(--s-4); }
+}
+
+/* ── Surlignage ==texte== et encadrés > [!formule] ── */
+.md mark {
+  padding: 0.04em 0.3em; color: inherit; border-radius: 0.3em;
+  background: linear-gradient(104deg, transparent 0.5%, color-mix(in oklab, var(--amber) 38%, transparent) 2%, color-mix(in oklab, var(--amber) 30%, transparent) 98%, transparent);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  font-weight: 600;
+}
+.callout { --kind: var(--blue); margin: 1.1em 0; padding: 12px 18px 12px 16px; border-radius: var(--r-md); border: 1px solid color-mix(in oklab, var(--kind) 32%, var(--glass-edge)); border-left: 5px solid var(--kind); background: linear-gradient(100deg, color-mix(in oklab, var(--kind) 14%, transparent), color-mix(in oklab, var(--kind) 4%, transparent) 80%), var(--glass-well); }
+.callout--formule { --kind: light-dark(oklch(0.55 0.19 295), oklch(0.77 0.14 295)); }
+.callout--retenir { --kind: var(--green); }
+.callout--astuce { --kind: light-dark(oklch(0.6 0.12 195), oklch(0.8 0.11 195)); }
+.callout--attention { --kind: var(--red); }
+.callout--exemple { --kind: var(--amber); }
+.callout--definition { --kind: var(--blue); }
+.callout--methode { --kind: light-dark(oklch(0.55 0.2 350), oklch(0.78 0.15 350)); }
+.callout__label { margin: 0 0 6px !important; font-family: var(--font-ui); font-size: var(--t-xs); font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: color-mix(in oklab, var(--kind) 75%, var(--ink)); }
+.callout__title { font-weight: 600; letter-spacing: 0; text-transform: none; font-size: var(--t-sm); }
+.callout__body > :last-child { margin-bottom: 0; }
+
+/* ── Diagrammes UML ── */
+.uml { /* teinte opaque proche du fond (verre + puits) : liseré des libellés posés sur un trait */ --uml-halo: light-dark(oklch(0.975 0.006 265), oklch(0.115 0.008 265)); margin: 1.1em 0; padding: var(--s-3); background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.uml__scroll { overflow-x: auto; display: flex; }
+/* Centré par les marges et non par justify-content : un schéma plus large que son cadre reste défilable depuis son bord gauche. */
+.uml__scroll > svg { flex: none; margin-inline: auto; }
+/* Dans une fiche, le texte garde sa mesure de lecture mais un grand schéma prend toute la largeur de la carte. */
+.block { container-type: inline-size; }
+.block .md .uml--wide { width: calc(100cqw - 56px); max-width: none; }
+@media (max-width: 640px) { .block .md .uml--wide { width: calc(100cqw - 36px); } }
+.uml svg { height: auto; font-family: var(--font-mono); }
+.uml__rect { fill: var(--glass-strong); stroke: var(--rule-strong); stroke-width: 1.5; }
+.uml__box--class .uml__rect { stroke: var(--blue); }
+.uml__box--interface .uml__rect { stroke: light-dark(oklch(0.55 0.19 295), oklch(0.77 0.14 295)); stroke-dasharray: 6 3; }
+.uml__box--abstract .uml__rect { stroke: var(--amber); }
+.uml__head { fill: color-mix(in oklab, var(--blue) 16%, transparent); }
+.uml__box--interface .uml__head { fill: color-mix(in oklab, oklch(0.6 0.19 295) 18%, transparent); }
+.uml__box--abstract .uml__head { fill: color-mix(in oklab, var(--amber) 20%, transparent); }
+.uml__title { font-size: 13px; font-weight: 700; fill: var(--ink); }
+.uml__title--abstract { font-style: italic; }
+.uml__stereo { font-size: 11px; fill: var(--ink-3); }
+.uml__sep { stroke: var(--rule-strong); stroke-width: 1; }
+.uml__member { font-size: 12px; fill: var(--ink-2); }
+.uml__member--static { text-decoration: underline; }
+.uml__member--abstract { font-style: italic; }
+.uml__edge { stroke: var(--ink-2); stroke-width: 1.6; fill: none; }
+.uml__label, .uml__mult { font-size: 11px; fill: var(--ink-2); paint-order: stroke; stroke: var(--uml-halo); stroke-width: 4px; stroke-linejoin: round; }
+.uml__label { font-style: italic; }
+.uml__mult { font-weight: 600; }
+.uml__mark { stroke: var(--ink-2); stroke-width: 1.4; stroke-linejoin: round; }
+.uml__mark--hollow { fill: var(--glass-strong); }
+.uml__mark--full { fill: var(--ink-2); }
+.uml__mark--line { fill: none; }
+.uml__legend { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px dashed var(--glass-edge); font-size: var(--t-sm); color: var(--ink-2); display: grid; gap: var(--s-2); }
+.uml__legend-title { font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink-3); }
+.uml__legend-list, .uml__legend-boxes { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.uml__legend-list li, .uml__legend-boxes li { display: flex; align-items: center; gap: var(--s-3); line-height: 1.4; }
+.uml__legend-boxes { grid-auto-flow: column; justify-content: start; gap: var(--s-4); }
+.uml__legend-sample { flex: none; }
+.uml__legend-sample .uml__edge { stroke-width: 1.6; }
+.uml__legend-notes { margin: 0; display: flex; flex-wrap: wrap; gap: 4px var(--s-4); color: var(--ink-3); }
+.uml__legend-notes code { font-family: var(--font-mono); font-size: 0.92em; }
+.uml__error { padding: 12px; color: var(--red); background: var(--red-wash); border-radius: var(--r-md); white-space: pre-wrap; }
+.uml__empty { margin: 0; padding: var(--s-5) var(--s-3); text-align: center; }
+/* Exercices : éléments cliquables, juste / faux / nouveau, relations à trous, pastilles numérotées. */
+.uml--interactive .uml__box { cursor: pointer; }
+.uml--interactive .uml__box:focus-visible .uml__rect { stroke-width: 3; }
+.uml__hit { stroke: transparent; stroke-width: 16; fill: none; cursor: pointer; pointer-events: stroke; }
+.uml__hit:focus-visible { stroke: color-mix(in oklab, var(--accent, var(--blue)) 25%, transparent); outline: none; }
+.uml__link--ok .uml__edge, .uml__link--ok .uml__mark { stroke: var(--green); }
+.uml__link--ok .uml__mark--full { fill: var(--green); }
+.uml__link--err .uml__edge, .uml__link--err .uml__mark { stroke: var(--red); }
+.uml__link--err .uml__mark--full { fill: var(--red); }
+.uml__link--err .uml__edge { stroke-width: 2.2; }
+.uml__link--focus .uml__edge, .uml__link--focus .uml__mark { stroke: var(--ink); }
+.uml__link--focus .uml__edge { stroke-width: 2.4; }
+.uml__link--new .uml__edge { animation: uml-draw 0.6s ease-out both; stroke-dashoffset: 0; }
+.uml__link--blank .uml__edge { stroke: var(--ink-3); stroke-width: 2; }
+.uml__box--ok .uml__rect { stroke: var(--green); stroke-width: 2.4; }
+.uml__box--err .uml__rect { stroke: var(--red); stroke-width: 2.4; }
+.uml__box--focus .uml__rect { stroke: var(--ink); stroke-width: 2.4; stroke-dasharray: none; filter: drop-shadow(0 0 6px color-mix(in oklab, var(--ink) 30%, transparent)); }
+.uml__box--new { animation: uml-pop 0.45s cubic-bezier(.2,.8,.3,1.2) both; transform-box: fill-box; transform-origin: center; }
+.uml__box--unknown .uml__rect { stroke: var(--ink-3); stroke-dasharray: 3 3; }
+.uml__box--unknown .uml__head { fill: color-mix(in oklab, var(--ink-3) 12%, transparent); }
+.uml__badge circle { fill: var(--ink); stroke: var(--uml-halo); stroke-width: 3; }
+.uml__badge text { font-size: 11.5px; font-weight: 700; fill: var(--uml-halo); font-family: var(--font-ui, system-ui); }
+.uml__link--ok .uml__badge circle { fill: var(--green); }
+.uml__link--err .uml__badge circle { fill: var(--red); }
+.uml__badge--node circle { fill: var(--ink-3); }
+@keyframes uml-pop { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: none; } }
+@keyframes uml-draw { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .uml__box--new, .uml__link--new .uml__edge { animation: none; } }
+
+/* « Copier » au-dessus d'un code à compléter ou d'un puzzle de code : la barre prend la place de la marge du haut. */
+.codeblock .fill { margin: 0; border-radius: 0 0 var(--r-md) var(--r-md); }
+.codeblock--puzzle { margin-top: var(--s-3); }
+.codeblock--puzzle .puzzle { margin-top: 0; padding: var(--s-2); border: 1px solid var(--glass-edge); border-top: 0; border-radius: 0 0 var(--r-md) var(--r-md); }
+.qtask .codeblock { margin: var(--s-3) 0 0; }
+
+/* Une formule trop large passe à la ligne après un « = » ou un « + » ; les lignes gardent la place des champs */
+.fillmath .katex-html > .base { padding-block: 0.28em; }
+@media (max-width: 560px) {
+  .fillmath { padding-inline: 12px; }
+  .fillmath .katex { font-size: 1.04em; }
+  .fillmath__line--prose { font-size: 1rem; }
+}
+/* Écran tactile : un champ de moins de 16 px fait zoomer Safari sur iPhone et iPad au toucher, et la page ne se remet plus d'aplomb */
+@media (pointer: coarse) {
+  .fill__blank, .fillmath .fh .fill__blank { font-size: 16px; }
+  .fill__blank { min-height: 36px; }
+  .fillmath .fh .fill__blank { min-height: 0; }
+  .fillmath .fh .fill__hole { height: 2.4rem; bottom: -0.65rem; }
+}

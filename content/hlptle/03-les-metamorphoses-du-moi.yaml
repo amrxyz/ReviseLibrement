@@ -1,0 +1,100 @@
+id: hlptle.les-metamorphoses-du-moi
+subject: hlptle
+title: Les métamorphoses du moi
+abstract: Un moi unique et stable ?
+order: 3
+part: Chapitre 3
+objectives:
+  - Interroger l'identité personnelle.
+sections:
+  - id: montaigne
+    title: Montaigne
+    kind: notion
+    body: |
+      Il peint non l'être mais le passage : le moi change.
+  - id: doutes
+    title: Doutes
+    kind: notion
+    body: |
+      **Pascal** : « Qu'est-ce que le moi ? » ; **Hume** : un faisceau de perceptions.
+  - id: modernite
+    title: Modernité
+    kind: notion
+    body: |
+      **Rimbaud** : « Je est un autre » ; **Proust** et la mémoire involontaire ; **Freud** et l'inconscient.
+  - id: des-ecritures
+    title: Des écritures
+    kind: formule
+    body: |
+      Autobiographie, autofiction, portrait.
+  - id: identite
+    title: Identité
+    kind: piege
+    body: |
+      Rester le même n'est pas rester identique : la **promesse** et le récit relient les changements.
+questions:
+  - id: hlptle.les-metamorphoses-du-moi.q1
+    type: mcq
+    origin: redige
+    prompt: Qui écrit « Je est un autre » ?
+    choices:
+      - Lamartine
+      - Rimbaud
+      - Descartes
+    answer: 1
+    explanation: Lettre dite du voyant.
+  - id: hlptle.les-metamorphoses-du-moi.q2
+    type: mcq
+    origin: redige
+    prompt: "Chez Proust, un goût fait revenir le passé : c'est…"
+    choices:
+      - la démonstration
+      - l'amnésie
+      - la mémoire involontaire
+    answer: 2
+    explanation: La madeleine.
+  - id: hlptle.les-metamorphoses-du-moi.q3
+    type: mcq
+    origin: redige
+    prompt: Hume décrit le moi comme…
+    choices:
+      - un faisceau de perceptions
+      - une substance immuable
+      - un organe
+    answer: 0
+    explanation: Traité de la nature humaine.
+  - id: hlptle.les-metamorphoses-du-moi.q4
+    type: tf
+    origin: redige
+    prompt: Montaigne présente un moi changeant.
+    answer: true
+    explanation: « Je peins le passage ».
+  - id: hlptle.les-metamorphoses-du-moi.q5
+    type: tf
+    origin: redige
+    prompt: L'autofiction mêle autobiographie et fiction.
+    answer: true
+    explanation: Genre contemporain.
+exercises:
+  - id: hlptle.les-metamorphoses-du-moi.ex1
+    title: Les auteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Essais, peindre le passage
+            right: Montaigne
+          - left: Madeleine et mémoire
+            right: Proust
+          - left: Inconscient
+            right: Freud
+          - left: Faisceau de perceptions
+            right: Hume
+    solution: |
+      Des visages différents du moi.

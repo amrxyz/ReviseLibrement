@@ -1,0 +1,15 @@
+id: anglais5e
+name: Anglais 5e
+short: Anglais 5e
+code: ANG5
+level: 5e
+order: 104
+color: "#3d8fb0"
+summary: Raconter au passé et comparer.
+topics:
+  - Le prétérit simple
+  - Les comparatifs
+  - Les quantifieurs some et any
+  - Le futur avec be going to
+  - Must et mustn't
+  - Décrire une ville

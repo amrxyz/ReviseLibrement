@@ -1,0 +1,101 @@
+id: histgeo3e.la-ve-republique
+subject: histgeo3e
+title: La Ve République
+abstract: Les institutions et la vie politique depuis 1958.
+order: 8
+part: Chapitre 8
+objectives:
+  - Décrire le rôle du président et les alternances.
+sections:
+  - id: sa-naissance
+    title: Sa naissance
+    kind: notion
+    body: |
+      En pleine guerre d'Algérie, **de Gaulle** revient au pouvoir ; la Constitution de **1958** renforce l'exécutif. Depuis **1962**, le président est élu au **suffrage universel direct**.
+  - id: la-societe
+    title: La société
+    kind: notion
+    body: |
+      **Mai 1968** ; majorité à **18 ans** (1974) ; **loi Veil** (1975).
+  - id: les-alternances
+    title: Les alternances
+    kind: notion
+    body: |
+      En **1981**, **François Mitterrand** devient le premier président de gauche de la Ve République ; abolition de la **peine de mort** (Badinter).
+  - id: la-cohabitation
+    title: La cohabitation
+    kind: notion
+    body: |
+      Président et Premier ministre de camps opposés (1986, 1993, 1997).
+  - id: le-quinquennat
+    title: Le quinquennat
+    kind: notion
+    body: |
+      Mandat de cinq ans depuis le référendum de 2000.
+questions:
+  - id: histgeo3e.la-ve-republique.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année est adoptée la Constitution de la Ve République ?
+    choices:
+      - "1946"
+      - "1958"
+      - "1968"
+    answer: 1
+    explanation: Approuvée par référendum.
+  - id: histgeo3e.la-ve-republique.q2
+    type: mcq
+    origin: redige
+    prompt: Depuis quand le président est-il élu au suffrage universel direct ?
+    choices:
+      - "1944"
+      - "2000"
+      - "1962"
+    answer: 2
+    explanation: Référendum voulu par de Gaulle.
+  - id: histgeo3e.la-ve-republique.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle loi est votée en 1981 ?
+    choices:
+      - L'abolition de la peine de mort
+      - L'IVG
+      - Le droit de vote des femmes
+    answer: 0
+    explanation: Portée par Robert Badinter.
+  - id: histgeo3e.la-ve-republique.q4
+    type: tf
+    origin: redige
+    prompt: La cohabitation oppose un président et un Premier ministre de camps différents.
+    answer: true
+    explanation: Trois fois sous la Ve.
+  - id: histgeo3e.la-ve-republique.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle est la durée du mandat présidentiel depuis la réforme de 2000 ?
+    choices:
+      - 7 ans
+      - 4 ans
+      - 5 ans
+    answer: 2
+    explanation: Le quinquennat.
+exercises:
+  - id: histgeo3e.la-ve-republique.ex1
+    title: Les présidents
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre chronologique.
+        items:
+          - Charles de Gaulle
+          - Georges Pompidou
+          - Valéry Giscard d'Estaing
+          - François Mitterrand
+          - Jacques Chirac
+    solution: |
+      1959, 1969, 1974, 1981, 1995.

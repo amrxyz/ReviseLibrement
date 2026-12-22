@@ -1,0 +1,111 @@
+id: anglaistle.le-passif-avance
+subject: anglaistle
+title: Le passif avancé
+abstract: Passifs de rapport et constructions à deux compléments.
+order: 1
+part: Chapitre 1
+objectives:
+  - Employer les tournures « It is said that » et « He is said to ».
+sections:
+  - id: rappel
+    title: Rappel
+    kind: formule
+    body: |
+      **be + participe passé**, au temps voulu : *The law has been passed.*
+  - id: deux-complements
+    title: Deux compléments
+    kind: formule
+    body: |
+      *They gave her a prize.* → *She was given a prize.*
+  - id: passif-de-rapport
+    title: Passif de rapport
+    kind: formule
+    body: |
+      *It is believed that he lives abroad.* → *He is believed to live abroad.*
+  - id: le-passe
+    title: Le passé
+    kind: formule
+    body: |
+      *He is said **to have left**.* (action antérieure)
+  - id: have-something-done
+    title: Have something done
+    kind: formule
+    body: |
+      *I had my car repaired* : faire faire.
+questions:
+  - id: anglaistle.le-passif-avance.q1
+    type: mcq
+    origin: redige
+    prompt: '"People say she is rich." → She ___ rich.'
+    choices:
+      - is said being
+      - says to be
+      - is said to be
+    answer: 2
+    explanation: Passif de rapport.
+  - id: anglaistle.le-passif-avance.q2
+    type: mcq
+    origin: redige
+    prompt: '"They offered him a job." → He ___ a job.'
+    choices:
+      - was offered
+      - offered
+      - was offering
+    answer: 0
+    explanation: La personne devient sujet.
+  - id: anglaistle.le-passif-avance.q3
+    type: mcq
+    origin: redige
+    prompt: He is thought ___ the country last year.
+    choices:
+      - to leave
+      - to have left
+      - leaving
+    answer: 1
+    explanation: Antériorité.
+  - id: anglaistle.le-passif-avance.q4
+    type: tf
+    origin: redige
+    prompt: « I had my hair cut » signifie que quelqu'un d'autre a coupé mes cheveux.
+    answer: true
+    explanation: Faire faire.
+  - id: anglaistle.le-passif-avance.q5
+    type: mcq
+    origin: redige
+    prompt: 'Passive of "Someone is following us":'
+    choices:
+      - We are being followed.
+      - We are followed by being.
+      - We have follow.
+    answer: 0
+    explanation: be + being + participe.
+exercises:
+  - id: anglaistle.le-passif-avance.ex1
+    title: Transformer
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 9
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          They told me to wait. → I {{1}} to wait.
+          It is reported that the talks have failed. → The talks are reported to {{2}}.
+          A mechanic repaired her bike. → She {{3}}.
+        blanks:
+          - answers:
+              - was told
+          - answers:
+              - have failed
+          - answers:
+              - had her bike repaired
+            options:
+              - had her bike repaired
+              - has repaired her bike
+              - made repair her bike
+    solution: |
+      was told, have failed, had her bike repaired.

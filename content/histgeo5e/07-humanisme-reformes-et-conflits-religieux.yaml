@@ -1,0 +1,97 @@
+id: histgeo5e.humanisme-reformes-et-conflits-religieux
+subject: histgeo5e
+title: Humanisme, réformes et conflits religieux
+abstract: Le XVIe siècle bouleverse les idées et la foi.
+order: 7
+part: Chapitre 7
+objectives:
+  - Définir l'humanisme.
+  - Expliquer la division des chrétiens d'Occident.
+sections:
+  - id: l-imprimerie-et-l-humanisme
+    title: L'imprimerie et l'humanisme
+    kind: notion
+    body: |
+      Vers **1450**, **Gutenberg** met au point l'imprimerie à caractères mobiles en Europe. Les **humanistes** (Érasme) étudient les textes antiques et placent l'être humain au cœur de la réflexion. **Copernic** propose que la Terre tourne autour du Soleil (1543).
+  - id: la-reforme-protestante
+    title: La Réforme protestante
+    kind: notion
+    body: |
+      En **1517**, **Luther** critique les **indulgences**. **Calvin** organise une Église réformée à Genève. L'Église catholique répond avec le **concile de Trente** (1545-1563).
+  - id: les-guerres-de-religion
+    title: Les guerres de Religion
+    kind: notion
+    body: |
+      En France, catholiques et protestants s'affrontent ; massacre de la **Saint-Barthélemy** en **1572**.
+  - id: la-paix
+    title: La paix
+    kind: notion
+    body: |
+      En **1598**, **Henri IV** signe l'**édit de Nantes**, qui accorde aux protestants une liberté encadrée.
+questions:
+  - id: histgeo5e.humanisme-reformes-et-conflits-religieux.q1
+    type: mcq
+    origin: redige
+    prompt: Qui met au point l'imprimerie en Europe ?
+    choices:
+      - Gutenberg
+      - Luther
+      - Copernic
+    answer: 0
+    explanation: Vers 1450.
+  - id: histgeo5e.humanisme-reformes-et-conflits-religieux.q2
+    type: mcq
+    origin: redige
+    prompt: Que critique Luther en 1517 ?
+    choices:
+      - L'imprimerie
+      - Les indulgences
+      - Les universités
+    answer: 1
+    explanation: La vente du pardon des peines.
+  - id: histgeo5e.humanisme-reformes-et-conflits-religieux.q3
+    type: mcq
+    origin: redige
+    prompt: Quel texte Henri IV signe-t-il en 1598 ?
+    choices:
+      - L'édit de Milan
+      - La charte des métiers
+      - L'édit de Nantes
+    answer: 2
+    explanation: Une paix religieuse.
+  - id: histgeo5e.humanisme-reformes-et-conflits-religieux.q4
+    type: tf
+    origin: redige
+    prompt: La Saint-Barthélemy est un massacre de protestants en 1572.
+    answer: true
+    explanation: Commencé à Paris.
+  - id: histgeo5e.humanisme-reformes-et-conflits-religieux.q5
+    type: mcq
+    origin: redige
+    prompt: Que propose Copernic ?
+    choices:
+      - La Terre est au centre
+      - La Terre tourne autour du Soleil
+      - La Lune est une étoile
+    answer: 1
+    explanation: L'héliocentrisme.
+exercises:
+  - id: histgeo5e.humanisme-reformes-et-conflits-religieux.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Imprimerie de Gutenberg
+          - Critique de Luther
+          - Concile de Trente
+          - Saint-Barthélemy
+          - Édit de Nantes
+    solution: |
+      Vers 1450, 1517, 1545, 1572, 1598.

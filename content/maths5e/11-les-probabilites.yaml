@@ -1,0 +1,100 @@
+id: maths5e.les-probabilites
+subject: maths5e
+title: Les probabilités
+abstract: Calculer des probabilités simples.
+order: 11
+part: Chapitre 11
+objectives:
+  - Calculer une probabilité en situation d'équiprobabilité.
+  - Utiliser l'événement contraire.
+sections:
+  - id: equiprobabilite
+    title: Équiprobabilité
+    kind: formule
+    body: |
+      $$P(A) = \dfrac{\text{issues favorables}}{\text{issues possibles}}$$
+  - id: l-evenement-contraire
+    title: L'événement contraire
+    kind: formule
+    body: |
+      $$P(\text{non } A) = 1 - P(A)$$
+  - id: frequences-et-probabilites
+    title: Fréquences et probabilités
+    kind: notion
+    body: |
+      Quand on répète l'expérience un très grand nombre de fois, la fréquence observée se rapproche de la probabilité.
+  - id: deux-pieces
+    title: Deux pièces
+    kind: exemple
+    body: |
+      On lance deux pièces : PP, PF, FP, FF. La probabilité d'obtenir une pile et une face est $\dfrac24$.
+questions:
+  - id: maths5e.les-probabilites.q1
+    type: mcq
+    origin: redige
+    prompt: "Probabilité de tirer un as dans un jeu de 32 cartes :"
+    choices:
+      - 4/32
+      - 1/32
+      - 4/52
+    answer: 0
+    explanation: Il y a 4 as.
+  - id: maths5e.les-probabilites.q2
+    type: numeric
+    origin: redige
+    prompt: La probabilité qu'il pleuve est 30 %. Celle qu'il ne pleuve pas, en % ?
+    answer: 70
+    unit: "%"
+    explanation: 100 − 30.
+  - id: maths5e.les-probabilites.q3
+    type: mcq
+    origin: redige
+    prompt: Avec un dé, obtenir plus de 4 a la probabilité…
+    choices:
+      - 4/6
+      - 1/6
+      - 2/6
+    answer: 2
+    explanation: Les faces 5 et 6.
+  - id: maths5e.les-probabilites.q4
+    type: tf
+    origin: redige
+    prompt: En 10 lancers d'une pièce, on obtient forcément 5 fois pile.
+    answer: false
+    explanation: La fréquence ne se stabilise qu'à la longue.
+  - id: maths5e.les-probabilites.q5
+    type: mcq
+    origin: redige
+    prompt: En lançant deux pièces, la probabilité de deux faces est…
+    choices:
+      - 1/2
+      - 1/4
+      - 1/3
+    answer: 1
+    explanation: Une issue sur quatre.
+exercises:
+  - id: maths5e.les-probabilites.ex1
+    title: L'urne
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Une urne contient 5 boules rouges, 3 vertes et 2 bleues.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète en pourcentage.
+        language: phrase
+        code: |
+          P(rouge) = {{1}} %
+          P(vert) = {{2}} %
+          P(ne pas tirer bleu) = {{3}} %
+        blanks:
+          - answers:
+              - "50"
+          - answers:
+              - "30"
+          - answers:
+              - "80"
+    solution: |
+      $5/10$, $3/10$, et $1 - 2/10 = 8/10$.

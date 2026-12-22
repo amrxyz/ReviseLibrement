@@ -1,0 +1,99 @@
+id: francais3e.agir-dans-la-cite-la
+subject: francais3e
+title: "Agir dans la cité : la poésie engagée"
+abstract: La poésie comme arme et comme témoignage.
+order: 6
+part: Chapitre 6
+objectives:
+  - Comprendre comment un poème prend position.
+sections:
+  - id: l-engagement
+    title: L'engagement
+    kind: notion
+    body: |
+      Un auteur **engagé** met son écriture au service d'une cause : liberté, paix, justice.
+  - id: des-textes
+    title: Des textes
+    kind: exemple
+    body: |
+      **Victor Hugo**, *Les Châtiments* (1853) contre Napoléon III ; **Paul Éluard**, *Liberté* (1942) ; **Louis Aragon**, *La Rose et le Réséda* ; **Robert Desnos**, poète résistant mort en déportation.
+  - id: les-procedes
+    title: Les procédés
+    kind: formule
+    body: |
+      **Anaphore**, apostrophes, impératifs, pronom *nous*, images fortes.
+  - id: la-resistance
+    title: La Résistance
+    kind: notion
+    body: |
+      Des poèmes circulèrent clandestinement sous l'Occupation.
+questions:
+  - id: francais3e.agir-dans-la-cite-la.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit le poème « Liberté » en 1942 ?
+    choices:
+      - Victor Hugo
+      - Paul Éluard
+      - Ronsard
+    answer: 1
+    explanation: « J'écris ton nom ».
+  - id: francais3e.agir-dans-la-cite-la.q2
+    type: mcq
+    origin: redige
+    prompt: « Les Châtiments » visent…
+    choices:
+      - Louis XIV
+      - Charlemagne
+      - Napoléon III
+    answer: 2
+    explanation: Hugo était en exil.
+  - id: francais3e.agir-dans-la-cite-la.q3
+    type: mcq
+    origin: redige
+    prompt: La répétition d'un même mot en début de vers est…
+    choices:
+      - une anaphore
+      - une antithèse
+      - une litote
+    answer: 0
+    explanation: Elle martèle une idée.
+  - id: francais3e.agir-dans-la-cite-la.q4
+    type: tf
+    origin: redige
+    prompt: Des poèmes ont circulé clandestinement pendant l'Occupation.
+    answer: true
+    explanation: Pour échapper à la censure.
+  - id: francais3e.agir-dans-la-cite-la.q5
+    type: mcq
+    origin: redige
+    prompt: Un poète engagé cherche surtout à…
+    choices:
+      - éviter tout sujet
+      - décrire uniquement des fleurs
+      - agir sur le lecteur
+    answer: 2
+    explanation: Il prend position.
+exercises:
+  - id: francais3e.agir-dans-la-cite-la.ex1
+    title: Auteurs et œuvres
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Victor Hugo
+            right: Les Châtiments
+          - left: Paul Éluard
+            right: Liberté
+          - left: Louis Aragon
+            right: La Rose et le Réséda
+          - left: Agrippa d'Aubigné
+            right: Les Tragiques
+    solution: |
+      La poésie engagée traverse les siècles.

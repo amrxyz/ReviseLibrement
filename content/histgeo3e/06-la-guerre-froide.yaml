@@ -1,0 +1,96 @@
+id: histgeo3e.la-guerre-froide
+subject: histgeo3e
+title: La guerre froide
+abstract: Deux blocs face à face, de 1947 à 1991.
+order: 6
+part: Chapitre 6
+objectives:
+  - Expliquer la bipolarisation.
+sections:
+  - id: deux-blocs
+    title: Deux blocs
+    kind: notion
+    body: |
+      Les **États-Unis** (capitalisme, démocratie libérale) et l'**URSS** (communisme). Alliances : **OTAN** (1949) et **pacte de Varsovie** (1955).
+  - id: pourquoi-froide
+    title: Pourquoi « froide » ?
+    kind: formule
+    body: |
+      Les deux grands ne s'affrontent pas directement par les armes, à cause notamment de la menace **nucléaire**.
+  - id: des-crises
+    title: Des crises
+    kind: notion
+    body: |
+      **Blocus de Berlin** (1948-1949), guerre de Corée (1950-1953), **mur de Berlin** (1961), **crise de Cuba** (1962), guerre du Vietnam.
+  - id: la-fin
+    title: La fin
+    kind: notion
+    body: |
+      Chute du mur (**9 novembre 1989**), disparition de l'URSS (**1991**).
+questions:
+  - id: histgeo3e.la-guerre-froide.q1
+    type: mcq
+    origin: redige
+    prompt: Quand le mur de Berlin tombe-t-il ?
+    choices:
+      - "1989"
+      - "1961"
+      - "1945"
+    answer: 0
+    explanation: Le 9 novembre.
+  - id: histgeo3e.la-guerre-froide.q2
+    type: mcq
+    origin: redige
+    prompt: Quelle alliance réunit les États-Unis et l'Europe de l'Ouest ?
+    choices:
+      - Le pacte de Varsovie
+      - L'OTAN
+      - L'ONU
+    answer: 1
+    explanation: Créée en 1949.
+  - id: histgeo3e.la-guerre-froide.q3
+    type: mcq
+    origin: redige
+    prompt: La crise de 1962 concerne des missiles installés à…
+    choices:
+      - Berlin
+      - Saïgon
+      - Cuba
+    answer: 2
+    explanation: Moment de tension nucléaire extrême.
+  - id: histgeo3e.la-guerre-froide.q4
+    type: tf
+    origin: redige
+    prompt: Les États-Unis et l'URSS se sont fait directement la guerre.
+    answer: false
+    explanation: Ils s'affrontent indirectement.
+  - id: histgeo3e.la-guerre-froide.q5
+    type: mcq
+    origin: redige
+    prompt: En quelle année l'URSS disparaît-elle ?
+    choices:
+      - "1989"
+      - "1991"
+      - "2000"
+    answer: 1
+    explanation: Décembre 1991.
+exercises:
+  - id: histgeo3e.la-guerre-froide.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Blocus de Berlin
+          - Construction du mur de Berlin
+          - Crise de Cuba
+          - Chute du mur
+          - Fin de l'URSS
+    solution: |
+      1948, 1961, 1962, 1989, 1991.

@@ -1,0 +1,111 @@
+id: anglais3e.le-discours-indirect
+subject: anglais3e
+title: Le discours indirect
+abstract: Rapporter ce que quelqu'un a dit.
+order: 3
+part: Chapitre 3
+objectives:
+  - Passer au discours indirect au passé.
+sections:
+  - id: le-recul-des-temps
+    title: Le recul des temps
+    kind: formule
+    body: |
+      Après *said* : présent → prétérit ; *will* → *would* ; *can* → *could* ; present perfect → past perfect.
+  - id: pronoms-et-reperes
+    title: Pronoms et repères
+    kind: formule
+    body: |
+      *I → he / she* ; *today → that day* ; *tomorrow → the next day*.
+  - id: say-ou-tell
+    title: Say ou tell
+    kind: formule
+    body: |
+      *say (that)…* ; *tell **someone** (that)…*
+  - id: questions
+    title: Questions
+    kind: formule
+    body: |
+      *He asked if I was tired. She asked where I lived* (ordre affirmatif).
+  - id: ordres
+    title: Ordres
+    kind: formule
+    body: |
+      *She told me **to sit** down. He told them **not to** run.*
+questions:
+  - id: anglais3e.le-discours-indirect.q1
+    type: mcq
+    origin: redige
+    prompt: '"I am tired." → She said she ___ tired.'
+    choices:
+      - is being
+      - was
+      - will be
+    answer: 1
+    explanation: Présent → prétérit.
+  - id: anglais3e.le-discours-indirect.q2
+    type: mcq
+    origin: redige
+    prompt: '"We will come." → They said they ___ come.'
+    choices:
+      - will have
+      - were
+      - would
+    answer: 2
+    explanation: will → would.
+  - id: anglais3e.le-discours-indirect.q3
+    type: mcq
+    origin: redige
+    prompt: He ___ me that he was late.
+    choices:
+      - told
+      - said
+      - says to
+    answer: 0
+    explanation: Tell + personne.
+  - id: anglais3e.le-discours-indirect.q4
+    type: mcq
+    origin: redige
+    prompt: '"Where do you live?" → She asked me where I ___.'
+    choices:
+      - do live
+      - lived
+      - did I live
+    answer: 1
+    explanation: Ordre affirmatif.
+  - id: anglais3e.le-discours-indirect.q5
+    type: mcq
+    origin: redige
+    prompt: '"Sit down." → He told me ___ down.'
+    choices:
+      - sit
+      - sitting
+      - to sit
+    answer: 2
+    explanation: Ordre avec to.
+exercises:
+  - id: anglais3e.le-discours-indirect.ex1
+    title: Rapporter
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          "I can swim." → Tom said he {{1}} swim.
+          "I like music." → Lina said she {{2}} music.
+          "Don't move." → The officer told us {{3}} move.
+        blanks:
+          - answers:
+              - could
+          - answers:
+              - liked
+          - answers:
+              - not to
+    solution: |
+      could, liked, not to.

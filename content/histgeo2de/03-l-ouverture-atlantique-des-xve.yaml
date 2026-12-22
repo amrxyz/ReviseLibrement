@@ -1,0 +1,70 @@
+id: histgeo2de.l-ouverture-atlantique-des-xve
+subject: histgeo2de
+title: L'ouverture atlantique des XVe et XVIe siècles
+abstract: Grandes découvertes, empires et échanges entre les continents.
+order: 3
+part: Chapitre 3
+objectives:
+  - Expliquer les conséquences des grandes découvertes.
+sections:
+  - id: les-voyages
+    title: Les voyages
+    kind: notion
+    body: |
+      **1492** : Christophe Colomb atteint les Antilles. **1498** : Vasco de Gama arrive en Inde. **1519-1522** : expédition de Magellan, achevée par Elcano, premier tour du monde.
+  - id: des-empires
+    title: Des empires
+    kind: notion
+    body: |
+      Espagnols et Portugais se partagent les terres (traité de **Tordesillas**, 1494). Les Espagnols conquièrent les empires aztèque (1521) et inca (1532-1533).
+  - id: les-consequences
+    title: Les conséquences
+    kind: notion
+    body: |
+      Effondrement des populations amérindiennes (épidémies, violences, travail forcé), traite d'esclaves africains, circulation de plantes, d'animaux et de métaux précieux.
+questions:
+  - id: histgeo2de.l-ouverture-atlantique-des-xve.q1
+    type: mcq
+    origin: redige
+    prompt: Quel traité partage les terres entre Espagne et Portugal ?
+    choices:
+      - Verdun
+      - Westphalie
+      - Tordesillas
+    answer: 2
+    explanation: Signé en 1494.
+  - id: histgeo2de.l-ouverture-atlantique-des-xve.q2
+    type: mcq
+    origin: redige
+    prompt: Qui atteint l'Inde en 1498 ?
+    choices:
+      - Vasco de Gama
+      - Magellan
+      - Cortés
+    answer: 0
+    explanation: Par le cap de Bonne-Espérance.
+  - id: histgeo2de.l-ouverture-atlantique-des-xve.q3
+    type: tf
+    origin: redige
+    prompt: Les épidémies ont fortement contribué à l'effondrement des populations amérindiennes.
+    answer: true
+    explanation: Notamment la variole.
+exercises:
+  - id: histgeo2de.l-ouverture-atlantique-des-xve.ex1
+    title: La chronologie
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Colomb atteint les Antilles
+          - Traité de Tordesillas
+          - Vasco de Gama arrive en Inde
+          - Chute de l'empire aztèque
+    solution: |
+      1492, 1494, 1498, 1521.

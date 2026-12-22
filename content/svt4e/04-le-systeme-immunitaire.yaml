@@ -1,0 +1,93 @@
+id: svt4e.le-systeme-immunitaire
+subject: svt4e
+title: Le système immunitaire
+abstract: Comment le corps se défend.
+order: 4
+part: Chapitre 4
+objectives:
+  - Distinguer les lignes de défense.
+  - Expliquer la vaccination.
+sections:
+  - id: les-barrieres
+    title: Les barrières
+    kind: notion
+    body: |
+      La **peau** et les **muqueuses** empêchent l'entrée des microbes.
+  - id: la-reaction-rapide
+    title: La réaction rapide
+    kind: notion
+    body: |
+      Des globules blancs, les **phagocytes**, ingèrent les intrus (**phagocytose**) ; il y a inflammation.
+  - id: la-reaction-specifique
+    title: La réaction spécifique
+    kind: notion
+    body: |
+      Les **lymphocytes B** fabriquent des **anticorps** adaptés à un antigène ; des **lymphocytes T** détruisent les cellules infectées.
+  - id: la-memoire
+    title: La mémoire
+    kind: notion
+    body: |
+      Après une première rencontre, la réponse est plus rapide. La **vaccination** crée cette mémoire sans la maladie.
+questions:
+  - id: svt4e.le-systeme-immunitaire.q1
+    type: mcq
+    origin: redige
+    prompt: Quelles cellules fabriquent les anticorps ?
+    choices:
+      - Les globules rouges
+      - Les lymphocytes B
+      - Les neurones
+    answer: 1
+    explanation: Spécifiques d'un antigène.
+  - id: svt4e.le-systeme-immunitaire.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que la phagocytose ?
+    choices:
+      - La division d'un microbe
+      - La coagulation
+      - L'ingestion d'un intrus par une cellule
+    answer: 2
+    explanation: Une défense rapide.
+  - id: svt4e.le-systeme-immunitaire.q3
+    type: tf
+    origin: redige
+    prompt: La peau est une première barrière.
+    answer: true
+    explanation: Intacte, elle arrête la plupart des microbes.
+  - id: svt4e.le-systeme-immunitaire.q4
+    type: mcq
+    origin: redige
+    prompt: La vaccination sert à…
+    choices:
+      - tuer les virus après coup comme un antibiotique
+      - préparer une mémoire immunitaire
+      - remplacer l'hygiène
+    answer: 1
+    explanation: Elle est préventive.
+  - id: svt4e.le-systeme-immunitaire.q5
+    type: tf
+    origin: redige
+    prompt: Un anticorps agit contre n'importe quel antigène.
+    answer: false
+    explanation: Il est spécifique.
+exercises:
+  - id: svt4e.le-systeme-immunitaire.ex1
+    title: Les défenses
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Des microbes franchissent la peau par une plaie
+          - Les phagocytes interviennent
+          - Des lymphocytes spécifiques se multiplient
+          - Des anticorps neutralisent les intrus
+          - Des cellules mémoire persistent
+    solution: |
+      Défense rapide, puis défense spécifique et mémoire.

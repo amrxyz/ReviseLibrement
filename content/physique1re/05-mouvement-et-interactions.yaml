@@ -1,0 +1,103 @@
+id: physique1re.mouvement-et-interactions
+subject: physique1re
+title: Mouvement et interactions
+abstract: Variation du vecteur vitesse et forces.
+order: 5
+part: Chapitre 5
+objectives:
+  - Relier la somme des forces à la variation de vitesse.
+sections:
+  - id: variation-de-vitesse
+    title: Variation de vitesse
+    kind: formule
+    body: |
+      $\Delta\vec{v} = \vec{v}_{après} - \vec{v}_{avant}$.
+  - id: la-relation-approchee
+    title: La relation approchée
+    kind: formule
+    body: |
+      $$\sum \vec{F} \approx m\,\dfrac{\Delta\vec{v}}{\Delta t}$$
+  - id: consequences
+    title: Conséquences
+    kind: formule
+    body: |
+      $\Delta\vec{v}$ a la direction et le sens de la somme des forces. À force égale, une grande masse change moins vite.
+  - id: la-chute-libre
+    title: La chute libre
+    kind: notion
+    body: |
+      Seul le poids agit : la vitesse verticale varie d'environ 9,8 m/s chaque seconde.
+  - id: exploiter
+    title: Exploiter
+    kind: methode
+    body: |
+      Sur une chronophotographie, construire les vecteurs vitesse puis leur différence.
+questions:
+  - id: physique1re.mouvement-et-interactions.q1
+    type: numeric
+    origin: redige
+    prompt: "Masse 2 kg, vitesse passant de 3 à 7 m/s en 2 s : somme des forces, en N ?"
+    answer: 4
+    unit: N
+    explanation: 2 × 4 ÷ 2.
+  - id: physique1re.mouvement-et-interactions.q2
+    type: mcq
+    origin: redige
+    prompt: En chute libre, le vecteur variation de vitesse est dirigé…
+    choices:
+      - vers le haut
+      - horizontalement
+      - vers le bas
+    answer: 2
+    explanation: Comme le poids.
+  - id: physique1re.mouvement-et-interactions.q3
+    type: mcq
+    origin: redige
+    prompt: Si la somme des forces est nulle, Δv est…
+    choices:
+      - nul
+      - maximal
+      - vertical
+    answer: 0
+    explanation: Mouvement rectiligne uniforme ou repos.
+  - id: physique1re.mouvement-et-interactions.q4
+    type: tf
+    origin: redige
+    prompt: À force égale, un objet plus massif voit sa vitesse changer moins vite.
+    answer: true
+    explanation: Inertie.
+  - id: physique1re.mouvement-et-interactions.q5
+    type: mcq
+    origin: redige
+    prompt: En mouvement circulaire uniforme, la somme des forces est…
+    choices:
+      - nulle
+      - tangente à la trajectoire
+      - non nulle
+    answer: 2
+    explanation: La direction de la vitesse change.
+exercises:
+  - id: physique1re.mouvement-et-interactions.ex1
+    title: La chute
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Une balle est lâchée sans vitesse ; on néglige l'air et l'on prend g = 9,8 m/s².
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Vitesse après 1 s : {{1}} m/s
+          Vitesse après 3 s : {{2}} m/s
+        blanks:
+          - answers:
+              - 9,8
+              - "9.8"
+          - answers:
+              - 29,4
+              - "29.4"
+    solution: |
+      La vitesse augmente de 9,8 m/s chaque seconde.

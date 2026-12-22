@@ -1,0 +1,17 @@
+id: svt2de
+name: Sciences de la vie et de la Terre 2de
+short: SVT 2de
+code: SVT2
+level: 2de
+order: 407
+color: "#5c9e4a"
+summary: La cellule, la biodiversité et la planète.
+topics:
+  - L'organisation du vivant et la cellule
+  - Le métabolisme des cellules
+  - La biodiversité et son évolution
+  - La communication dans la nature
+  - L'érosion et les paysages
+  - Les agrosystèmes
+  - La sexualité et la procréation
+  - Microorganismes et santé

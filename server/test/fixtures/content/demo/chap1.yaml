@@ -1,0 +1,80 @@
+id: demo.chap1
+subject: demo
+title: "Chapitre un"
+order: 1
+part: "CM1"
+kind: cours
+sections:
+  - id: intro
+    title: "Introduction"
+    body: |
+      Une **fonction convexe** vérifie $f(\alpha x + (1-\alpha) y) \le \alpha f(x) + (1-\alpha) f(y)$.
+    origin: redige
+    src:
+      - { file: "a.pdf", page: 1 }
+  - id: hessienne
+    title: "Hessienne d'une quadratique"
+    kind: formule
+    body: |
+      La hessienne d'une fonction quadratique est constante : $H = A$.
+    origin: redige
+    src:
+      - { file: "a.pdf", page: 2 }
+questions:
+  - id: demo.chap1.q1
+    type: mcq
+    prompt: "Combien font 2 + 2 ?"
+    choices: ["3", "4", "5"]
+    answer: 1
+    explanation: "Arithmétique."
+    origin: redige
+    src: [{ file: "a.pdf", page: 1 }]
+  - id: demo.chap1.q2
+    type: numeric
+    prompt: "Calculer 10 / 4."
+    answer: 2.5
+    explanation: "10/4 = 2,5."
+    origin: redige
+    src: [{ file: "a.pdf", page: 1 }]
+  - id: demo.chap1.q3
+    type: multi
+    prompt: "Quels nombres sont pairs ?"
+    choices: ["2", "3", "4", "7"]
+    answers: [0, 2]
+    explanation: "2 et 4."
+    origin: redige
+    src: [{ file: "a.pdf", page: 1 }]
+  - id: demo.chap1.q4
+    type: tf
+    prompt: "Zéro est pair."
+    answer: true
+    explanation: "Oui."
+    origin: redige
+    src: [{ file: "a.pdf", page: 1 }]
+  - id: demo.chap1.q5
+    type: cloze
+    prompt: "La capitale de la France est ___."
+    answers: ["Paris"]
+    explanation: "Paris."
+    origin: redige
+    src: [{ file: "a.pdf", page: 1 }]
+exercises:
+  - id: demo.chap1.e1
+    title: "Un exercice"
+    statement: "Calculer $1+1$."
+    hints: ["Additionner."]
+    solution: "$1+1=2$."
+    final: "2"
+    origin: redige
+    trust: relu
+    src: [{ file: "a.pdf", page: 1 }]
+  - id: demo.chap1.ent1
+    title: "Entraînement — une somme"
+    statement: "Calculer $2+3$."
+    hints: ["Additionner."]
+    solution: "$2+3=5$."
+    final: "5"
+    origin: redige
+    trust: non_verifie
+    tags: [entrainement]
+    src: [{ file: "a.pdf", page: 1 }]

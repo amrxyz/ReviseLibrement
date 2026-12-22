@@ -1,0 +1,126 @@
+id: francais6e.les-temps-du-passe
+subject: francais6e
+title: Les temps du passé
+abstract: Imparfait, passé simple et passé composé.
+order: 3
+part: Chapitre 3
+objectives:
+  - Conjuguer à l'imparfait, au passé simple et au passé composé.
+  - Choisir le temps qui convient dans un récit.
+sections:
+  - id: l-imparfait
+    title: L'imparfait
+    kind: formule
+    body: |
+      Terminaisons identiques pour tous les verbes : **-ais, -ais, -ait, -ions, -iez, -aient**. *Je chantais, tu finissais, ils prenaient.* Seul **être** change de radical : *j'étais*.
+  - id: le-passe-simple
+    title: Le passé simple
+    kind: formule
+    body: |
+      Surtout à la 3e personne dans les récits :
+      - verbes en -er : **-a, -èrent** (*il chanta, ils chantèrent*) ;
+      - finir, prendre, voir : **-it, -irent** (*il finit, ils prirent, il vit*) ;
+      - être, avoir, pouvoir : **-ut, -urent** (*il fut, ils eurent*) ;
+      - venir, tenir : *il vint, ils tinrent*.
+  - id: le-passe-compose
+    title: Le passé composé
+    kind: formule
+    body: |
+      **Auxiliaire avoir ou être au présent + participe passé** : *j'ai mangé, elle est partie*. Avec **être**, le participe s'accorde avec le sujet.
+  - id: dans-un-recit
+    title: Dans un récit
+    kind: methode
+    body: |
+      L'**imparfait** plante le décor et dit les habitudes ; le **passé simple** raconte les actions qui font avancer l'histoire. *La nuit tombait* (décor) *quand un cri retentit* (action).
+questions:
+  - id: francais6e.les-temps-du-passe.q1
+    type: mcq
+    origin: redige
+    prompt: « Chaque matin, il ___ au marché. » (aller, habitude)
+    choices:
+      - allait
+      - alla
+      - est allé
+    answer: 0
+    explanation: Une habitude du passé se dit à l'imparfait.
+  - id: francais6e.les-temps-du-passe.q2
+    type: mcq
+    origin: redige
+    prompt: « Soudain, la porte ___. » (s'ouvrir)
+    choices:
+      - s'ouvrait
+      - s'ouvrit
+      - s'ouvre
+    answer: 1
+    explanation: "Action soudaine dans un récit : passé simple."
+  - id: francais6e.les-temps-du-passe.q3
+    type: mcq
+    origin: redige
+    prompt: "Passé simple de « être » à la 3e personne du pluriel :"
+    choices:
+      - ils étaient
+      - ils seraient
+      - ils furent
+    answer: 2
+    explanation: Fut, furent.
+  - id: francais6e.les-temps-du-passe.q4
+    type: tf
+    origin: redige
+    prompt: « Elle est parti » est correctement accordé.
+    answer: false
+    explanation: "Avec être, on accorde : elle est partie."
+  - id: francais6e.les-temps-du-passe.q5
+    type: mcq
+    origin: redige
+    prompt: "Imparfait de « être », 1re personne du singulier :"
+    choices:
+      - je fus
+      - j'étais
+      - j'ai été
+    answer: 1
+    explanation: Radical ét-.
+exercises:
+  - id: francais6e.les-temps-du-passe.ex1
+    title: Récit au passé
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 8
+    statement: Complète ce début de récit avec le temps qui convient.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Le soleil {{1}} sur la forêt.
+          Les oiseaux {{2}} dans les arbres.
+          Soudain, un loup {{3}} devant l'enfant.
+          Celui-ci {{4}} aussitôt la fuite.
+        blanks:
+          - answers:
+              - brillait
+            options:
+              - brillait
+              - brilla
+              - brille
+          - answers:
+              - chantaient
+            options:
+              - chantaient
+              - chantèrent
+              - chantent
+          - answers:
+              - surgit
+            options:
+              - surgit
+              - surgissait
+              - surgira
+          - answers:
+              - prit
+            options:
+              - prit
+              - prenait
+              - prend
+    solution: |
+      Imparfait pour le décor (*brillait, chantaient*), passé simple pour les actions (*surgit, prit*).

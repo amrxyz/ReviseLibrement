@@ -1,0 +1,101 @@
+id: mathstle.les-suites-et-les-limites
+subject: mathstle
+title: Les suites et les limites
+abstract: Récurrence, convergence et comparaison.
+order: 2
+part: Chapitre 2
+objectives:
+  - Démontrer par récurrence.
+  - Calculer une limite de suite.
+sections:
+  - id: la-recurrence
+    title: La récurrence
+    kind: methode
+    body: |
+      **Initialisation**, puis **hérédité** : si la propriété est vraie au rang $n$, elle l'est au rang $n+1$.
+  - id: les-suites-geometriques
+    title: Les suites géométriques
+    kind: formule
+    body: |
+      Si $-1 < q < 1$, $q^n \to 0$ ; si $q > 1$, $q^n \to +\infty$.
+  - id: comparaison
+    title: Comparaison
+    kind: formule
+    body: |
+      Si $u_n \leq v_n$ et $u_n \to +\infty$, alors $v_n \to +\infty$.
+  - id: les-gendarmes
+    title: Les gendarmes
+    kind: formule
+    body: |
+      Si $u_n \leq v_n \leq w_n$ avec $u_n$ et $w_n \to \ell$, alors $v_n \to \ell$.
+  - id: convergence-monotone
+    title: Convergence monotone
+    kind: formule
+    body: |
+      Une suite croissante et majorée converge.
+  - id: formes-indeterminees
+    title: Formes indéterminées
+    kind: piege
+    body: |
+      $\infty - \infty$, $\dfrac{\infty}{\infty}$, $0 \times \infty$, $\dfrac00$ : transformer l'expression.
+questions:
+  - id: mathstle.les-suites-et-les-limites.q1
+    type: numeric
+    origin: redige
+    prompt: Limite de (1/2)ⁿ ?
+    answer: 0
+    explanation: La raison est entre −1 et 1.
+  - id: mathstle.les-suites-et-les-limites.q2
+    type: mcq
+    origin: redige
+    prompt: Une récurrence comporte…
+    choices:
+      - seulement des exemples
+      - une initialisation et une hérédité
+      - une dérivation
+    answer: 1
+    explanation: Les deux sont nécessaires.
+  - id: mathstle.les-suites-et-les-limites.q3
+    type: numeric
+    origin: redige
+    prompt: Limite de (3n + 1)/(n + 2) ?
+    answer: 3
+    explanation: On factorise par n.
+  - id: mathstle.les-suites-et-les-limites.q4
+    type: tf
+    origin: redige
+    prompt: Toute suite croissante tend vers +∞.
+    answer: false
+    explanation: Si elle est majorée, elle converge.
+  - id: mathstle.les-suites-et-les-limites.q5
+    type: tf
+    origin: redige
+    prompt: Une suite croissante majorée converge.
+    answer: true
+    explanation: Théorème de convergence monotone.
+exercises:
+  - id: mathstle.les-suites-et-les-limites.ex1
+    title: Une suite récurrente
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 10
+    statement: u₀ = 0 et uₙ₊₁ = 0,5 uₙ + 2.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          u₁ = {{1}}
+          u₂ = {{2}}
+          La suite converge vers {{3}}.
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "3"
+          - answers:
+              - "4"
+    solution: |
+      La limite $\ell$ vérifie $\ell = 0{,}5\ell + 2$, donc $\ell = 4$.

@@ -1,0 +1,100 @@
+id: maths2de.ensembles-de-nombres-et-intervalles
+subject: maths2de
+title: Ensembles de nombres et intervalles
+abstract: Classer les nombres et écrire des ensembles de réels.
+order: 2
+part: Chapitre 2
+objectives:
+  - Situer un nombre dans ℕ, ℤ, ℚ, ℝ.
+  - Utiliser les intervalles et la valeur absolue.
+sections:
+  - id: les-ensembles
+    title: Les ensembles
+    kind: formule
+    body: |
+      $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{D} \subset \mathbb{Q} \subset \mathbb{R}$. Les rationnels s'écrivent $\dfrac{p}{q}$ ; $\sqrt{2}$ et $\pi$ sont **irrationnels**.
+  - id: les-intervalles
+    title: Les intervalles
+    kind: formule
+    body: |
+      $[a ; b]$ : bornes comprises. $]a ; b[$ : exclues. $[a ; +\infty[$ : tous les réels supérieurs ou égaux à $a$.
+  - id: union-et-intersection
+    title: Union et intersection
+    kind: formule
+    body: |
+      $A \cap B$ : dans les deux. $A \cup B$ : dans l'un ou l'autre.
+  - id: la-valeur-absolue
+    title: La valeur absolue
+    kind: formule
+    body: |
+      $|x|$ est la distance de $x$ à 0. L'inégalité $|x - a| \leq r$ équivaut à $x \in [a - r ; a + r]$.
+  - id: encadrer
+    title: Encadrer
+    kind: methode
+    body: |
+      Plus l'intervalle est étroit, plus la valeur approchée est précise.
+questions:
+  - id: maths2de.ensembles-de-nombres-et-intervalles.q1
+    type: mcq
+    origin: redige
+    prompt: Le nombre −3 appartient à…
+    choices:
+      - ℕ
+      - ℤ mais pas à ℕ
+      - aucun ensemble
+    answer: 1
+    explanation: Entier négatif.
+  - id: maths2de.ensembles-de-nombres-et-intervalles.q2
+    type: mcq
+    origin: redige
+    prompt: Quel nombre est irrationnel ?
+    choices:
+      - 0,75
+      - −7/3
+      - √2
+    answer: 2
+    explanation: Il n'est pas un quotient d'entiers.
+  - id: maths2de.ensembles-de-nombres-et-intervalles.q3
+    type: numeric
+    origin: redige
+    prompt: "|−5,5| ="
+    answer: 5.5
+    explanation: Distance à 0.
+  - id: maths2de.ensembles-de-nombres-et-intervalles.q4
+    type: mcq
+    origin: redige
+    prompt: "[1 ; 5] ∩ [3 ; 8] ="
+    choices:
+      - "[1 ; 8]"
+      - "[3 ; 5]"
+      - "[5 ; 8]"
+    answer: 1
+    explanation: La partie commune.
+  - id: maths2de.ensembles-de-nombres-et-intervalles.q5
+    type: tf
+    origin: redige
+    prompt: 1/3 est un nombre décimal.
+    answer: false
+    explanation: Son écriture décimale ne s'arrête pas.
+exercises:
+  - id: maths2de.ensembles-de-nombres-et-intervalles.ex1
+    title: Un intervalle centré
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: On considère les réels x tels que |x − 4| ≤ 3.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète les bornes de l'intervalle.
+        language: phrase
+        code: |
+          x appartient à [ {{1}} ; {{2}} ]
+        blanks:
+          - answers:
+              - "1"
+          - answers:
+              - "7"
+    solution: |
+      La distance de x à 4 est au plus 3 : de $4 - 3$ à $4 + 3$.

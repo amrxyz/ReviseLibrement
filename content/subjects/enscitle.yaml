@@ -1,0 +1,14 @@
+id: enscitle
+name: Enseignement scientifique Tle
+short: Ens. scientifique Tle
+code: EST
+level: Tle
+order: 612
+color: "#4f9d8f"
+summary: Climat, énergie et histoire du vivant.
+topics:
+  - Science, climat et société
+  - Le futur des énergies
+  - Une histoire du vivant
+  - L'intelligence artificielle
+  - La démographie

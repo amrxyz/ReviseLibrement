@@ -1,0 +1,44 @@
+{
+  "name": "reviselibre",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Plateforme de révision pour le collège et le lycée.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "start": "npm run start -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck:worker -w server && npm run typecheck -w web",
+    "cf:bundle": "node scripts/build-worker-bundle.mjs",
+    "cf:pdfs": "node scripts/stage-pdfs.mjs",
+    "cf:dev": "npm run cf:bundle && npm run build && npm run cf:pdfs && wrangler dev",
+    "cf:deploy": "npm run cf:bundle && npm run build && npm run cf:pdfs && wrangler deploy && node scripts/stage-pages.mjs && wrangler pages deploy --cwd cloudflare/pages --project-name reviselibre --branch main",
+    "test": "npm run test -w server",
+    "ingest": "npm run ingest -w server",
+    "programmes": "node scripts/importer-programmes.mjs",
+    "plateforme": "node scripts/plateforme.mjs",
+    "content:check": "npm run content:check -w server",
+    "journal": "npm run journal -w server",
+    "content:audit": "npm run content:audit -w server",
+    "videos:check": "npm run videos:check -w server",
+    "mcp": "npm run mcp -w server",
+    "bridge": "npm run bridge -w server",
+    "db:backup": "npm run db:backup -w server",
+    "user:create": "npm run user:create -w server",
+    "user:reset": "npm run user:reset -w server"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261016.1",
+    "wrangler": "^4.151.1"
+  }
+}

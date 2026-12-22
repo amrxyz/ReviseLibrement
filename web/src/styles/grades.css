@@ -1,0 +1,133 @@
+/* Calculateur de moyenne : l'objectif et son verdict en haut, les matières en dessous. */
+
+.grades { display: grid; gap: var(--s-4); align-content: start; }
+.grades > .sheet, .grades > .notice { margin-bottom: 0; }
+
+.grades__out { font-weight: 500; color: var(--ink-3); font-size: 0.8em; }
+
+/* ───────── L'objectif ───────── */
+.grades__goal { padding-top: 22px; display: grid; gap: var(--s-4); }
+.grades__goal-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--s-4) var(--s-5); }
+.grades__target { min-width: 0; }
+.grades__target-input { display: flex; align-items: center; gap: var(--s-2); }
+.grades__target-input .input { width: 104px; font-size: var(--t-lg); font-weight: 650; text-align: center; }
+.grades__target-input--sm .input { width: 84px; font-size: var(--t-base); font-weight: 600; }
+.grades__presets { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* ───────── Le verdict ───────── */
+.grades__verdict {
+  display: grid;
+  gap: 2px;
+  padding: 18px 20px;
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-md);
+}
+.grades__verdict[data-tone='good'] { background: var(--green-wash); border-color: color-mix(in oklab, var(--green) 40%, var(--glass-edge)); }
+.grades__verdict[data-tone='mid'] { background: var(--amber-wash); border-color: color-mix(in oklab, var(--amber) 42%, var(--glass-edge)); }
+.grades__verdict[data-tone='bad'] { background: var(--red-wash); border-color: color-mix(in oklab, var(--red) 40%, var(--glass-edge)); }
+.grades__verdict-label { font-size: var(--t-sm); font-weight: 650; color: var(--ink-2); }
+.grades__verdict-value { font-size: var(--t-3xl); font-weight: 650; line-height: 1.05; letter-spacing: -0.03em; }
+.grades__verdict[data-tone='good'] .grades__verdict-value { color: var(--green); }
+.grades__verdict[data-tone='mid'] .grades__verdict-value { color: var(--amber); }
+.grades__verdict[data-tone='bad'] .grades__verdict-value { color: var(--red); }
+.grades__verdict-text { margin-top: 4px; color: var(--ink-2); max-width: 62ch; }
+
+/* ───────── Trois chiffres et l'échelle des objectifs ───────── */
+.grades__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--s-3); margin: 0; padding: 0; }
+.grades__facts > div { display: grid; gap: 2px; align-content: start; padding: 12px 14px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.grades__facts dt { font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink-3); }
+.grades__facts dd { margin: 0; }
+.grades__facts dd.mono { font-size: var(--t-xl); font-weight: 650; letter-spacing: -0.02em; line-height: 1.1; }
+.grades__facts dd.faint { font-size: var(--t-sm); }
+
+.grades__ladder-title { font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 6px; }
+.grades__ladder ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--s-2); margin: 0; padding: 0; list-style: none; }
+.grades__ladder li { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-2); padding: 8px 12px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-sm); }
+.grades__ladder-goal { font-weight: 650; }
+.grades__ladder-goal::after { content: ' →'; color: var(--ink-3); font-weight: 400; }
+.grades__fine { font-size: var(--t-sm); }
+
+/* « ≥ 13,5 » : la couleur dit si c'est jouable, le texte le dit aussi */
+.grades__need { font-weight: 650; white-space: nowrap; }
+.grades__need[data-tone='good'] { color: var(--green); }
+.grades__need[data-tone='mid'] { color: var(--amber); }
+.grades__need[data-tone='bad'] { color: var(--red); }
+
+/* ───────── Les matières ───────── */
+.grades__list { padding-top: 0; }
+.grades__hyp { margin-bottom: var(--s-3); max-width: 62ch; }
+.grades__hyp > label { line-height: 1.4; }
+
+.grades__rows { list-style: none; margin: 0; padding: 0; }
+.grades__head,
+.gcourse__main { display: grid; grid-template-columns: minmax(0, 1fr) 84px 112px minmax(110px, 150px); align-items: center; gap: var(--s-3); }
+.grades__head { padding: 0 0 6px; font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink-3); border-bottom: 1px solid var(--rule); }
+
+.gcourse { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.gcourse:last-child { border-bottom: 0; }
+.gcourse.is-off .gcourse__title,
+.gcourse.is-off .gcourse__cell { opacity: 0.5; }
+.gcourse__name { display: flex; align-items: center; gap: var(--s-3); min-width: 0; }
+.gcourse__check { width: 18px; height: 18px; flex: none; }
+.gcourse__title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px var(--s-2); min-width: 0; }
+.gcourse__control { font-size: var(--t-xs); }
+.gcourse__cell .input { min-height: 40px; padding: 6px 10px; text-align: center; }
+.gcourse__avg { min-height: 40px; display: grid; place-items: center; font-weight: 650; background: var(--glass-well); border: 1px dashed var(--glass-edge); border-radius: var(--r-sm); }
+.gcourse__need { text-align: right; font-size: var(--t-base); }
+.gcourse__sub { display: block; font-size: var(--t-xs); font-weight: 400; line-height: 1.3; }
+.gcourse__error { margin-top: 6px; font-size: var(--t-sm); color: var(--red); }
+.gcourse__warn { margin-top: 6px; font-size: var(--t-sm); color: var(--amber); }
+.gcourse__tools { margin-top: 4px; margin-left: 30px; }
+
+.gcourse__parts { display: grid; gap: var(--s-2); margin: var(--s-2) 0 0 30px; padding: 12px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.gcourse__splits { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
+.gcourse__splits > p { flex-basis: 100%; }
+.gcourse__hint { font-size: var(--t-sm); }
+.gpart { display: grid; grid-template-columns: minmax(0, 1fr) 76px 100px 40px; align-items: center; gap: var(--s-2); }
+.gpart .input { min-height: 38px; padding: 6px 10px; }
+.gpart .input.num { text-align: center; }
+.gpart--head { font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink-3); }
+.btn--icon { width: 40px; padding-inline: 0; }
+
+.grades__foot { font-size: var(--t-sm); }
+
+/* ───────── Téléphone : une carte par matière, les champs côte à côte ───────── */
+@media (max-width: 640px) {
+  .grades__head { display: none; }
+  .gcourse__main { grid-template-columns: 1fr 1fr 1fr; gap: var(--s-2) var(--s-3); }
+  .gcourse__name { grid-column: 1 / -1; }
+  .gcourse__cell, .gcourse__need { display: grid; gap: 2px; }
+  .gcourse__cell::before, .gcourse__need::before { content: attr(data-label); font-size: var(--t-xs); font-weight: 650; text-transform: uppercase; letter-spacing: 0.02em; color: var(--ink-3); }
+  .gcourse__need { text-align: center; align-content: end; min-height: 40px; }
+  .gcourse__tools, .gcourse__parts { margin-left: 0; }
+  .gpart { grid-template-columns: 1fr 64px 84px 36px; }
+  .grades__verdict-value { font-size: var(--t-2xl); }
+}
+
+/* ───────── Les UE : une carte de moyenne par UE, puis les matières regroupées ───────── */
+.gue-summary { display: grid; gap: var(--s-3); }
+.gue-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
+.gue-card { display: grid; gap: 2px; align-content: start; padding: 14px 16px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.gue-card[data-tone='good'] { background: var(--green-wash); border-color: color-mix(in oklab, var(--green) 38%, var(--glass-edge)); }
+.gue-card[data-tone='mid'] { background: var(--amber-wash); border-color: color-mix(in oklab, var(--amber) 40%, var(--glass-edge)); }
+.gue-card[data-tone='bad'] { background: var(--red-wash); border-color: color-mix(in oklab, var(--red) 38%, var(--glass-edge)); }
+.gue-card__title { display: flex; align-items: baseline; gap: var(--s-2); margin: 0; font-size: var(--t-sm); font-weight: 650; line-height: 1.3; }
+.gue-card__code { color: var(--blue); }
+.gue-card__avg { margin: 2px 0 0; font-size: var(--t-2xl); font-weight: 650; letter-spacing: -0.03em; line-height: 1.1; }
+.gue-card[data-tone='good'] .gue-card__avg { color: var(--green); }
+.gue-card[data-tone='mid'] .gue-card__avg { color: var(--amber); }
+.gue-card[data-tone='bad'] .gue-card__avg { color: var(--red); }
+.gue-card__sub, .gue-card__range, .gue-card__weight { margin: 0; font-size: var(--t-xs); line-height: 1.4; }
+.gue-card__bar { height: 4px; margin: 8px 0 4px; background: color-mix(in oklab, var(--ink) 10%, transparent); border-radius: var(--r-pill); overflow: hidden; }
+.gue-card__bar > i { display: block; height: 100%; background: var(--blue); border-radius: inherit; }
+.gue-summary__hint { margin: 0; font-size: var(--t-xs); line-height: 1.5; }
+
+.gue { margin-top: var(--s-4); }
+.gue + .gue { margin-top: var(--s-4); }
+.gue__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px var(--s-3); padding: 10px 12px; background: var(--glass-well); border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.gue__code { font-size: var(--t-sm); font-weight: 650; color: var(--blue); }
+.gue__name { font-size: var(--t-base); }
+.gue__meta { font-size: var(--t-xs); }
+.gue__avg { margin-left: auto; font-weight: 650; font-size: var(--t-lg); letter-spacing: -0.02em; }
+.gue .grades__rows { padding: 0 2px; }

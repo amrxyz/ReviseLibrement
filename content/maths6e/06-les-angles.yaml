@@ -1,0 +1,99 @@
+id: maths6e.les-angles
+subject: maths6e
+title: Les angles
+abstract: Mesurer, classer et utiliser les angles.
+order: 6
+part: Chapitre 6
+objectives:
+  - Classer un angle selon sa mesure.
+  - Utiliser la somme des angles d'un triangle.
+sections:
+  - id: les-types-d-angles
+    title: Les types d'angles
+    kind: notion
+    body: |
+      **Aigu** (moins de 90°), **droit** (90°), **obtus** (entre 90° et 180°), **plat** (180°).
+  - id: utiliser-le-rapporteur
+    title: Utiliser le rapporteur
+    kind: methode
+    body: |
+      Placer le centre du rapporteur sur le sommet, le zéro sur un côté, puis lire la graduation qui part de ce zéro.
+  - id: la-somme-des-angles-d
+    title: La somme des angles d'un triangle
+    kind: formule
+    body: |
+      $$\widehat{A} + \widehat{B} + \widehat{C} = 180^\circ$$
+  - id: la-bissectrice
+    title: La bissectrice
+    kind: notion
+    body: |
+      C'est la demi-droite qui partage un angle en **deux angles de même mesure**.
+  - id: la-longueur-des-cotes
+    title: La longueur des côtés
+    kind: piege
+    body: |
+      La mesure d'un angle ne dépend pas de la longueur des côtés dessinés.
+questions:
+  - id: maths6e.les-angles.q1
+    type: mcq
+    origin: redige
+    prompt: Un angle de 130° est…
+    choices:
+      - aigu
+      - plat
+      - obtus
+    answer: 2
+    explanation: Entre 90° et 180°.
+  - id: maths6e.les-angles.q2
+    type: numeric
+    origin: redige
+    prompt: Un triangle a deux angles de 60° et 70°. Combien mesure le troisième, en degrés ?
+    answer: 50
+    unit: °
+    explanation: 180 − 60 − 70 = 50.
+  - id: maths6e.les-angles.q3
+    type: numeric
+    origin: redige
+    prompt: La bissectrice d'un angle de 84° forme deux angles de combien de degrés ?
+    answer: 42
+    unit: °
+    explanation: La moitié.
+  - id: maths6e.les-angles.q4
+    type: tf
+    origin: redige
+    prompt: Prolonger les côtés d'un angle change sa mesure.
+    answer: false
+    explanation: La mesure reste la même.
+  - id: maths6e.les-angles.q5
+    type: mcq
+    origin: redige
+    prompt: Combien mesure un angle plat ?
+    choices:
+      - 180°
+      - 90°
+      - 360°
+    answer: 0
+    explanation: Ses côtés forment une droite.
+exercises:
+  - id: maths6e.les-angles.ex1
+    title: Dans le triangle
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Le triangle ABC est isocèle en A et l'angle en A mesure 40°.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Les deux angles à la base mesurent ensemble {{1}} degrés.
+          Chacun mesure {{2}} degrés.
+        blanks:
+          - answers:
+              - "140"
+          - answers:
+              - "70"
+    solution: |
+      $180 - 40 = 140$, et les deux angles à la base sont égaux : $140 \div 2 = 70$.

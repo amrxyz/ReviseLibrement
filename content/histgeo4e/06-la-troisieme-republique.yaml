@@ -1,0 +1,96 @@
+id: histgeo4e.la-troisieme-republique
+subject: histgeo4e
+title: La Troisième République
+abstract: La République s'installe en France.
+order: 6
+part: Chapitre 6
+objectives:
+  - Citer les grandes lois et les crises.
+sections:
+  - id: les-debuts
+    title: Les débuts
+    kind: notion
+    body: |
+      Proclamée le **4 septembre 1870** après la défaite de Sedan. La **Commune de Paris** (1871) est écrasée. Les lois constitutionnelles datent de 1875.
+  - id: l-ecole
+    title: L'école
+    kind: notion
+    body: |
+      Lois **Jules Ferry** (1881-1882) : école primaire **gratuite**, puis **obligatoire** et **laïque**.
+  - id: des-libertes
+    title: Des libertés
+    kind: notion
+    body: |
+      Liberté de la presse (1881), syndicats (1884), associations (1901), séparation des Églises et de l'État (**1905**).
+  - id: l-affaire-dreyfus
+    title: L'affaire Dreyfus
+    kind: notion
+    body: |
+      De 1894 à 1906, le capitaine Dreyfus, juif, est condamné à tort pour trahison ; la France se divise. Il est réhabilité en **1906**.
+questions:
+  - id: histgeo4e.la-troisieme-republique.q1
+    type: mcq
+    origin: redige
+    prompt: Quand la Troisième République est-elle proclamée ?
+    choices:
+      - "1848"
+      - "1870"
+      - "1958"
+    answer: 1
+    explanation: Le 4 septembre.
+  - id: histgeo4e.la-troisieme-republique.q2
+    type: mcq
+    origin: redige
+    prompt: Que garantissent les lois Ferry ?
+    choices:
+      - Le droit de vote des femmes
+      - La semaine de 35 heures
+      - L'école gratuite, obligatoire et laïque
+    answer: 2
+    explanation: 1881-1882.
+  - id: histgeo4e.la-troisieme-republique.q3
+    type: mcq
+    origin: redige
+    prompt: Qui publie « J'accuse…! » pour défendre Dreyfus ?
+    choices:
+      - Zola
+      - Ferry
+      - Gambetta
+    answer: 0
+    explanation: En 1898.
+  - id: histgeo4e.la-troisieme-republique.q4
+    type: tf
+    origin: redige
+    prompt: Dreyfus était coupable de trahison.
+    answer: false
+    explanation: Il a été reconnu innocent.
+  - id: histgeo4e.la-troisieme-republique.q5
+    type: mcq
+    origin: redige
+    prompt: Que fait la loi de 1905 ?
+    choices:
+      - Elle crée les syndicats
+      - Elle abolit l'esclavage
+      - Elle sépare les Églises et l'État
+    answer: 2
+    explanation: Fondement de la laïcité.
+exercises:
+  - id: histgeo4e.la-troisieme-republique.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Proclamation de la République
+          - Lois scolaires de Jules Ferry
+          - Début de l'affaire Dreyfus
+          - Loi sur les associations
+          - Séparation des Églises et de l'État
+    solution: |
+      1870, 1881, 1894, 1901, 1905.

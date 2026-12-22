@@ -1,0 +1,104 @@
+id: emctle.la-deliberation-legitimite-consensus-et
+subject: emctle
+title: "La délibération : légitimité, consensus et majorité"
+abstract: Comment se prend une décision démocratique.
+order: 7
+part: Chapitre 7
+objectives:
+  - Distinguer les règles de décision.
+sections:
+  - id: deliberer
+    title: Délibérer
+    kind: formule
+    body: |
+      Examiner les raisons pour et contre avant de décider.
+  - id: des-regles
+    title: Des règles
+    kind: formule
+    body: |
+      **Consensus** (sans opposition), majorité **relative** (le plus de voix), **absolue** (plus de la moitié des exprimés), **qualifiée** (seuil renforcé).
+  - id: la-legitimite
+    title: La légitimité
+    kind: formule
+    body: |
+      Une décision est acceptée si la procédure est juste et respecte le droit et les libertés.
+  - id: des-outils
+    title: Des outils
+    kind: notion
+    body: |
+      Au Parlement : navette, et **article 49 alinéa 3** (adoption sans vote sauf motion de censure).
+  - id: la-majorite-ne-peut-pas
+    title: La majorité ne peut pas tout
+    kind: piege
+    body: |
+      Droits fondamentaux et contrôle de constitutionnalité la limitent.
+questions:
+  - id: emctle.la-deliberation-legitimite-consensus-et.q1
+    type: mcq
+    origin: redige
+    prompt: La majorité absolue des suffrages exprimés, c'est…
+    choices:
+      - plus de la moitié
+      - le plus grand nombre, même faible
+      - l'unanimité
+    answer: 0
+    explanation: Plus de 50 %.
+  - id: emctle.la-deliberation-legitimite-consensus-et.q2
+    type: mcq
+    origin: redige
+    prompt: L'article 49.3 permet au Gouvernement…
+    choices:
+      - de dissoudre le Conseil constitutionnel
+      - de faire adopter un texte sans vote, sous menace de censure
+      - de supprimer le Sénat
+    answer: 1
+    explanation: Sa responsabilité est engagée.
+  - id: emctle.la-deliberation-legitimite-consensus-et.q3
+    type: mcq
+    origin: redige
+    prompt: Un consensus est…
+    choices:
+      - un vote à la majorité simple
+      - un tirage au sort
+      - un accord sans opposition
+    answer: 2
+    explanation: Souvent long à obtenir.
+  - id: emctle.la-deliberation-legitimite-consensus-et.q4
+    type: tf
+    origin: redige
+    prompt: Une majorité peut supprimer n'importe quel droit sans limite.
+    answer: false
+    explanation: La Constitution protège les droits.
+  - id: emctle.la-deliberation-legitimite-consensus-et.q5
+    type: tf
+    origin: redige
+    prompt: Au Conseil de l'UE, certaines décisions se prennent à la majorité qualifiée.
+    answer: true
+    explanation: États et population comptent.
+exercises:
+  - id: emctle.la-deliberation-legitimite-consensus-et.ex1
+    title: Le vote
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: "Sur 101 suffrages exprimés entre trois options : A obtient 45, B 36, C 20."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Majorité absolue : au moins {{1}} voix
+          A a la majorité {{2}}.
+        blanks:
+          - answers:
+              - "51"
+          - answers:
+              - relative
+            options:
+              - relative
+              - absolue
+              - qualifiée
+    solution: |
+      $51 > 101/2$ ; A arrive en tête sans dépasser la moitié.

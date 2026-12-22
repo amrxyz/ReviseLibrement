@@ -1,0 +1,101 @@
+id: francais5e.les-complements-du-verbe
+subject: francais5e
+title: Les compléments du verbe
+abstract: Le complément d'objet direct et le complément d'objet indirect.
+order: 3
+part: Chapitre 3
+objectives:
+  - Identifier un COD et un COI.
+  - Les remplacer par un pronom.
+sections:
+  - id: le-complement-du-verbe
+    title: Le complément du verbe
+    kind: notion
+    body: |
+      Il dépend du verbe et, le plus souvent, ne peut pas être déplacé.
+  - id: cod-et-coi
+    title: COD et COI
+    kind: formule
+    body: |
+      - **COD** : relié **directement** au verbe. *Je lis **un roman**.*
+      - **COI** : introduit par une **préposition** (à, de…). *Je parle **à mon frère**.*
+  - id: la-pronominalisation
+    title: La pronominalisation
+    kind: methode
+    body: |
+      COD → **le, la, les, en** : *Je le lis.* COI → **lui, leur, y, en** : *Je lui parle.*
+  - id: cod-ou-sujet-inverse
+    title: COD ou sujet inversé ?
+    kind: piege
+    body: |
+      Dans *Au loin apparaît **un navire***, « un navire » est le sujet : c'est **un navire qui** apparaît.
+questions:
+  - id: francais5e.les-complements-du-verbe.q1
+    type: mcq
+    origin: redige
+    prompt: « Elle mange une pomme. » « une pomme » est…
+    choices:
+      - COD
+      - COI
+      - un complément de phrase
+    answer: 0
+    explanation: Pas de préposition.
+  - id: francais5e.les-complements-du-verbe.q2
+    type: mcq
+    origin: redige
+    prompt: « Il pense à ses vacances. » « à ses vacances » est…
+    choices:
+      - COD
+      - COI
+      - le sujet
+    answer: 1
+    explanation: Introduit par « à ».
+  - id: francais5e.les-complements-du-verbe.q3
+    type: mcq
+    origin: redige
+    prompt: "Remplace le complément : « Nous écrivons à nos amis. »"
+    choices:
+      - Nous les écrivons.
+      - Nous en écrivons.
+      - Nous leur écrivons.
+    answer: 2
+    explanation: "COI pluriel : leur."
+  - id: francais5e.les-complements-du-verbe.q4
+    type: tf
+    origin: redige
+    prompt: Un complément d'objet direct est introduit par une préposition.
+    answer: false
+    explanation: C'est l'inverse.
+  - id: francais5e.les-complements-du-verbe.q5
+    type: mcq
+    origin: redige
+    prompt: « Je regarde la télévision. » devient…
+    choices:
+      - Je lui regarde.
+      - Je la regarde.
+      - Je y regarde.
+    answer: 1
+    explanation: "COD féminin : la."
+exercises:
+  - id: francais5e.les-complements-du-verbe.ex1
+    title: COD ou COI
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Classe le complément souligné par la phrase.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie chaque phrase à la nature de son complément.
+        pairs:
+          - left: Léa range sa chambre.
+            right: COD
+          - left: Tom obéit à son père.
+            right: COI
+          - left: Je me souviens de ce jour.
+            right: COI (avec de)
+          - left: Nous attendons le bus.
+            right: COD direct sans préposition
+    solution: |
+      On cherche la préposition : sans elle, COD ; avec elle, COI.

@@ -1,0 +1,102 @@
+id: mathstle.derivation-et-convexite
+subject: mathstle
+title: Dérivation et convexité
+abstract: Composées, dérivée seconde et points d'inflexion.
+order: 5
+part: Chapitre 5
+objectives:
+  - Dériver une composée.
+  - Étudier la convexité.
+sections:
+  - id: composee
+    title: Composée
+    kind: formule
+    body: |
+      $$(v \circ u)' = u' \times (v' \circ u)$$ Ainsi $(e^u)' = u'e^u$ et $(u^n)' = n u' u^{n-1}$.
+  - id: convexite
+    title: Convexité
+    kind: formule
+    body: |
+      $f$ est **convexe** si sa courbe est sous ses cordes ; elle est alors au-dessus de ses tangentes.
+  - id: critere
+    title: Critère
+    kind: formule
+    body: |
+      $f'' \geq 0$ : convexe ; $f'' \leq 0$ : **concave**.
+  - id: inflexion
+    title: Inflexion
+    kind: formule
+    body: |
+      Un point où la convexité change : $f''$ s'annule **en changeant de signe**.
+  - id: inegalites
+    title: Inégalités
+    kind: notion
+    body: |
+      La convexité fournit des inégalités, comme $e^x \geq 1 + x$.
+questions:
+  - id: mathstle.derivation-et-convexite.q1
+    type: mcq
+    origin: redige
+    prompt: "Dérivée de e^(x²) :"
+    choices:
+      - 2x e^(x²)
+      - e^(x²)
+      - x² e^(x²)
+    answer: 0
+    explanation: u′ eᵘ.
+  - id: mathstle.derivation-et-convexite.q2
+    type: mcq
+    origin: redige
+    prompt: Si f″ ≥ 0 sur I, f est sur I…
+    choices:
+      - concave
+      - convexe
+      - constante
+    answer: 1
+    explanation: Courbe « en bol ».
+  - id: mathstle.derivation-et-convexite.q3
+    type: numeric
+    origin: redige
+    prompt: f(x) = x³ − 3x². Abscisse du point d'inflexion ?
+    answer: 1
+    explanation: f″(x) = 6x − 6.
+  - id: mathstle.derivation-et-convexite.q4
+    type: tf
+    origin: redige
+    prompt: Une fonction convexe a sa courbe au-dessus de ses tangentes.
+    answer: true
+    explanation: Caractérisation.
+  - id: mathstle.derivation-et-convexite.q5
+    type: tf
+    origin: redige
+    prompt: f″(a) = 0 suffit à avoir un point d'inflexion.
+    answer: false
+    explanation: Il faut un changement de signe.
+exercises:
+  - id: mathstle.derivation-et-convexite.ex1
+    title: La dérivée seconde
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 10
+    statement: f(x) = (2x + 1)³.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          f′(x) = {{1}} (2x + 1)²
+          f″(x) = {{2}} (2x + 1)
+          Point d'inflexion en x = {{3}}
+        blanks:
+          - answers:
+              - "6"
+          - answers:
+              - "24"
+          - answers:
+              - -0,5
+              - "-0.5"
+              - −0,5
+    solution: |
+      On applique deux fois $(u^n)' = nu'u^{n-1}$ avec $u' = 2$.

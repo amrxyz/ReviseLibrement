@@ -1,0 +1,96 @@
+id: techno3e.programmer-des-objets-connectes
+subject: techno3e
+title: Programmer des objets connectés
+abstract: Capteurs, programme et communication.
+order: 3
+part: Chapitre 3
+objectives:
+  - Décrire le fonctionnement d'un objet connecté.
+sections:
+  - id: les-elements
+    title: Les éléments
+    kind: formule
+    body: |
+      **Capteurs** → **microcontrôleur** (programme) → **actionneurs** ; une **liaison** (wifi, Bluetooth) envoie les données.
+  - id: le-programme
+    title: Le programme
+    kind: notion
+    body: |
+      Événements, conditions, boucles, variables.
+  - id: les-donnees
+    title: Les données
+    kind: notion
+    body: |
+      Elles peuvent être consultées sur un téléphone ou un serveur.
+  - id: la-securite
+    title: La sécurité
+    kind: piege
+    body: |
+      Changer les mots de passe par défaut, mettre à jour, limiter les données collectées.
+  - id: exemple
+    title: Exemple
+    kind: exemple
+    body: |
+      Un capteur d'humidité qui prévient quand une plante a soif.
+questions:
+  - id: techno3e.programmer-des-objets-connectes.q1
+    type: mcq
+    origin: redige
+    prompt: Quel élément agit sur le monde physique ?
+    choices:
+      - Le capteur
+      - L'actionneur
+      - Le câble d'alimentation
+    answer: 1
+    explanation: Un moteur, une pompe.
+  - id: techno3e.programmer-des-objets-connectes.q2
+    type: mcq
+    origin: redige
+    prompt: Une liaison sans fil courte portée courante est…
+    choices:
+      - l'USB filaire
+      - le courrier
+      - le Bluetooth
+    answer: 2
+    explanation: Entre appareils proches.
+  - id: techno3e.programmer-des-objets-connectes.q3
+    type: tf
+    origin: redige
+    prompt: Il faut changer un mot de passe par défaut.
+    answer: true
+    explanation: Il est souvent connu.
+  - id: techno3e.programmer-des-objets-connectes.q4
+    type: mcq
+    origin: redige
+    prompt: « Si humidité < 30, envoyer une alerte » est…
+    choices:
+      - un actionneur
+      - une condition
+      - un capteur
+    answer: 1
+    explanation: La décision du programme.
+  - id: techno3e.programmer-des-objets-connectes.q5
+    type: tf
+    origin: redige
+    prompt: Un objet connecté ne transmet jamais de données.
+    answer: false
+    explanation: C'est sa particularité.
+exercises:
+  - id: techno3e.programmer-des-objets-connectes.ex1
+    title: La plante
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets le fonctionnement dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Le capteur mesure l'humidité du sol
+          - Le microcontrôleur compare au seuil
+          - Il envoie une alerte par wifi
+          - Le téléphone affiche le message
+    solution: |
+      Acquérir, traiter, communiquer.

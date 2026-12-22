@@ -1,0 +1,100 @@
+id: svt3e.la-contraception
+subject: svt3e
+title: La contraception
+abstract: Maîtriser sa procréation et se protéger.
+order: 5
+part: Chapitre 5
+objectives:
+  - Distinguer contraception et protection contre les infections.
+sections:
+  - id: les-methodes
+    title: Les méthodes
+    kind: notion
+    body: |
+      **Préservatif** (masculin ou féminin), **pilule**, **implant**, **dispositif intra-utérin**, et d'autres.
+  - id: ce-qui-protege-des-infections
+    title: Ce qui protège des infections
+    kind: formule
+    body: |
+      Seul le **préservatif** protège aussi des **infections sexuellement transmissibles**.
+  - id: la-contraception-d-urgence
+    title: La contraception d'urgence
+    kind: notion
+    body: |
+      Après un rapport non ou mal protégé, à prendre le plus tôt possible.
+  - id: les-hormones
+    title: Les hormones
+    kind: notion
+    body: |
+      La pilule bloque en général l'ovulation.
+  - id: s-informer
+    title: S'informer
+    kind: notion
+    body: |
+      Médecins, sages-femmes, infirmières scolaires, centres de santé sexuelle.
+questions:
+  - id: svt3e.la-contraception.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle méthode protège aussi des infections sexuellement transmissibles ?
+    choices:
+      - La pilule
+      - Le préservatif
+      - L'implant
+    answer: 1
+    explanation: Seule méthode à double protection.
+  - id: svt3e.la-contraception.q2
+    type: mcq
+    origin: redige
+    prompt: La pilule agit souvent en…
+    choices:
+      - tuant des bactéries
+      - refroidissant le corps
+      - bloquant l'ovulation
+    answer: 2
+    explanation: Par des hormones.
+  - id: svt3e.la-contraception.q3
+    type: tf
+    origin: redige
+    prompt: La contraception d'urgence s'emploie le plus tôt possible après le rapport.
+    answer: true
+    explanation: Son efficacité diminue avec le temps.
+  - id: svt3e.la-contraception.q4
+    type: mcq
+    origin: redige
+    prompt: À qui s'adresser au collège pour un conseil ?
+    choices:
+      - Personne
+      - L'infirmière ou l'infirmier scolaire
+      - Le gardien de gymnase uniquement
+    answer: 1
+    explanation: L'entretien est confidentiel.
+  - id: svt3e.la-contraception.q5
+    type: tf
+    origin: redige
+    prompt: La pilule remplace le préservatif contre le VIH.
+    answer: false
+    explanation: Elle ne protège d'aucune infection.
+exercises:
+  - id: svt3e.la-contraception.ex1
+    title: Choisir
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Préservatif
+            right: Barrière contre grossesse et infections
+          - left: Pilule
+            right: Hormones à prendre régulièrement
+          - left: Implant
+            right: Dispositif hormonal placé sous la peau
+          - left: Contraception d'urgence
+            right: Recours exceptionnel
+    solution: |
+      Chaque méthode a son usage.

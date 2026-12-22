@@ -1,0 +1,96 @@
+id: svt2de.la-sexualite-et-la-procreation
+subject: svt2de
+title: La sexualité et la procréation
+abstract: Hormones, maîtrise de la reproduction et santé.
+order: 7
+part: Chapitre 7
+objectives:
+  - Comprendre le contrôle hormonal.
+sections:
+  - id: l-axe-hormonal
+    title: L'axe hormonal
+    kind: formule
+    body: |
+      L'**hypothalamus** et l'**hypophyse** commandent les **gonades** par des hormones ; les hormones sexuelles agissent en retour (**rétrocontrôle**).
+  - id: le-cycle
+    title: Le cycle
+    kind: formule
+    body: |
+      **Œstrogènes** et **progestérone** ; l'ovulation est déclenchée par un pic de **LH**.
+  - id: la-contraception
+    title: La contraception
+    kind: formule
+    body: |
+      Hormonale, mécanique ; le **préservatif** protège aussi des infections.
+  - id: l-assistance
+    title: L'assistance
+    kind: notion
+    body: |
+      La procréation médicalement assistée (dont la fécondation in vitro).
+  - id: le-comportement
+    title: Le comportement
+    kind: notion
+    body: |
+      La sexualité humaine relève aussi de choix, de consentement et de respect.
+questions:
+  - id: svt2de.la-sexualite-et-la-procreation.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle hormone déclenche l'ovulation par son pic ?
+    choices:
+      - La LH
+      - L'insuline
+      - L'adrénaline
+    answer: 0
+    explanation: Sécrétée par l'hypophyse.
+  - id: svt2de.la-sexualite-et-la-procreation.q2
+    type: mcq
+    origin: redige
+    prompt: Quelle glande du cerveau sécrète LH et FSH ?
+    choices:
+      - La thyroïde
+      - L'hypophyse
+      - Le pancréas
+    answer: 1
+    explanation: Sous le contrôle de l'hypothalamus.
+  - id: svt2de.la-sexualite-et-la-procreation.q3
+    type: mcq
+    origin: redige
+    prompt: La FIV consiste à…
+    choices:
+      - bloquer l'ovulation
+      - vacciner
+      - réaliser la fécondation hors du corps
+    answer: 2
+    explanation: Puis transférer l'embryon.
+  - id: svt2de.la-sexualite-et-la-procreation.q4
+    type: tf
+    origin: redige
+    prompt: Les hormones sexuelles peuvent agir en retour sur l'hypophyse.
+    answer: true
+    explanation: C'est le rétrocontrôle.
+  - id: svt2de.la-sexualite-et-la-procreation.q5
+    type: tf
+    origin: redige
+    prompt: La pilule protège du VIH.
+    answer: false
+    explanation: Seul le préservatif protège.
+exercises:
+  - id: svt2de.la-sexualite-et-la-procreation.ex1
+    title: La cascade
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - L'hypothalamus sécrète la GnRH
+          - L'hypophyse libère LH et FSH
+          - Les gonades produisent les hormones sexuelles
+          - Ces hormones agissent sur leurs organes cibles
+    solution: |
+      Une commande en cascade.

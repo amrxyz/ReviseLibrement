@@ -1,0 +1,93 @@
+id: histgeo4e.l-urbanisation-du-monde
+subject: histgeo4e
+title: L'urbanisation du monde
+abstract: Une humanité de plus en plus citadine.
+order: 8
+part: Chapitre 8
+objectives:
+  - Décrire la croissance urbaine et ses effets.
+sections:
+  - id: le-constat
+    title: Le constat
+    kind: notion
+    body: |
+      Plus de la moitié de l'humanité vit en ville ; la croissance est surtout forte en **Afrique** et en **Asie**.
+  - id: les-metropoles
+    title: Les métropoles
+    kind: notion
+    body: |
+      Des **mégapoles** dépassent 10 millions d'habitants (Tokyo, Delhi, Shanghai, Le Caire…).
+  - id: dans-les-villes
+    title: Dans les villes
+    kind: notion
+    body: |
+      **Étalement urbain**, quartiers d'affaires, quartiers aisés fermés et **bidonvilles**.
+  - id: les-defis
+    title: Les défis
+    kind: notion
+    body: |
+      Se loger, se déplacer, accéder à l'eau, limiter la pollution.
+questions:
+  - id: histgeo4e.l-urbanisation-du-monde.q1
+    type: mcq
+    origin: redige
+    prompt: Comment appelle-t-on une ville de plus de 10 millions d'habitants ?
+    choices:
+      - Un hameau
+      - Une mégapole
+      - Un bourg
+    answer: 1
+    explanation: Elles se multiplient.
+  - id: histgeo4e.l-urbanisation-du-monde.q2
+    type: mcq
+    origin: redige
+    prompt: Où la croissance urbaine est-elle la plus rapide ?
+    choices:
+      - En Europe de l'Ouest
+      - En Antarctique
+      - En Afrique et en Asie
+    answer: 2
+    explanation: Des villes en plein essor.
+  - id: histgeo4e.l-urbanisation-du-monde.q3
+    type: tf
+    origin: redige
+    prompt: Plus de la moitié de l'humanité vit en ville.
+    answer: true
+    explanation: Depuis la fin des années 2000.
+  - id: histgeo4e.l-urbanisation-du-monde.q4
+    type: mcq
+    origin: redige
+    prompt: L'étalement urbain consomme surtout…
+    choices:
+      - de l'air
+      - des terres agricoles et naturelles
+      - des océans
+    answer: 1
+    explanation: La ville gagne sur les campagnes.
+  - id: histgeo4e.l-urbanisation-du-monde.q5
+    type: tf
+    origin: redige
+    prompt: Les bidonvilles ont tous un accès complet à l'eau potable.
+    answer: false
+    explanation: Les services y manquent souvent.
+exercises:
+  - id: histgeo4e.l-urbanisation-du-monde.ex1
+    title: Les mots de la ville
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Mégapole
+            right: Plus de 10 millions d'habitants
+          - left: Étalement urbain
+            right: Extension de la ville sur la campagne
+          - left: Ségrégation
+            right: Séparation des populations selon leurs revenus
+    solution: |
+      Trois notions pour comprendre la ville mondiale.

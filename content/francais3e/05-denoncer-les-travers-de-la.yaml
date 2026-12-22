@@ -1,0 +1,104 @@
+id: francais3e.denoncer-les-travers-de-la
+subject: francais3e
+title: Dénoncer les travers de la société
+abstract: "La satire : faire rire pour critiquer."
+order: 5
+part: Chapitre 5
+objectives:
+  - Reconnaître les procédés de la satire et de l'ironie.
+sections:
+  - id: la-satire
+    title: La satire
+    kind: notion
+    body: |
+      Elle **critique** un défaut, une institution ou des comportements en les ridiculisant.
+  - id: les-procedes
+    title: Les procédés
+    kind: formule
+    body: |
+      **Ironie** (dire le contraire de ce que l'on pense), **exagération**, **caricature**, **antiphrase**, **naïveté feinte**.
+  - id: des-uvres
+    title: Des œuvres
+    kind: exemple
+    body: |
+      **Voltaire**, *Candide* (1759) ; **La Bruyère**, *Les Caractères* (1688) ; **Montesquieu**, *Lettres persanes* (1721) ; **George Orwell**, *La Ferme des animaux* (1945).
+  - id: le-dessin-de-presse
+    title: Le dessin de presse
+    kind: notion
+    body: |
+      La caricature dénonce en quelques traits.
+  - id: au-brevet
+    title: Au brevet
+    kind: methode
+    body: |
+      Dire **ce qui** est critiqué et **par quel procédé**.
+questions:
+  - id: francais3e.denoncer-les-travers-de-la.q1
+    type: mcq
+    origin: redige
+    prompt: Dire « Quelle brillante idée ! » à propos d'une bêtise, c'est…
+    choices:
+      - une métaphore filée
+      - de l'ironie
+      - une description
+    answer: 1
+    explanation: Antiphrase.
+  - id: francais3e.denoncer-les-travers-de-la.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Candide » ?
+    choices:
+      - Rousseau
+      - Hugo
+      - Voltaire
+    answer: 2
+    explanation: Un conte philosophique.
+  - id: francais3e.denoncer-les-travers-de-la.q3
+    type: mcq
+    origin: redige
+    prompt: Dans « La Ferme des animaux », les animaux permettent de critiquer…
+    choices:
+      - un régime totalitaire
+      - la météo
+      - les vétérinaires
+    answer: 0
+    explanation: Orwell vise la dictature.
+  - id: francais3e.denoncer-les-travers-de-la.q4
+    type: tf
+    origin: redige
+    prompt: Une caricature exagère certains traits.
+    answer: true
+    explanation: Pour faire passer une critique.
+  - id: francais3e.denoncer-les-travers-de-la.q5
+    type: mcq
+    origin: redige
+    prompt: Les « Lettres persanes » observent la France à travers le regard…
+    choices:
+      - d'enfants
+      - d'animaux
+      - d'étrangers
+    answer: 2
+    explanation: Des Persans s'étonnent de tout.
+exercises:
+  - id: francais3e.denoncer-les-travers-de-la.ex1
+    title: Les procédés
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Antiphrase
+            right: Dire le contraire de ce qu'on pense
+          - left: Hyperbole
+            right: Exagérer fortement
+          - left: Caricature
+            right: Grossir un trait pour ridiculiser
+          - left: Naïveté feinte
+            right: Faire semblant de s'étonner
+    solution: |
+      La satire joue sur le décalage.

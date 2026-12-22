@@ -1,0 +1,70 @@
+id: techno4e.capteurs-et-actionneurs
+subject: techno4e
+title: Capteurs et actionneurs
+abstract: La chaîne d'information commande la chaîne d'énergie.
+order: 1
+part: Chapitre 1
+objectives:
+  - Distinguer capteur et actionneur.
+sections:
+  - id: le-capteur
+    title: Le capteur
+    kind: notion
+    body: |
+      Il **mesure** ou détecte une grandeur (lumière, température, présence) et l'envoie sous forme de signal.
+  - id: l-actionneur
+    title: L'actionneur
+    kind: notion
+    body: |
+      Il **agit** : moteur, lampe, vérin, buzzer.
+  - id: le-cycle
+    title: Le cycle
+    kind: notion
+    body: |
+      Acquérir (capteur) → traiter (carte programmable) → communiquer ou commander (actionneur).
+questions:
+  - id: techno4e.capteurs-et-actionneurs.q1
+    type: mcq
+    origin: redige
+    prompt: Un détecteur de présence est…
+    choices:
+      - un actionneur
+      - une source d'énergie
+      - un capteur
+    answer: 2
+    explanation: Il acquiert une information.
+  - id: techno4e.capteurs-et-actionneurs.q2
+    type: mcq
+    origin: redige
+    prompt: Un moteur est…
+    choices:
+      - un actionneur
+      - un capteur
+      - un programme
+    answer: 0
+    explanation: Il produit un mouvement.
+  - id: techno4e.capteurs-et-actionneurs.q3
+    type: tf
+    origin: redige
+    prompt: La carte programmable traite l'information.
+    answer: true
+    explanation: C'est la fonction traiter.
+exercises:
+  - id: techno4e.capteurs-et-actionneurs.ex1
+    title: La porte automatique
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Remets le fonctionnement dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Le capteur détecte une personne
+          - La carte traite le signal
+          - La carte commande le moteur
+          - Le moteur ouvre la porte
+    solution: |
+      Acquérir, traiter, commander, agir.

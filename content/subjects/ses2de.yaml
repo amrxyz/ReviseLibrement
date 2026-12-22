@@ -1,0 +1,15 @@
+id: ses2de
+name: Sciences économiques et sociales 2de
+short: SES 2de
+code: SES2
+level: 2de
+order: 410
+color: "#9a6fb0"
+summary: Découvrir l'économie, la sociologie et la science politique.
+topics:
+  - Comment les économistes, les sociologues et les politistes raisonnent
+  - Comment crée-t-on des richesses
+  - Comment se forment les prix sur un marché
+  - Comment devenons-nous des acteurs sociaux
+  - Comment s'organise la vie politique
+  - Quelles relations entre diplôme, emploi et salaire

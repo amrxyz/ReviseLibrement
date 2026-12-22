@@ -1,0 +1,90 @@
+id: svt5e.les-seismes-et-les-volcans
+subject: svt5e
+title: Les séismes et les volcans
+abstract: Des manifestations de l'activité de la Terre.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire un séisme et une éruption.
+sections:
+  - id: le-seisme
+    title: Le séisme
+    kind: notion
+    body: |
+      Une **rupture** de roches en profondeur, au **foyer**, libère des **ondes**. L'**épicentre** est le point de la surface situé à la verticale. Un **sismographe** enregistre les secousses ; la **magnitude** mesure l'énergie libérée.
+  - id: les-volcans
+    title: Les volcans
+    kind: notion
+    body: |
+      Le **magma** remonte et devient **lave** en surface. Éruptions **effusives** (coulées fluides) ou **explosives** (nuées, cendres).
+  - id: se-proteger
+    title: Se protéger
+    kind: notion
+    body: |
+      Surveillance, constructions parasismiques, plans d'évacuation.
+questions:
+  - id: svt5e.les-seismes-et-les-volcans.q1
+    type: mcq
+    origin: redige
+    prompt: Que désigne l'épicentre ?
+    choices:
+      - Le point de la surface au-dessus du foyer
+      - Le cratère d'un volcan
+      - Le centre de la Terre
+    answer: 0
+    explanation: Les secousses y sont souvent les plus fortes.
+  - id: svt5e.les-seismes-et-les-volcans.q2
+    type: mcq
+    origin: redige
+    prompt: Quel appareil enregistre les séismes ?
+    choices:
+      - Le thermomètre
+      - Le sismographe
+      - Le pluviomètre
+    answer: 1
+    explanation: Il trace les vibrations.
+  - id: svt5e.les-seismes-et-les-volcans.q3
+    type: mcq
+    origin: redige
+    prompt: Une éruption avec des coulées de lave fluide est…
+    choices:
+      - explosive
+      - sismique seulement
+      - effusive
+    answer: 2
+    explanation: Comme souvent à Hawaï.
+  - id: svt5e.les-seismes-et-les-volcans.q4
+    type: tf
+    origin: redige
+    prompt: On sait prévoir le jour exact d'un séisme.
+    answer: false
+    explanation: On connaît les zones à risque, pas la date.
+  - id: svt5e.les-seismes-et-les-volcans.q5
+    type: tf
+    origin: redige
+    prompt: Le magma arrivé en surface et dégazé s'appelle la lave.
+    answer: true
+    explanation: Le magma est en profondeur.
+exercises:
+  - id: svt5e.les-seismes-et-les-volcans.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Foyer
+            right: Lieu de la rupture en profondeur
+          - left: Épicentre
+            right: Point de surface à sa verticale
+          - left: Magma
+            right: Roche fondue en profondeur
+          - left: Lave
+            right: Magma arrivé en surface
+    solution: |
+      Quatre mots pour décrire ces phénomènes.

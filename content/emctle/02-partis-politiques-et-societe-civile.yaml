@@ -1,0 +1,100 @@
+id: emctle.partis-politiques-et-societe-civile
+subject: emctle
+title: Partis politiques et société civile
+abstract: Organiser le pluralisme.
+order: 2
+part: Chapitre 2
+objectives:
+  - Situer le rôle des partis, syndicats et associations.
+sections:
+  - id: la-constitution
+    title: La Constitution
+    kind: formule
+    body: |
+      Article 4 : les partis concourent à l'expression du suffrage et doivent respecter la souveraineté nationale et la démocratie.
+  - id: leurs-roles
+    title: Leurs rôles
+    kind: notion
+    body: |
+      Proposer des programmes, sélectionner des candidats, animer le débat.
+  - id: la-societe-civile-organisee
+    title: La société civile organisée
+    kind: notion
+    body: |
+      **Syndicats**, associations, ONG : elles représentent, alertent, négocient.
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      Les clivages (droite, gauche, centre) évoluent.
+  - id: des-defis
+    title: Des défis
+    kind: notion
+    body: |
+      Baisse de l'adhésion, abstention, défiance.
+questions:
+  - id: emctle.partis-politiques-et-societe-civile.q1
+    type: mcq
+    origin: redige
+    prompt: Quel article de la Constitution de 1958 parle des partis ?
+    choices:
+      - L'article 4
+      - L'article 49
+      - L'article 89
+    answer: 0
+    explanation: Ils concourent à l'expression du suffrage.
+  - id: emctle.partis-politiques-et-societe-civile.q2
+    type: mcq
+    origin: redige
+    prompt: Un syndicat défend surtout…
+    choices:
+      - les intérêts d'un seul particulier
+      - les intérêts professionnels
+      - la monnaie
+    answer: 1
+    explanation: Des salariés ou des employeurs.
+  - id: emctle.partis-politiques-et-societe-civile.q3
+    type: mcq
+    origin: redige
+    prompt: Une ONG est…
+    choices:
+      - un ministère
+      - une chambre du Parlement
+      - une organisation non gouvernementale
+    answer: 2
+    explanation: Indépendante des États.
+  - id: emctle.partis-politiques-et-societe-civile.q4
+    type: tf
+    origin: redige
+    prompt: Les partis participent à la sélection des candidats.
+    answer: true
+    explanation: Investitures.
+  - id: emctle.partis-politiques-et-societe-civile.q5
+    type: tf
+    origin: redige
+    prompt: Une démocratie fonctionne mieux avec un parti unique.
+    answer: false
+    explanation: Le pluralisme est essentiel.
+exercises:
+  - id: emctle.partis-politiques-et-societe-civile.ex1
+    title: Les acteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Présenter un programme aux élections
+            right: Parti politique
+          - left: Négocier une convention collective
+            right: Syndicat
+          - left: Agir pour une cause sans chercher le pouvoir
+            right: Association
+          - left: Intervenir à l'international sans être un État
+            right: ONG
+    solution: |
+      Des rôles complémentaires.

@@ -1,0 +1,99 @@
+id: anglais4e.les-pays-anglophones
+subject: anglais4e
+title: Les pays anglophones
+abstract: Où parle-t-on anglais ?
+order: 6
+part: Chapitre 6
+objectives:
+  - Situer des pays et leurs capitales.
+sections:
+  - id: les-iles-britanniques
+    title: Les îles Britanniques
+    kind: notion
+    body: |
+      Le **Royaume-Uni** réunit l'Angleterre (Londres), l'Écosse (Édimbourg), le pays de Galles (Cardiff) et l'Irlande du Nord (Belfast). La République d'**Irlande** a pour capitale Dublin.
+  - id: ailleurs
+    title: Ailleurs
+    kind: notion
+    body: |
+      **États-Unis** (Washington), **Canada** (Ottawa), **Australie** (Canberra), **Nouvelle-Zélande** (Wellington).
+  - id: une-langue-partagee
+    title: Une langue partagée
+    kind: notion
+    body: |
+      Inde, Nigeria, Afrique du Sud et bien d'autres utilisent l'anglais parmi leurs langues.
+  - id: l-article
+    title: L'article
+    kind: formule
+    body: |
+      *the United Kingdom, the United States*, mais *Canada, Australia*.
+questions:
+  - id: anglais4e.les-pays-anglophones.q1
+    type: mcq
+    origin: redige
+    prompt: What is the capital of Australia?
+    choices:
+      - Sydney
+      - Melbourne
+      - Canberra
+    answer: 2
+    explanation: Sydney est la plus grande ville.
+  - id: anglais4e.les-pays-anglophones.q2
+    type: mcq
+    origin: redige
+    prompt: What is the capital of Canada?
+    choices:
+      - Ottawa
+      - Toronto
+      - Vancouver
+    answer: 0
+    explanation: En Ontario.
+  - id: anglais4e.les-pays-anglophones.q3
+    type: mcq
+    origin: redige
+    prompt: Edinburgh is the capital of…
+    choices:
+      - Wales
+      - Scotland
+      - Ireland
+    answer: 1
+    explanation: L'Écosse.
+  - id: anglais4e.les-pays-anglophones.q4
+    type: tf
+    origin: redige
+    prompt: The Republic of Ireland is part of the United Kingdom.
+    answer: false
+    explanation: Seule l'Irlande du Nord en fait partie.
+  - id: anglais4e.les-pays-anglophones.q5
+    type: mcq
+    origin: redige
+    prompt: Which one takes « the »?
+    choices:
+      - United States
+      - Canada
+      - India
+    answer: 0
+    explanation: the United States.
+exercises:
+  - id: anglais4e.les-pays-anglophones.ex1
+    title: Capitales
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Wales
+            right: Cardiff
+          - left: New Zealand
+            right: Wellington
+          - left: Ireland
+            right: Dublin
+          - left: the United States
+            right: Washington
+    solution: |
+      Quatre capitales à retenir.

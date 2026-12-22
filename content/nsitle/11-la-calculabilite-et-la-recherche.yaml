@@ -1,0 +1,97 @@
+id: nsitle.la-calculabilite-et-la-recherche
+subject: nsitle
+title: La calculabilité et la recherche de motifs
+abstract: Les limites des algorithmes et Boyer-Moore.
+order: 11
+part: Chapitre 11
+objectives:
+  - Connaître le problème de l'arrêt.
+sections:
+  - id: programme-comme-donnee
+    title: Programme comme donnée
+    kind: formule
+    body: |
+      Un programme peut être lu et traité par un autre programme (compilateur, système).
+  - id: le-probleme-de-l-arret
+    title: Le problème de l'arrêt
+    kind: formule
+    body: |
+      **Turing** : aucun algorithme ne peut décider, pour tout programme et toute entrée, s'il s'arrête.
+  - id: decidable-ou-non
+    title: Décidable ou non
+    kind: notion
+    body: |
+      La calculabilité ne dépend pas du langage.
+  - id: recherche-naive
+    title: Recherche naïve
+    kind: formule
+    body: |
+      Essayer le motif à chaque position du texte.
+  - id: boyer-moore
+    title: Boyer-Moore
+    kind: formule
+    body: |
+      Comparer le motif **de droite à gauche** et sauter plusieurs positions grâce à un prétraitement.
+questions:
+  - id: nsitle.la-calculabilite-et-la-recherche.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a montré que le problème de l'arrêt est indécidable ?
+    choices:
+      - Turing
+      - Dijkstra
+      - Newton
+    answer: 0
+    explanation: "1936."
+  - id: nsitle.la-calculabilite-et-la-recherche.q2
+    type: mcq
+    origin: redige
+    prompt: Boyer-Moore compare le motif…
+    choices:
+      - au hasard
+      - de droite à gauche
+      - seulement la première lettre
+    answer: 1
+    explanation: Ce qui permet de grands sauts.
+  - id: nsitle.la-calculabilite-et-la-recherche.q3
+    type: mcq
+    origin: redige
+    prompt: Un problème indécidable…
+    choices:
+      - est seulement lent
+      - se résout avec un ordinateur plus puissant
+      - n'admet aucun algorithme qui le résout dans tous les cas
+    answer: 2
+    explanation: Limite théorique.
+  - id: nsitle.la-calculabilite-et-la-recherche.q4
+    type: tf
+    origin: redige
+    prompt: Un compilateur manipule des programmes comme des données.
+    answer: true
+    explanation: Du texte en entrée.
+  - id: nsitle.la-calculabilite-et-la-recherche.q5
+    type: tf
+    origin: redige
+    prompt: La recherche naïve essaie chaque position possible.
+    answer: true
+    explanation: Sans saut.
+exercises:
+  - id: nsitle.la-calculabilite-et-la-recherche.ex1
+    title: Les positions
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On cherche un motif de 3 lettres dans un texte de 10 lettres.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre de positions à essayer au maximum : {{1}}
+        blanks:
+          - answers:
+              - "8"
+    solution: |
+      $10 - 3 + 1 = 8$.

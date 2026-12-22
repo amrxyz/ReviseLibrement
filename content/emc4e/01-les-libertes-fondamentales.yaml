@@ -1,0 +1,95 @@
+id: emc4e.les-libertes-fondamentales
+subject: emc4e
+title: Les libertés fondamentales
+abstract: Ce que garantit la loi, et leurs limites.
+order: 1
+part: Chapitre 1
+objectives:
+  - Citer des libertés et leurs limites.
+sections:
+  - id: des-textes
+    title: Des textes
+    kind: notion
+    body: |
+      La **Déclaration des droits de l'homme et du citoyen** de **1789** fait partie des textes à valeur constitutionnelle.
+  - id: la-definition-de-1789
+    title: La définition de 1789
+    kind: formule
+    body: |
+      Article 4 : la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui.
+  - id: des-libertes
+    title: Des libertés
+    kind: notion
+    body: |
+      Conscience, opinion, expression, presse, réunion, manifestation, association, aller et venir.
+  - id: les-limites
+    title: Les limites
+    kind: notion
+    body: |
+      Elles sont fixées par la **loi** : sécurité, droits des autres.
+questions:
+  - id: emc4e.les-libertes-fondamentales.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la Déclaration des droits de l'homme et du citoyen est-elle adoptée ?
+    choices:
+      - "1948"
+      - "1958"
+      - "1789"
+    answer: 2
+    explanation: Le 26 août. 1948 est la Déclaration universelle.
+  - id: emc4e.les-libertes-fondamentales.q2
+    type: mcq
+    origin: redige
+    prompt: Qui peut fixer les limites d'une liberté ?
+    choices:
+      - La loi
+      - Un voisin
+      - Une rumeur
+    answer: 0
+    explanation: Selon la DDHC.
+  - id: emc4e.les-libertes-fondamentales.q3
+    type: tf
+    origin: redige
+    prompt: La liberté, c'est faire absolument tout ce qu'on veut.
+    answer: false
+    explanation: Elle s'arrête où l'on nuit à autrui.
+  - id: emc4e.les-libertes-fondamentales.q4
+    type: mcq
+    origin: redige
+    prompt: Organiser un rassemblement dans la rue relève…
+    choices:
+      - du droit de propriété
+      - de la Défense
+      - de la liberté de manifestation
+    answer: 2
+    explanation: Avec une déclaration préalable.
+  - id: emc4e.les-libertes-fondamentales.q5
+    type: tf
+    origin: redige
+    prompt: La liberté de conscience permet de ne pas avoir de religion.
+    answer: true
+    explanation: Croire ou non.
+exercises:
+  - id: emc4e.les-libertes-fondamentales.ex1
+    title: Quelle liberté ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Publier un journal
+            right: Liberté de la presse
+          - left: Créer un club
+            right: Liberté d'association
+          - left: Voyager d'une ville à l'autre
+            right: Liberté d'aller et venir
+          - left: Dire son avis
+            right: Liberté d'expression
+    solution: |
+      Des libertés utilisées chaque jour.

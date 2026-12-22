@@ -1,0 +1,80 @@
+id: maths4e.les-nombres-relatifs-multiplier-et
+subject: maths4e
+title: "Les nombres relatifs : multiplier et diviser"
+abstract: La règle des signes.
+order: 2
+part: Chapitre 2
+objectives:
+  - Multiplier et diviser des nombres relatifs.
+sections:
+  - id: la-regle-des-signes
+    title: La règle des signes
+    kind: formule
+    body: |
+      Deux facteurs de **même signe** : produit **positif**. De **signes contraires** : produit **négatif**. La même règle vaut pour le quotient.
+      $$(-3) \times (-4) = 12 \qquad (-20) \div 5 = -4$$
+  - id: plusieurs-facteurs
+    title: Plusieurs facteurs
+    kind: formule
+    body: |
+      Le produit est négatif si le nombre de facteurs négatifs est **impair** (et qu'aucun facteur n'est nul).
+  - id: la-regle-des-signes-ne
+    title: La règle des signes ne sert pas à additionner
+    kind: piege
+    body: |
+      $(-3) + (-4) = -7$, et non 7.
+questions:
+  - id: maths4e.les-nombres-relatifs-multiplier-et.q1
+    type: numeric
+    origin: redige
+    prompt: (−6) × 7 =
+    answer: -42
+    explanation: Signes contraires.
+  - id: maths4e.les-nombres-relatifs-multiplier-et.q2
+    type: numeric
+    origin: redige
+    prompt: (−45) ÷ (−9) =
+    answer: 5
+    explanation: Même signe.
+  - id: maths4e.les-nombres-relatifs-multiplier-et.q3
+    type: numeric
+    origin: redige
+    prompt: (−2) × (−3) × (−5) =
+    answer: -30
+    explanation: Trois facteurs négatifs.
+  - id: maths4e.les-nombres-relatifs-multiplier-et.q4
+    type: tf
+    origin: redige
+    prompt: (−5) + (−2) = 7.
+    answer: false
+    explanation: −7.
+  - id: maths4e.les-nombres-relatifs-multiplier-et.q5
+    type: tf
+    origin: redige
+    prompt: Le carré d'un nombre négatif est positif.
+    answer: true
+    explanation: Deux facteurs de même signe.
+exercises:
+  - id: maths4e.les-nombres-relatifs-multiplier-et.ex1
+    title: Enchaîner
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Calcule 4 − 3 × (−5).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Le produit 3 × (−5) vaut {{1}}.
+          Le résultat vaut {{2}}.
+        blanks:
+          - answers:
+              - "-15"
+              - −15
+          - answers:
+              - "19"
+    solution: |
+      $3 \times (-5) = -15$ puis $4 - (-15) = 19$.

@@ -1,0 +1,94 @@
+id: emc6e.la-laicite-a-l-ecole
+subject: emc6e
+title: La laïcité à l'École
+abstract: Liberté de conscience et neutralité à l'école publique.
+order: 5
+part: Chapitre 5
+objectives:
+  - Définir la laïcité.
+  - Citer les règles qui en découlent à l'École.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: notion
+    body: |
+      La **laïcité** garantit la **liberté de conscience** : croire, ne pas croire, changer de religion. L'État ne reconnaît et ne finance aucun culte (loi du **9 décembre 1905**).
+  - id: a-l-ecole-publique
+    title: À l'école publique
+    kind: notion
+    body: |
+      Les personnels sont **neutres** : ils n'affichent pas leurs convictions religieuses ou politiques. Depuis la loi du **15 mars 2004**, les élèves ne portent pas de signes manifestant **ostensiblement** une appartenance religieuse.
+  - id: la-charte
+    title: La Charte
+    kind: notion
+    body: |
+      La **Charte de la laïcité à l'École** (2013) est affichée dans les établissements publics.
+  - id: ce-que-la-laicite-n
+    title: Ce que la laïcité n'est pas
+    kind: piege
+    body: |
+      Elle n'interdit pas d'avoir une religion et ne dispense personne de suivre tous les cours.
+questions:
+  - id: emc6e.la-laicite-a-l-ecole.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle année pour la loi de séparation des Églises et de l'État ?
+    choices:
+      - "1905"
+      - "1789"
+      - "2004"
+    answer: 0
+    explanation: Le 9 décembre.
+  - id: emc6e.la-laicite-a-l-ecole.q2
+    type: mcq
+    origin: redige
+    prompt: La laïcité garantit…
+    choices:
+      - une religion d'État
+      - la liberté de conscience
+      - l'obligation de croire
+    answer: 1
+    explanation: Chacun est libre.
+  - id: emc6e.la-laicite-a-l-ecole.q3
+    type: tf
+    origin: redige
+    prompt: Un élève peut refuser un cours au nom de sa religion.
+    answer: false
+    explanation: Le programme est le même pour tous.
+  - id: emc6e.la-laicite-a-l-ecole.q4
+    type: mcq
+    origin: redige
+    prompt: La loi de 2004 concerne…
+    choices:
+      - les signes religieux ostensibles des élèves à l'école publique
+      - les vêtements dans la rue
+      - les églises
+    answer: 0
+    explanation: Dans les écoles, collèges et lycées publics.
+  - id: emc6e.la-laicite-a-l-ecole.q5
+    type: tf
+    origin: redige
+    prompt: Les enseignants de l'école publique doivent rester neutres.
+    answer: true
+    explanation: Ils accueillent tous les élèves sans distinction.
+exercises:
+  - id: emc6e.la-laicite-a-l-ecole.ex1
+    title: Respecte-t-on la laïcité ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Juge chaque situation à l'école publique.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Un professeur fait la promotion de sa religion en cours
+            right: Contraire à la laïcité
+          - left: Un élève croit en Dieu
+            right: Libre
+          - left: Un élève ne croit en aucun dieu
+            right: Libre aussi
+    solution: |
+      La conscience est libre ; l'école publique, elle, est neutre.

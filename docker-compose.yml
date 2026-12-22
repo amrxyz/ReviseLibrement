@@ -1,0 +1,30 @@
+# Mise en ligne :  docker compose up -d --build
+#
+# 1. Copie ton dossier de cours (celui qui contient « Optimisation déterministe/ »,
+#    « Cybersécurité/ »…) à côté de ce fichier, ou donne son chemin dans .env :
+#        SOURCES_PATH=./sources
+# 2. Définis INVITE_CODE (et SITE_ADDRESS si tu ajoutes HTTPS) dans .env.
+# 3. HTTPS en une commande :
+#        docker compose -f docker-compose.yml -f docker-compose.tls.yml up -d
+#    puis SECURE_COOKIES=true, TRUST_PROXY=true et ALLOWED_ORIGINS=https://<domaine>
+#    dans .env, et `docker compose up -d` de nouveau.
+services:
+  revise:
+    build: .
+    restart: unless-stopped
+    # Le port n'est ouvert que sur la boucle locale : c'est Caddy/nginx qui parle à Internet.
+    ports:
+      - "127.0.0.1:${PORT:-4000}:4000"
+    environment:
+      INVITE_CODE: "${INVITE_CODE:?définis INVITE_CODE dans .env avant de déployer}"
+      SIGNUP: "${SIGNUP:-invite}"
+      SESSION_DAYS: "${SESSION_DAYS:-30}"
+      SECURE_COOKIES: "${SECURE_COOKIES:-false}"
+      TRUST_PROXY: "${TRUST_PROXY:-false}"
+      ALLOWED_ORIGINS: "${ALLOWED_ORIGINS:-http://localhost:4000}"
+    volumes:
+      - revise-data:/data
+      # Supports des enseignants : montés en lecture seule, jamais modifiés par le serveur.
+      - ${SOURCES_PATH:-./sources}:/sources:ro
+volumes:
+  revise-data:

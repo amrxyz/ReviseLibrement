@@ -1,0 +1,100 @@
+id: ses2de.comment-devenons-nous-des-acteurs
+subject: ses2de
+title: Comment devenons-nous des acteurs sociaux
+abstract: La socialisation.
+order: 4
+part: Chapitre 4
+objectives:
+  - Définir la socialisation et ses instances.
+sections:
+  - id: la-socialisation
+    title: La socialisation
+    kind: formule
+    body: |
+      Processus par lequel on **intériorise** des normes et des valeurs.
+  - id: valeurs-et-normes
+    title: Valeurs et normes
+    kind: formule
+    body: |
+      **Valeur** : un idéal (la solidarité). **Norme** : une règle de conduite (saluer).
+  - id: les-instances
+    title: Les instances
+    kind: notion
+    body: |
+      **Famille**, **école**, groupe de **pairs**, médias.
+  - id: primaire-et-secondaire
+    title: Primaire et secondaire
+    kind: formule
+    body: |
+      L'enfance, puis toute la vie (travail, couple…).
+  - id: des-differences
+    title: Des différences
+    kind: notion
+    body: |
+      Selon le milieu social et le genre.
+questions:
+  - id: ses2de.comment-devenons-nous-des-acteurs.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que la socialisation primaire ?
+    choices:
+      - Celle de la retraite
+      - Celle de l'enfance
+      - Une élection
+    answer: 1
+    explanation: Principalement en famille et à l'école.
+  - id: ses2de.comment-devenons-nous-des-acteurs.q2
+    type: mcq
+    origin: redige
+    prompt: Le groupe de pairs désigne…
+    choices:
+      - les parents
+      - les enseignants
+      - les personnes de même âge ou statut
+    answer: 2
+    explanation: Les amis, les camarades.
+  - id: ses2de.comment-devenons-nous-des-acteurs.q3
+    type: mcq
+    origin: redige
+    prompt: « Dire bonjour » est…
+    choices:
+      - une norme
+      - une valeur abstraite
+      - un revenu
+    answer: 0
+    explanation: Une règle de conduite.
+  - id: ses2de.comment-devenons-nous-des-acteurs.q4
+    type: tf
+    origin: redige
+    prompt: La socialisation s'arrête à 18 ans.
+    answer: false
+    explanation: Elle continue toute la vie.
+  - id: ses2de.comment-devenons-nous-des-acteurs.q5
+    type: tf
+    origin: redige
+    prompt: Les jouets proposés aux enfants peuvent participer à une socialisation de genre.
+    answer: true
+    explanation: Ils suggèrent des rôles.
+exercises:
+  - id: ses2de.comment-devenons-nous-des-acteurs.ex1
+    title: Valeur ou norme ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: L'égalité
+            right: Valeur
+          - left: Lever la main en classe
+            right: Norme
+          - left: Le respect
+            right: Valeur aussi
+          - left: Faire la queue
+            right: Règle de conduite
+    solution: |
+      Les normes traduisent des valeurs en pratique.

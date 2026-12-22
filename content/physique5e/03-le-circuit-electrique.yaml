@@ -1,0 +1,74 @@
+id: physique5e.le-circuit-electrique
+subject: physique5e
+title: Le circuit électrique
+abstract: Construire et schématiser un circuit, en série ou en dérivation.
+order: 3
+part: Chapitre 3
+objectives:
+  - Reconnaître un circuit en série et en dérivation.
+sections:
+  - id: le-circuit
+    title: Le circuit
+    kind: notion
+    body: |
+      Il faut un **générateur** (pile), des **fils** et un **récepteur** (lampe, moteur), formant une **boucle fermée**. Un interrupteur ouvert coupe le courant.
+  - id: serie-et-derivation
+    title: Série et dérivation
+    kind: notion
+    body: |
+      En **série**, les dipôles sont dans la même boucle : si une lampe grille, les autres s'éteignent. En **dérivation**, chaque lampe a sa propre boucle : les autres restent allumées.
+  - id: le-court-circuit
+    title: Le court-circuit
+    kind: piege
+    body: |
+      Relier directement les deux bornes d'une pile par un fil est **dangereux** : les fils chauffent.
+questions:
+  - id: physique5e.le-circuit-electrique.q1
+    type: tf
+    origin: redige
+    prompt: Une lampe brille si le circuit est ouvert.
+    answer: false
+    explanation: Le courant ne circule que dans une boucle fermée.
+  - id: physique5e.le-circuit-electrique.q2
+    type: mcq
+    origin: redige
+    prompt: "Deux lampes en série : l'une grille. L'autre…"
+    choices:
+      - brille plus
+      - s'éteint
+      - reste inchangée
+    answer: 1
+    explanation: La boucle unique est coupée.
+  - id: physique5e.le-circuit-electrique.q3
+    type: mcq
+    origin: redige
+    prompt: Comment sont branchées les prises d'une maison ?
+    choices:
+      - En série
+      - Sans boucle
+      - En dérivation
+    answer: 2
+    explanation: Chaque appareil fonctionne indépendamment.
+exercises:
+  - id: physique5e.le-circuit-electrique.ex1
+    title: Vocabulaire du circuit
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Associe chaque élément à son rôle.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Pile
+            right: Fournit le courant
+          - left: Lampe
+            right: Reçoit et convertit l'énergie
+          - left: Interrupteur
+            right: Ouvre ou ferme la boucle
+          - left: Fil
+            right: Conduit le courant
+    solution: |
+      Générateur, récepteur, interrupteur et fils.

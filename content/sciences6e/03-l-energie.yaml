@@ -1,0 +1,98 @@
+id: sciences6e.l-energie
+subject: sciences6e
+title: L'énergie
+abstract: Les sources d'énergie et ses conversions.
+order: 3
+part: Chapitre 3
+objectives:
+  - Distinguer sources renouvelables et non renouvelables.
+  - Décrire une conversion d'énergie.
+sections:
+  - id: l-energie
+    title: L'énergie
+    kind: notion
+    body: |
+      Elle permet de chauffer, d'éclairer, de mettre en mouvement. Elle peut être **thermique**, **électrique**, **lumineuse**, **chimique** (aliments, piles, carburants) ou liée au **mouvement**.
+  - id: les-sources
+    title: Les sources
+    kind: notion
+    body: |
+      **Renouvelables** : Soleil, vent, eau, biomasse, géothermie. **Non renouvelables** à notre échelle : charbon, pétrole, gaz naturel, uranium.
+  - id: les-conversions
+    title: Les conversions
+    kind: notion
+    body: |
+      Un appareil **convertit** une forme d'énergie en une autre : une lampe change l'électricité en lumière (et en chaleur).
+  - id: economiser
+    title: Économiser
+    kind: methode
+    body: |
+      Éteindre, isoler, se déplacer à pied ou à vélo.
+questions:
+  - id: sciences6e.l-energie.q1
+    type: mcq
+    origin: redige
+    prompt: Laquelle est non renouvelable ?
+    choices:
+      - Le vent
+      - Le pétrole
+      - Le Soleil
+    answer: 1
+    explanation: Il met des millions d'années à se former.
+  - id: sciences6e.l-energie.q2
+    type: mcq
+    origin: redige
+    prompt: Un panneau solaire photovoltaïque convertit la lumière en…
+    choices:
+      - pétrole
+      - vent
+      - électricité
+    answer: 2
+    explanation: C'est son rôle.
+  - id: sciences6e.l-energie.q3
+    type: tf
+    origin: redige
+    prompt: Une lampe transforme toute l'électricité en lumière.
+    answer: false
+    explanation: Une partie devient de la chaleur.
+  - id: sciences6e.l-energie.q4
+    type: mcq
+    origin: redige
+    prompt: Quelle énergie un muscle utilise-t-il au départ ?
+    choices:
+      - L'énergie du vent
+      - L'énergie chimique des aliments
+      - L'énergie électrique du secteur
+    answer: 1
+    explanation: Les nutriments la fournissent.
+  - id: sciences6e.l-energie.q5
+    type: mcq
+    origin: redige
+    prompt: Une éolienne utilise…
+    choices:
+      - le charbon
+      - l'uranium
+      - le vent
+    answer: 2
+    explanation: Une source renouvelable.
+exercises:
+  - id: sciences6e.l-energie.ex1
+    title: Les conversions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque objet à sa conversion principale.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Bouilloire électrique
+            right: Électricité en chaleur
+          - left: Moteur électrique
+            right: Électricité en mouvement
+          - left: Panneau photovoltaïque
+            right: Lumière en électricité
+    solution: |
+      Chaque objet change la forme de l'énergie.

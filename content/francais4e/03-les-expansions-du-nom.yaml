@@ -1,0 +1,99 @@
+id: francais4e.les-expansions-du-nom
+subject: francais4e
+title: Les expansions du nom
+abstract: Adjectif, complément du nom et proposition relative.
+order: 3
+part: Chapitre 3
+objectives:
+  - Identifier les expansions d'un groupe nominal.
+sections:
+  - id: enrichir-le-nom
+    title: Enrichir le nom
+    kind: notion
+    body: |
+      Les **expansions** apportent des précisions ; on peut souvent les supprimer.
+  - id: trois-expansions
+    title: Trois expansions
+    kind: formule
+    body: |
+      - **Adjectif** (épithète) : *un **vieux** phare*.
+      - **Complément du nom**, introduit par une préposition : *le phare **de l'île***.
+      - **Proposition subordonnée relative** : *le phare **qui domine la côte***.
+  - id: les-pronoms-relatifs
+    title: Les pronoms relatifs
+    kind: formule
+    body: |
+      **qui** (sujet), **que** (COD), **dont** (complément avec « de »), **où** (lieu ou temps), et aussi *lequel, auquel, duquel*.
+  - id: trouver-l-antecedent
+    title: Trouver l'antécédent
+    kind: methode
+    body: |
+      C'est le nom que le pronom relatif remplace.
+questions:
+  - id: francais4e.les-expansions-du-nom.q1
+    type: mcq
+    origin: redige
+    prompt: Dans « la maison de mon enfance », « de mon enfance » est…
+    choices:
+      - un adjectif
+      - une relative
+      - un complément du nom
+    answer: 2
+    explanation: Introduit par « de ».
+  - id: francais4e.les-expansions-du-nom.q2
+    type: mcq
+    origin: redige
+    prompt: « Le livre ___ je parle est neuf. »
+    choices:
+      - dont
+      - que
+      - qui
+    answer: 0
+    explanation: On parle DE ce livre.
+  - id: francais4e.les-expansions-du-nom.q3
+    type: mcq
+    origin: redige
+    prompt: « La ville ___ je suis né »
+    choices:
+      - dont
+      - où
+      - qui
+    answer: 1
+    explanation: Lieu.
+  - id: francais4e.les-expansions-du-nom.q4
+    type: tf
+    origin: redige
+    prompt: Dans « l'homme qui rit », « l'homme » est l'antécédent de « qui ».
+    answer: true
+    explanation: « qui » reprend « l'homme ».
+  - id: francais4e.les-expansions-du-nom.q5
+    type: mcq
+    origin: redige
+    prompt: "« Un ciel menaçant » : « menaçant » est…"
+    choices:
+      - une épithète
+      - un attribut
+      - un complément du nom
+    answer: 0
+    explanation: Il est placé directement près du nom.
+exercises:
+  - id: francais4e.les-expansions-du-nom.ex1
+    title: Trois expansions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie chaque expansion à sa nature.
+        pairs:
+          - left: un chemin étroit
+            right: Adjectif
+          - left: un chemin de terre
+            right: Complément du nom
+          - left: un chemin qui monte
+            right: Proposition relative
+    solution: |
+      Trois manières de préciser le même nom.

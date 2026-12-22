@@ -1,0 +1,77 @@
+id: francais2de.methode-du-commentaire
+subject: francais2de
+title: Méthode du commentaire
+abstract: Construire une lecture organisée d'un texte littéraire.
+order: 6
+part: Chapitre 6
+objectives:
+  - Rédiger un plan de commentaire.
+sections:
+  - id: avant-d-ecrire
+    title: Avant d'écrire
+    kind: methode
+    body: |
+      Lire deux fois ; repérer genre, registre, mouvement du texte ; noter les procédés et leurs effets ; formuler une **problématique**.
+  - id: le-plan
+    title: Le plan
+    kind: formule
+    body: |
+      - **Introduction** : présentation, situation du texte, problématique, annonce du plan.
+      - **Développement** : deux ou trois parties, chacune avec des sous-parties.
+      - **Conclusion** : réponse à la problématique, ouverture éventuelle.
+  - id: le-paragraphe
+    title: Le paragraphe
+    kind: methode
+    body: |
+      Idée, citation, analyse du procédé, interprétation.
+  - id: la-paraphrase
+    title: La paraphrase
+    kind: piege
+    body: |
+      Redire le texte avec d'autres mots n'est pas l'analyser.
+questions:
+  - id: francais2de.methode-du-commentaire.q1
+    type: mcq
+    origin: redige
+    prompt: Où annonce-t-on le plan ?
+    choices:
+      - Dans la conclusion
+      - Dans l'introduction
+      - Dans la dernière partie
+    answer: 1
+    explanation: Après la problématique.
+  - id: francais2de.methode-du-commentaire.q2
+    type: tf
+    origin: redige
+    prompt: Une citation suffit à elle seule, sans analyse.
+    answer: false
+    explanation: Il faut analyser le procédé et son effet.
+  - id: francais2de.methode-du-commentaire.q3
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une problématique ?
+    choices:
+      - La question à laquelle le commentaire répond
+      - Le résumé du texte
+      - La biographie de l'auteur
+    answer: 0
+    explanation: Elle guide le plan.
+exercises:
+  - id: francais2de.methode-du-commentaire.ex1
+    title: L'ordre de l'introduction
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets l'introduction dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Présenter l'auteur et l'œuvre
+          - Situer l'extrait
+          - Formuler la problématique
+          - Annoncer le plan
+    solution: |
+      Présentation, situation, problématique, plan.

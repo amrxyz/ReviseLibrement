@@ -1,0 +1,85 @@
+id: physique4e.la-vitesse
+subject: physique4e
+title: La vitesse
+abstract: Vitesse moyenne et sécurité routière.
+order: 5
+part: Chapitre 5
+objectives:
+  - Calculer une distance, une durée ou une vitesse.
+sections:
+  - id: la-relation
+    title: La relation
+    kind: formule
+    body: |
+      $$v = \dfrac{d}{t} \qquad d = v \times t \qquad t = \dfrac{d}{v}$$
+  - id: conversions
+    title: Conversions
+    kind: formule
+    body: |
+      De m/s à km/h : on multiplie par 3,6.
+  - id: l-arret-d-un-vehicule
+    title: L'arrêt d'un véhicule
+    kind: notion
+    body: |
+      **Distance d'arrêt** = distance de **réaction** + distance de **freinage**. Elle augmente avec la vitesse, la fatigue, la pluie.
+questions:
+  - id: physique4e.la-vitesse.q1
+    type: numeric
+    origin: redige
+    prompt: "240 km en 3 h : vitesse en km/h ?"
+    answer: 80
+    unit: km/h
+    explanation: 240 ÷ 3.
+  - id: physique4e.la-vitesse.q2
+    type: numeric
+    origin: redige
+    prompt: À 20 m/s, vitesse en km/h ?
+    answer: 72
+    unit: km/h
+    explanation: 20 × 3,6.
+  - id: physique4e.la-vitesse.q3
+    type: numeric
+    origin: redige
+    prompt: À 90 km/h, combien de km en 20 minutes ?
+    answer: 30
+    unit: km
+    explanation: Un tiers d'heure.
+  - id: physique4e.la-vitesse.q4
+    type: tf
+    origin: redige
+    prompt: La distance d'arrêt ne dépend pas de la vitesse.
+    answer: false
+    explanation: Elle augmente fortement avec elle.
+  - id: physique4e.la-vitesse.q5
+    type: mcq
+    origin: redige
+    prompt: Le téléphone au volant allonge surtout…
+    choices:
+      - la distance de réaction
+      - la longueur de la voiture
+      - la limite de vitesse
+    answer: 0
+    explanation: L'attention est détournée.
+exercises:
+  - id: physique4e.la-vitesse.ex1
+    title: Réagir
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Une voiture roule à 25 m/s. La personne au volant met 1 s à réagir, puis freine sur 45 m.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Distance de réaction : {{1}} m
+          Distance d'arrêt : {{2}} m
+        blanks:
+          - answers:
+              - "25"
+          - answers:
+              - "70"
+    solution: |
+      $25 \times 1 = 25$ m, puis $25 + 45 = 70$ m.

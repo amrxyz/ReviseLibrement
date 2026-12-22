@@ -1,0 +1,93 @@
+id: histgeotle.l-union-europeenne
+subject: histgeotle
+title: L'Union européenne
+abstract: Un espace intégré aux contrastes marqués.
+order: 10
+part: Chapitre 10
+objectives:
+  - Décrire le fonctionnement et les disparités de l'UE.
+sections:
+  - id: les-reperes
+    title: Les repères
+    kind: notion
+    body: |
+      **27** États membres ; traité de Rome (**1957**), Maastricht (**1992**) ; **euro** (pièces et billets en 2002).
+  - id: les-libertes
+    title: Les libertés
+    kind: formule
+    body: |
+      Libre circulation des **biens, services, capitaux et personnes**.
+  - id: des-contrastes
+    title: Des contrastes
+    kind: notion
+    body: |
+      Un cœur riche et métropolisé ; des périphéries au sud et à l'est.
+  - id: des-politiques
+    title: Des politiques
+    kind: notion
+    body: |
+      **Cohésion** (fonds pour les régions en retard), **PAC**.
+  - id: des-defis
+    title: Des défis
+    kind: notion
+    body: |
+      Énergie, migrations, élargissement, frontières.
+questions:
+  - id: histgeotle.l-union-europeenne.q1
+    type: numeric
+    origin: redige
+    prompt: Nombre d'États membres de l'UE depuis le Brexit ?
+    answer: 27
+    explanation: 28 avant 2020.
+  - id: histgeotle.l-union-europeenne.q2
+    type: mcq
+    origin: redige
+    prompt: Quel traité crée l'Union européenne ?
+    choices:
+      - Rome
+      - Versailles
+      - Maastricht
+    answer: 2
+    explanation: Signé en 1992.
+  - id: histgeotle.l-union-europeenne.q3
+    type: mcq
+    origin: redige
+    prompt: La politique de cohésion vise à…
+    choices:
+      - réduire les écarts entre régions
+      - supprimer l'agriculture
+      - fermer les frontières intérieures
+    answer: 0
+    explanation: Par des fonds structurels.
+  - id: histgeotle.l-union-europeenne.q4
+    type: tf
+    origin: redige
+    prompt: Tous les États de l'UE utilisent l'euro.
+    answer: false
+    explanation: Certains gardent leur monnaie.
+  - id: histgeotle.l-union-europeenne.q5
+    type: tf
+    origin: redige
+    prompt: Le traité de Rome date de 1957.
+    answer: true
+    explanation: Il crée la CEE.
+exercises:
+  - id: histgeotle.l-union-europeenne.ex1
+    title: La construction
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Traité de Rome
+          - Acte unique européen
+          - Traité de Maastricht
+          - Mise en circulation de l'euro
+          - Sortie du Royaume-Uni
+    solution: |
+      1957, 1986, 1992, 2002, 2020.

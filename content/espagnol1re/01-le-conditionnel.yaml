@@ -1,0 +1,77 @@
+id: espagnol1re.le-conditionnel
+subject: espagnol1re
+title: Le conditionnel
+abstract: Former le conditionnel présent.
+order: 1
+part: Chapitre 1
+objectives:
+  - Conjuguer au conditionnel.
+sections:
+  - id: formation
+    title: Formation
+    kind: formule
+    body: |
+      **Infinitif + ía, ías, ía, íamos, íais, ían** : *hablaría*. Mêmes radicaux irréguliers qu'au futur : tendría, haría, podría, diría.
+  - id: emplois
+    title: Emplois
+    kind: notion
+    body: |
+      Politesse (*¿Podrías ayudarme?*), souhait (*Me gustaría viajar*), conséquence d'une hypothèse (*Si tuviera dinero, viajaría*).
+  - id: apres-si
+    title: Après si
+    kind: piege
+    body: |
+      Jamais de conditionnel après *si* d'hypothèse : on emploie le subjonctif imparfait (*si tuviera*).
+questions:
+  - id: espagnol1re.le-conditionnel.q1
+    type: mcq
+    origin: redige
+    prompt: Me ___ ir a Perú.
+    choices:
+      - gustará
+      - gustaría
+      - gustaba
+    answer: 1
+    explanation: Souhait.
+  - id: espagnol1re.le-conditionnel.q2
+    type: mcq
+    origin: redige
+    prompt: "Conditionnel de « hacer », 1re personne :"
+    choices:
+      - hacería
+      - haré
+      - haría
+    answer: 2
+    explanation: Radical har-.
+  - id: espagnol1re.le-conditionnel.q3
+    type: tf
+    origin: redige
+    prompt: On écrit « Si tendría tiempo, iría ».
+    answer: false
+    explanation: « Si tuviera tiempo, iría ».
+exercises:
+  - id: espagnol1re.le-conditionnel.ex1
+    title: Au conditionnel
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nosotros {{1}} (comer) aquí.
+          Tú {{2}} (poder) venir.
+          Ella {{3}} (decir) la verdad.
+        blanks:
+          - answers:
+              - comeríamos
+          - answers:
+              - podrías
+          - answers:
+              - diría
+    solution: |
+      comeríamos, podrías, diría.

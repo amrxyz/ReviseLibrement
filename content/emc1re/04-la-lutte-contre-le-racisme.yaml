@@ -1,0 +1,100 @@
+id: emc1re.la-lutte-contre-le-racisme
+subject: emc1re
+title: La lutte contre le racisme et les discriminations
+abstract: Le droit face aux haines.
+order: 4
+part: Chapitre 4
+objectives:
+  - Qualifier un acte et connaître les recours.
+sections:
+  - id: les-textes
+    title: Les textes
+    kind: formule
+    body: |
+      Loi **Pleven** (1972) contre le racisme ; loi **Gayssot** (1990), qui réprime la négation des crimes contre l'humanité.
+  - id: les-formes-de-haine
+    title: Les formes de haine
+    kind: formule
+    body: |
+      Racisme, antisémitisme, xénophobie, haine contre les personnes LGBT, sexisme.
+  - id: la-discrimination
+    title: La discrimination
+    kind: formule
+    body: |
+      Traiter moins bien une personne selon un critère interdit par la loi : c'est un délit.
+  - id: les-recours
+    title: Les recours
+    kind: notion
+    body: |
+      Police, gendarmerie, justice, **Défenseur des droits**, associations, plateforme **Pharos** pour les contenus en ligne.
+  - id: agir
+    title: Agir
+    kind: methode
+    body: |
+      Ne pas relayer, soutenir la victime, signaler.
+questions:
+  - id: emc1re.la-lutte-contre-le-racisme.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle loi de 1972 renforce la lutte contre le racisme ?
+    choices:
+      - La loi Ferry
+      - La loi Pleven
+      - La loi Veil
+    answer: 1
+    explanation: Elle crée de nouveaux délits.
+  - id: emc1re.la-lutte-contre-le-racisme.q2
+    type: mcq
+    origin: redige
+    prompt: Que réprime la loi Gayssot ?
+    choices:
+      - La grève
+      - Le vote blanc
+      - La négation des crimes contre l'humanité
+    answer: 2
+    explanation: "1990."
+  - id: emc1re.la-lutte-contre-le-racisme.q3
+    type: mcq
+    origin: redige
+    prompt: Où signaler un contenu illégal en ligne ?
+    choices:
+      - Sur Pharos
+      - À la bibliothèque
+      - À la banque
+    answer: 0
+    explanation: Plateforme officielle.
+  - id: emc1re.la-lutte-contre-le-racisme.q4
+    type: tf
+    origin: redige
+    prompt: Une injure raciste relève de la simple liberté d'expression.
+    answer: false
+    explanation: C'est un délit.
+  - id: emc1re.la-lutte-contre-le-racisme.q5
+    type: tf
+    origin: redige
+    prompt: L'antisémitisme désigne la haine des Juifs.
+    answer: true
+    explanation: Il est puni par la loi.
+exercises:
+  - id: emc1re.la-lutte-contre-le-racisme.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: "1972"
+            right: Loi Pleven
+          - left: "1990"
+            right: Loi Gayssot
+          - left: Défenseur des droits
+            right: Autorité contre les discriminations
+          - left: Pharos
+            right: Signalement en ligne
+    solution: |
+      Des textes et des recours.

@@ -1,0 +1,19 @@
+id: histgeo2de
+name: Histoire-géographie 2de
+short: Histoire-géo 2de
+code: HG2
+level: 2de
+order: 402
+color: "#c0605a"
+summary: Les grandes étapes de la formation du monde moderne.
+topics:
+  - La Méditerranée antique
+  - La Méditerranée médiévale
+  - L'ouverture atlantique des XVe et XVIe siècles
+  - Renaissance, humanisme et réformes
+  - L'affirmation de l'État dans le royaume de France
+  - Les Lumières et le développement des sciences
+  - "Sociétés et environnements : des équilibres fragiles"
+  - Territoires, populations et développement
+  - Des mobilités généralisées
+  - L'Afrique australe

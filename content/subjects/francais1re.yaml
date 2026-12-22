@@ -1,0 +1,15 @@
+id: francais1re
+name: Français 1re
+short: Français 1re
+code: FR1
+level: 1re
+order: 500
+color: "#b478be"
+summary: Préparer les épreuves anticipées de français.
+topics:
+  - La poésie du XIXe au XXIe siècle
+  - La littérature d'idées du XVIe au XVIIIe siècle
+  - Le roman et le récit du Moyen Âge à nos jours
+  - Le théâtre du XVIIe au XXIe siècle
+  - La grammaire à l'oral
+  - Méthode de la dissertation

@@ -1,0 +1,98 @@
+id: ses2de.comment-les-economistes-les-sociologues
+subject: ses2de
+title: Comment les économistes, les sociologues et les politistes raisonnent
+abstract: Trois regards sur la société.
+order: 1
+part: Chapitre 1
+objectives:
+  - Distinguer les trois disciplines.
+sections:
+  - id: trois-disciplines
+    title: Trois disciplines
+    kind: notion
+    body: |
+      **Économie** : production, répartition, consommation et choix sous contrainte. **Sociologie** : comportements et liens sociaux. **Science politique** : pouvoir et vie politique.
+  - id: la-demarche
+    title: La démarche
+    kind: formule
+    body: |
+      Question, hypothèses, **données** (enquêtes, statistiques, observation), analyse.
+  - id: correlation-et-causalite
+    title: Corrélation et causalité
+    kind: formule
+    body: |
+      Deux phénomènes qui varient ensemble ne sont pas forcément cause l'un de l'autre.
+  - id: les-modeles
+    title: Les modèles
+    kind: notion
+    body: |
+      Ils **simplifient** pour comprendre.
+  - id: sens-commun
+    title: Sens commun
+    kind: piege
+    body: |
+      Le savant se méfie des évidences.
+questions:
+  - id: ses2de.comment-les-economistes-les-sociologues.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle discipline étudie surtout le pouvoir ?
+    choices:
+      - La géologie
+      - La biologie
+      - La science politique
+    answer: 2
+    explanation: Institutions, élections, partis.
+  - id: ses2de.comment-les-economistes-les-sociologues.q2
+    type: mcq
+    origin: redige
+    prompt: Deux variables qui évoluent ensemble sont…
+    choices:
+      - corrélées
+      - forcément liées par une cause
+      - identiques
+    answer: 0
+    explanation: La causalité reste à démontrer.
+  - id: ses2de.comment-les-economistes-les-sociologues.q3
+    type: mcq
+    origin: redige
+    prompt: Un modèle économique est…
+    choices:
+      - une copie complète du réel
+      - une représentation simplifiée
+      - une opinion
+    answer: 1
+    explanation: Il isole certains mécanismes.
+  - id: ses2de.comment-les-economistes-les-sociologues.q4
+    type: tf
+    origin: redige
+    prompt: La sociologie s'appuie sur des enquêtes.
+    answer: true
+    explanation: Questionnaires, entretiens, observation.
+  - id: ses2de.comment-les-economistes-les-sociologues.q5
+    type: tf
+    origin: redige
+    prompt: La rareté oblige à faire des choix.
+    answer: true
+    explanation: Les ressources sont limitées.
+exercises:
+  - id: ses2de.comment-les-economistes-les-sociologues.ex1
+    title: Quelle discipline ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Pourquoi le prix du pain augmente-t-il ?
+            right: Économie
+          - left: Pourquoi les goûts diffèrent-ils selon les milieux ?
+            right: Sociologie
+          - left: Pourquoi s'abstient-on aux élections ?
+            right: Science politique
+    solution: |
+      La même société, trois questions.

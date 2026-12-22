@@ -1,0 +1,99 @@
+id: espagnol4e.l-espagne-et-l-amerique
+subject: espagnol4e
+title: L'Espagne et l'Amérique latine
+abstract: Le monde hispanophone.
+order: 6
+part: Chapitre 6
+objectives:
+  - Situer des pays et leurs capitales.
+sections:
+  - id: l-espagne
+    title: L'Espagne
+    kind: notion
+    body: |
+      Capitale **Madrid**. Le castillan est la langue officielle de tout le pays ; le **catalan**, le **galicien** et le **basque** sont aussi officiels dans leurs régions.
+  - id: l-amerique-latine
+    title: L'Amérique latine
+    kind: notion
+    body: |
+      Mexique (Ciudad de México), Argentine (Buenos Aires), Pérou (Lima), Colombie (Bogotá), Chili (Santiago), Cuba (La Havane).
+  - id: une-grande-langue
+    title: Une grande langue
+    kind: notion
+    body: |
+      L'espagnol est parlé par plus de 500 millions de personnes.
+  - id: le-bresil
+    title: Le Brésil
+    kind: piege
+    body: |
+      On y parle **portugais**.
+questions:
+  - id: espagnol4e.l-espagne-et-l-amerique.q1
+    type: mcq
+    origin: redige
+    prompt: ¿Cuál es la capital de Perú?
+    choices:
+      - Bogotá
+      - Lima
+      - Santiago
+    answer: 1
+    explanation: Sur la côte du Pacifique.
+  - id: espagnol4e.l-espagne-et-l-amerique.q2
+    type: mcq
+    origin: redige
+    prompt: ¿En qué país se habla principalmente portugués?
+    choices:
+      - Chile
+      - México
+      - Brasil
+    answer: 2
+    explanation: Ancienne colonie portugaise.
+  - id: espagnol4e.l-espagne-et-l-amerique.q3
+    type: mcq
+    origin: redige
+    prompt: ¿Cuál es la capital de Argentina?
+    choices:
+      - Buenos Aires
+      - Montevideo
+      - La Habana
+    answer: 0
+    explanation: Sur le Río de la Plata.
+  - id: espagnol4e.l-espagne-et-l-amerique.q4
+    type: tf
+    origin: redige
+    prompt: El catalán es una lengua oficial en una parte de España.
+    answer: true
+    explanation: Avec le castillan.
+  - id: espagnol4e.l-espagne-et-l-amerique.q5
+    type: mcq
+    origin: redige
+    prompt: El país hispanohablante con más habitantes es…
+    choices:
+      - España
+      - Cuba
+      - México
+    answer: 2
+    explanation: Plus de 120 millions.
+exercises:
+  - id: espagnol4e.l-espagne-et-l-amerique.ex1
+    title: Capitales
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Colombia
+            right: Bogotá
+          - left: Chile
+            right: Santiago
+          - left: Cuba
+            right: La Habana
+          - left: España
+            right: Madrid
+    solution: |
+      Quatre capitales.

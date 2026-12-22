@@ -1,0 +1,83 @@
+id: espagnol5e.le-present-des-verbes-reguliers
+subject: espagnol5e
+title: Le présent des verbes réguliers
+abstract: "Les trois groupes : -ar, -er, -ir."
+order: 3
+part: Chapitre 3
+objectives:
+  - Conjuguer un verbe régulier au présent.
+sections:
+  - id: les-terminaisons
+    title: Les terminaisons
+    kind: formule
+    body: |
+      - **-ar** (hablar) : hablo, hablas, habla, hablamos, habláis, hablan.
+      - **-er** (comer) : como, comes, come, comemos, coméis, comen.
+      - **-ir** (vivir) : vivo, vives, vive, vivimos, vivís, viven.
+  - id: le-sujet
+    title: Le sujet
+    kind: notion
+    body: |
+      Le pronom sujet est souvent omis : la terminaison suffit. *Hablo español.*
+  - id: les-questions
+    title: Les questions
+    kind: piege
+    body: |
+      Les points d'interrogation s'ouvrent et se ferment : *¿Dónde vives?*
+questions:
+  - id: espagnol5e.le-present-des-verbes-reguliers.q1
+    type: mcq
+    origin: redige
+    prompt: Yo ___ en Lyon. (vivir)
+    choices:
+      - vive
+      - vivo
+      - vives
+    answer: 1
+    explanation: "Première personne : -o."
+  - id: espagnol5e.le-present-des-verbes-reguliers.q2
+    type: mcq
+    origin: redige
+    prompt: Nosotros ___ pan. (comer)
+    choices:
+      - coméis
+      - comimos
+      - comemos
+    answer: 2
+    explanation: "Présent : comemos."
+  - id: espagnol5e.le-present-des-verbes-reguliers.q3
+    type: mcq
+    origin: redige
+    prompt: Ellos ___ inglés. (hablar)
+    choices:
+      - hablan
+      - hablamos
+      - habla
+    answer: 0
+    explanation: "3e personne du pluriel : -an."
+exercises:
+  - id: espagnol5e.le-present-des-verbes-reguliers.ex1
+    title: Conjugue
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète les phrases.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Tú {{1}} (cantar) muy bien.
+          Ella {{2}} (beber) agua.
+          Vosotros {{3}} (escribir) un correo.
+        blanks:
+          - answers:
+              - cantas
+          - answers:
+              - bebe
+          - answers:
+              - escribís
+    solution: |
+      cantas, bebe, escribís.

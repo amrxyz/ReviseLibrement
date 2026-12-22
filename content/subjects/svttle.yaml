@@ -1,0 +1,16 @@
+id: svttle
+name: Sciences de la vie et de la Terre Tle (spécialité)
+short: SVT Tle
+code: SVTT
+level: Tle
+order: 607
+color: "#5c9e4a"
+summary: Génétique, climat, plantes et corps humain.
+topics:
+  - Génétique et évolution
+  - Le temps et les roches
+  - Les climats de la Terre
+  - De la plante sauvage à la plante domestiquée
+  - Le mouvement et le muscle
+  - La glycémie
+  - Le stress

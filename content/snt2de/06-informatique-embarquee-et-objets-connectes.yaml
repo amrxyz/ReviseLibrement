@@ -1,0 +1,100 @@
+id: snt2de.informatique-embarquee-et-objets-connectes
+subject: snt2de
+title: Informatique embarquée et objets connectés
+abstract: Des ordinateurs cachés dans les objets.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire la boucle capteur, programme, actionneur.
+sections:
+  - id: systeme-embarque
+    title: Système embarqué
+    kind: formule
+    body: |
+      Un ordinateur intégré à un appareil, pour une tâche précise (voiture, lave-linge).
+  - id: la-boucle
+    title: La boucle
+    kind: formule
+    body: |
+      **Capteurs** → traitement → **actionneurs**.
+  - id: l-interface
+    title: L'interface
+    kind: notion
+    body: |
+      Boutons, écrans : interface homme-machine.
+  - id: objets-connectes
+    title: Objets connectés
+    kind: notion
+    body: |
+      Ils échangent des données sur un réseau.
+  - id: la-securite
+    title: La sécurité
+    kind: piege
+    body: |
+      Mots de passe par défaut, mises à jour, collecte excessive.
+questions:
+  - id: snt2de.informatique-embarquee-et-objets-connectes.q1
+    type: mcq
+    origin: redige
+    prompt: Un détecteur de pluie d'une voiture est…
+    choices:
+      - un actionneur
+      - un protocole
+      - un capteur
+    answer: 2
+    explanation: Il mesure.
+  - id: snt2de.informatique-embarquee-et-objets-connectes.q2
+    type: mcq
+    origin: redige
+    prompt: Le moteur qui actionne les essuie-glaces est…
+    choices:
+      - un actionneur
+      - un capteur
+      - une métadonnée
+    answer: 0
+    explanation: Il agit.
+  - id: snt2de.informatique-embarquee-et-objets-connectes.q3
+    type: mcq
+    origin: redige
+    prompt: Un système embarqué est conçu…
+    choices:
+      - pour tout faire
+      - pour une tâche précise
+      - sans programme
+    answer: 1
+    explanation: Intégré à l'objet.
+  - id: snt2de.informatique-embarquee-et-objets-connectes.q4
+    type: tf
+    origin: redige
+    prompt: Un lave-linge contient un programme.
+    answer: true
+    explanation: Et un microcontrôleur.
+  - id: snt2de.informatique-embarquee-et-objets-connectes.q5
+    type: tf
+    origin: redige
+    prompt: Les mises à jour ne concernent jamais la sécurité.
+    answer: false
+    explanation: Elles corrigent des failles.
+exercises:
+  - id: snt2de.informatique-embarquee-et-objets-connectes.ex1
+    title: La boucle
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Thermomètre d'un four
+            right: Capteur
+          - left: Résistance chauffante
+            right: Actionneur
+          - left: Microcontrôleur
+            right: Traitement
+          - left: Cadran de réglage
+            right: Interface
+    solution: |
+      Chaque élément a sa place dans la boucle.

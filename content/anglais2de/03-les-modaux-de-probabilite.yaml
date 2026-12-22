@@ -1,0 +1,119 @@
+id: anglais2de.les-modaux-de-probabilite
+subject: anglais2de
+title: Les modaux de probabilité
+abstract: Dire le degré de certitude.
+order: 3
+part: Chapitre 3
+objectives:
+  - Exprimer certitude, possibilité, impossibilité.
+sections:
+  - id: au-present
+    title: Au présent
+    kind: formule
+    body: |
+      **must** (presque certain) : *He must be at home.* **may / might / could** (possible). **can't** (presque impossible).
+  - id: au-passe
+    title: Au passé
+    kind: formule
+    body: |
+      **modal + have + participe passé** : *She must have forgotten. They can't have left.*
+  - id: les-nuances
+    title: Les nuances
+    kind: notion
+    body: |
+      *might* est moins probable que *may*.
+  - id: mustn-t
+    title: Mustn't
+    kind: piege
+    body: |
+      *mustn't* exprime l'interdiction, pas l'impossibilité : pour la déduction négative, *can't*.
+  - id: autres-facons
+    title: Autres façons
+    kind: notion
+    body: |
+      *probably, perhaps, be likely to*.
+questions:
+  - id: anglais2de.les-modaux-de-probabilite.q1
+    type: mcq
+    origin: redige
+    prompt: "His car is here: he ___ be inside."
+    choices:
+      - can't
+      - mustn't
+      - must
+    answer: 2
+    explanation: Déduction forte.
+  - id: anglais2de.les-modaux-de-probabilite.q2
+    type: mcq
+    origin: redige
+    prompt: "She's just eaten: she ___ be hungry!"
+    choices:
+      - can't
+      - must
+      - should to
+    answer: 0
+    explanation: Presque impossible.
+  - id: anglais2de.les-modaux-de-probabilite.q3
+    type: mcq
+    origin: redige
+    prompt: "I'm not sure: it ___ rain."
+    choices:
+      - must
+      - might
+      - can't
+    answer: 1
+    explanation: Possibilité.
+  - id: anglais2de.les-modaux-de-probabilite.q4
+    type: tf
+    origin: redige
+    prompt: « He must have left » parle du passé.
+    answer: true
+    explanation: modal + have + participe.
+  - id: anglais2de.les-modaux-de-probabilite.q5
+    type: mcq
+    origin: redige
+    prompt: "« Il se peut qu'elle ait oublié » :"
+    choices:
+      - She may have forgotten.
+      - She must forgot.
+      - She may forgot.
+    answer: 0
+    explanation: may have + participe.
+exercises:
+  - id: anglais2de.les-modaux-de-probabilite.ex1
+    title: Déduire
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          The streets are wet: it {{1}}.
+          He was in Paris all day: he {{2}} here.
+          Take a coat, it {{3}} be cold.
+        blanks:
+          - answers:
+              - must have rained
+            options:
+              - must have rained
+              - must rain
+              - can't have rained
+          - answers:
+              - can't have been
+            options:
+              - can't have been
+              - must have been
+              - mustn't be
+          - answers:
+              - might
+            options:
+              - might
+              - can't
+              - mustn't
+    solution: |
+      must have rained, can't have been, might.

@@ -1,0 +1,110 @@
+id: francais1re.le-theatre-du-xviie-au
+subject: francais1re
+title: Le théâtre du XVIIe au XXIe siècle
+abstract: Comédie, tragédie et formes modernes.
+order: 4
+part: Chapitre 4
+objectives:
+  - Situer les esthétiques théâtrales.
+  - Analyser texte et mise en scène.
+sections:
+  - id: le-classicisme
+    title: Le classicisme
+    kind: formule
+    body: |
+      Règle des **trois unités** (temps, lieu, action), **vraisemblance**, **bienséance** ; **Molière**, **Racine**, Corneille.
+  - id: le-xviiie-siecle
+    title: Le XVIIIe siècle
+    kind: notion
+    body: |
+      Marivaux (le marivaudage), Beaumarchais (*Le Mariage de Figaro*, 1784).
+  - id: du-xixe-au-xxie-siecle
+    title: Du XIXe au XXIe siècle
+    kind: notion
+    body: |
+      Drame romantique (Hugo, Musset), symbolisme, théâtre de l'**absurde** (Ionesco, Beckett), écritures contemporaines (Koltès, Lagarce).
+  - id: la-mise-en-scene
+    title: La mise en scène
+    kind: formule
+    body: |
+      Décor, lumière, jeu, costumes : une interprétation du texte.
+  - id: la-catharsis
+    title: La catharsis
+    kind: formule
+    body: |
+      La tragédie, selon Aristote, suscite **terreur et pitié** pour purger les passions.
+  - id: les-uvres
+    title: Les œuvres
+    kind: notion
+    body: |
+      Les œuvres au programme changent selon les années.
+questions:
+  - id: francais1re.le-theatre-du-xviie-au.q1
+    type: mcq
+    origin: redige
+    prompt: Les trois unités sont…
+    choices:
+      - temps, genre, style
+      - lieu, public, décor
+      - temps, lieu, action
+    answer: 2
+    explanation: Règle classique.
+  - id: francais1re.le-theatre-du-xviie-au.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Le Mariage de Figaro » ?
+    choices:
+      - Beaumarchais
+      - Marivaux
+      - Molière
+    answer: 0
+    explanation: Créé en 1784.
+  - id: francais1re.le-theatre-du-xviie-au.q3
+    type: mcq
+    origin: redige
+    prompt: La bienséance classique conduit à…
+    choices:
+      - multiplier les lieux
+      - ne pas montrer la violence sur scène
+      - supprimer les vers
+    answer: 1
+    explanation: Les morts sont racontées.
+  - id: francais1re.le-theatre-du-xviie-au.q4
+    type: tf
+    origin: redige
+    prompt: La mise en scène peut changer le sens perçu d'une pièce.
+    answer: true
+    explanation: C'est une lecture du texte.
+  - id: francais1re.le-theatre-du-xviie-au.q5
+    type: mcq
+    origin: redige
+    prompt: Quel dramaturge appartient au théâtre de l'absurde ?
+    choices:
+      - Ionesco
+      - Racine
+      - Corneille
+    answer: 0
+    explanation: « La Cantatrice chauve ».
+exercises:
+  - id: francais1re.le-theatre-du-xviie-au.ex1
+    title: Repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Phèdre
+            right: Racine
+          - left: Le Jeu de l'amour et du hasard
+            right: Marivaux
+          - left: Lorenzaccio
+            right: Musset
+          - left: En attendant Godot
+            right: Beckett
+    solution: |
+      Du classicisme à l'absurde.

@@ -1,0 +1,23 @@
+id: maths2de
+name: Mathématiques 2de
+short: Maths 2de
+code: MA2
+level: 2de
+order: 401
+color: "#4c78c2"
+summary: Fonctions, vecteurs, statistiques et probabilités.
+topics:
+  - Les fonctions affines
+  - Ensembles de nombres et intervalles
+  - Calcul littéral
+  - Les vecteurs
+  - Droites et systèmes
+  - Les fonctions de référence
+  - Variations et extremums
+  - Information chiffrée
+  - Statistiques descriptives
+  - Probabilités et probabilités conditionnelles
+  - Algorithmique avec Python
+  - Multiples, diviseurs et parité
+  - Équations et inéquations
+  - Le croisement de deux variables qualitatives

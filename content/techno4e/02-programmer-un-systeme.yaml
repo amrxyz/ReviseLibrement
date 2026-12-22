@@ -1,0 +1,91 @@
+id: techno4e.programmer-un-systeme
+subject: techno4e
+title: Programmer un système
+abstract: Entrées, traitement et sorties.
+order: 2
+part: Chapitre 2
+objectives:
+  - Écrire la logique d'un système automatisé.
+sections:
+  - id: le-systeme
+    title: Le système
+    kind: notion
+    body: |
+      Des **entrées** (capteurs, boutons), un **programme**, des **sorties** (moteur, lampe, afficheur).
+  - id: l-algorithme
+    title: L'algorithme
+    kind: formule
+    body: |
+      Il se décrit en phrases, en **organigramme** ou en blocs.
+  - id: les-structures
+    title: Les structures
+    kind: notion
+    body: |
+      Boucle infinie de surveillance, conditions, variables.
+  - id: valider
+    title: Valider
+    kind: methode
+    body: |
+      Tester chaque cas prévu et comparer au **cahier des charges**.
+questions:
+  - id: techno4e.programmer-un-systeme.q1
+    type: mcq
+    origin: redige
+    prompt: Un capteur de luminosité est…
+    choices:
+      - une sortie
+      - un programme
+      - une entrée
+    answer: 2
+    explanation: Il fournit une information.
+  - id: techno4e.programmer-un-systeme.q2
+    type: mcq
+    origin: redige
+    prompt: Un organigramme représente…
+    choices:
+      - les étapes d'un algorithme
+      - la forme 3D d'un objet
+      - le prix
+    answer: 0
+    explanation: Avec des cases et des flèches.
+  - id: techno4e.programmer-un-systeme.q3
+    type: tf
+    origin: redige
+    prompt: Un système automatisé tourne souvent dans une boucle qui surveille ses capteurs.
+    answer: true
+    explanation: Pour réagir à tout moment.
+  - id: techno4e.programmer-un-systeme.q4
+    type: mcq
+    origin: redige
+    prompt: « Si température > 25, allumer le ventilateur » est…
+    choices:
+      - une variable
+      - un capteur
+      - une condition
+    answer: 2
+    explanation: Elle décide d'une action.
+  - id: techno4e.programmer-un-systeme.q5
+    type: tf
+    origin: redige
+    prompt: Il suffit de tester un seul cas pour valider un programme.
+    answer: false
+    explanation: On teste les différentes situations.
+exercises:
+  - id: techno4e.programmer-un-systeme.ex1
+    title: Le ventilateur
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets l'algorithme dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Répéter indéfiniment
+          - Mesurer la température
+          - Si elle dépasse 25 °C, allumer le ventilateur
+          - Sinon, l'éteindre
+    solution: |
+      Une boucle, une mesure, une décision.

@@ -1,0 +1,78 @@
+id: maths3e.la-trigonometrie
+subject: maths3e
+title: La trigonométrie
+abstract: Cosinus, sinus et tangente dans le triangle rectangle.
+order: 3
+part: Chapitre 3
+objectives:
+  - Calculer une longueur ou un angle.
+sections:
+  - id: les-trois-rapports
+    title: Les trois rapports
+    kind: formule
+    body: |
+      Dans un triangle rectangle, pour un angle aigu $\alpha$ :
+
+      $$\cos\alpha = \dfrac{\text{adjacent}}{\text{hypoténuse}} \quad \sin\alpha = \dfrac{\text{opposé}}{\text{hypoténuse}} \quad \tan\alpha = \dfrac{\text{opposé}}{\text{adjacent}}$$
+  - id: choisir-le-bon-rapport
+    title: Choisir le bon rapport
+    kind: methode
+    body: |
+      Repérer l'angle, le côté connu et le côté cherché, puis prendre le rapport qui relie les deux côtés.
+  - id: la-calculatrice
+    title: La calculatrice
+    kind: piege
+    body: |
+      Elle doit être en **degrés**. Le cosinus et le sinus d'un angle aigu sont compris entre 0 et 1.
+questions:
+  - id: maths3e.la-trigonometrie.q1
+    type: mcq
+    origin: redige
+    prompt: Quel rapport relie le côté opposé et l'hypoténuse ?
+    choices:
+      - Le sinus
+      - Le cosinus
+      - La tangente
+    answer: 0
+    explanation: sin = opposé / hypoténuse.
+  - id: maths3e.la-trigonometrie.q2
+    type: numeric
+    origin: redige
+    prompt: Que vaut sin 30° ?
+    answer: 0.5
+    explanation: sin 30° = 1/2.
+  - id: maths3e.la-trigonometrie.q3
+    type: tf
+    origin: redige
+    prompt: Un cosinus d'angle aigu peut valoir 1,5.
+    answer: false
+    explanation: L'adjacent est plus court que l'hypoténuse.
+exercises:
+  - id: maths3e.la-trigonometrie.ex1
+    title: La hauteur d'un arbre
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: À 20 m du pied d'un arbre vertical, on voit son sommet sous un angle de 35° avec l'horizontale (mesure prise au niveau du sol). Quelle est sa hauteur, au dixième de mètre ?
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          hauteur = 20 × {{1}}(35°)
+          hauteur ≈ {{2}} m
+        blanks:
+          - answers:
+              - tan
+            options:
+              - tan
+              - cos
+              - sin
+          - answers:
+              - 14,0
+              - "14"
+              - "14.0"
+    solution: |
+      $h = 20 \times \tan 35° \approx 14{,}0$ m.

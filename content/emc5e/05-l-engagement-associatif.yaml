@@ -1,0 +1,93 @@
+id: emc5e.l-engagement-associatif
+subject: emc5e
+title: L'engagement associatif
+abstract: Agir ensemble sans chercher de profit.
+order: 5
+part: Chapitre 5
+objectives:
+  - Expliquer ce qu'est une association.
+sections:
+  - id: la-loi-de-1901
+    title: La loi de 1901
+    kind: formule
+    body: |
+      Une **association** réunit au moins deux personnes autour d'un projet, dans un but **autre que le partage de bénéfices**.
+  - id: des-domaines
+    title: Des domaines
+    kind: notion
+    body: |
+      Sport, culture, solidarité, environnement, humanitaire.
+  - id: le-benevolat
+    title: Le bénévolat
+    kind: notion
+    body: |
+      Un **bénévole** donne de son temps sans être payé.
+  - id: au-college
+    title: Au collège
+    kind: notion
+    body: |
+      Foyer socio-éducatif, association sportive, projets solidaires.
+questions:
+  - id: emc5e.l-engagement-associatif.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la loi sur les associations est-elle votée ?
+    choices:
+      - "1945"
+      - "1881"
+      - "1901"
+    answer: 2
+    explanation: On parle d'« association loi 1901 ».
+  - id: emc5e.l-engagement-associatif.q2
+    type: mcq
+    origin: redige
+    prompt: Un bénévole…
+    choices:
+      - agit sans être payé
+      - est toujours salarié
+      - est élu député
+    answer: 0
+    explanation: C'est un engagement volontaire.
+  - id: emc5e.l-engagement-associatif.q3
+    type: tf
+    origin: redige
+    prompt: Le but d'une association est de partager des bénéfices entre ses membres.
+    answer: false
+    explanation: C'est ce qui la distingue d'une entreprise.
+  - id: emc5e.l-engagement-associatif.q4
+    type: mcq
+    origin: redige
+    prompt: Une collecte pour une banque alimentaire relève…
+    choices:
+      - de la publicité
+      - de la justice pénale
+      - de la solidarité
+    answer: 2
+    explanation: On aide des personnes en difficulté.
+  - id: emc5e.l-engagement-associatif.q5
+    type: tf
+    origin: redige
+    prompt: Des jeunes peuvent s'engager dans une association.
+    answer: true
+    explanation: Avec, selon les cas, l'accord des parents.
+exercises:
+  - id: emc5e.l-engagement-associatif.ex1
+    title: Quelle association ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Club de judo
+            right: Sportive
+          - left: Distribution de repas
+            right: Solidaire
+          - left: Nettoyage d'une rivière
+            right: Environnementale
+    solution: |
+      L'engagement prend des formes variées.

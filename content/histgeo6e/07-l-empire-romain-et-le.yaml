@@ -1,0 +1,97 @@
+id: histgeo6e.l-empire-romain-et-le
+subject: histgeo6e
+title: L'Empire romain et le christianisme
+abstract: La paix romaine, puis la naissance et la diffusion du christianisme.
+order: 7
+part: Chapitre 7
+objectives:
+  - Expliquer la romanisation.
+  - Suivre la place des chrétiens dans l'Empire.
+sections:
+  - id: l-empire
+    title: L'Empire
+    kind: notion
+    body: |
+      En **27 avant notre ère**, **Auguste** devient le premier empereur. Aux Ier et IIe siècles, la **paix romaine** favorise les échanges. Les peuples adoptent en partie le latin et le mode de vie romain : c'est la **romanisation**.
+  - id: la-citoyennete
+    title: La citoyenneté
+    kind: notion
+    body: |
+      En **212**, l'édit de **Caracalla** accorde la citoyenneté à presque tous les hommes libres de l'Empire.
+  - id: le-christianisme
+    title: Le christianisme
+    kind: notion
+    body: |
+      **Jésus**, juif de Palestine, prêche puis est crucifié vers **30**. Ses disciples, dont **Paul**, diffusent son message. Les **Évangiles** sont écrits à la fin du Ier siècle.
+  - id: de-la-persecution-a-la
+    title: De la persécution à la religion officielle
+    kind: notion
+    body: |
+      Les chrétiens sont parfois persécutés. En **313**, l'**édit de Milan** (Constantin) établit la liberté de culte. En **380**, **Théodose** fait du christianisme la religion officielle.
+questions:
+  - id: histgeo6e.l-empire-romain-et-le.q1
+    type: mcq
+    origin: redige
+    prompt: Qui est le premier empereur romain ?
+    choices:
+      - Auguste
+      - Jules César
+      - Constantin
+    answer: 0
+    explanation: César n'a pas porté ce titre.
+  - id: histgeo6e.l-empire-romain-et-le.q2
+    type: mcq
+    origin: redige
+    prompt: Que permet l'édit de Milan en 313 ?
+    choices:
+      - L'abolition de l'Empire
+      - La liberté de culte, y compris pour les chrétiens
+      - La citoyenneté pour tous
+    answer: 1
+    explanation: Il met fin aux persécutions.
+  - id: histgeo6e.l-empire-romain-et-le.q3
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que la romanisation ?
+    choices:
+      - La destruction de Rome
+      - Le départ des Romains
+      - L'adoption d'une partie de la culture romaine
+    answer: 2
+    explanation: Langue, villes, monuments.
+  - id: histgeo6e.l-empire-romain-et-le.q4
+    type: tf
+    origin: redige
+    prompt: En 380, le christianisme devient la religion officielle de l'Empire.
+    answer: true
+    explanation: Sous Théodose.
+  - id: histgeo6e.l-empire-romain-et-le.q5
+    type: mcq
+    origin: redige
+    prompt: Quels textes racontent la vie de Jésus selon les chrétiens ?
+    choices:
+      - La Torah
+      - Les Évangiles
+      - L'Odyssée
+    answer: 1
+    explanation: Il y en a quatre.
+exercises:
+  - id: histgeo6e.l-empire-romain-et-le.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Auguste devient empereur
+          - Mort de Jésus
+          - Édit de Caracalla
+          - Édit de Milan
+          - Le christianisme religion officielle
+    solution: |
+      27 avant notre ère, vers 30, 212, 313, 380.

@@ -1,0 +1,104 @@
+id: francais2de.le-theatre
+subject: francais2de
+title: Le théâtre
+abstract: La double énonciation, les genres et leur évolution.
+order: 4
+part: Chapitre 4
+objectives:
+  - Analyser une scène de théâtre.
+sections:
+  - id: la-double-enonciation
+    title: La double énonciation
+    kind: formule
+    body: |
+      Une réplique s'adresse à un personnage **et** au public.
+  - id: les-genres
+    title: Les genres
+    kind: notion
+    body: |
+      **Comédie**, **tragédie**, **drame romantique** (Hugo, *Hernani*, 1830 ; Musset), théâtre de l'**absurde** (Ionesco, Beckett).
+  - id: la-structure-classique
+    title: La structure classique
+    kind: formule
+    body: |
+      **Exposition**, nœud, péripéties, **dénouement**, en actes et en scènes.
+  - id: le-langage-dramatique
+    title: Le langage dramatique
+    kind: formule
+    body: |
+      Réplique, tirade, monologue, aparté, stichomythie, didascalie, **quiproquo**.
+  - id: analyser
+    title: Analyser
+    kind: methode
+    body: |
+      Qui domine la parole ? Que sait le public que les personnages ignorent ?
+questions:
+  - id: francais2de.le-theatre.q1
+    type: mcq
+    origin: redige
+    prompt: Un malentendu où l'on prend une personne ou une chose pour une autre est…
+    choices:
+      - un aparté
+      - un quiproquo
+      - une tirade
+    answer: 1
+    explanation: Ressort comique classique.
+  - id: francais2de.le-theatre.q2
+    type: mcq
+    origin: redige
+    prompt: La scène qui présente les personnages et la situation est…
+    choices:
+      - le dénouement
+      - la péripétie
+      - l'exposition
+    answer: 2
+    explanation: Au début de la pièce.
+  - id: francais2de.le-theatre.q3
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Hernani » ?
+    choices:
+      - Victor Hugo
+      - Racine
+      - Beckett
+    answer: 0
+    explanation: La bataille d'Hernani, 1830.
+  - id: francais2de.le-theatre.q4
+    type: tf
+    origin: redige
+    prompt: Dans la double énonciation, le public est aussi destinataire.
+    answer: true
+    explanation: C'est le propre du théâtre.
+  - id: francais2de.le-theatre.q5
+    type: mcq
+    origin: redige
+    prompt: « En attendant Godot » relève plutôt…
+    choices:
+      - de la tragédie classique
+      - du drame romantique
+      - du théâtre de l'absurde
+    answer: 2
+    explanation: Beckett.
+exercises:
+  - id: francais2de.le-theatre.ex1
+    title: Les mots de la scène
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Didascalie
+            right: Indication scénique
+          - left: Monologue
+            right: Personnage seul
+          - left: Aparté
+            right: Parole que les autres personnages n'entendent pas
+          - left: Dénouement
+            right: Fin de l'intrigue
+    solution: |
+      Le vocabulaire indispensable à l'oral comme à l'écrit.

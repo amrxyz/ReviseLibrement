@@ -1,0 +1,99 @@
+id: maths2de.statistiques-descriptives
+subject: maths2de
+title: Statistiques descriptives
+abstract: Moyenne, écart type, quartiles et boîtes.
+order: 9
+part: Chapitre 9
+objectives:
+  - Résumer et comparer des séries.
+sections:
+  - id: position
+    title: Position
+    kind: formule
+    body: |
+      **Moyenne**, **médiane**.
+  - id: dispersion
+    title: Dispersion
+    kind: formule
+    body: |
+      **Écart type** (dispersion autour de la moyenne), **écart interquartile** $Q_3 - Q_1$.
+  - id: la-boite-a-moustaches
+    title: La boîte à moustaches
+    kind: notion
+    body: |
+      Minimum, $Q_1$, médiane, $Q_3$, maximum : elle permet de comparer des séries d'un coup d'œil.
+  - id: donnees-regroupees-en-classes
+    title: Données regroupées en classes
+    kind: formule
+    body: |
+      Moyenne approchée avec les **centres** des classes, pondérés par les effectifs. La **classe médiane** contient la médiane.
+  - id: interpreter
+    title: Interpréter
+    kind: methode
+    body: |
+      Deux séries de même moyenne peuvent avoir des écarts types très différents.
+questions:
+  - id: maths2de.statistiques-descriptives.q1
+    type: mcq
+    origin: redige
+    prompt: Un écart type élevé signifie que les valeurs sont…
+    choices:
+      - très dispersées
+      - toutes égales
+      - rangées
+    answer: 0
+    explanation: Loin de la moyenne.
+  - id: maths2de.statistiques-descriptives.q2
+    type: mcq
+    origin: redige
+    prompt: L'écart interquartile vaut…
+    choices:
+      - max − min
+      - Q3 − Q1
+      - Q1 + Q3
+    answer: 1
+    explanation: La largeur de la boîte.
+  - id: maths2de.statistiques-descriptives.q3
+    type: numeric
+    origin: redige
+    prompt: Classes [0 ; 10[ (effectif 2) et [10 ; 20[ (effectif 8). Moyenne avec les centres ?
+    answer: 13
+    explanation: (2 × 5 + 8 × 15) ÷ 10.
+  - id: maths2de.statistiques-descriptives.q4
+    type: tf
+    origin: redige
+    prompt: La boîte d'un diagramme en boîte contient environ la moitié des valeurs.
+    answer: true
+    explanation: Entre Q1 et Q3.
+  - id: maths2de.statistiques-descriptives.q5
+    type: tf
+    origin: redige
+    prompt: Si toutes les valeurs sont identiques, l'écart type est nul.
+    answer: true
+    explanation: Aucune dispersion.
+exercises:
+  - id: maths2de.statistiques-descriptives.ex1
+    title: Comparer
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Série : 2, 4, 6, 8, 10, 12, 14, 16."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Moyenne : {{1}}
+          Médiane : {{2}}
+          Étendue : {{3}}
+        blanks:
+          - answers:
+              - "9"
+          - answers:
+              - "9"
+          - answers:
+              - "14"
+    solution: |
+      La somme vaut 72, et $72 \div 8 = 9$ ; la médiane est la moyenne de 8 et 10.

@@ -1,0 +1,166 @@
+/* Classement : sélecteur de période, podium, liste des participants, barème.
+   Tout vit dans des feuilles de verre (`.sheet`), donc les listes prennent ses marges
+   de 22 px pour aller d'un bord à l'autre sans jamais quitter la feuille. */
+
+.classement__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  margin-bottom: var(--s-4);
+}
+.classement__bar .segmented { min-width: min(100%, 22rem); }
+.classement__count { margin: 0; font-size: var(--t-sm); }
+
+/* ───────── Podium ───────── */
+.podium {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  gap: var(--s-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.podium__card {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  padding: 18px 14px;
+  text-align: center;
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-lg);
+  box-shadow: 0 1px 0 var(--glass-line) inset;
+}
+.podium__card--2, .podium__card--3 { margin-top: 16px; }
+.podium__card--1 {
+  padding-block: 26px;
+  background: var(--blue-wash);
+  border-color: color-mix(in oklab, var(--blue) 40%, var(--glass-edge));
+  box-shadow: 0 1px 0 var(--glass-line) inset, 0 18px 40px -26px var(--blue);
+}
+.podium__place { font-size: var(--t-xs); font-weight: 700; letter-spacing: 0.03em; color: var(--ink-3); }
+.podium__card--1 .podium__place { color: var(--blue); }
+.podium__face {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  font-size: var(--t-md);
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+}
+.podium__card--1 .podium__face {
+  color: var(--on-blue);
+  background: linear-gradient(150deg, color-mix(in oklab, var(--blue) 85%, oklch(1 0 0 / 0.35)), var(--blue));
+  border-color: transparent;
+}
+.podium__name { display: inline-flex; align-items: center; gap: 6px; font-weight: 620; overflow-wrap: anywhere; }
+.podium__score { font-size: var(--t-xl); font-weight: 700; letter-spacing: -0.02em; }
+.podium__score .faint { font-size: var(--t-sm); font-weight: 500; }
+.podium__parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; width: 100%; margin: 6px 0 0; }
+.podium__parts > div { display: grid; gap: 1px; padding: 6px 4px; background: var(--glass); border: 1px solid var(--glass-edge); border-radius: var(--r-sm); }
+.podium__parts dt { font-size: var(--t-xs); color: var(--ink-3); }
+.podium__parts dd { margin: 0; font-weight: 650; }
+
+/* ───────── Liste des participants ───────── */
+.rank-list { margin: 0 -22px; padding: 0; list-style: none; }
+.rank {
+  display: grid;
+  grid-template-columns: 44px 34px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--s-3);
+  padding: 12px 22px;
+  border-top: 1px solid var(--glass-edge);
+}
+.rank:first-child { border-top: 0; }
+.rank--me { background: var(--blue-wash); box-shadow: inset 3px 0 0 var(--blue); }
+.rank__pos { font-size: var(--t-md); font-weight: 700; color: var(--ink-2); text-align: right; }
+.rank__face {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  font-size: var(--t-sm);
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+}
+.rank--me .rank__face { color: var(--on-blue); background: var(--blue); border-color: transparent; }
+.rank__who { display: grid; gap: 5px; min-width: 0; }
+.rank__name { display: flex; align-items: center; gap: 8px; font-weight: 600; overflow-wrap: anywhere; }
+.rank__tag {
+  flex: none;
+  padding: 1px 8px;
+  font-size: var(--t-xs);
+  font-weight: 700;
+  color: var(--blue);
+  background: var(--blue-wash);
+  border: 1px solid color-mix(in oklab, var(--blue) 35%, var(--glass-edge));
+  border-radius: var(--r-pill);
+}
+.rank__strip { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--t-xs); color: var(--ink-3); }
+.rank__strip > span { display: inline-flex; align-items: center; gap: 5px; }
+.rank__strip .icon { width: 14px; height: 14px; flex: none; }
+.rank__score { display: grid; justify-items: end; gap: 2px; text-align: right; }
+.rank__points { font-size: var(--t-lg); font-weight: 700; letter-spacing: -0.02em; }
+.rank__score .faint { font-size: var(--t-xs); }
+
+/* Ta position, quand tu sors des vingt premiers : la même grammaire que la liste. */
+.me-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--s-4);
+  padding: 14px 16px;
+  background: var(--blue-wash);
+  border: 1px solid color-mix(in oklab, var(--blue) 34%, var(--glass-edge));
+  border-radius: var(--r-md);
+  box-shadow: inset 3px 0 0 var(--blue);
+}
+.me-card__pos { font-size: var(--t-lg); font-weight: 700; }
+.me-card__body { display: grid; gap: 5px; min-width: 0; }
+
+/* ───────── Barème ───────── */
+.bareme { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.bareme li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 12px;
+  font-size: var(--t-base);
+  color: var(--ink-2);
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-sm);
+}
+.bareme__pts { min-width: 54px; font-weight: 700; color: var(--ink); text-align: right; }
+
+/* ───────── Écrans étroits : la liste se replie sous le nom, le podium s'empile ───────── */
+@container (max-width: 620px) {
+  .rank {
+    grid-template-columns: 34px 32px minmax(0, 1fr);
+    grid-template-areas: 'pos face who' 'score score score';
+    row-gap: 8px;
+  }
+  .rank__pos { grid-area: pos; }
+  .rank__face { grid-area: face; }
+  .rank__who { grid-area: who; }
+  .rank__score { grid-area: score; grid-auto-flow: column; align-items: baseline; gap: 10px; justify-items: start; text-align: left; }
+  .me-card { grid-template-columns: auto minmax(0, 1fr); }
+  .me-card .rank__score { grid-column: 2; justify-items: start; text-align: left; }
+}
+
+@container (max-width: 560px) {
+  .podium { grid-template-columns: minmax(0, 1fr); }
+  .podium__card--2, .podium__card--3 { margin-top: 0; }
+  .podium__card--1 { padding-block: 18px; }
+  .podium__parts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

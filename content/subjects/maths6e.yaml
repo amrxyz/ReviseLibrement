@@ -1,0 +1,22 @@
+id: maths6e
+name: Mathématiques 6e
+short: Maths 6e
+code: MA6
+level: 6e
+order: 1
+color: "#4c78c2"
+summary: Nombres, fractions, géométrie et mesures.
+topics:
+  - Les nombres entiers et décimaux
+  - Les fractions
+  - Les quatre opérations
+  - La proportionnalité
+  - Droites, segments et cercles
+  - Les angles
+  - La symétrie axiale
+  - Périmètres et aires
+  - Les volumes
+  - Organisation et gestion de données
+  - Les probabilités
+  - La pensée algébrique
+  - La pensée informatique

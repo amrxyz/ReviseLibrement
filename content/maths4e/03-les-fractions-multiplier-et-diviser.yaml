@@ -1,0 +1,100 @@
+id: maths4e.les-fractions-multiplier-et-diviser
+subject: maths4e
+title: "Les fractions : multiplier et diviser"
+abstract: Produit et quotient de fractions.
+order: 3
+part: Chapitre 3
+objectives:
+  - Multiplier deux fractions.
+  - Diviser par une fraction.
+sections:
+  - id: multiplier
+    title: Multiplier
+    kind: formule
+    body: |
+      $$\dfrac{a}{b} \times \dfrac{c}{d} = \dfrac{a \times c}{b \times d}$$
+  - id: inverse
+    title: Inverse
+    kind: formule
+    body: |
+      L'inverse de $\dfrac{c}{d}$ est $\dfrac{d}{c}$ (avec $c$ et $d$ non nuls).
+  - id: diviser
+    title: Diviser
+    kind: formule
+    body: |
+      Diviser par une fraction, c'est **multiplier par son inverse** : $\dfrac{a}{b} \div \dfrac{c}{d} = \dfrac{a}{b} \times \dfrac{d}{c}$.
+  - id: simplifier-avant
+    title: Simplifier avant
+    kind: methode
+    body: |
+      $\dfrac{3}{4} \times \dfrac{8}{9} = \dfrac{3 \times 8}{4 \times 9} = \dfrac23$.
+questions:
+  - id: maths4e.les-fractions-multiplier-et-diviser.q1
+    type: mcq
+    origin: redige
+    prompt: 2/3 × 5/7 =
+    choices:
+      - 10/21
+      - 7/10
+      - 10/10
+    answer: 0
+    explanation: Numérateurs entre eux, dénominateurs entre eux.
+  - id: maths4e.les-fractions-multiplier-et-diviser.q2
+    type: mcq
+    origin: redige
+    prompt: L'inverse de 4/9 est…
+    choices:
+      - −4/9
+      - 9/4
+      - 4/9
+    answer: 1
+    explanation: On échange.
+  - id: maths4e.les-fractions-multiplier-et-diviser.q3
+    type: mcq
+    origin: redige
+    prompt: 1/2 ÷ 1/4 =
+    choices:
+      - 1/8
+      - 1/2
+      - "2"
+    answer: 2
+    explanation: 1/2 × 4.
+  - id: maths4e.les-fractions-multiplier-et-diviser.q4
+    type: tf
+    origin: redige
+    prompt: Pour multiplier des fractions, il faut le même dénominateur.
+    answer: false
+    explanation: Ce n'est nécessaire que pour additionner.
+  - id: maths4e.les-fractions-multiplier-et-diviser.q5
+    type: mcq
+    origin: redige
+    prompt: 3/4 de 20 =
+    choices:
+      - "12"
+      - "15"
+      - 80/3
+    answer: 1
+    explanation: 20 × 3/4.
+exercises:
+  - id: maths4e.les-fractions-multiplier-et-diviser.ex1
+    title: La part
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Dans une classe, 3/5 des élèves sont des demi-pensionnaires et, parmi eux, 1/2 sont des filles.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Fraction de filles demi-pensionnaires dans la classe : {{1}} dixièmes.
+          Sur 30 élèves, cela fait {{2}} élèves.
+        blanks:
+          - answers:
+              - "3"
+          - answers:
+              - "9"
+    solution: |
+      $\dfrac12 \times \dfrac35 = \dfrac{3}{10}$, et $\dfrac{3}{10} \times 30 = 9$.

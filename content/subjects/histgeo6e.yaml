@@ -1,0 +1,21 @@
+id: histgeo6e
+name: Histoire-géographie 6e
+short: Histoire-géo 6e
+code: HG6
+level: 6e
+order: 2
+color: "#c0605a"
+summary: Préhistoire, Antiquité et habiter la Terre.
+topics:
+  - La longue histoire de l'humanité et des migrations
+  - La révolution néolithique
+  - Premiers États, premières écritures
+  - Le monde des cités grecques
+  - Rome, du mythe à l'histoire
+  - La naissance du monothéisme juif
+  - L'Empire romain et le christianisme
+  - L'Empire romain et la Chine des Han
+  - Habiter une métropole
+  - Habiter un espace de faible densité
+  - Habiter les littoraux
+  - Le monde habité

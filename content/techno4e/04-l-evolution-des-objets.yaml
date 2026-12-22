@@ -1,0 +1,91 @@
+id: techno4e.l-evolution-des-objets
+subject: techno4e
+title: L'évolution des objets
+abstract: Inventions, innovations et lignées.
+order: 4
+part: Chapitre 4
+objectives:
+  - Situer un objet dans son évolution.
+sections:
+  - id: invention-et-innovation
+    title: Invention et innovation
+    kind: notion
+    body: |
+      Une **invention** est une création nouvelle ; une **innovation** est une nouveauté qui se diffuse et change les usages.
+  - id: les-lignees
+    title: Les lignées
+    kind: notion
+    body: |
+      Des objets répondant au même besoin se succèdent : bougie, lampe à pétrole, ampoule, LED.
+  - id: le-telephone
+    title: Le téléphone
+    kind: exemple
+    body: |
+      Brevet de Bell en 1876, téléphone à cadran, portable, puis smartphone tactile.
+  - id: les-moteurs-de-l-evolution
+    title: Les moteurs de l'évolution
+    kind: notion
+    body: |
+      Découvertes scientifiques, nouveaux matériaux, attentes des utilisateurs, contraintes environnementales.
+questions:
+  - id: techno4e.l-evolution-des-objets.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'appelle-t-on une lignée d'objets ?
+    choices:
+      - Des objets successifs répondant au même besoin
+      - Des objets de la même couleur
+      - Des objets rangés en ligne
+    answer: 0
+    explanation: Elle montre l'évolution des solutions.
+  - id: techno4e.l-evolution-des-objets.q2
+    type: mcq
+    origin: redige
+    prompt: Qui dépose un brevet pour le téléphone en 1876 ?
+    choices:
+      - Edison
+      - Graham Bell
+      - Marconi
+    answer: 1
+    explanation: La paternité de l'invention est discutée.
+  - id: techno4e.l-evolution-des-objets.q3
+    type: tf
+    origin: redige
+    prompt: Une innovation change souvent les usages.
+    answer: true
+    explanation: Elle se répand.
+  - id: techno4e.l-evolution-des-objets.q4
+    type: mcq
+    origin: redige
+    prompt: La LED, comparée à l'ampoule à incandescence, consomme…
+    choices:
+      - moins d'énergie
+      - beaucoup plus
+      - autant
+    answer: 0
+    explanation: Pour le même éclairage.
+  - id: techno4e.l-evolution-des-objets.q5
+    type: tf
+    origin: redige
+    prompt: Les objets cessent d'évoluer quand ils fonctionnent.
+    answer: false
+    explanation: De nouvelles contraintes apparaissent.
+exercises:
+  - id: techno4e.l-evolution-des-objets.ex1
+    title: La frise du son
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Range ces objets du plus ancien au plus récent.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Phonographe
+          - Disque vinyle
+          - Disque compact
+          - Écoute en continu sur internet
+    solution: |
+      Le besoin reste (écouter de la musique), les solutions changent.

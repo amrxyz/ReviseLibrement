@@ -1,0 +1,101 @@
+id: sestle.les-crises-financieres
+subject: sestle
+title: Les crises financières
+abstract: Bulles, paniques et régulation.
+order: 4
+part: Chapitre 4
+objectives:
+  - Décrire la propagation d'une crise.
+sections:
+  - id: la-bulle-speculative
+    title: La bulle spéculative
+    kind: formule
+    body: |
+      Le prix d'un actif s'écarte de sa valeur fondamentale par des anticipations de hausse, puis s'effondre.
+  - id: la-panique-bancaire
+    title: La panique bancaire
+    kind: formule
+    body: |
+      Des retraits massifs mettent les banques en difficulté.
+  - id: la-transmission
+    title: La transmission
+    kind: formule
+    body: |
+      Effets de **richesse**, baisse du **crédit**, ventes forcées.
+  - id: des-crises
+    title: Des crises
+    kind: notion
+    body: |
+      **1929** ; **2008** (prêts « subprimes », faillite de Lehman Brothers).
+  - id: la-regulation
+    title: La régulation
+    kind: formule
+    body: |
+      Ratios de fonds propres, supervision, garantie des dépôts, prêteur en dernier ressort.
+  - id: l-alea-moral
+    title: L'aléa moral
+    kind: piege
+    body: |
+      Se savoir secouru incite à prendre plus de risques.
+questions:
+  - id: sestle.les-crises-financieres.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle faillite de 2008 symbolise la crise ?
+    choices:
+      - Enron
+      - Lehman Brothers
+      - Kodak
+    answer: 1
+    explanation: Septembre 2008.
+  - id: sestle.les-crises-financieres.q2
+    type: mcq
+    origin: redige
+    prompt: Une bulle spéculative se caractérise par…
+    choices:
+      - un prix fixé par l'État
+      - l'absence d'acheteurs
+      - un prix très au-dessus de la valeur fondamentale
+    answer: 2
+    explanation: Puis le krach.
+  - id: sestle.les-crises-financieres.q3
+    type: mcq
+    origin: redige
+    prompt: La garantie des dépôts vise surtout à…
+    choices:
+      - éviter les paniques bancaires
+      - augmenter l'inflation
+      - supprimer le crédit
+    answer: 0
+    explanation: Rassurer les déposants.
+  - id: sestle.les-crises-financieres.q4
+    type: tf
+    origin: redige
+    prompt: Le sauvetage systématique des banques peut créer un aléa moral.
+    answer: true
+    explanation: Incitation au risque.
+  - id: sestle.les-crises-financieres.q5
+    type: tf
+    origin: redige
+    prompt: Une crise financière reste sans effet sur l'économie réelle.
+    answer: false
+    explanation: Le crédit et l'activité chutent.
+exercises:
+  - id: sestle.les-crises-financieres.ex1
+    title: La spirale
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 8
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: L'enchaînement d'une crise de bulle.
+        items:
+          - "Une bulle gonfle : les prix montent et l'on achète à crédit"
+          - Les prix se retournent
+          - Les emprunteurs font défaut et les banques perdent
+          - Le crédit se contracte et l'activité ralentit
+    solution: |
+      De l'euphorie à la récession.

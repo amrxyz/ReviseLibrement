@@ -1,0 +1,101 @@
+id: francais3e.la-subordination-circonstancielle
+subject: francais3e
+title: La subordination circonstancielle
+abstract: Exprimer le temps, la cause, la conséquence, le but, l'opposition.
+order: 2
+part: Chapitre 2
+objectives:
+  - Repérer une subordonnée circonstancielle.
+  - Identifier la relation qu'elle exprime.
+sections:
+  - id: la-subordonnee-circonstancielle
+    title: La subordonnée circonstancielle
+    kind: notion
+    body: |
+      Introduite par une **conjonction de subordination** (*quand, parce que, si…*), elle complète la proposition principale et peut souvent être déplacée ou supprimée.
+  - id: les-principales-circonstances
+    title: Les principales circonstances
+    kind: formule
+    body: |
+      - **Temps** : *quand, lorsque, pendant que, avant que* (+ subjonctif), *après que* (+ indicatif).
+      - **Cause** : *parce que, puisque, comme*.
+      - **Conséquence** : *si bien que, de sorte que, tellement… que*.
+      - **But** : *pour que, afin que* (+ subjonctif).
+      - **Opposition ou concession** : *bien que, quoique* (+ subjonctif), *alors que, tandis que*.
+      - **Condition** : *si, à condition que*.
+      - **Comparaison** : *comme, ainsi que*.
+  - id: cause-ou-consequence
+    title: Cause ou conséquence ?
+    kind: piege
+    body: |
+      La **cause** vient avant dans les faits ; la **conséquence** en résulte.
+questions:
+  - id: francais3e.la-subordination-circonstancielle.q1
+    type: mcq
+    origin: redige
+    prompt: « Il est rentré parce qu'il pleuvait. » La subordonnée exprime…
+    choices:
+      - le but
+      - la conséquence
+      - la cause
+    answer: 2
+    explanation: La pluie explique le retour.
+  - id: francais3e.la-subordination-circonstancielle.q2
+    type: mcq
+    origin: redige
+    prompt: « Parle plus fort pour que je t'entende. » exprime…
+    choices:
+      - le but
+      - la cause
+      - le temps
+    answer: 0
+    explanation: C'est l'objectif visé.
+  - id: francais3e.la-subordination-circonstancielle.q3
+    type: mcq
+    origin: redige
+    prompt: « Il a tant couru qu'il est épuisé. » exprime…
+    choices:
+      - la condition
+      - la conséquence
+      - l'opposition
+    answer: 1
+    explanation: L'épuisement résulte de la course.
+  - id: francais3e.la-subordination-circonstancielle.q4
+    type: tf
+    origin: redige
+    prompt: « Bien que » est suivi du subjonctif.
+    answer: true
+    explanation: « Bien qu'il soit tard ».
+  - id: francais3e.la-subordination-circonstancielle.q5
+    type: mcq
+    origin: redige
+    prompt: « ___ il fasse froid, elle sort sans manteau. »
+    choices:
+      - Bien qu'
+      - Parce qu'
+      - Si bien qu'
+    answer: 0
+    explanation: Concession avec subjonctif.
+exercises:
+  - id: francais3e.la-subordination-circonstancielle.ex1
+    title: Quelle circonstance ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie chaque subordonnée à sa circonstance.
+        pairs:
+          - left: quand le film commence
+            right: Temps
+          - left: puisque tu insistes
+            right: Cause
+          - left: si bien que tout le monde rit
+            right: Conséquence
+          - left: à condition que tu viennes
+            right: Condition
+    solution: |
+      La conjonction indique la relation entre les deux faits.

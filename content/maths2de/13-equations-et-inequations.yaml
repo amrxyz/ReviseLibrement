@@ -1,0 +1,108 @@
+id: maths2de.equations-et-inequations
+subject: maths2de
+title: Équations et inéquations
+abstract: Résoudre et donner l'ensemble des solutions.
+order: 13
+part: Chapitre 13
+objectives:
+  - Résoudre les équations usuelles.
+  - Résoudre une inéquation.
+sections:
+  - id: les-formes-a-connaitre
+    title: Les formes à connaître
+    kind: formule
+    body: |
+      $ax + b = 0$ ; $A(x)B(x) = 0$ ; $\dfrac{A(x)}{B(x)} = 0$ ; $x^2 = a$.
+  - id: quotient-nul
+    title: Quotient nul
+    kind: formule
+    body: |
+      $A(x) = 0$ **et** $B(x) \neq 0$.
+  - id: inequations
+    title: Inéquations
+    kind: formule
+    body: |
+      Multiplier ou diviser par un négatif **change le sens**. On écrit les solutions avec un intervalle.
+  - id: en-lien-avec-les-fonctions
+    title: En lien avec les fonctions
+    kind: methode
+    body: |
+      Résoudre $f(x) = k$, c'est chercher les antécédents de $k$ ; $f(x) > g(x)$, là où la courbe de $f$ est au-dessus.
+  - id: la-valeur-interdite
+    title: La valeur interdite
+    kind: piege
+    body: |
+      Toujours l'exclure avant de conclure.
+questions:
+  - id: maths2de.equations-et-inequations.q1
+    type: mcq
+    origin: redige
+    prompt: "Solution de 3x + 7 = 1 :"
+    choices:
+      - "2"
+      - −2
+      - −8/3
+    answer: 1
+    explanation: 3x = −6.
+  - id: maths2de.equations-et-inequations.q2
+    type: mcq
+    origin: redige
+    prompt: "Solutions de −2x + 4 ≥ 0 :"
+    choices:
+      - "[2 ; +∞["
+      - "]−∞ ; −2]"
+      - "]−∞ ; 2]"
+    answer: 2
+    explanation: On divise par −2.
+  - id: maths2de.equations-et-inequations.q3
+    type: mcq
+    origin: redige
+    prompt: "Solution de (x − 1)/(x + 5) = 0 :"
+    choices:
+      - "1"
+      - −5
+      - 1 et −5
+    answer: 0
+    explanation: −5 est interdite.
+  - id: maths2de.equations-et-inequations.q4
+    type: tf
+    origin: redige
+    prompt: x² = −1 n'a pas de solution réelle.
+    answer: true
+    explanation: Un carré est positif.
+  - id: maths2de.equations-et-inequations.q5
+    type: mcq
+    origin: redige
+    prompt: Résoudre f(x) = 0 graphiquement, c'est chercher…
+    choices:
+      - l'ordonnée en 0
+      - le maximum
+      - les abscisses des points sur l'axe des abscisses
+    answer: 2
+    explanation: Là où la courbe coupe l'axe.
+exercises:
+  - id: maths2de.equations-et-inequations.ex1
+    title: Trois équations
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: Résous.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          5x − 4 = 2x + 8 : x = {{1}}
+          (x − 6)(2x + 3) = 0 : la solution positive est {{2}}.
+          (x − 2)/(x − 9) = 0 : x = {{3}}
+        blanks:
+          - answers:
+              - "4"
+          - answers:
+              - "6"
+          - answers:
+              - "2"
+    solution: |
+      $3x = 12$ ; $x = 6$ ou $x = -1{,}5$ ; $x = 2$, qui n'est pas la valeur interdite 9.

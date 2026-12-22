@@ -1,0 +1,96 @@
+id: emctle.le-droit-international
+subject: emctle
+title: Le droit international
+abstract: Des règles entre États.
+order: 9
+part: Chapitre 9
+objectives:
+  - Identifier sources et limites du droit international.
+sections:
+  - id: sources
+    title: Sources
+    kind: formule
+    body: |
+      **Traités** et conventions, **coutume**, principes généraux.
+  - id: l-onu
+    title: L'ONU
+    kind: notion
+    body: |
+      Créée en **1945** ; Assemblée générale et **Conseil de sécurité** (cinq membres permanents avec droit de **veto**).
+  - id: des-juridictions
+    title: Des juridictions
+    kind: notion
+    body: |
+      **Cour internationale de justice** (différends entre États) ; **Cour pénale internationale** (individus).
+  - id: le-developpement-durable
+    title: Le développement durable
+    kind: notion
+    body: |
+      17 objectifs adoptés en 2015 ; accord de Paris sur le climat.
+  - id: les-limites
+    title: Les limites
+    kind: piege
+    body: |
+      Peu de contrainte sans le consentement des États.
+questions:
+  - id: emctle.le-droit-international.q1
+    type: numeric
+    origin: redige
+    prompt: Combien de membres permanents au Conseil de sécurité ?
+    answer: 5
+    explanation: Chine, États-Unis, France, Royaume-Uni, Russie.
+  - id: emctle.le-droit-international.q2
+    type: mcq
+    origin: redige
+    prompt: La Cour internationale de justice juge…
+    choices:
+      - des différends entre États
+      - des vols entre particuliers
+      - des élections locales
+    answer: 0
+    explanation: À La Haye.
+  - id: emctle.le-droit-international.q3
+    type: mcq
+    origin: redige
+    prompt: Le droit de veto permet à un membre permanent de…
+    choices:
+      - quitter l'ONU
+      - bloquer une résolution
+      - nommer les juges seul
+    answer: 1
+    explanation: D'où des blocages.
+  - id: emctle.le-droit-international.q4
+    type: tf
+    origin: redige
+    prompt: Un traité s'impose aux États qui l'ont ratifié.
+    answer: true
+    explanation: Consentement.
+  - id: emctle.le-droit-international.q5
+    type: tf
+    origin: redige
+    prompt: La Cour pénale internationale juge des États.
+    answer: false
+    explanation: Elle juge des individus.
+exercises:
+  - id: emctle.le-droit-international.ex1
+    title: Les institutions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Maintien de la paix et résolutions contraignantes
+            right: Conseil de sécurité
+          - left: Tous les États membres y siègent
+            right: Assemblée générale
+          - left: Litiges entre États
+            right: Cour internationale de justice
+          - left: Crimes contre l'humanité
+            right: Cour pénale internationale
+    solution: |
+      Des organes aux missions distinctes.

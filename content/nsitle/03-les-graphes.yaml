@@ -1,0 +1,100 @@
+id: nsitle.les-graphes
+subject: nsitle
+title: Les graphes
+abstract: Représenter des relations et les parcourir.
+order: 3
+part: Chapitre 3
+objectives:
+  - Représenter un graphe et le parcourir.
+sections:
+  - id: vocabulaire
+    title: Vocabulaire
+    kind: formule
+    body: |
+      **Sommets**, **arêtes** (non orientées) ou **arcs** (orientés), poids.
+  - id: representations
+    title: Représentations
+    kind: formule
+    body: |
+      **Matrice d'adjacence** ou **listes de successeurs** (dictionnaire).
+  - id: parcours-en-largeur
+    title: Parcours en largeur
+    kind: formule
+    body: |
+      Avec une **file** : les voisins d'abord ; il donne les plus courts chemins en nombre d'arêtes.
+  - id: parcours-en-profondeur
+    title: Parcours en profondeur
+    kind: formule
+    body: |
+      Avec une **pile** ou la récursivité.
+  - id: des-usages
+    title: Des usages
+    kind: notion
+    body: |
+      Réseaux routiers, sociaux, dépendances.
+questions:
+  - id: nsitle.les-graphes.q1
+    type: mcq
+    origin: redige
+    prompt: Le parcours en largeur utilise…
+    choices:
+      - une file
+      - une pile
+      - un tableau trié obligatoire
+    answer: 0
+    explanation: Premier découvert, premier exploré.
+  - id: nsitle.les-graphes.q2
+    type: mcq
+    origin: redige
+    prompt: Dans un graphe non orienté, la matrice d'adjacence est…
+    choices:
+      - toujours nulle
+      - symétrique
+      - triangulaire
+    answer: 1
+    explanation: a vers b et b vers a.
+  - id: nsitle.les-graphes.q3
+    type: mcq
+    origin: redige
+    prompt: Pour un graphe peu dense, on préfère souvent…
+    choices:
+      - une matrice immense
+      - aucune structure
+      - les listes d'adjacence
+    answer: 2
+    explanation: Moins de mémoire.
+  - id: nsitle.les-graphes.q4
+    type: tf
+    origin: redige
+    prompt: Le parcours en profondeur peut s'écrire récursivement.
+    answer: true
+    explanation: La pile d'appels.
+  - id: nsitle.les-graphes.q5
+    type: numeric
+    origin: redige
+    prompt: Nombre maximal d'arêtes d'un graphe simple à 4 sommets ?
+    answer: 6
+    explanation: 4 × 3 ÷ 2.
+exercises:
+  - id: nsitle.les-graphes.ex1
+    title: Largeur
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Graphe : A relié à B et C ; B relié à D."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Distance de A à D (en arêtes) : {{1}}
+          Degré de A : {{2}}
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "2"
+    solution: |
+      A, B, D.

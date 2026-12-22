@@ -1,0 +1,15 @@
+id: espagnol4e
+name: Espagnol 4e
+short: Espagnol 4e
+code: ESP4
+level: 4e
+order: 205
+color: "#c98a2b"
+summary: Le passé et les irréguliers.
+topics:
+  - Le présent des verbes irréguliers
+  - Le passé composé
+  - Le prétérit
+  - Ser et estar
+  - L'obligation
+  - L'Espagne et l'Amérique latine

@@ -1,0 +1,104 @@
+id: histgeo2de.l-afrique-australe
+subject: histgeo2de
+title: L'Afrique australe
+abstract: Des territoires en mutation.
+order: 10
+part: Chapitre 10
+objectives:
+  - Décrire les atouts et les fragilités de la région.
+sections:
+  - id: la-region
+    title: La région
+    kind: notion
+    body: |
+      Afrique du Sud, Botswana, Namibie, Mozambique, Zambie, Zimbabwe, Angola et leurs voisins.
+  - id: des-ressources
+    title: Des ressources
+    kind: notion
+    body: |
+      Diamants, or, platine, cuivre, pétrole (Angola).
+  - id: l-heritage
+    title: L'héritage
+    kind: notion
+    body: |
+      L'**apartheid** en Afrique du Sud prend fin au début des années 1990 ; **Nelson Mandela** est élu président en **1994**. Les inégalités restent très fortes.
+  - id: des-dynamiques
+    title: Des dynamiques
+    kind: notion
+    body: |
+      Métropoles (Johannesburg), coopération régionale (**SADC**), tourisme de nature.
+  - id: des-defis
+    title: Des défis
+    kind: notion
+    body: |
+      Eau, santé, emploi.
+questions:
+  - id: histgeo2de.l-afrique-australe.q1
+    type: mcq
+    origin: redige
+    prompt: Qui est élu président d'Afrique du Sud en 1994 ?
+    choices:
+      - Nelson Mandela
+      - Desmond Tutu
+      - Thabo Mbeki
+    answer: 0
+    explanation: Premières élections ouvertes à tous.
+  - id: histgeo2de.l-afrique-australe.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'était l'apartheid ?
+    choices:
+      - Une alliance militaire
+      - Un régime de ségrégation raciale
+      - Une monnaie
+    answer: 1
+    explanation: Établi à partir de 1948.
+  - id: histgeo2de.l-afrique-australe.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle organisation réunit les pays d'Afrique australe ?
+    choices:
+      - L'OTAN
+      - L'ASEAN
+      - La SADC
+    answer: 2
+    explanation: Communauté de développement d'Afrique australe.
+  - id: histgeo2de.l-afrique-australe.q4
+    type: tf
+    origin: redige
+    prompt: Les inégalités ont disparu en Afrique du Sud après 1994.
+    answer: false
+    explanation: Elles restent parmi les plus fortes du monde.
+  - id: histgeo2de.l-afrique-australe.q5
+    type: mcq
+    origin: redige
+    prompt: La plus grande métropole économique d'Afrique du Sud est…
+    choices:
+      - Le Caire
+      - Johannesburg
+      - Lagos
+    answer: 1
+    explanation: Au cœur du Gauteng.
+exercises:
+  - id: histgeo2de.l-afrique-australe.ex1
+    title: Les repères
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Botswana
+            right: Diamants
+          - left: Angola
+            right: Pétrole
+          - left: Johannesburg
+            right: Métropole économique
+          - left: Okavango
+            right: Delta et tourisme de nature
+    solution: |
+      Des ressources et des lieux variés.

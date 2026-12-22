@@ -1,0 +1,104 @@
+id: francais4e.le-theatre-et-les-conflits
+subject: francais4e
+title: Le théâtre et les conflits
+abstract: Des personnages déchirés entre l'individu et la société.
+order: 6
+part: Chapitre 6
+objectives:
+  - Analyser un conflit théâtral.
+sections:
+  - id: le-conflit
+    title: Le conflit
+    kind: notion
+    body: |
+      Au théâtre, l'action naît d'oppositions : entre personnages, entre générations, ou **à l'intérieur** d'un personnage.
+  - id: le-dilemme
+    title: Le dilemme
+    kind: exemple
+    body: |
+      Dans *Le Cid* de **Corneille** (1637), Rodrigue doit choisir entre venger son père et son amour pour Chimène : c'est un **dilemme**.
+  - id: tragedie-et-comedie
+    title: Tragédie et comédie
+    kind: formule
+    body: |
+      La **tragédie** met en scène des personnages élevés face à un destin funeste ; la **comédie** fait rire des défauts.
+  - id: la-regle-classique
+    title: La règle classique
+    kind: notion
+    body: |
+      Au XVIIe siècle : unité d'**action**, de **temps** (un jour) et de **lieu**.
+  - id: analyser-une-scene
+    title: Analyser une scène
+    kind: methode
+    body: |
+      Qui veut quoi ? Qu'est-ce qui s'y oppose ? Comment la parole devient une arme (tirade, stichomythie : répliques brèves).
+questions:
+  - id: francais4e.le-theatre-et-les-conflits.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Le Cid » ?
+    choices:
+      - Molière
+      - Corneille
+      - Marivaux
+    answer: 1
+    explanation: Pièce créée en 1637.
+  - id: francais4e.le-theatre-et-les-conflits.q2
+    type: mcq
+    origin: redige
+    prompt: Un dilemme est…
+    choices:
+      - une longue description
+      - une morale
+      - un choix entre deux solutions aussi douloureuses
+    answer: 2
+    explanation: Aucune issue n'est sans perte.
+  - id: francais4e.le-theatre-et-les-conflits.q3
+    type: mcq
+    origin: redige
+    prompt: Des répliques très brèves qui s'enchaînent forment…
+    choices:
+      - une stichomythie
+      - un monologue
+      - une didascalie
+    answer: 0
+    explanation: Elles traduisent l'affrontement.
+  - id: francais4e.le-theatre-et-les-conflits.q4
+    type: tf
+    origin: redige
+    prompt: La règle des trois unités concerne l'action, le temps et le lieu.
+    answer: true
+    explanation: Surtout dans le théâtre classique.
+  - id: francais4e.le-theatre-et-les-conflits.q5
+    type: mcq
+    origin: redige
+    prompt: Dans Le Cid, Rodrigue hésite entre…
+    choices:
+      - la richesse et la pauvreté
+      - la ville et la campagne
+      - l'honneur de sa famille et l'amour
+    answer: 2
+    explanation: C'est le cœur de la pièce.
+exercises:
+  - id: francais4e.le-theatre-et-les-conflits.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Dilemme
+            right: Choix impossible
+          - left: Tirade
+            right: Longue réplique
+          - left: Stichomythie
+            right: Échange de répliques très brèves
+          - left: Dénouement
+            right: Résolution du conflit
+    solution: |
+      Des mots précis pour analyser une scène.

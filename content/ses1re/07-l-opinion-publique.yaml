@@ -1,0 +1,101 @@
+id: ses1re.l-opinion-publique
+subject: ses1re
+title: L'opinion publique
+abstract: Sondages et construction de l'opinion.
+order: 7
+part: Chapitre 7
+objectives:
+  - Analyser la portée et les limites d'un sondage.
+sections:
+  - id: une-notion-qui-evolue
+    title: Une notion qui évolue
+    kind: notion
+    body: |
+      L'opinion publique est d'abord celle des élites éclairées, puis est associée aux **sondages**.
+  - id: la-methode-des-quotas
+    title: La méthode des quotas
+    kind: formule
+    body: |
+      Un **échantillon** reproduit la structure de la population (âge, sexe, profession, territoire).
+  - id: la-marge-d-erreur
+    title: La marge d'erreur
+    kind: formule
+    body: |
+      Plus l'échantillon est petit, plus l'incertitude est grande.
+  - id: les-biais
+    title: Les biais
+    kind: notion
+    body: |
+      Formulation des questions, ordre, non-réponses.
+  - id: la-democratie
+    title: La démocratie
+    kind: notion
+    body: |
+      Les sondages informent les acteurs et peuvent influencer la campagne.
+questions:
+  - id: ses1re.l-opinion-publique.q1
+    type: mcq
+    origin: redige
+    prompt: La méthode des quotas vise à…
+    choices:
+      - construire un échantillon représentatif
+      - interroger toute la population
+      - tirer des nombres au sort sans critère
+    answer: 0
+    explanation: Selon des caractéristiques connues.
+  - id: ses1re.l-opinion-publique.q2
+    type: mcq
+    origin: redige
+    prompt: Une question orientée crée…
+    choices:
+      - une représentativité
+      - un biais
+      - une marge nulle
+    answer: 1
+    explanation: La formulation compte.
+  - id: ses1re.l-opinion-publique.q3
+    type: mcq
+    origin: redige
+    prompt: Agrandir l'échantillon tend à…
+    choices:
+      - l'augmenter
+      - supprimer les biais de formulation
+      - réduire la marge d'erreur
+    answer: 2
+    explanation: Sans corriger les questions mal posées.
+  - id: ses1re.l-opinion-publique.q4
+    type: tf
+    origin: redige
+    prompt: Un sondage donne une certitude sur le résultat d'une élection.
+    answer: false
+    explanation: C'est une estimation à un moment donné.
+  - id: ses1re.l-opinion-publique.q5
+    type: numeric
+    origin: redige
+    prompt: "Sur 1 000 personnes interrogées, 520 répondent « oui » : quel pourcentage ?"
+    answer: 52
+    unit: "%"
+    explanation: 520 ÷ 1 000.
+exercises:
+  - id: ses1re.l-opinion-publique.ex1
+    title: Le quota
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Une population compte 52 % de femmes. On construit un échantillon de 1 000 personnes.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre de femmes : {{1}}
+          Nombre d'hommes : {{2}}
+        blanks:
+          - answers:
+              - "520"
+          - answers:
+              - "480"
+    solution: |
+      $52\,\%$ de 1000, puis le complément.

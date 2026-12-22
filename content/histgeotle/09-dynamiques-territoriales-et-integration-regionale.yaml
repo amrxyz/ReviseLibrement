@@ -1,0 +1,96 @@
+id: histgeotle.dynamiques-territoriales-et-integration-regionale
+subject: histgeotle
+title: Dynamiques territoriales et intégration régionale
+abstract: Coopérations, tensions et inégalités dans la mondialisation.
+order: 9
+part: Chapitre 9
+objectives:
+  - Comparer des formes d'intégration régionale.
+sections:
+  - id: l-integration-regionale
+    title: L'intégration régionale
+    kind: formule
+    body: |
+      Des États voisins rapprochent leurs économies : **zone de libre-échange**, **union douanière**, **marché commun**, union économique et monétaire.
+  - id: des-organisations
+    title: Des organisations
+    kind: notion
+    body: |
+      **UE**, **ACEUM** (Canada, États-Unis, Mexique), **ASEAN**, **Mercosur**, Union africaine.
+  - id: des-inegalites
+    title: Des inégalités
+    kind: notion
+    body: |
+      Pôles majeurs (Amérique du Nord, Europe, Asie orientale) et territoires en marge.
+  - id: des-tensions
+    title: Des tensions
+    kind: notion
+    body: |
+      Protectionnisme, rivalités sino-américaines, sorties d'accords (**Brexit**).
+  - id: degres
+    title: Degrés
+    kind: piege
+    body: |
+      Une zone de libre-échange n'a pas de tarif extérieur commun.
+questions:
+  - id: histgeotle.dynamiques-territoriales-et-integration-regionale.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle organisation réunit des pays d'Asie du Sud-Est ?
+    choices:
+      - L'ASEAN
+      - Le Mercosur
+      - L'OTAN
+    answer: 0
+    explanation: Fondée en 1967.
+  - id: histgeotle.dynamiques-territoriales-et-integration-regionale.q2
+    type: mcq
+    origin: redige
+    prompt: Une union douanière ajoute au libre-échange…
+    choices:
+      - une monnaie obligatoire
+      - un tarif extérieur commun
+      - une armée
+    answer: 1
+    explanation: Envers les pays tiers.
+  - id: histgeotle.dynamiques-territoriales-et-integration-regionale.q3
+    type: mcq
+    origin: redige
+    prompt: Le Brexit désigne…
+    choices:
+      - un accord asiatique
+      - une crise pétrolière
+      - la sortie du Royaume-Uni de l'UE
+    answer: 2
+    explanation: Effective en 2020.
+  - id: histgeotle.dynamiques-territoriales-et-integration-regionale.q4
+    type: tf
+    origin: redige
+    prompt: Le Mercosur est une organisation d'Amérique du Sud.
+    answer: true
+    explanation: Brésil, Argentine…
+  - id: histgeotle.dynamiques-territoriales-et-integration-regionale.q5
+    type: tf
+    origin: redige
+    prompt: La mondialisation profite de la même manière à tous les territoires.
+    answer: false
+    explanation: Les écarts restent forts.
+exercises:
+  - id: histgeotle.dynamiques-territoriales-et-integration-regionale.ex1
+    title: Les degrés
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 8
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: De l'intégration la moins poussée à la plus poussée.
+        items:
+          - Zone de libre-échange
+          - Union douanière
+          - Marché commun
+          - Union économique et monétaire
+    solution: |
+      Chaque étape ajoute des règles communes.

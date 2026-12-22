@@ -1,0 +1,103 @@
+id: enscitle.l-intelligence-artificielle
+subject: enscitle
+title: L'intelligence artificielle
+abstract: Données, apprentissage et limites.
+order: 4
+part: Chapitre 4
+objectives:
+  - Expliquer le principe de l'apprentissage à partir de données.
+sections:
+  - id: programme-et-donnees
+    title: Programme et données
+    kind: formule
+    body: |
+      Un ordinateur exécute des instructions ; l'**apprentissage automatique** ajuste un modèle à partir d'exemples.
+  - id: les-etapes
+    title: Les étapes
+    kind: formule
+    body: |
+      Collecter, **entraîner**, **tester** sur des données nouvelles.
+  - id: les-erreurs
+    title: Les erreurs
+    kind: formule
+    body: |
+      Un modèle peut se tromper ; des données biaisées donnent des résultats biaisés.
+  - id: l-inference
+    title: L'inférence
+    kind: notion
+    body: |
+      Probabilités conditionnelles : faux positifs et faux négatifs.
+  - id: les-enjeux
+    title: Les enjeux
+    kind: notion
+    body: |
+      Vie privée, emploi, responsabilité, énergie consommée.
+questions:
+  - id: enscitle.l-intelligence-artificielle.q1
+    type: mcq
+    origin: redige
+    prompt: En apprentissage automatique, le modèle est ajusté à partir…
+    choices:
+      - d'une seule règle écrite à la main
+      - du hasard seul
+      - d'exemples
+    answer: 2
+    explanation: Données d'entraînement.
+  - id: enscitle.l-intelligence-artificielle.q2
+    type: mcq
+    origin: redige
+    prompt: Pourquoi tester sur des données nouvelles ?
+    choices:
+      - Pour vérifier que le modèle généralise
+      - Pour ralentir le calcul
+      - Pour supprimer les données
+    answer: 0
+    explanation: Éviter la mémorisation.
+  - id: enscitle.l-intelligence-artificielle.q3
+    type: mcq
+    origin: redige
+    prompt: "Un test annonce malade une personne saine : c'est…"
+    choices:
+      - un faux négatif
+      - un faux positif
+      - un vrai positif
+    answer: 1
+    explanation: Erreur de première sorte.
+  - id: enscitle.l-intelligence-artificielle.q4
+    type: tf
+    origin: redige
+    prompt: Des données déséquilibrées peuvent produire des décisions injustes.
+    answer: true
+    explanation: Biais.
+  - id: enscitle.l-intelligence-artificielle.q5
+    type: tf
+    origin: redige
+    prompt: Un modèle d'IA ne se trompe jamais.
+    answer: false
+    explanation: Il a un taux d'erreur.
+exercises:
+  - id: enscitle.l-intelligence-artificielle.ex1
+    title: Les erreurs
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: Sur 100 images de chats, le modèle en reconnaît 90. Sur 100 images sans chat, il annonce un chat 5 fois.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Faux négatifs : {{1}}
+          Faux positifs : {{2}}
+          Part de vraies images de chats parmi les annonces « chat », en % arrondi : {{3}}
+        blanks:
+          - answers:
+              - "10"
+          - answers:
+              - "5"
+          - answers:
+              - "95"
+    solution: |
+      $90/(90+5) \approx 95\,\%$.

@@ -1,0 +1,97 @@
+id: emc6e.l-interet-general
+subject: emc6e
+title: L'intérêt général
+abstract: Ce qui est bon pour tous, au-delà des intérêts de chacun.
+order: 3
+part: Chapitre 3
+objectives:
+  - Distinguer intérêt particulier et intérêt général.
+sections:
+  - id: deux-interets
+    title: Deux intérêts
+    kind: notion
+    body: |
+      L'**intérêt particulier** concerne une personne ou un petit groupe ; l'**intérêt général** concerne l'ensemble de la société.
+  - id: des-exemples
+    title: Des exemples
+    kind: exemple
+    body: |
+      Les écoles, les hôpitaux, l'éclairage des rues, la protection de l'environnement.
+  - id: les-services-publics
+    title: Les services publics
+    kind: notion
+    body: |
+      Ils répondent à des besoins de tous et sont financés en grande partie par les **impôts**.
+  - id: debattre
+    title: Débattre
+    kind: methode
+    body: |
+      En démocratie, on **discute** pour définir ce qui sert l'intérêt général : écouter, argumenter, puis décider à la majorité, en respectant les droits de chacun.
+questions:
+  - id: emc6e.l-interet-general.q1
+    type: mcq
+    origin: redige
+    prompt: Lequel sert l'intérêt général ?
+    choices:
+      - Un jardin privé fermé
+      - Un cadeau personnel
+      - Une bibliothèque publique
+    answer: 2
+    explanation: Ouverte à tous.
+  - id: emc6e.l-interet-general.q2
+    type: mcq
+    origin: redige
+    prompt: Comment les services publics sont-ils surtout financés ?
+    choices:
+      - Par les impôts
+      - Par la tombola
+      - Par un seul citoyen
+    answer: 0
+    explanation: Chacun contribue.
+  - id: emc6e.l-interet-general.q3
+    type: tf
+    origin: redige
+    prompt: L'intérêt général est toujours la même chose que ce que je préfère.
+    answer: false
+    explanation: Il dépasse les préférences personnelles.
+  - id: emc6e.l-interet-general.q4
+    type: mcq
+    origin: redige
+    prompt: Argumenter, c'est…
+    choices:
+      - parler plus fort
+      - refuser d'écouter
+      - donner des raisons à son avis
+    answer: 2
+    explanation: Le débat repose sur des raisons.
+  - id: emc6e.l-interet-general.q5
+    type: mcq
+    origin: redige
+    prompt: Un parc municipal est destiné…
+    choices:
+      - à tous les habitants
+      - au maire seulement
+      - à une seule famille
+    answer: 0
+    explanation: C'est un équipement commun.
+exercises:
+  - id: emc6e.l-interet-general.ex1
+    title: Particulier ou général ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Installer un passage piéton devant l'école
+            right: Intérêt général
+          - left: Réserver la cour à un seul groupe d'élèves
+            right: Intérêt particulier
+          - left: Trier les déchets du collège
+            right: Intérêt général
+    solution: |
+      On se demande à qui la décision profite.

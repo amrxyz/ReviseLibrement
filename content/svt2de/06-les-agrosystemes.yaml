@@ -1,0 +1,100 @@
+id: svt2de.les-agrosystemes
+subject: svt2de
+title: Les agrosystèmes
+abstract: Des écosystèmes gérés pour produire.
+order: 6
+part: Chapitre 6
+objectives:
+  - Comparer un agrosystème à un écosystème.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Un **agrosystème** est un écosystème modifié pour produire ; une partie de la matière est **exportée** à la récolte.
+  - id: les-apports
+    title: Les apports
+    kind: notion
+    body: |
+      **Intrants** : engrais, eau, produits de protection, énergie.
+  - id: les-rendements
+    title: Les rendements
+    kind: formule
+    body: |
+      La production par surface ; dans les chaînes alimentaires, une grande partie de l'énergie est perdue à chaque niveau.
+  - id: les-sols
+    title: Les sols
+    kind: notion
+    body: |
+      Ressource vivante et fragile, longue à se former.
+  - id: des-pratiques
+    title: Des pratiques
+    kind: notion
+    body: |
+      Rotation des cultures, agroécologie, lutte biologique.
+questions:
+  - id: svt2de.les-agrosystemes.q1
+    type: mcq
+    origin: redige
+    prompt: Pourquoi apporte-t-on des engrais ?
+    choices:
+      - Pour arrêter la photosynthèse
+      - Pour compenser les éléments exportés par la récolte
+      - Pour refroidir le sol
+    answer: 1
+    explanation: La récolte emporte de la matière.
+  - id: svt2de.les-agrosystemes.q2
+    type: mcq
+    origin: redige
+    prompt: Produire de la viande, à apport égal, demande…
+    choices:
+      - moins de surface
+      - aucune surface
+      - plus de surface que des végétaux
+    answer: 2
+    explanation: Perte d'énergie à chaque niveau.
+  - id: svt2de.les-agrosystemes.q3
+    type: mcq
+    origin: redige
+    prompt: La lutte biologique utilise…
+    choices:
+      - des êtres vivants contre les ravageurs
+      - uniquement des produits de synthèse
+      - le feu
+    answer: 0
+    explanation: Comme les coccinelles.
+  - id: svt2de.les-agrosystemes.q4
+    type: tf
+    origin: redige
+    prompt: Un sol se forme en quelques jours.
+    answer: false
+    explanation: Il faut des siècles.
+  - id: svt2de.les-agrosystemes.q5
+    type: tf
+    origin: redige
+    prompt: La rotation des cultures limite certains ravageurs.
+    answer: true
+    explanation: Elle rompt leurs cycles.
+exercises:
+  - id: svt2de.les-agrosystemes.ex1
+    title: Le vocabulaire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Intrant
+            right: Ce que l'on apporte au champ
+          - left: Exportation
+            right: Matière qui quitte le champ à la récolte
+          - left: Humus
+            right: Matière organique décomposée du sol
+          - left: Rendement
+            right: Production par surface
+    solution: |
+      Les mots clés de l'agrosystème.

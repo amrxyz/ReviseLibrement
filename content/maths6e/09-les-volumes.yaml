@@ -1,0 +1,93 @@
+id: maths6e.les-volumes
+subject: maths6e
+title: Les volumes
+abstract: Compter des cubes pour mesurer un solide.
+order: 9
+part: Chapitre 9
+objectives:
+  - Décrire un cube et un pavé droit.
+  - Déterminer un volume en comptant des cubes de 1 cm³.
+sections:
+  - id: des-solides
+    title: Des solides
+    kind: notion
+    body: |
+      Un **cube** a 6 faces carrées, 8 sommets et 12 arêtes. Un **pavé droit** a 6 faces rectangulaires (parfois certaines carrées).
+  - id: le-volume
+    title: Le volume
+    kind: notion
+    body: |
+      C'est la place occupée par un solide. L'unité de base ici est le **centimètre cube** (cm³) : le volume d'un cube de 1 cm d'arête.
+  - id: compter-par-couches
+    title: Compter par couches
+    kind: methode
+    body: |
+      On compte les cubes d'une couche, puis on multiplie par le nombre de couches.
+  - id: le-patron
+    title: Le patron
+    kind: notion
+    body: |
+      Un **patron** est un dessin à plat qui, plié, donne le solide. Celui d'un cube est formé de 6 carrés bien disposés.
+questions:
+  - id: maths6e.les-volumes.q1
+    type: numeric
+    origin: redige
+    prompt: Combien d'arêtes possède un cube ?
+    answer: 12
+    explanation: 4 en haut, 4 en bas, 4 verticales.
+  - id: maths6e.les-volumes.q2
+    type: numeric
+    origin: redige
+    prompt: Une couche contient 12 cubes et il y a 3 couches. Volume en cm³ ?
+    answer: 36
+    unit: cm³
+    explanation: 12 × 3.
+  - id: maths6e.les-volumes.q3
+    type: mcq
+    origin: redige
+    prompt: Que mesure le volume ?
+    choices:
+      - La longueur de ses arêtes
+      - La place occupée par un solide
+      - La surface d'une face
+    answer: 1
+    explanation: C'est une grandeur à part.
+  - id: maths6e.les-volumes.q4
+    type: tf
+    origin: redige
+    prompt: Six carrés, placés n'importe comment, forment toujours un patron de cube.
+    answer: false
+    explanation: Six carrés en ligne ne se referment pas en cube.
+  - id: maths6e.les-volumes.q5
+    type: mcq
+    origin: redige
+    prompt: Combien de faces a un pavé droit ?
+    choices:
+      - "6"
+      - "4"
+      - "8"
+    answer: 0
+    explanation: Comme le cube.
+exercises:
+  - id: maths6e.les-volumes.ex1
+    title: L'assemblage
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: "Un pavé est formé de cubes de 1 cm³ : 5 dans la longueur, 4 dans la largeur et 2 couches."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Cubes dans une couche : {{1}}
+          Volume du pavé : {{2}} cm³
+        blanks:
+          - answers:
+              - "20"
+          - answers:
+              - "40"
+    solution: |
+      $5 \times 4 = 20$ cubes par couche, puis $20 \times 2 = 40$ cm³.

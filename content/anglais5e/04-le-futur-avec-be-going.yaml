@@ -1,0 +1,114 @@
+id: anglais5e.le-futur-avec-be-going
+subject: anglais5e
+title: Le futur avec be going to
+abstract: Parler de ses projets et de ce qui va arriver.
+order: 4
+part: Chapitre 4
+objectives:
+  - Former et employer be going to.
+sections:
+  - id: la-forme
+    title: La forme
+    kind: formule
+    body: |
+      **am / is / are + going to + base verbale** : *I am going to visit London.*
+  - id: negation-et-question
+    title: Négation et question
+    kind: formule
+    body: |
+      *She isn't going to come. Are you going to play?*
+  - id: les-emplois
+    title: Les emplois
+    kind: notion
+    body: |
+      Une **intention** (*I'm going to learn the guitar*), une **prévision** fondée sur un indice (*Look at those clouds: it's going to rain*).
+  - id: apres-to
+    title: Après to
+    kind: piege
+    body: |
+      Le verbe reste à la base : *going to eat*, pas *going to eating*.
+questions:
+  - id: anglais5e.le-futur-avec-be-going.q1
+    type: mcq
+    origin: redige
+    prompt: We ___ going to swim.
+    choices:
+      - is
+      - am
+      - are
+    answer: 2
+    explanation: Sujet pluriel.
+  - id: anglais5e.le-futur-avec-be-going.q2
+    type: mcq
+    origin: redige
+    prompt: She is going to ___ a film.
+    choices:
+      - watch
+      - watches
+      - watching
+    answer: 0
+    explanation: Base verbale.
+  - id: anglais5e.le-futur-avec-be-going.q3
+    type: mcq
+    origin: redige
+    prompt: Look at the sky! It ___ rain.
+    choices:
+      - goes to
+      - is going to
+      - going to
+    answer: 1
+    explanation: Prévision.
+  - id: anglais5e.le-futur-avec-be-going.q4
+    type: tf
+    origin: redige
+    prompt: « Are you going to come? » est une question correcte.
+    answer: true
+    explanation: Auxiliaire devant le sujet.
+  - id: anglais5e.le-futur-avec-be-going.q5
+    type: mcq
+    origin: redige
+    prompt: "« Je vais étudier » :"
+    choices:
+      - I am going to study.
+      - I go study.
+      - I am study.
+    answer: 0
+    explanation: Intention.
+exercises:
+  - id: anglais5e.le-futur-avec-be-going.ex1
+    title: Projets
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          I {{1}} my aunt.
+          They {{2}} tennis.
+          He {{3}} sleep.
+        blanks:
+          - answers:
+              - am going to visit
+            options:
+              - am going to visit
+              - am going visit
+              - go to visit
+          - answers:
+              - are going to play
+            options:
+              - are going to play
+              - is going to play
+              - are going to playing
+          - answers:
+              - isn't going to
+            options:
+              - isn't going to
+              - doesn't going to
+              - not going to
+    solution: |
+      am going to visit ; are going to play ; isn't going to.

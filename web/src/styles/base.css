@@ -1,0 +1,204 @@
+/* Reset, fond ambiant, typographie, éléments natifs — tout en verre. */
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html {
+  /* La barre de défilement garde sa place : une page courte ne décale pas son contenu d'une page longue. */
+  scrollbar-gutter: stable;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scrollbar-color: var(--rule-strong) transparent;
+  scrollbar-width: thin;
+}
+
+body {
+  min-height: 100dvh;
+  font-family: var(--font-ui);
+  font-size: var(--t-base);
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--paper);
+  font-feature-settings: 'kern', 'liga', 'calt';
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  caret-color: var(--blue);
+  accent-color: var(--blue);
+}
+
+/* Le code se lit caractère par caractère : pas de ligatures (« != » ne doit jamais s'afficher « ≠ », ni « == » « ═ »). */
+pre, code, samp, kbd, .mono, .fill, .puzzle__text, .sem__code, .sem__code * {
+  font-variant-ligatures: none;
+  font-feature-settings: 'liga' 0, 'calt' 0;
+}
+
+/* Le décor : un dégradé ambiant fixe, jamais sous un texte lu (tout texte est sur du verre). */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(60ch 46ch at 10% -8%, var(--ambient-1), transparent 70%),
+    radial-gradient(52ch 42ch at 94% 2%, var(--ambient-2), transparent 68%),
+    radial-gradient(66ch 52ch at 72% 110%, var(--ambient-3), transparent 72%),
+    var(--ambient-base);
+  background-attachment: fixed;
+}
+
+#root { min-height: 100dvh; }
+
+::selection { background: color-mix(in oklab, var(--blue) 30%, transparent); color: inherit; }
+
+img, svg, canvas { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--blue); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+h1, h2, h3, h4 {
+  font-weight: 640;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-wrap: balance;
+  color: var(--ink);
+}
+h1 { font-size: var(--t-xl); }
+h2 { font-size: var(--t-lg); }
+h3 { font-size: var(--t-md); }
+h4 { font-size: var(--t-base); }
+p { text-wrap: pretty; }
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+  border-radius: var(--r-xs);
+}
+:focus:not(:focus-visible) { outline: none; }
+
+.num, td.num, .tabular { font-variant-numeric: tabular-nums lining-nums; }
+.mono { font-family: var(--font-mono); font-size: 0.92em; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.muted { color: var(--ink-2); }
+.faint { color: var(--ink-3); }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 1px 6px;
+  font: 500 0.78rem/1.5 var(--font-mono);
+  text-align: center;
+  color: var(--ink-2);
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xs);
+}
+
+hr { border: 0; border-top: 1px solid var(--rule); margin: var(--s-5) 0; }
+
+/* ───────── Champs : verre, et un halo bleu au focus ───────── */
+.field { display: grid; gap: var(--s-1); }
+.field > label, .label { font-size: var(--t-sm); font-weight: 600; color: var(--ink-2); }
+.field .hint { font-size: var(--t-sm); color: var(--ink-3); }
+.field .error { font-size: var(--t-sm); color: var(--red); }
+
+.input, .select, .textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-sm);
+  backdrop-filter: blur(12px) saturate(160%);
+  transition: border-color var(--dur-1), box-shadow var(--dur-2);
+}
+.textarea { min-height: 96px; resize: vertical; line-height: 1.55; }
+.input::placeholder, .textarea::placeholder { color: var(--ink-3); }
+.input:hover, .select:hover, .textarea:hover { border-color: var(--rule-strong); }
+.input:focus-visible, .select:focus-visible, .textarea:focus-visible {
+  outline: none;
+  border-color: color-mix(in oklab, var(--blue) 55%, var(--glass-edge));
+  box-shadow: var(--ring);
+}
+.input[aria-invalid='true'] { border-color: var(--red); }
+.input.num { font-family: var(--font-mono); }
+select.select { appearance: none; padding-right: 40px;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 20px) calc(50% + 1px), calc(100% - 15px) calc(50% + 1px);
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+}
+
+/* ───────── Boutons : capsules, verre, encre pleine pour l'action principale ───────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  min-height: 44px;
+  padding: 10px 18px;
+  font-size: var(--t-base);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+  backdrop-filter: blur(14px) saturate(170%);
+  box-shadow: 0 1px 0 var(--glass-line) inset;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--dur-1), border-color var(--dur-1), transform var(--dur-1) var(--ease-out), box-shadow var(--dur-2);
+}
+.btn:hover { background: var(--glass-strong); border-color: var(--rule-strong); text-decoration: none; }
+.btn:active { transform: translateY(1px) scale(0.99); }
+/* Inerte, pas à demi transparent : le libellé reste lisible, mais rien n'appelle au clic. */
+.btn[disabled], .btn[aria-disabled='true'] {
+  cursor: not-allowed;
+  transform: none;
+  color: var(--ink-3);
+  background: var(--glass-well);
+  border-color: var(--glass-edge);
+  box-shadow: none;
+  filter: saturate(0.4);
+}
+.btn[disabled]:hover, .btn[aria-disabled='true']:hover { background: var(--glass-well); border-color: var(--glass-edge); }
+.btn--primary {
+  color: var(--on-blue);
+  background: var(--blue);
+  border-color: color-mix(in oklab, var(--blue) 70%, oklch(1 0 0 / 0.3));
+  box-shadow: 0 1px 0 oklch(1 0 0 / 0.28) inset, 0 10px 24px -12px var(--glow);
+}
+.btn--primary:hover { background: color-mix(in oklab, var(--blue) 88%, var(--ink)); border-color: var(--blue); }
+.btn--quiet { border-color: transparent; background: transparent; color: var(--ink-2); }
+.btn--quiet:hover { background: var(--glass-well); color: var(--ink); border-color: transparent; }
+.btn--danger { color: var(--red); border-color: color-mix(in oklab, var(--red) 45%, var(--glass-edge)); }
+.btn--danger:hover { background: var(--red-wash); border-color: var(--red); }
+.btn--sm { min-height: 34px; padding: 6px 13px; font-size: var(--t-sm); }
+.btn--lg { min-height: 52px; padding: 14px 26px; font-size: var(--t-md); }
+.btn--done { color: var(--green); border-color: color-mix(in oklab, var(--green) 50%, var(--glass-edge)); background: var(--green-wash); }
+.btn .icon { flex: none; }
+
+.icon { width: 1.25em; height: 1.25em; flex: none; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ───────── Tableaux : lignes réglées, sans cadre lourd ───────── */
+table { border-collapse: collapse; width: 100%; }
+th { text-align: left; font-size: var(--t-xs); font-weight: 650; letter-spacing: 0.02em; color: var(--ink-3); padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+td { padding: 12px; border-bottom: 1px solid var(--rule); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Un libellé trop long (« Dans la fiche CM2 · … ») passe à la ligne au lieu de sortir de l'écran */
+.btn { max-width: 100%; }
+@media (max-width: 720px) {
+  .btn { white-space: normal; text-wrap: balance; }
+}

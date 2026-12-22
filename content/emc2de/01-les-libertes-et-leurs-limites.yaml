@@ -1,0 +1,98 @@
+id: emc2de.les-libertes-et-leurs-limites
+subject: emc2de
+title: Les libertés et leurs limites
+abstract: Exercer ses droits dans le respect de ceux des autres.
+order: 1
+part: Chapitre 1
+objectives:
+  - Justifier une limite à une liberté.
+sections:
+  - id: des-textes
+    title: Des textes
+    kind: formule
+    body: |
+      Déclaration de **1789**, préambule de **1946**, Convention européenne des droits de l'homme (1950).
+  - id: le-principe
+    title: Le principe
+    kind: formule
+    body: |
+      La liberté s'arrête là où elle **nuit à autrui** ; seule la **loi** peut fixer des bornes.
+  - id: la-proportionnalite
+    title: La proportionnalité
+    kind: formule
+    body: |
+      Une restriction doit être **nécessaire, adaptée et proportionnée** à son but.
+  - id: des-tensions
+    title: Des tensions
+    kind: notion
+    body: |
+      Sécurité et vie privée ; liberté d'expression et lutte contre la haine.
+  - id: les-recours
+    title: Les recours
+    kind: notion
+    body: |
+      Juges, Conseil constitutionnel, Cour européenne des droits de l'homme.
+questions:
+  - id: emc2de.les-libertes-et-leurs-limites.q1
+    type: mcq
+    origin: redige
+    prompt: Qui peut fixer les limites d'une liberté en principe ?
+    choices:
+      - Un particulier
+      - La loi
+      - Une publicité
+    answer: 1
+    explanation: DDHC.
+  - id: emc2de.les-libertes-et-leurs-limites.q2
+    type: mcq
+    origin: redige
+    prompt: Une restriction « proportionnée » est…
+    choices:
+      - la plus sévère possible
+      - sans rapport avec son but
+      - pas plus forte que nécessaire
+    answer: 2
+    explanation: Adaptée au risque.
+  - id: emc2de.les-libertes-et-leurs-limites.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle cour protège la Convention européenne ?
+    choices:
+      - La Cour européenne des droits de l'homme
+      - La Cour des comptes
+      - Le tribunal de commerce
+    answer: 0
+    explanation: À Strasbourg.
+  - id: emc2de.les-libertes-et-leurs-limites.q4
+    type: tf
+    origin: redige
+    prompt: L'incitation à la haine est protégée par la liberté d'expression.
+    answer: false
+    explanation: C'est un délit.
+  - id: emc2de.les-libertes-et-leurs-limites.q5
+    type: tf
+    origin: redige
+    prompt: La Déclaration de 1789 a valeur constitutionnelle.
+    answer: true
+    explanation: Par le préambule de 1958.
+exercises:
+  - id: emc2de.les-libertes-et-leurs-limites.ex1
+    title: Les tensions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe chaque situation aux deux principes en jeu.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Caméras dans une rue
+            right: Sécurité et vie privée
+          - left: Propos haineux en ligne
+            right: Expression et dignité
+          - left: Interdiction d'un rassemblement dangereux
+            right: Manifestation et ordre public
+    solution: |
+      Arbitrer, c'est peser des principes.

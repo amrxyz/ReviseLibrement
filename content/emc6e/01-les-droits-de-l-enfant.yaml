@@ -1,0 +1,74 @@
+id: emc6e.les-droits-de-l-enfant
+subject: emc6e
+title: Les droits de l'enfant
+abstract: La Convention internationale des droits de l'enfant et ses grands principes.
+order: 1
+part: Chapitre 1
+objectives:
+  - Citer des droits de l'enfant.
+sections:
+  - id: la-convention
+    title: La Convention
+    kind: notion
+    body: |
+      L'ONU adopte la **Convention internationale des droits de l'enfant** (CIDE) le **20 novembre 1989**. Est un enfant toute personne de moins de **18 ans**. La France l'a ratifiée en 1990.
+  - id: des-droits
+    title: Des droits
+    kind: notion
+    body: |
+      Droit à un nom et une nationalité, à la santé, à l'éducation, à la protection contre les violences et le travail dangereux, droit d'exprimer son avis et d'être écouté, droit aux loisirs.
+  - id: en-cas-de-danger
+    title: En cas de danger
+    kind: methode
+    body: |
+      En France, on peut appeler le **119** (Allô Enfance en danger), gratuit et ouvert 24 h sur 24. On peut aussi parler à un adulte de confiance.
+questions:
+  - id: emc6e.les-droits-de-l-enfant.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année la CIDE est-elle adoptée ?
+    choices:
+      - "1989"
+      - "1948"
+      - "2004"
+    answer: 0
+    explanation: Le 20 novembre 1989.
+  - id: emc6e.les-droits-de-l-enfant.q2
+    type: mcq
+    origin: redige
+    prompt: Quel numéro appeler pour un enfant en danger ?
+    choices:
+      - 112 uniquement
+      - "119"
+      - "3615"
+    answer: 1
+    explanation: Le 119 est dédié à l'enfance en danger.
+  - id: emc6e.les-droits-de-l-enfant.q3
+    type: tf
+    origin: redige
+    prompt: Un enfant a le droit de donner son avis sur ce qui le concerne.
+    answer: true
+    explanation: C'est l'un des principes de la Convention.
+exercises:
+  - id: emc6e.les-droits-de-l-enfant.ex1
+    title: Droit et situation
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Relie chaque situation au droit concerné.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Quel droit ?
+        pairs:
+          - left: Aller à l'école
+            right: Éducation
+          - left: Être vacciné
+            right: Santé
+          - left: Ne pas être frappé
+            right: Protection
+          - left: Dire ce qu'on pense
+            right: Expression
+    solution: |
+      École : éducation. Vaccin : santé. Violences : protection. Avis : expression.

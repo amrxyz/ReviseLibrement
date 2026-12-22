@@ -1,0 +1,18 @@
+id: emctle
+name: Enseignement moral et civique Tle
+short: EMC Tle
+code: EMCT
+level: Tle
+order: 603
+color: "#8a7b5a"
+summary: La démocratie et ses défis.
+topics:
+  - Le débat et l'éthique de la discussion
+  - Partis politiques et société civile
+  - L'opinion publique en démocratie
+  - La démocratie participative
+  - La démocratie à l'ère du numérique
+  - La citoyenneté active
+  - "La délibération : légitimité, consensus et majorité"
+  - Le droit européen
+  - Le droit international

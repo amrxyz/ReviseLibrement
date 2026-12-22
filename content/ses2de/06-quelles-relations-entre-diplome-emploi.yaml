@@ -1,0 +1,103 @@
+id: ses2de.quelles-relations-entre-diplome-emploi
+subject: ses2de
+title: Quelles relations entre diplôme, emploi et salaire
+abstract: Capital humain et inégalités.
+order: 6
+part: Chapitre 6
+objectives:
+  - Analyser le lien entre formation et situation sur le marché du travail.
+sections:
+  - id: des-constats
+    title: Des constats
+    kind: notion
+    body: |
+      En moyenne, plus le diplôme est élevé, plus le **chômage** est faible et le **salaire** élevé.
+  - id: le-capital-humain
+    title: Le capital humain
+    kind: formule
+    body: |
+      Les connaissances et compétences qui rendent plus productif ; s'y former est un **investissement**.
+  - id: le-signal
+    title: Le signal
+    kind: notion
+    body: |
+      Le diplôme informe aussi l'employeur sur les qualités d'un candidat.
+  - id: d-autres-facteurs
+    title: D'autres facteurs
+    kind: notion
+    body: |
+      Origine sociale, genre, réseau, secteur, lieu.
+  - id: en-moyenne
+    title: En moyenne
+    kind: piege
+    body: |
+      Ce n'est pas vrai pour chaque individu.
+  - id: le-taux-de-chomage
+    title: Le taux de chômage
+    kind: formule
+    body: |
+      $$\dfrac{\text{chômeurs}}{\text{population active}} \times 100$$
+questions:
+  - id: ses2de.quelles-relations-entre-diplome-emploi.q1
+    type: numeric
+    origin: redige
+    prompt: "3 millions de chômeurs pour 30 millions d'actifs : taux en % ?"
+    answer: 10
+    unit: "%"
+    explanation: 3 ÷ 30 × 100.
+  - id: ses2de.quelles-relations-entre-diplome-emploi.q2
+    type: mcq
+    origin: redige
+    prompt: Le capital humain désigne…
+    choices:
+      - les machines
+      - l'argent en banque
+      - les compétences qui rendent plus productif
+    answer: 2
+    explanation: Il s'accumule par la formation et l'expérience.
+  - id: ses2de.quelles-relations-entre-diplome-emploi.q3
+    type: tf
+    origin: redige
+    prompt: Le diplôme protège en moyenne contre le chômage.
+    answer: true
+    explanation: C'est une régularité statistique.
+  - id: ses2de.quelles-relations-entre-diplome-emploi.q4
+    type: mcq
+    origin: redige
+    prompt: La population active réunit…
+    choices:
+      - les seuls salariés
+      - les personnes en emploi et les chômeurs
+      - toute la population
+    answer: 1
+    explanation: Ceux qui travaillent ou cherchent un travail.
+  - id: ses2de.quelles-relations-entre-diplome-emploi.q5
+    type: tf
+    origin: redige
+    prompt: À diplôme égal, les salaires des femmes et des hommes sont toujours identiques.
+    answer: false
+    explanation: Des écarts persistent.
+exercises:
+  - id: ses2de.quelles-relations-entre-diplome-emploi.ex1
+    title: Le taux
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Une ville compte 4 500 actifs occupés et 500 chômeurs.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Population active : {{1}}
+          Taux de chômage : {{2}} %
+        blanks:
+          - answers:
+              - "5000"
+              - 5 000
+          - answers:
+              - "10"
+    solution: |
+      $4500 + 500 = 5000$ et $500 / 5000 = 10\,\%$.

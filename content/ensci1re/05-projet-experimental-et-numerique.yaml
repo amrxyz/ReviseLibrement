@@ -1,0 +1,97 @@
+id: ensci1re.projet-experimental-et-numerique
+subject: ensci1re
+title: Projet expérimental et numérique
+abstract: Mener une démarche d'enquête.
+order: 5
+part: Chapitre 5
+objectives:
+  - Organiser mesures, traitement et conclusion.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: notion
+    body: |
+      En groupe, un projet qui relie des **mesures** (capteurs, observations) et un **traitement numérique**.
+  - id: les-etapes
+    title: Les étapes
+    kind: methode
+    body: |
+      Question, hypothèse, protocole, acquisition des données, traitement, interprétation, communication.
+  - id: l-incertitude
+    title: L'incertitude
+    kind: formule
+    body: |
+      Toute mesure a une **incertitude** ; répéter les mesures permet de l'estimer.
+  - id: les-outils
+    title: Les outils
+    kind: notion
+    body: |
+      Tableur ou programme Python, graphiques.
+  - id: correlation
+    title: Corrélation
+    kind: piege
+    body: |
+      Une corrélation observée ne prouve pas une cause.
+questions:
+  - id: ensci1re.projet-experimental-et-numerique.q1
+    type: mcq
+    origin: redige
+    prompt: Que fait-on juste après avoir formulé une question ?
+    choices:
+      - Conclure
+      - Proposer une hypothèse
+      - Publier
+    answer: 1
+    explanation: Puis un protocole.
+  - id: ensci1re.projet-experimental-et-numerique.q2
+    type: mcq
+    origin: redige
+    prompt: Pourquoi répéter une mesure ?
+    choices:
+      - Pour perdre du temps
+      - Pour changer le résultat voulu
+      - Pour estimer sa variabilité
+    answer: 2
+    explanation: Incertitude.
+  - id: ensci1re.projet-experimental-et-numerique.q3
+    type: mcq
+    origin: redige
+    prompt: Un capteur de température sert à…
+    choices:
+      - acquérir des données
+      - conclure à notre place
+      - écrire l'hypothèse
+    answer: 0
+    explanation: Étape d'acquisition.
+  - id: ensci1re.projet-experimental-et-numerique.q4
+    type: tf
+    origin: redige
+    prompt: Un résultat qui contredit l'hypothèse est à cacher.
+    answer: false
+    explanation: Il est informatif.
+  - id: ensci1re.projet-experimental-et-numerique.q5
+    type: numeric
+    origin: redige
+    prompt: "Moyenne des mesures 9,8 ; 10,0 ; 10,2 :"
+    answer: 10
+    explanation: Somme ÷ 3.
+exercises:
+  - id: ensci1re.projet-experimental-et-numerique.ex1
+    title: La démarche
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Poser une question
+          - Formuler une hypothèse
+          - Concevoir le protocole
+          - Recueillir les données
+          - Interpréter et communiquer
+    solution: |
+      La démarche scientifique en cinq temps.

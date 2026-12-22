@@ -1,0 +1,100 @@
+id: histgeo3e.democraties-et-regimes-totalitaires
+subject: histgeo3e
+title: Démocraties et régimes totalitaires
+abstract: L'Europe de l'entre-deux-guerres.
+order: 2
+part: Chapitre 2
+objectives:
+  - Caractériser un régime totalitaire.
+  - Comparer avec la démocratie française.
+sections:
+  - id: l-urss-de-staline
+    title: L'URSS de Staline
+    kind: notion
+    body: |
+      Après la révolution de 1917, **Staline** impose à partir de la fin des années 1920 la **collectivisation** des terres, la planification, le culte du chef et la **terreur** (Goulag, grandes purges de 1936-1938).
+  - id: l-allemagne-nazie
+    title: L'Allemagne nazie
+    kind: notion
+    body: |
+      **Hitler** devient chancelier en **1933**. Parti unique, propagande, **Gestapo**, camps de concentration, idéologie **raciste et antisémite** (lois de Nuremberg, 1935 ; nuit de Cristal, 1938).
+  - id: un-regime-totalitaire
+    title: Un régime totalitaire
+    kind: formule
+    body: |
+      Parti unique, chef tout-puissant, contrôle de la société entière, embrigadement, terreur.
+  - id: la-france
+    title: La France
+    kind: notion
+    body: |
+      En **1936**, le **Front populaire** (Léon Blum) accorde les **congés payés** et la semaine de 40 heures.
+questions:
+  - id: histgeo3e.democraties-et-regimes-totalitaires.q1
+    type: mcq
+    origin: redige
+    prompt: En quelle année Hitler devient-il chancelier ?
+    choices:
+      - "1919"
+      - "1945"
+      - "1933"
+    answer: 2
+    explanation: Janvier 1933.
+  - id: histgeo3e.democraties-et-regimes-totalitaires.q2
+    type: mcq
+    origin: redige
+    prompt: Qu'accorde le Front populaire en 1936 ?
+    choices:
+      - Les congés payés
+      - Le droit de vote des femmes
+      - La retraite à 60 ans
+    answer: 0
+    explanation: Deux semaines de congés.
+  - id: histgeo3e.democraties-et-regimes-totalitaires.q3
+    type: mcq
+    origin: redige
+    prompt: Qui dirige l'URSS dans les années 1930 ?
+    choices:
+      - Lénine
+      - Staline
+      - Gorbatchev
+    answer: 1
+    explanation: Lénine est mort en 1924.
+  - id: histgeo3e.democraties-et-regimes-totalitaires.q4
+    type: tf
+    origin: redige
+    prompt: Un régime totalitaire tolère plusieurs partis d'opposition.
+    answer: false
+    explanation: Parti unique.
+  - id: histgeo3e.democraties-et-regimes-totalitaires.q5
+    type: mcq
+    origin: redige
+    prompt: Que sont les lois de Nuremberg (1935) ?
+    choices:
+      - Des lois antisémites
+      - Des lois sur les congés
+      - Un traité de paix
+    answer: 0
+    explanation: Elles privent les Juifs de leur citoyenneté.
+exercises:
+  - id: histgeo3e.democraties-et-regimes-totalitaires.ex1
+    title: Les régimes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Goulag
+            right: Camps soviétiques
+          - left: Gestapo
+            right: Police politique nazie
+          - left: Front populaire
+            right: Gouvernement français de 1936
+          - left: Propagande
+            right: Diffusion massive des idées du pouvoir
+    solution: |
+      Des mots essentiels pour le brevet.

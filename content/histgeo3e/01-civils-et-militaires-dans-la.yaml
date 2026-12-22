@@ -1,0 +1,70 @@
+id: histgeo3e.civils-et-militaires-dans-la
+subject: histgeo3e
+title: Civils et militaires dans la Première Guerre mondiale
+abstract: La guerre de 1914-1918, une guerre totale.
+order: 1
+part: Chapitre 1
+objectives:
+  - Expliquer pourquoi c'est une guerre totale.
+sections:
+  - id: les-dates
+    title: Les dates
+    kind: notion
+    body: |
+      Août **1914** : début. **1916** : bataille de Verdun et de la Somme. **1917** : entrée en guerre des États-Unis, révolutions russes. **11 novembre 1918** : armistice.
+  - id: la-violence-au-front
+    title: La violence au front
+    kind: notion
+    body: |
+      Guerre de **tranchées**, artillerie, gaz : environ **10 millions** de militaires morts.
+  - id: une-guerre-totale
+    title: Une guerre totale
+    kind: notion
+    body: |
+      Toute la société est mobilisée : économie de guerre, travail des femmes, emprunts, **propagande** et censure. Les civils sont aussi victimes, notamment les **Arméniens**, victimes d'un **génocide** à partir de 1915 dans l'Empire ottoman.
+questions:
+  - id: histgeo3e.civils-et-militaires-dans-la.q1
+    type: mcq
+    origin: redige
+    prompt: Quand l'armistice est-il signé ?
+    choices:
+      - Le 8 mai 1945
+      - Le 11 novembre 1918
+      - Le 14 juillet 1919
+    answer: 1
+    explanation: Il met fin aux combats.
+  - id: histgeo3e.civils-et-militaires-dans-la.q2
+    type: mcq
+    origin: redige
+    prompt: Qui est victime d'un génocide à partir de 1915 ?
+    choices:
+      - Les Belges
+      - Les Italiens
+      - Les Arméniens
+    answer: 2
+    explanation: Dans l'Empire ottoman.
+  - id: histgeo3e.civils-et-militaires-dans-la.q3
+    type: tf
+    origin: redige
+    prompt: La bataille de Verdun a lieu en 1916.
+    answer: true
+    explanation: De février à décembre 1916.
+exercises:
+  - id: histgeo3e.civils-et-militaires-dans-la.ex1
+    title: La frise de 1914-1918
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Range les événements.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Début de la guerre
+          - Bataille de Verdun
+          - Entrée en guerre des États-Unis
+          - Armistice
+    solution: |
+      1914, 1916, 1917, 1918.

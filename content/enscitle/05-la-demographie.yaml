@@ -1,0 +1,98 @@
+id: enscitle.la-demographie
+subject: enscitle
+title: La démographie
+abstract: Modéliser l'évolution d'une population.
+order: 5
+part: Chapitre 5
+objectives:
+  - Comparer modèles linéaire et exponentiel.
+sections:
+  - id: les-taux
+    title: Les taux
+    kind: formule
+    body: |
+      Natalité, mortalité, solde migratoire ; **taux de variation**.
+  - id: modele-lineaire
+    title: Modèle linéaire
+    kind: formule
+    body: |
+      Variation absolue constante : suite **arithmétique**.
+  - id: modele-exponentiel
+    title: Modèle exponentiel
+    kind: formule
+    body: |
+      Taux de variation constant : suite **géométrique**.
+  - id: malthus
+    title: Malthus
+    kind: notion
+    body: |
+      Il opposait une population croissant géométriquement à des subsistances croissant arithmétiquement.
+  - id: les-limites
+    title: Les limites
+    kind: piege
+    body: |
+      Un modèle n'est valable que sur une durée et sous des hypothèses.
+questions:
+  - id: enscitle.la-demographie.q1
+    type: mcq
+    origin: redige
+    prompt: Une population qui gagne 2 % par an suit un modèle…
+    choices:
+      - linéaire
+      - exponentiel
+      - constant
+    answer: 1
+    explanation: Coefficient 1,02.
+  - id: enscitle.la-demographie.q2
+    type: mcq
+    origin: redige
+    prompt: Qui oppose croissance de la population et des subsistances ?
+    choices:
+      - Darwin seulement
+      - Newton
+      - Malthus
+    answer: 2
+    explanation: Essai sur le principe de population, 1798.
+  - id: enscitle.la-demographie.q3
+    type: numeric
+    origin: redige
+    prompt: "Population de 1 000 qui augmente de 50 par an : effectif après 4 ans ?"
+    answer: 1200
+    explanation: 1000 + 4 × 50.
+  - id: enscitle.la-demographie.q4
+    type: tf
+    origin: redige
+    prompt: Un modèle exponentiel reste réaliste indéfiniment.
+    answer: false
+    explanation: Les ressources sont limitées.
+  - id: enscitle.la-demographie.q5
+    type: tf
+    origin: redige
+    prompt: Le solde migratoire compte dans l'évolution d'une population.
+    answer: true
+    explanation: Avec le solde naturel.
+exercises:
+  - id: enscitle.la-demographie.ex1
+    title: Deux modèles
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Une population de 2 000 individus.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Avec +100 par an, après 2 ans : {{1}}
+          Avec +10 % par an, après 2 ans : {{2}}
+        blanks:
+          - answers:
+              - "2200"
+              - 2 200
+          - answers:
+              - "2420"
+              - 2 420
+    solution: |
+      $2000 + 200$ et $2000 \times 1{,}1^2$.

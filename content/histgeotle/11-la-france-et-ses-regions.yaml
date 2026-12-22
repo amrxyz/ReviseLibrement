@@ -1,0 +1,96 @@
+id: histgeotle.la-france-et-ses-regions
+subject: histgeotle
+title: La France et ses régions dans la mondialisation
+abstract: Attractivité, inégalités et outre-mer.
+order: 11
+part: Chapitre 11
+objectives:
+  - Analyser l'insertion des territoires français.
+sections:
+  - id: la-metropole-mondiale
+    title: La métropole mondiale
+    kind: notion
+    body: |
+      **Paris** concentre sièges, flux et fonctions internationales.
+  - id: les-metropoles
+    title: Les métropoles
+    kind: notion
+    body: |
+      Lyon, Toulouse, Nantes, Lille, Marseille… gagnent en attractivité.
+  - id: des-regions
+    title: Des régions
+    kind: notion
+    body: |
+      13 régions métropolitaines depuis 2016 ; certaines subissent la désindustrialisation.
+  - id: l-outre-mer
+    title: L'outre-mer
+    kind: notion
+    body: |
+      Atout maritime et géopolitique, mais éloignement et difficultés sociales.
+  - id: l-ouverture
+    title: L'ouverture
+    kind: notion
+    body: |
+      Exportations (aéronautique, luxe, agroalimentaire), tourisme international très important.
+questions:
+  - id: histgeotle.la-france-et-ses-regions.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle ville est la métropole mondiale française ?
+    choices:
+      - Limoges
+      - Amiens
+      - Paris
+    answer: 2
+    explanation: Fonctions de commandement.
+  - id: histgeotle.la-france-et-ses-regions.q2
+    type: numeric
+    origin: redige
+    prompt: Nombre de régions métropolitaines depuis 2016 ?
+    answer: 13
+    explanation: Après des fusions.
+  - id: histgeotle.la-france-et-ses-regions.q3
+    type: mcq
+    origin: redige
+    prompt: Quel secteur est un point fort des exportations françaises ?
+    choices:
+      - L'extraction du diamant
+      - L'aéronautique
+      - La culture du café
+    answer: 1
+    explanation: Avec le luxe.
+  - id: histgeotle.la-france-et-ses-regions.q4
+    type: tf
+    origin: redige
+    prompt: L'outre-mer contribue à la puissance maritime française.
+    answer: true
+    explanation: Par ses ZEE.
+  - id: histgeotle.la-france-et-ses-regions.q5
+    type: tf
+    origin: redige
+    prompt: Tous les territoires français profitent également de la mondialisation.
+    answer: false
+    explanation: Les écarts sont marqués.
+exercises:
+  - id: histgeotle.la-france-et-ses-regions.ex1
+    title: Les atouts
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Toulouse
+            right: Aéronautique
+          - left: Le Havre
+            right: Grand port de conteneurs
+          - left: Paris-La Défense
+            right: Quartier d'affaires
+          - left: Kourou
+            right: Base spatiale
+    solution: |
+      Des spécialisations territoriales.

@@ -1,0 +1,8 @@
+node_modules
+**/node_modules
+# La base (comptes, progression) ne doit jamais entrer dans une image.
+data
+sources
+.git
+.env
+web/dist

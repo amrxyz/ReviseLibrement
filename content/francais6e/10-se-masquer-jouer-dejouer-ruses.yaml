@@ -1,0 +1,100 @@
+id: francais6e.se-masquer-jouer-dejouer-ruses
+subject: francais6e
+title: "Se masquer, jouer, déjouer : ruses en action"
+abstract: La ruse au théâtre et dans les fables.
+order: 10
+part: Chapitre 10
+objectives:
+  - Lire une scène de théâtre.
+  - Expliquer le fonctionnement d'une ruse.
+sections:
+  - id: le-texte-de-theatre
+    title: Le texte de théâtre
+    kind: notion
+    body: |
+      Il se compose de **répliques** et de **didascalies** (indications de jeu, souvent en italique). Il se divise en **actes** et en **scènes**. Un **aparté** est entendu du public mais pas des autres personnages.
+  - id: la-ruse
+    title: La ruse
+    kind: notion
+    body: |
+      Un personnage trompe un autre par un mensonge ou un déguisement. Le plus faible peut ainsi l'emporter sur le plus fort.
+  - id: des-ruses
+    title: Des rusés
+    kind: exemple
+    body: |
+      **Scapin** (*Les Fourberies de Scapin*, Molière, 1671), **Sganarelle** déguisé en médecin (*Le Médecin malgré lui*), **Renart** dans le *Roman de Renart*, le renard de la fable *Le Corbeau et le Renard* de La Fontaine.
+  - id: le-comique
+    title: Le comique
+    kind: methode
+    body: |
+      Comique de **mots**, de **gestes** (coups de bâton), de **situation** (quiproquo), de **caractère**.
+questions:
+  - id: francais6e.se-masquer-jouer-dejouer-ruses.q1
+    type: mcq
+    origin: redige
+    prompt: Une didascalie est…
+    choices:
+      - une indication de jeu
+      - une réplique
+      - le titre de la pièce
+    answer: 0
+    explanation: Elle n'est pas prononcée.
+  - id: francais6e.se-masquer-jouer-dejouer-ruses.q2
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Les Fourberies de Scapin » ?
+    choices:
+      - La Fontaine
+      - Molière
+      - Perrault
+    answer: 1
+    explanation: Comédie créée en 1671.
+  - id: francais6e.se-masquer-jouer-dejouer-ruses.q3
+    type: mcq
+    origin: redige
+    prompt: Comment le renard obtient-il le fromage du corbeau ?
+    choices:
+      - En le lui volant de force
+      - En l'échangeant
+      - En le flattant pour qu'il chante
+    answer: 2
+    explanation: Le corbeau ouvre le bec et laisse tomber sa proie.
+  - id: francais6e.se-masquer-jouer-dejouer-ruses.q4
+    type: tf
+    origin: redige
+    prompt: Un aparté est entendu par les autres personnages.
+    answer: false
+    explanation: Seul le public l'entend.
+  - id: francais6e.se-masquer-jouer-dejouer-ruses.q5
+    type: mcq
+    origin: redige
+    prompt: Un malentendu où l'on prend une personne ou une chose pour une autre est…
+    choices:
+      - une didascalie
+      - un quiproquo
+      - une morale
+    answer: 1
+    explanation: C'est un ressort comique fréquent.
+exercises:
+  - id: francais6e.se-masquer-jouer-dejouer-ruses.ex1
+    title: Les formes du comique
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe chaque exemple à une forme de comique.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Un valet donne des coups de bâton
+            right: Comique de gestes
+          - left: Un personnage répète sans cesse le même mot
+            right: Comique de mots
+          - left: On prend un bûcheron pour un médecin
+            right: Comique de situation
+          - left: Un vieillard ne pense qu'à son argent
+            right: Comique de caractère
+    solution: |
+      Gestes, mots, situation et caractère.

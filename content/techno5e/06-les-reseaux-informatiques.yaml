@@ -1,0 +1,93 @@
+id: techno5e.les-reseaux-informatiques
+subject: techno5e
+title: Les réseaux informatiques
+abstract: Relier des machines pour échanger.
+order: 6
+part: Chapitre 6
+objectives:
+  - Nommer les éléments d'un réseau.
+sections:
+  - id: le-reseau-local
+    title: Le réseau local
+    kind: notion
+    body: |
+      Des machines reliées par câble ou par wifi, via un **commutateur** (switch) ou une box.
+  - id: l-adresse
+    title: L'adresse
+    kind: notion
+    body: |
+      Chaque machine a une **adresse IP** qui l'identifie sur le réseau.
+  - id: client-et-serveur
+    title: Client et serveur
+    kind: notion
+    body: |
+      Le client demande, le serveur répond.
+  - id: internet
+    title: Internet
+    kind: notion
+    body: |
+      Des réseaux reliés entre eux par des **routeurs** ; les données voyagent découpées en **paquets**.
+questions:
+  - id: techno5e.les-reseaux-informatiques.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qui identifie une machine sur un réseau ?
+    choices:
+      - Sa couleur
+      - Sa taille
+      - L'adresse IP
+    answer: 2
+    explanation: Une suite de nombres.
+  - id: techno5e.les-reseaux-informatiques.q2
+    type: mcq
+    origin: redige
+    prompt: Qui répond aux demandes ?
+    choices:
+      - Le serveur
+      - Le client
+      - Le câble
+    answer: 0
+    explanation: Il rend un service.
+  - id: techno5e.les-reseaux-informatiques.q3
+    type: mcq
+    origin: redige
+    prompt: Les données circulent sur internet sous forme de…
+    choices:
+      - lettres postales
+      - paquets
+      - gouttes
+    answer: 1
+    explanation: Découpées puis réassemblées.
+  - id: techno5e.les-reseaux-informatiques.q4
+    type: tf
+    origin: redige
+    prompt: Le wifi relie des appareils sans câble.
+    answer: true
+    explanation: Par ondes radio.
+  - id: techno5e.les-reseaux-informatiques.q5
+    type: tf
+    origin: redige
+    prompt: Internet est un seul gros ordinateur.
+    answer: false
+    explanation: C'est un réseau de réseaux.
+exercises:
+  - id: techno5e.les-reseaux-informatiques.ex1
+    title: Envoyer une page
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Ton navigateur
+            right: Client
+          - left: La machine qui héberge le site
+            right: Serveur
+          - left: L'appareil qui relie deux réseaux
+            right: Routeur
+    solution: |
+      Trois rôles dans un échange.

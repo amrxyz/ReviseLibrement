@@ -1,0 +1,105 @@
+id: francais2de.la-litterature-d-idees-et
+subject: francais2de
+title: La littérature d'idées et la presse
+abstract: Argumenter et débattre du XIXe siècle à nos jours.
+order: 2
+part: Chapitre 2
+objectives:
+  - Identifier la thèse, les arguments et les exemples.
+  - Distinguer convaincre et persuader.
+sections:
+  - id: la-structure-d-une-argumentation
+    title: La structure d'une argumentation
+    kind: formule
+    body: |
+      **Thème** (de quoi on parle), **thèse** (ce qu'on défend), **arguments**, **exemples**.
+  - id: convaincre-ou-persuader
+    title: Convaincre ou persuader
+    kind: formule
+    body: |
+      **Convaincre** s'adresse à la raison ; **persuader** aux émotions.
+  - id: la-presse
+    title: La presse
+    kind: notion
+    body: |
+      Au XIXe siècle, elle devient un **média de masse** ; des écrivains y interviennent (Hugo, **Zola**, plus tard **Camus** à *Combat*).
+  - id: des-figures-utiles
+    title: Des figures utiles
+    kind: formule
+    body: |
+      Question rhétorique, anaphore, hyperbole, ironie, apostrophe.
+  - id: lire-un-article
+    title: Lire un article
+    kind: methode
+    body: |
+      Qui parle, à qui, dans quel but, avec quels procédés ?
+questions:
+  - id: francais2de.la-litterature-d-idees-et.q1
+    type: mcq
+    origin: redige
+    prompt: La position que l'auteur défend s'appelle…
+    choices:
+      - la thèse
+      - le thème
+      - l'exemple
+    answer: 0
+    explanation: Le thème est seulement le sujet.
+  - id: francais2de.la-litterature-d-idees-et.q2
+    type: mcq
+    origin: redige
+    prompt: Faire appel à la pitié du lecteur relève de…
+    choices:
+      - la démonstration
+      - la persuasion
+      - la description neutre
+    answer: 1
+    explanation: On vise les émotions.
+  - id: francais2de.la-litterature-d-idees-et.q3
+    type: mcq
+    origin: redige
+    prompt: Quel écrivain a dirigé des éditoriaux dans « Combat » ?
+    choices:
+      - Ronsard
+      - Molière
+      - Camus
+    answer: 2
+    explanation: Après la Libération.
+  - id: francais2de.la-litterature-d-idees-et.q4
+    type: tf
+    origin: redige
+    prompt: Une question rhétorique attend une vraie réponse.
+    answer: false
+    explanation: La réponse est suggérée.
+  - id: francais2de.la-litterature-d-idees-et.q5
+    type: mcq
+    origin: redige
+    prompt: Dans « La peine de mort doit disparaître, car des erreurs sont possibles », « des erreurs sont possibles » est…
+    choices:
+      - la thèse
+      - un argument
+      - le thème
+    answer: 1
+    explanation: Il justifie la position.
+exercises:
+  - id: francais2de.la-litterature-d-idees-et.ex1
+    title: Les éléments
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Les écrans et les adolescents
+            right: Thème
+          - left: Les écrans nuisent au sommeil
+            right: Thèse
+          - left: La lumière retarde l'endormissement
+            right: Argument
+          - left: Mon frère s'endort à minuit après avoir joué
+            right: Exemple
+    solution: |
+      Du plus général au plus concret.

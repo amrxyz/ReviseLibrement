@@ -1,0 +1,70 @@
+id: techno3e.les-reseaux-informatiques
+subject: techno3e
+title: Les réseaux informatiques
+abstract: Comment des machines communiquent.
+order: 2
+part: Chapitre 2
+objectives:
+  - Expliquer le rôle d'une adresse IP et d'un routeur.
+sections:
+  - id: l-adresse-ip
+    title: L'adresse IP
+    kind: notion
+    body: |
+      Chaque machine d'un réseau a une **adresse IP**. En IPv4, ce sont quatre nombres de 0 à 255, comme 192.168.1.10.
+  - id: les-equipements
+    title: Les équipements
+    kind: notion
+    body: |
+      Le **commutateur** (switch) relie les machines d'un même réseau local. Le **routeur** relie des réseaux entre eux.
+  - id: client-et-serveur
+    title: Client et serveur
+    kind: notion
+    body: |
+      Le **client** demande, le **serveur** répond (par exemple pour afficher une page web).
+questions:
+  - id: techno3e.les-reseaux-informatiques.q1
+    type: mcq
+    origin: redige
+    prompt: Quel appareil relie votre réseau domestique à internet ?
+    choices:
+      - Le routeur
+      - L'écran
+      - Le clavier
+    answer: 0
+    explanation: La box joue ce rôle.
+  - id: techno3e.les-reseaux-informatiques.q2
+    type: tf
+    origin: redige
+    prompt: Une adresse IPv4 peut contenir le nombre 300.
+    answer: false
+    explanation: Chaque nombre va de 0 à 255.
+  - id: techno3e.les-reseaux-informatiques.q3
+    type: mcq
+    origin: redige
+    prompt: Qui envoie la demande de page web ?
+    choices:
+      - Le serveur
+      - Le câble
+      - Le client
+    answer: 2
+    explanation: Le navigateur est un client.
+exercises:
+  - id: techno3e.les-reseaux-informatiques.ex1
+    title: Afficher une page
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Remets les étapes dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - On saisit une adresse dans le navigateur
+          - Le navigateur envoie une requête au serveur
+          - Le serveur renvoie la page
+          - Le navigateur affiche la page
+    solution: |
+      Saisie, requête, réponse, affichage.

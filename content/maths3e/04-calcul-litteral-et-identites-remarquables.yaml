@@ -1,0 +1,107 @@
+id: maths3e.calcul-litteral-et-identites-remarquables
+subject: maths3e
+title: Calcul littéral et identités remarquables
+abstract: Développer et factoriser.
+order: 4
+part: Chapitre 4
+objectives:
+  - Utiliser la double distributivité.
+  - Connaître l'identité a² − b².
+sections:
+  - id: double-distributivite
+    title: Double distributivité
+    kind: formule
+    body: |
+      $$(a + b)(c + d) = ac + ad + bc + bd$$
+  - id: une-identite-a-connaitre
+    title: Une identité à connaître
+    kind: formule
+    body: |
+      $$(a + b)(a - b) = a^2 - b^2$$
+  - id: deux-autres-utiles
+    title: Deux autres, utiles
+    kind: notion
+    body: |
+      $(a+b)^2 = a^2 + 2ab + b^2$ et $(a-b)^2 = a^2 - 2ab + b^2$.
+  - id: factoriser
+    title: Factoriser
+    kind: methode
+    body: |
+      Chercher un **facteur commun**, puis penser à $a^2 - b^2$.
+  - id: le-double-produit
+    title: Le double produit
+    kind: piege
+    body: |
+      $(x+3)^2$ n'est pas $x^2 + 9$.
+questions:
+  - id: maths3e.calcul-litteral-et-identites-remarquables.q1
+    type: mcq
+    origin: redige
+    prompt: Développe (x + 2)(x + 5).
+    choices:
+      - x² + 10
+      - x² + 7x + 10
+      - x² + 7x + 7
+    answer: 1
+    explanation: Quatre produits.
+  - id: maths3e.calcul-litteral-et-identites-remarquables.q2
+    type: mcq
+    origin: redige
+    prompt: Factorise x² − 49.
+    choices:
+      - (x − 7)²
+      - x(x − 49)
+      - (x − 7)(x + 7)
+    answer: 2
+    explanation: a² − b².
+  - id: maths3e.calcul-litteral-et-identites-remarquables.q3
+    type: mcq
+    origin: redige
+    prompt: Développe (x + 3)².
+    choices:
+      - x² + 6x + 9
+      - x² + 9
+      - x² + 3x + 9
+    answer: 0
+    explanation: Double produit 6x.
+  - id: maths3e.calcul-litteral-et-identites-remarquables.q4
+    type: mcq
+    origin: redige
+    prompt: Factorise 6x² + 9x.
+    choices:
+      - 3(2x + 3)
+      - 3x(2x + 3)
+      - x(6x + 3)
+    answer: 1
+    explanation: 3x est commun.
+  - id: maths3e.calcul-litteral-et-identites-remarquables.q5
+    type: numeric
+    origin: redige
+    prompt: Calcule 101 × 99 avec l'identité.
+    answer: 9999
+    explanation: 100² − 1².
+exercises:
+  - id: maths3e.calcul-litteral-et-identites-remarquables.ex1
+    title: Développer et réduire
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On considère E = (2x + 1)(x − 3).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          E = 2x² − {{1}} x − {{2}}
+          Pour x = 4, E vaut {{3}}.
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "3"
+          - answers:
+              - "9"
+    solution: |
+      $2x^2 - 6x + x - 3 = 2x^2 - 5x - 3$ ; pour $x = 4$ : $32 - 20 - 3 = 9$.

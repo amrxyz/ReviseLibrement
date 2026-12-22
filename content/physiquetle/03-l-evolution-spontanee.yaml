@@ -1,0 +1,99 @@
+id: physiquetle.l-evolution-spontanee
+subject: physiquetle
+title: L'évolution spontanée
+abstract: Quotient de réaction, constante d'équilibre et piles.
+order: 3
+part: Chapitre 3
+objectives:
+  - Prévoir le sens d'évolution.
+sections:
+  - id: equilibre
+    title: Équilibre
+    kind: formule
+    body: |
+      Une transformation non totale atteint un état où les quantités ne varient plus.
+  - id: quotient-et-constante
+    title: Quotient et constante
+    kind: formule
+    body: |
+      On calcule $Q_r$ avec les concentrations (rapportées à 1 mol/L) ; à l'équilibre, $Q_r = K$.
+  - id: le-critere
+    title: Le critère
+    kind: formule
+    body: |
+      $Q_r < K$ : sens **direct** ; $Q_r > K$ : sens **inverse**.
+  - id: la-pile
+    title: La pile
+    kind: formule
+    body: |
+      Une transformation spontanée d'oxydoréduction qui fournit un courant ; les demi-piles sont reliées par un **pont salin**.
+  - id: capacite
+    title: Capacité
+    kind: notion
+    body: |
+      $Q = n(e^-) \times F$, avec $F \approx 96\,500$ C/mol.
+questions:
+  - id: physiquetle.l-evolution-spontanee.q1
+    type: mcq
+    origin: redige
+    prompt: Si Qr < K, le système évolue…
+    choices:
+      - dans le sens inverse
+      - dans le sens direct
+      - plus du tout
+    answer: 1
+    explanation: Il forme des produits.
+  - id: physiquetle.l-evolution-spontanee.q2
+    type: mcq
+    origin: redige
+    prompt: Le pont salin sert à…
+    choices:
+      - fournir des électrons
+      - chauffer
+      - fermer le circuit par des ions
+    answer: 2
+    explanation: Électroneutralité.
+  - id: physiquetle.l-evolution-spontanee.q3
+    type: mcq
+    origin: redige
+    prompt: Dans une pile, l'oxydation a lieu à…
+    choices:
+      - l'anode
+      - la cathode
+      - le pont salin
+    answer: 0
+    explanation: Borne négative.
+  - id: physiquetle.l-evolution-spontanee.q4
+    type: numeric
+    origin: redige
+    prompt: Charge en coulombs pour 2 mol d'électrons (F = 96 500) ?
+    answer: 193000
+    unit: C
+    explanation: 2 × 96 500.
+  - id: physiquetle.l-evolution-spontanee.q5
+    type: tf
+    origin: redige
+    prompt: Une pile usée a atteint son état d'équilibre.
+    answer: true
+    explanation: Plus de courant.
+exercises:
+  - id: physiquetle.l-evolution-spontanee.ex1
+    title: Le sens
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: K = 10 et, à l'instant initial, Qr = 2.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Qr inférieur à K
+            right: Sens direct
+          - left: Qr supérieur à K
+            right: Sens inverse
+          - left: Qr égal à K
+            right: Équilibre
+    solution: |
+      Ici $2 < 10$ : la réaction avance dans le sens direct.

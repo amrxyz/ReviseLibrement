@@ -1,0 +1,100 @@
+id: hlp1re.l-homme-et-l-animal
+subject: hlp1re
+title: L'homme et l'animal
+abstract: Différence de nature ou de degré ?
+order: 6
+part: Chapitre 6
+objectives:
+  - Présenter les thèses sur la frontière entre l'homme et l'animal.
+sections:
+  - id: aristote
+    title: Aristote
+    kind: notion
+    body: |
+      L'homme est un animal doué de **logos** (parole et raison).
+  - id: descartes
+    title: Descartes
+    kind: notion
+    body: |
+      La thèse de l'**animal-machine** : les animaux n'auraient pas de pensée.
+  - id: montaigne-et-la-fontaine
+    title: Montaigne et La Fontaine
+    kind: notion
+    body: |
+      Ils prêtent aux bêtes des facultés et critiquent l'orgueil humain.
+  - id: darwin
+    title: Darwin
+    kind: notion
+    body: |
+      La continuité des espèces : des différences de **degré**.
+  - id: aujourd-hui
+    title: Aujourd'hui
+    kind: notion
+    body: |
+      Éthologie, sensibilité animale (reconnue par le Code civil depuis 2015), débats éthiques.
+questions:
+  - id: hlp1re.l-homme-et-l-animal.q1
+    type: mcq
+    origin: redige
+    prompt: Qui défend la théorie des « animaux-machines » ?
+    choices:
+      - Montaigne
+      - Darwin
+      - Descartes
+    answer: 2
+    explanation: Au XVIIe siècle.
+  - id: hlp1re.l-homme-et-l-animal.q2
+    type: mcq
+    origin: redige
+    prompt: Pour Aristote, ce qui distingue l'homme est surtout…
+    choices:
+      - le logos
+      - la vitesse
+      - le pelage
+    answer: 0
+    explanation: Parole raisonnée.
+  - id: hlp1re.l-homme-et-l-animal.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle science étudie le comportement animal ?
+    choices:
+      - La géologie
+      - L'éthologie
+      - La rhétorique
+    answer: 1
+    explanation: Observations en milieu naturel.
+  - id: hlp1re.l-homme-et-l-animal.q4
+    type: tf
+    origin: redige
+    prompt: La théorie de l'évolution souligne une continuité entre l'homme et les autres animaux.
+    answer: true
+    explanation: Ancêtres communs.
+  - id: hlp1re.l-homme-et-l-animal.q5
+    type: tf
+    origin: redige
+    prompt: Le Code civil considère les animaux comme des êtres sans sensibilité.
+    answer: false
+    explanation: Il les reconnaît comme des êtres vivants doués de sensibilité.
+exercises:
+  - id: hlp1re.l-homme-et-l-animal.ex1
+    title: Les positions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Animal doué de raison et de parole
+            right: Aristote
+          - left: Animal-machine
+            right: Descartes
+          - left: Différence de degré
+            right: Darwin
+          - left: Fables où les bêtes parlent
+            right: La Fontaine
+    solution: |
+      Une question ancienne toujours débattue.

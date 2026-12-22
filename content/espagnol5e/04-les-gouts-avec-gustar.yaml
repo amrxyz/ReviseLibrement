@@ -1,0 +1,111 @@
+id: espagnol5e.les-gouts-avec-gustar
+subject: espagnol5e
+title: Les goûts avec gustar
+abstract: Dire ce qu'on aime.
+order: 4
+part: Chapitre 4
+objectives:
+  - Employer gustar avec le bon pronom.
+sections:
+  - id: la-construction
+    title: La construction
+    kind: formule
+    body: |
+      **me, te, le, nos, os, les + gusta / gustan**.
+  - id: singulier-ou-pluriel
+    title: Singulier ou pluriel
+    kind: formule
+    body: |
+      Le verbe s'accorde avec **ce qui plaît** : *Me gusta el fútbol. Me gustan los gatos.* Avec un infinitif : *Me gusta leer.*
+  - id: insister
+    title: Insister
+    kind: notion
+    body: |
+      *A mí me gusta. A Juan le gusta.*
+  - id: d-accord-ou-pas
+    title: D'accord ou pas
+    kind: notion
+    body: |
+      *A mí también* (moi aussi), *a mí tampoco* (moi non plus).
+questions:
+  - id: espagnol5e.les-gouts-avec-gustar.q1
+    type: mcq
+    origin: redige
+    prompt: Me ___ las películas.
+    choices:
+      - gustan
+      - gusta
+      - gusto
+    answer: 0
+    explanation: Sujet pluriel.
+  - id: espagnol5e.les-gouts-avec-gustar.q2
+    type: mcq
+    origin: redige
+    prompt: A mi hermano ___ gusta el deporte.
+    choices:
+      - me
+      - le
+      - les
+    answer: 1
+    explanation: "À lui : le."
+  - id: espagnol5e.les-gouts-avec-gustar.q3
+    type: mcq
+    origin: redige
+    prompt: Nos ___ bailar.
+    choices:
+      - gustan
+      - gustamos
+      - gusta
+    answer: 2
+    explanation: "Devant un infinitif : singulier."
+  - id: espagnol5e.les-gouts-avec-gustar.q4
+    type: tf
+    origin: redige
+    prompt: Dans « Me gustan los perros », le sujet grammatical est « los perros ».
+    answer: true
+    explanation: Ce sont eux qui plaisent.
+  - id: espagnol5e.les-gouts-avec-gustar.q5
+    type: mcq
+    origin: redige
+    prompt: "« Moi aussi » (j'aime) :"
+    choices:
+      - A mí tampoco.
+      - A mí también.
+      - Yo no.
+    answer: 1
+    explanation: Tampoco sert à la négation.
+exercises:
+  - id: espagnol5e.les-gouts-avec-gustar.ex1
+    title: Mes goûts
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Me {{1}} la música.
+          Me {{2}} los videojuegos.
+          ¿Te {{3}} nadar?
+        blanks:
+          - answers:
+              - gusta
+            options:
+              - gusta
+              - gustan
+          - answers:
+              - gustan
+            options:
+              - gusta
+              - gustan
+          - answers:
+              - gusta
+            options:
+              - gusta
+              - gustan
+    solution: |
+      gusta, gustan, gusta.

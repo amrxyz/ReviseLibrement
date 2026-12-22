@@ -1,0 +1,108 @@
+id: maths2de.les-vecteurs
+subject: maths2de
+title: Les vecteurs
+abstract: Coordonnées, opérations et colinéarité.
+order: 4
+part: Chapitre 4
+objectives:
+  - Calculer avec des vecteurs.
+  - Prouver un alignement ou un parallélisme.
+sections:
+  - id: coordonnees
+    title: Coordonnées
+    kind: formule
+    body: |
+      $\vec{AB}(x_B - x_A \, ; \, y_B - y_A)$.
+  - id: operations
+    title: Opérations
+    kind: formule
+    body: |
+      On additionne coordonnée par coordonnée ; $k\vec{u}(kx ; ky)$. Relation de Chasles : $\vec{AB} + \vec{BC} = \vec{AC}$.
+  - id: milieu-et-distance
+    title: Milieu et distance
+    kind: formule
+    body: |
+      Milieu : $\left(\dfrac{x_A+x_B}{2} ; \dfrac{y_A+y_B}{2}\right)$. Dans un repère orthonormé : $AB = \sqrt{(x_B-x_A)^2 + (y_B-y_A)^2}$.
+  - id: colinearite
+    title: Colinéarité
+    kind: formule
+    body: |
+      $\vec{u}(x;y)$ et $\vec{v}(x';y')$ sont colinéaires si $xy' - yx' = 0$.
+  - id: utiliser
+    title: Utiliser
+    kind: methode
+    body: |
+      Colinéaires avec un point commun : points **alignés** ; sinon droites **parallèles**.
+questions:
+  - id: maths2de.les-vecteurs.q1
+    type: numeric
+    origin: redige
+    prompt: A(1 ; 2), B(4 ; 6). Longueur AB ?
+    answer: 5
+    explanation: √(9 + 16).
+  - id: maths2de.les-vecteurs.q2
+    type: mcq
+    origin: redige
+    prompt: "A(2 ; 3), B(5 ; 1). Coordonnées de AB :"
+    choices:
+      - (3 ; −2)
+      - (−3 ; 2)
+      - (7 ; 4)
+    answer: 0
+    explanation: B moins A.
+  - id: maths2de.les-vecteurs.q3
+    type: mcq
+    origin: redige
+    prompt: "Milieu de A(0 ; 4) et B(6 ; 0) :"
+    choices:
+      - (6 ; 4)
+      - (3 ; 2)
+      - (2 ; 3)
+    answer: 1
+    explanation: Moyennes.
+  - id: maths2de.les-vecteurs.q4
+    type: tf
+    origin: redige
+    prompt: Les vecteurs (2 ; 3) et (4 ; 6) sont colinéaires.
+    answer: true
+    explanation: 2 × 6 − 3 × 4 = 0.
+  - id: maths2de.les-vecteurs.q5
+    type: mcq
+    origin: redige
+    prompt: AB + BC =
+    choices:
+      - AC
+      - CA
+      - BA
+    answer: 0
+    explanation: Relation de Chasles.
+exercises:
+  - id: maths2de.les-vecteurs.ex1
+    title: Alignés ?
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: A(1 ; 1), B(3 ; 5), C(6 ; 11).
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          AB a pour coordonnées ( {{1}} ; {{2}} )
+          AC a pour coordonnées ( {{3}} ; {{4}} )
+          La quantité xy' − yx' vaut {{5}}.
+        blanks:
+          - answers:
+              - "2"
+          - answers:
+              - "4"
+          - answers:
+              - "5"
+          - answers:
+              - "10"
+          - answers:
+              - "0"
+    solution: |
+      $2 \times 10 - 4 \times 5 = 0$ : les vecteurs sont colinéaires, donc A, B et C sont alignés.

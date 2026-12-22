@@ -1,0 +1,101 @@
+id: histgeotle.les-bouleversements-des-annees-1970
+subject: histgeotle
+title: Les bouleversements des années 1970 à 1991
+abstract: Crise économique, révolutions et fin du bloc soviétique.
+order: 5
+part: Chapitre 5
+objectives:
+  - Relier chocs économiques et ruptures politiques.
+sections:
+  - id: les-chocs
+    title: Les chocs
+    kind: notion
+    body: |
+      Chocs pétroliers (**1973**, **1979**) ; chômage et inflation.
+  - id: le-tournant-liberal
+    title: Le tournant libéral
+    kind: notion
+    body: |
+      **Thatcher** au Royaume-Uni, **Reagan** aux États-Unis.
+  - id: des-democratisations
+    title: Des démocratisations
+    kind: notion
+    body: |
+      Portugal (1974), Grèce, Espagne, Amérique latine.
+  - id: le-moyen-orient
+    title: Le Moyen-Orient
+    kind: notion
+    body: |
+      Révolution islamique en **Iran** (1979).
+  - id: la-fin-de-la-guerre
+    title: La fin de la guerre froide
+    kind: notion
+    body: |
+      **Gorbatchev** (perestroïka, glasnost) ; chute du **mur de Berlin** (1989) ; fin de l'URSS (**1991**).
+questions:
+  - id: histgeotle.les-bouleversements-des-annees-1970.q1
+    type: mcq
+    origin: redige
+    prompt: Quel événement ouvre le premier choc pétrolier ?
+    choices:
+      - La chute du mur
+      - La crise de Cuba
+      - La guerre du Kippour et la hausse des prix par l'OPEP
+    answer: 2
+    explanation: "1973."
+  - id: histgeotle.les-bouleversements-des-annees-1970.q2
+    type: mcq
+    origin: redige
+    prompt: Qui lance la perestroïka ?
+    choices:
+      - Gorbatchev
+      - Brejnev
+      - Staline
+    answer: 0
+    explanation: Restructuration.
+  - id: histgeotle.les-bouleversements-des-annees-1970.q3
+    type: mcq
+    origin: redige
+    prompt: Quand le mur de Berlin tombe-t-il ?
+    choices:
+      - En 1961
+      - En 1989
+      - En 1991
+    answer: 1
+    explanation: Le 9 novembre.
+  - id: histgeotle.les-bouleversements-des-annees-1970.q4
+    type: tf
+    origin: redige
+    prompt: La révolution iranienne de 1979 instaure une république islamique.
+    answer: true
+    explanation: Sous Khomeiny.
+  - id: histgeotle.les-bouleversements-des-annees-1970.q5
+    type: mcq
+    origin: redige
+    prompt: Margaret Thatcher est associée…
+    choices:
+      - à des politiques libérales
+      - à la collectivisation
+      - au non-alignement
+    answer: 0
+    explanation: Privatisations.
+exercises:
+  - id: histgeotle.les-bouleversements-des-annees-1970.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Premier choc pétrolier
+          - Révolution iranienne
+          - Arrivée de Gorbatchev au pouvoir
+          - Chute du mur de Berlin
+          - Disparition de l'URSS
+    solution: |
+      1973, 1979, 1985, 1989, 1991.

@@ -1,0 +1,96 @@
+id: sestle.les-politiques-economiques-europeennes
+subject: sestle
+title: Les politiques économiques européennes
+abstract: Monnaie unique, budgets nationaux et marché commun.
+order: 5
+part: Chapitre 5
+objectives:
+  - Analyser la coordination des politiques.
+sections:
+  - id: la-monnaie
+    title: La monnaie
+    kind: notion
+    body: |
+      La **BCE** conduit la politique monétaire de la zone euro, avec un objectif d'inflation de **2 %**.
+  - id: les-budgets
+    title: Les budgets
+    kind: formule
+    body: |
+      Ils restent nationaux, encadrés : déficit de 3 % du PIB et dette de 60 % comme valeurs de référence.
+  - id: le-marche-unique
+    title: Le marché unique
+    kind: formule
+    body: |
+      La politique de **concurrence** contrôle ententes, abus de position dominante, concentrations et aides d'État.
+  - id: les-chocs-asymetriques
+    title: Les chocs asymétriques
+    kind: piege
+    body: |
+      Une même politique monétaire pour des conjonctures différentes.
+  - id: la-coordination
+    title: La coordination
+    kind: notion
+    body: |
+      Plans communs de relance (2020).
+questions:
+  - id: sestle.les-politiques-economiques-europeennes.q1
+    type: numeric
+    origin: redige
+    prompt: Objectif d'inflation de la BCE, en % ?
+    answer: 2
+    explanation: À moyen terme.
+  - id: sestle.les-politiques-economiques-europeennes.q2
+    type: mcq
+    origin: redige
+    prompt: Qui fixe les taux directeurs de la zone euro ?
+    choices:
+      - Chaque gouvernement
+      - La Cour de justice
+      - La Banque centrale européenne
+    answer: 2
+    explanation: Politique monétaire unique.
+  - id: sestle.les-politiques-economiques-europeennes.q3
+    type: mcq
+    origin: redige
+    prompt: Une entente entre entreprises sur les prix est…
+    choices:
+      - interdite par le droit de la concurrence
+      - encouragée
+      - sans règle
+    answer: 0
+    explanation: Elle lèse les consommateurs.
+  - id: sestle.les-politiques-economiques-europeennes.q4
+    type: tf
+    origin: redige
+    prompt: Chaque pays de la zone euro peut dévaluer sa propre monnaie.
+    answer: false
+    explanation: La monnaie est commune.
+  - id: sestle.les-politiques-economiques-europeennes.q5
+    type: tf
+    origin: redige
+    prompt: La politique budgétaire reste principalement nationale.
+    answer: true
+    explanation: Sous des règles communes.
+exercises:
+  - id: sestle.les-politiques-economiques-europeennes.ex1
+    title: Les valeurs de référence
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Un pays a un PIB de 2 000 milliards, un déficit de 80 milliards et une dette de 1 800 milliards.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Déficit : {{1}} % du PIB
+          Dette : {{2}} % du PIB
+        blanks:
+          - answers:
+              - "4"
+          - answers:
+              - "90"
+    solution: |
+      $80/2000$ et $1800/2000$ : les deux dépassent les valeurs de référence.

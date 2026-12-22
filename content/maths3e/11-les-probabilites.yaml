@@ -1,0 +1,99 @@
+id: maths3e.les-probabilites
+subject: maths3e
+title: Les probabilités
+abstract: Expériences à deux épreuves et fréquences.
+order: 11
+part: Chapitre 11
+objectives:
+  - Calculer des probabilités avec un arbre ou un tableau.
+sections:
+  - id: equiprobabilite
+    title: Équiprobabilité
+    kind: formule
+    body: |
+      Favorables sur possibles ; $P(\text{non } A) = 1 - P(A)$.
+  - id: deux-epreuves-independantes
+    title: Deux épreuves indépendantes
+    kind: formule
+    body: |
+      Dans un arbre, on **multiplie** les probabilités le long d'un chemin, puis on **additionne** les chemins favorables.
+  - id: simulation
+    title: Simulation
+    kind: notion
+    body: |
+      Sur un grand nombre d'essais, la fréquence observée se rapproche de la probabilité.
+  - id: independance
+    title: Indépendance
+    kind: piege
+    body: |
+      Une pièce n'a pas de mémoire.
+questions:
+  - id: maths3e.les-probabilites.q1
+    type: numeric
+    origin: redige
+    prompt: "Deux lancers de pièce : probabilité de deux faces, en % ?"
+    answer: 25
+    unit: "%"
+    explanation: 1/2 × 1/2.
+  - id: maths3e.les-probabilites.q2
+    type: mcq
+    origin: redige
+    prompt: Après 5 piles d'affilée, la probabilité de face au lancer suivant est…
+    choices:
+      - plus grande que 1/2
+      - "0"
+      - 1/2
+    answer: 2
+    explanation: Les lancers sont indépendants.
+  - id: maths3e.les-probabilites.q3
+    type: mcq
+    origin: redige
+    prompt: "Urne : 3 rouges, 2 bleues. Deux tirages avec remise : probabilité de deux rouges ?"
+    choices:
+      - 9/25
+      - 6/25
+      - 3/5
+    answer: 0
+    explanation: 3/5 × 3/5.
+  - id: maths3e.les-probabilites.q4
+    type: tf
+    origin: redige
+    prompt: Une probabilité peut valoir 1,2.
+    answer: false
+    explanation: Elle est entre 0 et 1.
+  - id: maths3e.les-probabilites.q5
+    type: mcq
+    origin: redige
+    prompt: "Probabilité d'obtenir un nombre premier avec un dé à 6 faces :"
+    choices:
+      - 1/3
+      - 2/3
+      - 1/2
+    answer: 2
+    explanation: 2, 3 et 5.
+exercises:
+  - id: maths3e.les-probabilites.ex1
+    title: Deux tirages
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: Une urne contient 1 boule rouge et 3 noires. On tire deux fois avec remise.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète en seizièmes.
+        language: phrase
+        code: |
+          Deux rouges : {{1}} sur 16
+          Une rouge et une noire, dans n'importe quel ordre : {{2}} sur 16
+          Deux noires : {{3}} sur 16
+        blanks:
+          - answers:
+              - "1"
+          - answers:
+              - "6"
+          - answers:
+              - "9"
+    solution: |
+      $\dfrac14\times\dfrac14$, $2\times\dfrac14\times\dfrac34$, $\dfrac34\times\dfrac34$.

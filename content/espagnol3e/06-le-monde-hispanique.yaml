@@ -1,0 +1,99 @@
+id: espagnol3e.le-monde-hispanique
+subject: espagnol3e
+title: Le monde hispanique
+abstract: Pays, cultures et grandes figures.
+order: 6
+part: Chapitre 6
+objectives:
+  - Situer des références culturelles.
+sections:
+  - id: des-pays
+    title: Des pays
+    kind: notion
+    body: |
+      Une vingtaine de pays ont l'espagnol pour langue officielle, surtout en Amérique.
+  - id: des-artistes
+    title: Des artistes
+    kind: exemple
+    body: |
+      **Pablo Picasso**, *Guernica* (1937) ; **Frida Kahlo**, peintre mexicaine ; **Miguel de Cervantes**, *Don Quijote* ; **Gabriel García Márquez**, *Cien años de soledad*.
+  - id: des-fetes
+    title: Des fêtes
+    kind: notion
+    body: |
+      Le **Día de Muertos** au Mexique, les **Fallas** à Valence.
+  - id: l-histoire
+    title: L'histoire
+    kind: notion
+    body: |
+      Guerre civile (1936-1939), dictature de **Franco**, puis retour à la démocratie (Constitution de 1978).
+questions:
+  - id: espagnol3e.le-monde-hispanique.q1
+    type: mcq
+    origin: redige
+    prompt: ¿Quién pintó « Guernica »?
+    choices:
+      - Picasso
+      - Dalí
+      - Goya
+    answer: 0
+    explanation: En 1937.
+  - id: espagnol3e.le-monde-hispanique.q2
+    type: mcq
+    origin: redige
+    prompt: ¿Quién escribió « Don Quijote »?
+    choices:
+      - Lorca
+      - Cervantes
+      - Neruda
+    answer: 1
+    explanation: Au début du XVIIe siècle.
+  - id: espagnol3e.le-monde-hispanique.q3
+    type: mcq
+    origin: redige
+    prompt: ¿Dónde se celebra especialmente el Día de Muertos?
+    choices:
+      - En España solamente
+      - En Brasil
+      - En México
+    answer: 2
+    explanation: Début novembre.
+  - id: espagnol3e.le-monde-hispanique.q4
+    type: tf
+    origin: redige
+    prompt: Franco gobernó España como dictador.
+    answer: true
+    explanation: Jusqu'à sa mort en 1975.
+  - id: espagnol3e.le-monde-hispanique.q5
+    type: mcq
+    origin: redige
+    prompt: Frida Kahlo era…
+    choices:
+      - argentina
+      - mexicana
+      - chilena
+    answer: 1
+    explanation: Peintre du XXe siècle.
+exercises:
+  - id: espagnol3e.le-monde-hispanique.ex1
+    title: Œuvres et auteurs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Picasso
+            right: Guernica
+          - left: Cervantes
+            right: Don Quijote
+          - left: García Márquez
+            right: Cien años de soledad
+          - left: Frida Kahlo
+            right: Autorretratos
+    solution: |
+      Quatre références à connaître.

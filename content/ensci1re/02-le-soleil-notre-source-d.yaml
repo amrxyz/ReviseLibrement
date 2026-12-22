@@ -1,0 +1,97 @@
+id: ensci1re.le-soleil-notre-source-d
+subject: ensci1re
+title: Le Soleil, notre source d'énergie
+abstract: Rayonnement, climat et photosynthèse.
+order: 2
+part: Chapitre 2
+objectives:
+  - Relier énergie solaire, température et vie.
+sections:
+  - id: l-origine-de-l-energie
+    title: L'origine de l'énergie
+    kind: formule
+    body: |
+      Au cœur du Soleil, la **fusion** d'hydrogène en hélium ; sa masse diminue : $E = mc^2$.
+  - id: le-rayonnement
+    title: Le rayonnement
+    kind: formule
+    body: |
+      La longueur d'onde du maximum d'émission dépend de la température de surface (**loi de Wien**).
+  - id: la-terre
+    title: La Terre
+    kind: formule
+    body: |
+      La puissance reçue par unité de surface dépend de l'angle d'incidence : d'où les saisons et les zones climatiques.
+  - id: bilan
+    title: Bilan
+    kind: formule
+    body: |
+      Une partie du rayonnement est réfléchie (**albédo**) ; l'**effet de serre** réchauffe la surface.
+  - id: la-photosynthese
+    title: La photosynthèse
+    kind: notion
+    body: |
+      Elle convertit une petite part de l'énergie solaire en matière organique.
+questions:
+  - id: ensci1re.le-soleil-notre-source-d.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle réaction fournit l'énergie du Soleil ?
+    choices:
+      - La combustion
+      - La fission de l'uranium
+      - La fusion nucléaire
+    answer: 2
+    explanation: De l'hydrogène en hélium.
+  - id: ensci1re.le-soleil-notre-source-d.q2
+    type: mcq
+    origin: redige
+    prompt: Plus un corps est chaud, plus son maximum d'émission est situé…
+    choices:
+      - à courte longueur d'onde
+      - à grande longueur d'onde
+      - toujours au même endroit
+    answer: 0
+    explanation: Loi de Wien.
+  - id: ensci1re.le-soleil-notre-source-d.q3
+    type: mcq
+    origin: redige
+    prompt: L'albédo est…
+    choices:
+      - la température du noyau
+      - la part du rayonnement réfléchie
+      - la masse du Soleil
+    answer: 1
+    explanation: La neige a un fort albédo.
+  - id: ensci1re.le-soleil-notre-source-d.q4
+    type: tf
+    origin: redige
+    prompt: Les saisons viennent surtout de l'inclinaison de l'axe de la Terre.
+    answer: true
+    explanation: Elle modifie l'angle d'incidence.
+  - id: ensci1re.le-soleil-notre-source-d.q5
+    type: tf
+    origin: redige
+    prompt: L'effet de serre naturel rend la Terre invivable.
+    answer: false
+    explanation: Il maintient une température favorable.
+exercises:
+  - id: ensci1re.le-soleil-notre-source-d.ex1
+    title: La chaîne
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre le trajet de l'énergie.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Fusion au cœur du Soleil
+          - Rayonnement à travers l'espace
+          - Absorption par les feuilles
+          - Production de matière organique
+          - Consommation par un animal
+    solution: |
+      Du noyau solaire aux êtres vivants.

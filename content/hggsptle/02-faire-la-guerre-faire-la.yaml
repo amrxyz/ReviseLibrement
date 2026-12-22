@@ -1,0 +1,70 @@
+id: hggsptle.faire-la-guerre-faire-la
+subject: hggsptle
+title: Faire la guerre, faire la paix
+abstract: Formes de conflits et modes de résolution.
+order: 2
+part: Chapitre 2
+objectives:
+  - Utiliser les notions de Clausewitz.
+sections:
+  - id: clausewitz
+    title: Clausewitz
+    kind: notion
+    body: |
+      La guerre est la « continuation de la politique par d'autres moyens ».
+  - id: des-formes-variees
+    title: Des formes variées
+    kind: notion
+    body: |
+      Guerres **interétatiques**, **civiles**, **asymétriques**, terrorisme transnational.
+  - id: faire-la-paix
+    title: Faire la paix
+    kind: notion
+    body: |
+      Traités de **Westphalie** (1648), sécurité collective avec la **SDN** puis l'**ONU** (1945), opérations de maintien de la paix, justice internationale.
+questions:
+  - id: hggsptle.faire-la-guerre-faire-la.q1
+    type: mcq
+    origin: redige
+    prompt: Quand les traités de Westphalie sont-ils signés ?
+    choices:
+      - "1815"
+      - "1919"
+      - "1648"
+    answer: 2
+    explanation: Ils closent la guerre de Trente Ans.
+  - id: hggsptle.faire-la-guerre-faire-la.q2
+    type: mcq
+    origin: redige
+    prompt: Une guerre entre un État et un groupe armé beaucoup plus faible est dite…
+    choices:
+      - asymétrique
+      - interétatique
+      - froide
+    answer: 0
+    explanation: Les moyens sont très inégaux.
+  - id: hggsptle.faire-la-guerre-faire-la.q3
+    type: tf
+    origin: redige
+    prompt: L'ONU est créée en 1945.
+    answer: true
+    explanation: Pour maintenir la paix.
+exercises:
+  - id: hggsptle.faire-la-guerre-faire-la.ex1
+    title: La chronologie de la paix
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 4
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Traités de Westphalie
+          - Congrès de Vienne
+          - Création de la Société des Nations
+          - Création de l'ONU
+    solution: |
+      1648, 1815, 1919-1920, 1945.

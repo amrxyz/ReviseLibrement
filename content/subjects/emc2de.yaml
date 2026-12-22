@@ -1,0 +1,14 @@
+id: emc2de
+name: Enseignement moral et civique 2de
+short: EMC 2de
+code: EMC2
+level: 2de
+order: 403
+color: "#8a7b5a"
+summary: Droits, libertés et société.
+topics:
+  - Les libertés et leurs limites
+  - L'État de droit
+  - La lutte contre les discriminations
+  - Le numérique et les libertés
+  - La transition écologique

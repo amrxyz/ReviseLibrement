@@ -1,0 +1,97 @@
+id: maths4e.les-puissances
+subject: maths4e
+title: Les puissances
+abstract: Puissances d'un nombre et notation scientifique.
+order: 4
+part: Chapitre 4
+objectives:
+  - Calculer avec des puissances.
+  - Écrire en notation scientifique.
+sections:
+  - id: definitions
+    title: Définitions
+    kind: formule
+    body: |
+      $$a^n = \underbrace{a \times a \times \dots \times a}_{n \text{ facteurs}} \qquad a^{-n} = \dfrac{1}{a^n} \; (a \neq 0)$$
+      et $a^0 = 1$ pour $a \neq 0$.
+  - id: puissances-de-10
+    title: Puissances de 10
+    kind: formule
+    body: |
+      $10^3 = 1000$ ; $10^{-2} = 0{,}01$ ; $10^m \times 10^n = 10^{m+n}$.
+  - id: notation-scientifique
+    title: Notation scientifique
+    kind: formule
+    body: |
+      $a \times 10^n$ avec $1 \leq a < 10$. Exemple : $45\,000 = 4{,}5 \times 10^4$.
+  - id: le-signe
+    title: Le signe
+    kind: piege
+    body: |
+      $(-3)^2 = 9$ mais $-3^2 = -9$.
+questions:
+  - id: maths4e.les-puissances.q1
+    type: numeric
+    origin: redige
+    prompt: 2⁵ =
+    answer: 32
+    explanation: 2 × 2 × 2 × 2 × 2.
+  - id: maths4e.les-puissances.q2
+    type: mcq
+    origin: redige
+    prompt: 10⁻³ =
+    choices:
+      - −1000
+      - 0,003
+      - 0,001
+    answer: 2
+    explanation: Un millième.
+  - id: maths4e.les-puissances.q3
+    type: mcq
+    origin: redige
+    prompt: "Notation scientifique de 0,0072 :"
+    choices:
+      - 7,2 × 10⁻³
+      - 72 × 10⁻⁴
+      - 0,72 × 10⁻²
+    answer: 0
+    explanation: Le premier facteur doit être entre 1 et 10.
+  - id: maths4e.les-puissances.q4
+    type: mcq
+    origin: redige
+    prompt: 10⁴ × 10² =
+    choices:
+      - 10⁸
+      - 10⁶
+      - 10²
+    answer: 1
+    explanation: On ajoute les exposants.
+  - id: maths4e.les-puissances.q5
+    type: tf
+    origin: redige
+    prompt: (−3)² = −9.
+    answer: false
+    explanation: C'est 9.
+exercises:
+  - id: maths4e.les-puissances.ex1
+    title: La lumière
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: La lumière parcourt environ 300 000 km par seconde.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          300 000 = 3 × 10 puissance {{1}}
+          En 100 s, elle parcourt 3 × 10 puissance {{2}} km.
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "7"
+    solution: |
+      $300\,000 = 3 \times 10^5$ et $3 \times 10^5 \times 10^2 = 3 \times 10^7$ km.

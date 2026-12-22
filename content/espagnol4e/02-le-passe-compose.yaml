@@ -1,0 +1,77 @@
+id: espagnol4e.le-passe-compose
+subject: espagnol4e
+title: Le passé composé
+abstract: "Le pretérito perfecto : haber + participe passé."
+order: 2
+part: Chapitre 2
+objectives:
+  - Former le passé composé.
+sections:
+  - id: haber-au-present
+    title: Haber au présent
+    kind: formule
+    body: |
+      he, has, ha, hemos, habéis, han.
+  - id: le-participe-passe
+    title: Le participe passé
+    kind: formule
+    body: |
+      -ar → **-ado** (hablado) ; -er et -ir → **-ido** (comido, vivido). Irréguliers : hecho (hacer), dicho (decir), visto (ver), escrito (escribir), puesto (poner).
+  - id: pas-d-accord
+    title: Pas d'accord
+    kind: piege
+    body: |
+      Avec **haber**, le participe est **invariable** : *Ellas han comido.*
+questions:
+  - id: espagnol4e.le-passe-compose.q1
+    type: mcq
+    origin: redige
+    prompt: Nosotros ___ terminado.
+    choices:
+      - han
+      - habéis
+      - hemos
+    answer: 2
+    explanation: "Nosotros : hemos."
+  - id: espagnol4e.le-passe-compose.q2
+    type: mcq
+    origin: redige
+    prompt: "Participe passé de « hacer » :"
+    choices:
+      - hecho
+      - hacido
+      - hazado
+    answer: 0
+    explanation: Irrégulier.
+  - id: espagnol4e.le-passe-compose.q3
+    type: tf
+    origin: redige
+    prompt: On écrit « Ella ha llegada ».
+    answer: false
+    explanation: "Participe invariable : ha llegado."
+exercises:
+  - id: espagnol4e.le-passe-compose.ex1
+    title: Complète au passé composé
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Complète les phrases.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Hoy yo {{1}} comido paella.
+          Tú has {{2}} (ver) la película.
+          Ellos han {{3}} (vivir) en Madrid.
+        blanks:
+          - answers:
+              - he
+          - answers:
+              - visto
+          - answers:
+              - vivido
+    solution: |
+      he, visto, vivido.

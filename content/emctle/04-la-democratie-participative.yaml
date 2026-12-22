@@ -1,0 +1,105 @@
+id: emctle.la-democratie-participative
+subject: emctle
+title: La démocratie participative
+abstract: Associer les citoyens à la décision.
+order: 4
+part: Chapitre 4
+objectives:
+  - Comparer des dispositifs participatifs.
+sections:
+  - id: le-principe
+    title: Le principe
+    kind: notion
+    body: |
+      Des citoyens contribuent entre deux élections, sans remplacer les élus.
+  - id: des-dispositifs
+    title: Des dispositifs
+    kind: notion
+    body: |
+      Conseils de quartier, **budgets participatifs**, débats publics, **conventions citoyennes** tirées au sort.
+  - id: des-exemples
+    title: Des exemples
+    kind: notion
+    body: |
+      Convention citoyenne pour le **climat** (2019-2020) et sur la **fin de vie** (2022-2023).
+  - id: le-cese
+    title: Le CESE
+    kind: notion
+    body: |
+      Le Conseil économique, social et environnemental représente la société civile et conseille.
+  - id: au-lycee
+    title: Au lycée
+    kind: notion
+    body: |
+      Conseil de la vie lycéenne.
+  - id: les-limites
+    title: Les limites
+    kind: piege
+    body: |
+      Qui participe vraiment ? Que devient la proposition ?
+questions:
+  - id: emctle.la-democratie-participative.q1
+    type: mcq
+    origin: redige
+    prompt: Dans un budget participatif, les habitants…
+    choices:
+      - choisissent des projets financés par une part du budget
+      - votent les impôts nationaux
+      - élisent le président
+    answer: 0
+    explanation: Au niveau local.
+  - id: emctle.la-democratie-participative.q2
+    type: mcq
+    origin: redige
+    prompt: Comment sont choisis les membres d'une convention citoyenne ?
+    choices:
+      - Par le plus gros donateur
+      - Par tirage au sort avec des critères de représentativité
+      - Par concours
+    answer: 1
+    explanation: Pour diversifier les profils.
+  - id: emctle.la-democratie-participative.q3
+    type: mcq
+    origin: redige
+    prompt: Quel est le rôle principal du CESE ?
+    choices:
+      - Voter la loi
+      - Juger les crimes
+      - Conseiller les pouvoirs publics
+    answer: 2
+    explanation: Rôle consultatif.
+  - id: emctle.la-democratie-participative.q4
+    type: tf
+    origin: redige
+    prompt: La démocratie participative supprime le Parlement.
+    answer: false
+    explanation: Elle le complète.
+  - id: emctle.la-democratie-participative.q5
+    type: tf
+    origin: redige
+    prompt: Une convention citoyenne a travaillé sur la fin de vie.
+    answer: true
+    explanation: En 2022-2023.
+exercises:
+  - id: emctle.la-democratie-participative.ex1
+    title: Les dispositifs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Élus des élèves au lycée
+            right: Conseil de la vie lycéenne
+          - left: Choix de projets pour la ville
+            right: Budget participatif
+          - left: Citoyens tirés au sort
+            right: Convention citoyenne
+          - left: Assemblée consultative de la société civile
+            right: CESE
+    solution: |
+      Plusieurs façons de participer.

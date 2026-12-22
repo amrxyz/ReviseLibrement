@@ -1,0 +1,100 @@
+id: histgeo2de.societes-et-environnements-des-equilibres
+subject: histgeo2de
+title: "Sociétés et environnements : des équilibres fragiles"
+abstract: Risques, ressources et changement climatique.
+order: 7
+part: Chapitre 7
+objectives:
+  - Analyser la vulnérabilité d'une société.
+sections:
+  - id: les-notions
+    title: Les notions
+    kind: formule
+    body: |
+      **Aléa**, **enjeux**, **vulnérabilité**, **risque**, **résilience**.
+  - id: des-pressions
+    title: Des pressions
+    kind: notion
+    body: |
+      Climat, érosion de la biodiversité, déforestation, pression sur l'eau.
+  - id: des-inegalites
+    title: Des inégalités
+    kind: notion
+    body: |
+      Les pays et les populations pauvres sont plus vulnérables.
+  - id: des-reponses
+    title: Des réponses
+    kind: notion
+    body: |
+      Atténuation, adaptation, aires protégées, transition énergétique.
+  - id: la-france
+    title: La France
+    kind: exemple
+    body: |
+      Métropole et outre-mer : des risques variés et des plans de prévention.
+questions:
+  - id: histgeo2de.societes-et-environnements-des-equilibres.q1
+    type: mcq
+    origin: redige
+    prompt: La capacité à se relever après une catastrophe est…
+    choices:
+      - l'aléa
+      - la résilience
+      - l'érosion
+    answer: 1
+    explanation: Reconstruction et adaptation.
+  - id: histgeo2de.societes-et-environnements-des-equilibres.q2
+    type: mcq
+    origin: redige
+    prompt: À aléa égal, qui est le plus vulnérable ?
+    choices:
+      - Une société bien préparée
+      - Personne
+      - Une société aux moyens limités
+    answer: 2
+    explanation: La vulnérabilité dépend des moyens.
+  - id: histgeo2de.societes-et-environnements-des-equilibres.q3
+    type: tf
+    origin: redige
+    prompt: La transition énergétique vise à réduire la place des énergies fossiles.
+    answer: true
+    explanation: Pour limiter les émissions.
+  - id: histgeo2de.societes-et-environnements-des-equilibres.q4
+    type: mcq
+    origin: redige
+    prompt: Une aire protégée sert à…
+    choices:
+      - bâtir des usines
+      - préserver des milieux et des espèces
+      - augmenter la pêche sans limite
+    answer: 1
+    explanation: Conservation.
+  - id: histgeo2de.societes-et-environnements-des-equilibres.q5
+    type: tf
+    origin: redige
+    prompt: Le changement climatique touche tous les territoires de la même façon.
+    answer: false
+    explanation: Les effets et les moyens diffèrent.
+exercises:
+  - id: histgeo2de.societes-et-environnements-des-equilibres.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Aléa
+            right: Phénomène pouvant se produire
+          - left: Enjeux
+            right: Ce qui peut être touché
+          - left: Vulnérabilité
+            right: Fragilité face à l'aléa
+          - left: Résilience
+            right: Capacité à se relever
+    solution: |
+      Le vocabulaire du risque.

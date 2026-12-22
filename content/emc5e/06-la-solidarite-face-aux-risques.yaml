@@ -1,0 +1,95 @@
+id: emc5e.la-solidarite-face-aux-risques
+subject: emc5e
+title: La solidarité face aux risques
+abstract: La protection civile et les gestes qui sauvent.
+order: 6
+part: Chapitre 6
+objectives:
+  - Connaître les numéros d'urgence.
+  - Expliquer comment la société se protège.
+sections:
+  - id: des-risques
+    title: Des risques
+    kind: notion
+    body: |
+      Naturels (inondations, incendies, séismes), industriels, sanitaires.
+  - id: les-numeros-d-urgence
+    title: Les numéros d'urgence
+    kind: formule
+    body: |
+      **112** (urgence, dans toute l'Europe), **15** (SAMU), **17** (police, gendarmerie), **18** (pompiers), **114** (par SMS, pour les personnes sourdes ou malentendantes).
+  - id: les-gestes
+    title: Les gestes
+    kind: methode
+    body: |
+      **Protéger**, **alerter**, **secourir**.
+  - id: s-organiser
+    title: S'organiser
+    kind: notion
+    body: |
+      Signal d'alerte par sirène, exercices à l'école, plans de secours des communes, volontaires de la protection civile.
+questions:
+  - id: emc5e.la-solidarite-face-aux-risques.q1
+    type: mcq
+    origin: redige
+    prompt: Quel numéro européen permet d'appeler les secours ?
+    choices:
+      - "3018"
+      - "112"
+      - "119"
+    answer: 1
+    explanation: Valable dans toute l'Union européenne.
+  - id: emc5e.la-solidarite-face-aux-risques.q2
+    type: mcq
+    origin: redige
+    prompt: Quel numéro appelle les pompiers en France ?
+    choices:
+      - "17"
+      - "12"
+      - "18"
+    answer: 2
+    explanation: Le 112 fonctionne aussi.
+  - id: emc5e.la-solidarite-face-aux-risques.q3
+    type: mcq
+    origin: redige
+    prompt: Devant un accident, la première chose est de…
+    choices:
+      - protéger la zone sans se mettre en danger
+      - déplacer le blessé à tout prix
+      - filmer
+    answer: 0
+    explanation: Protéger, puis alerter.
+  - id: emc5e.la-solidarite-face-aux-risques.q4
+    type: tf
+    origin: redige
+    prompt: Les exercices d'évacuation au collège préparent à réagir.
+    answer: true
+    explanation: On apprend les bons réflexes.
+  - id: emc5e.la-solidarite-face-aux-risques.q5
+    type: mcq
+    origin: redige
+    prompt: Le 114 s'utilise…
+    choices:
+      - pour la météo
+      - pour le train
+      - par SMS notamment, si l'on ne peut pas entendre ou parler
+    answer: 2
+    explanation: Numéro d'urgence accessible.
+exercises:
+  - id: emc5e.la-solidarite-face-aux-risques.ex1
+    title: Les bons réflexes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Protéger la zone
+          - Alerter les secours
+          - Secourir en attendant leur arrivée
+    solution: |
+      Protéger, alerter, secourir.

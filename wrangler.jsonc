@@ -1,0 +1,39 @@
+{
+  // Mise en ligne sur Cloudflare : npm run cf:deploy (voir README, « Cloudflare »).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "reviselibre-api",
+  // Pas d'adresse publique : le site est sur Pages (exemple.pages.dev), qui relaie /api vers ce Worker.
+  "workers_dev": false,
+  "preview_urls": false,
+  "main": "server/src/worker.ts",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Front compilé (npm run build) : servi directement par Cloudflare ; seul /api passe par le Worker.
+  "assets": {
+    "directory": "./web/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/_pdf/*", "/mcp", "/oauth/*", "/.well-known/*"]
+  },
+
+  // La base : un Durable Object avec stockage SQLite (gratuit, sauvegardé, restaurable à une date).
+  "durable_objects": { "bindings": [{ "name": "APP", "class_name": "ReviseDB" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ReviseDB"] }],
+
+  // Configuration non secrète. Le code d'invitation est un secret : npx wrangler secret put INVITE_CODE
+  "vars": {
+    "SIGNUP": "closed",
+    "SECURE_COOKIES": "true",
+    "TRUST_PROXY": "true",
+    "SESSION_DAYS": "30",
+    // Adresse que les IA reçoivent dans les métadonnées OAuth (serveur MCP en ligne : /mcp).
+    "PUBLIC_URL": "https://exemple.pages.dev"
+  },
+
+  // `node:sqlite` n'existe pas ici : le moteur SQL est branché au démarrage (voir worker.ts).
+  "alias": { "node:sqlite": "./cloudflare/sqlite-stub.ts" },
+  // Notifications : un tic toutes les 15 minutes (rappels de révision, classement, DS proches).
+  "triggers": { "crons": ["*/15 * * * *"] },
+  "observability": { "enabled": true }
+}

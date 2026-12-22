@@ -1,0 +1,17 @@
+id: histgeo1re
+name: Histoire-géographie 1re
+short: Histoire-géo 1re
+code: HG1
+level: 1re
+order: 502
+color: "#c0605a"
+summary: Nations, empires et nationalités de 1789 à 1918.
+topics:
+  - La Révolution française et l'Empire
+  - L'Europe entre restauration et révolution
+  - La Troisième République avant 1914
+  - La Première Guerre mondiale
+  - La métropolisation
+  - Les espaces productifs dans la mondialisation
+  - Les espaces ruraux
+  - "La Chine : des recompositions spatiales"

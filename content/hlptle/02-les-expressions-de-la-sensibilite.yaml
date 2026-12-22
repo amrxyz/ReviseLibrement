@@ -1,0 +1,98 @@
+id: hlptle.les-expressions-de-la-sensibilite
+subject: hlptle
+title: Les expressions de la sensibilité
+abstract: Dire ce que l'on sent.
+order: 2
+part: Chapitre 2
+objectives:
+  - Analyser comment la littérature et la philosophie expriment la sensibilité.
+sections:
+  - id: une-valeur-nouvelle
+    title: Une valeur nouvelle
+    kind: notion
+    body: |
+      Au XVIIIe siècle, la sensibilité devient une qualité morale ; **Rousseau**, *Les Confessions*.
+  - id: le-romantisme
+    title: Le romantisme
+    kind: notion
+    body: |
+      Le moi, la nature, la mélancolie : **Lamartine**, Musset, Goethe (*Werther*).
+  - id: des-formes
+    title: Des formes
+    kind: formule
+    body: |
+      Lyrisme, élégie, roman par lettres, journal intime.
+  - id: penser-le-sensible
+    title: Penser le sensible
+    kind: notion
+    body: |
+      **Hume** fonde la morale sur le sentiment ; la phénoménologie décrit le vécu.
+  - id: sincerite
+    title: Sincérité
+    kind: piege
+    body: |
+      Exprimer n'est pas seulement éprouver : c'est mettre en forme.
+questions:
+  - id: hlptle.les-expressions-de-la-sensibilite.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a écrit « Les Confessions » au XVIIIe siècle ?
+    choices:
+      - Rousseau
+      - Voltaire
+      - Racine
+    answer: 0
+    explanation: Projet de se peindre entièrement.
+  - id: hlptle.les-expressions-de-la-sensibilite.q2
+    type: mcq
+    origin: redige
+    prompt: Le lyrisme désigne surtout…
+    choices:
+      - la démonstration logique
+      - l'expression des sentiments personnels
+      - le compte rendu juridique
+    answer: 1
+    explanation: De la lyre.
+  - id: hlptle.les-expressions-de-la-sensibilite.q3
+    type: mcq
+    origin: redige
+    prompt: « Les Souffrances du jeune Werther » est de…
+    choices:
+      - Hugo
+      - Stendhal
+      - Goethe
+    answer: 2
+    explanation: "1774."
+  - id: hlptle.les-expressions-de-la-sensibilite.q4
+    type: tf
+    origin: redige
+    prompt: Pour Hume, le sentiment joue un rôle dans le jugement moral.
+    answer: true
+    explanation: La raison seule ne meut pas.
+  - id: hlptle.les-expressions-de-la-sensibilite.q5
+    type: tf
+    origin: redige
+    prompt: Le romantisme refuse toute expression du moi.
+    answer: false
+    explanation: Il la place au centre.
+exercises:
+  - id: hlptle.les-expressions-de-la-sensibilite.ex1
+    title: Les formes
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Plainte poétique sur une perte
+            right: Élégie
+          - left: Écrit daté pour soi
+            right: Journal intime
+          - left: Histoire racontée par des lettres
+            right: Roman épistolaire
+    solution: |
+      Des genres de l'intime.

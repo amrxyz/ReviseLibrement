@@ -1,0 +1,95 @@
+id: histgeo2de.la-mediterranee-antique
+subject: histgeo2de
+title: La Méditerranée antique
+abstract: Les héritages grec et romain.
+order: 1
+part: Chapitre 1
+objectives:
+  - Caractériser la démocratie athénienne et l'empire romain.
+sections:
+  - id: athenes
+    title: Athènes
+    kind: notion
+    body: |
+      Au **Ve siècle av. J.-C.**, les **citoyens** (hommes libres nés de parents athéniens) votent à l'**Ecclésia**. Femmes, **métèques** et esclaves sont exclus. **Périclès** instaure l'indemnité de présence aux tribunaux.
+  - id: une-puissance
+    title: Une puissance
+    kind: notion
+    body: |
+      Athènes dirige la **ligue de Délos** et construit une flotte.
+  - id: rome
+    title: Rome
+    kind: notion
+    body: |
+      De la République à l'**Empire** (Auguste, 27 av. J.-C.), Rome domine la Méditerranée et étend progressivement sa citoyenneté ; **212** : édit de **Caracalla**, qui l'accorde à presque tous les hommes libres.
+  - id: heritages
+    title: Héritages
+    kind: notion
+    body: |
+      Vocabulaire politique, droit, monuments.
+questions:
+  - id: histgeo2de.la-mediterranee-antique.q1
+    type: mcq
+    origin: redige
+    prompt: Qui pouvait voter à l'Ecclésia ?
+    choices:
+      - Les citoyens athéniens
+      - Les femmes
+      - Les esclaves
+    answer: 0
+    explanation: Une minorité de la population.
+  - id: histgeo2de.la-mediterranee-antique.q2
+    type: mcq
+    origin: redige
+    prompt: Quel texte de 212 élargit la citoyenneté romaine ?
+    choices:
+      - L'édit de Milan
+      - L'édit de Caracalla
+      - La loi Gombette
+    answer: 1
+    explanation: À presque tous les hommes libres de l'Empire.
+  - id: histgeo2de.la-mediterranee-antique.q3
+    type: mcq
+    origin: redige
+    prompt: Qui devient le premier empereur romain ?
+    choices:
+      - Jules César
+      - Constantin
+      - Auguste
+    answer: 2
+    explanation: En 27 av. J.-C.
+  - id: histgeo2de.la-mediterranee-antique.q4
+    type: tf
+    origin: redige
+    prompt: La démocratie athénienne incluait les métèques.
+    answer: false
+    explanation: Ce sont des étrangers sans droits politiques.
+  - id: histgeo2de.la-mediterranee-antique.q5
+    type: mcq
+    origin: redige
+    prompt: La ligue de Délos est dirigée par…
+    choices:
+      - Sparte
+      - Athènes
+      - Rome
+    answer: 1
+    explanation: Une alliance maritime.
+exercises:
+  - id: histgeo2de.la-mediterranee-antique.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Siècle de Périclès
+          - Conquêtes d'Alexandre
+          - Principat d'Auguste
+          - Édit de Caracalla
+    solution: |
+      Ve siècle av. J.-C., IVe siècle av. J.-C., 27 av. J.-C., 212.

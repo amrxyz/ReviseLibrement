@@ -1,0 +1,115 @@
+id: espagnoltle.les-subordonnees-de-condition
+subject: espagnoltle
+title: Les subordonnées de condition
+abstract: Au-delà de si.
+order: 2
+part: Chapitre 2
+objectives:
+  - Exprimer une condition avec différentes tournures.
+sections:
+  - id: avec-le-subjonctif
+    title: Avec le subjonctif
+    kind: formule
+    body: |
+      *a condición de que, siempre que, con tal de que, a menos que, a no ser que* + **subjonctif**.
+  - id: avec-l-infinitif
+    title: Avec l'infinitif
+    kind: formule
+    body: |
+      **De + infinitif** : *De haberlo sabido, habría venido.*
+  - id: avec-le-gerondif
+    title: Avec le gérondif
+    kind: formule
+    body: |
+      *Estudiando, aprobarás.*
+  - id: como-subjonctif
+    title: Como + subjonctif
+    kind: formule
+    body: |
+      Menace ou avertissement : *Como llegues tarde, no entras.*
+  - id: si
+    title: Si
+    kind: piege
+    body: |
+      Jamais de subjonctif présent après *si* de condition.
+questions:
+  - id: espagnoltle.les-subordonnees-de-condition.q1
+    type: mcq
+    origin: redige
+    prompt: Iremos a la playa a menos que ___.
+    choices:
+      - llueve
+      - lloverá
+      - llueva
+    answer: 2
+    explanation: "À moins que : subjonctif."
+  - id: espagnoltle.les-subordonnees-de-condition.q2
+    type: mcq
+    origin: redige
+    prompt: ___ saberlo, te habría llamado. (= Si l'avais su)
+    choices:
+      - De haberlo
+      - Si haber
+      - A saberlo de
+    answer: 0
+    explanation: De + infinitif composé.
+  - id: espagnoltle.les-subordonnees-de-condition.q3
+    type: mcq
+    origin: redige
+    prompt: Te presto el coche con tal de que ___ con cuidado.
+    choices:
+      - conduces
+      - conduzcas
+      - conducirás
+    answer: 1
+    explanation: Subjonctif.
+  - id: espagnoltle.les-subordonnees-de-condition.q4
+    type: tf
+    origin: redige
+    prompt: « Siempre que » suivi du subjonctif peut signifier « à condition que ».
+    answer: true
+    explanation: « Siempre que me avises ».
+  - id: espagnoltle.les-subordonnees-de-condition.q5
+    type: tf
+    origin: redige
+    prompt: « Si tenga tiempo » est correct.
+    answer: false
+    explanation: « Si tengo tiempo ».
+exercises:
+  - id: espagnoltle.les-subordonnees-de-condition.ex1
+    title: Les conditions
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 9
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Saldremos a condición de que {{1}} los deberes.
+          No iré a no ser que me {{2}}.
+          Como no me {{3}}, me enfado.
+        blanks:
+          - answers:
+              - termines
+            options:
+              - termines
+              - terminas
+              - terminarás
+          - answers:
+              - inviten
+            options:
+              - inviten
+              - invitan
+              - invitarán
+          - answers:
+              - escuches
+            options:
+              - escuches
+              - escuchas
+              - escucharás
+    solution: |
+      termines, inviten, escuches.

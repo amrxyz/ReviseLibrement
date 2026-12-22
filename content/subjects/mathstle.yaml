@@ -1,0 +1,22 @@
+id: mathstle
+name: Mathématiques Tle (spécialité)
+short: Maths Tle
+code: MAT
+level: Tle
+order: 601
+color: "#4c78c2"
+summary: Analyse, géométrie dans l'espace et probabilités.
+topics:
+  - Combinatoire et dénombrement
+  - Les suites et les limites
+  - Limites de fonctions
+  - Continuité
+  - Dérivation et convexité
+  - Le logarithme népérien
+  - Primitives et équations différentielles
+  - Le calcul intégral
+  - Vecteurs, droites et plans de l'espace
+  - La loi binomiale
+  - Sommes de variables aléatoires et loi des grands nombres
+  - Les fonctions sinus et cosinus
+  - Orthogonalité, distances et équations de plans

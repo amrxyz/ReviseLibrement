@@ -1,0 +1,97 @@
+id: maths3e.la-sphere-et-les-volumes
+subject: maths3e
+title: La sphère et les volumes
+abstract: Boules, solides usuels et sections.
+order: 9
+part: Chapitre 9
+objectives:
+  - Calculer des volumes, dont celui de la boule.
+sections:
+  - id: la-boule-et-la-sphere
+    title: La boule et la sphère
+    kind: formule
+    body: |
+      Volume de la boule : $V = \dfrac{4}{3}\pi r^3$. Aire de la sphère : $4\pi r^2$.
+  - id: rappels
+    title: Rappels
+    kind: formule
+    body: |
+      Pavé, prisme, cylindre : base × hauteur. Pyramide, cône : base × hauteur ÷ 3.
+  - id: sections
+    title: Sections
+    kind: notion
+    body: |
+      La section d'une sphère par un plan est un **cercle**.
+  - id: agrandissement
+    title: Agrandissement
+    kind: notion
+    body: |
+      Rapport $k$ : volume multiplié par $k^3$.
+  - id: la-terre
+    title: La Terre
+    kind: exemple
+    body: |
+      Latitude et longitude repèrent un point sur une sphère.
+questions:
+  - id: maths3e.la-sphere-et-les-volumes.q1
+    type: mcq
+    origin: redige
+    prompt: La section d'une sphère par un plan est…
+    choices:
+      - un carré
+      - un cercle
+      - un triangle
+    answer: 1
+    explanation: Quelle que soit sa position, si le plan la coupe.
+  - id: maths3e.la-sphere-et-les-volumes.q2
+    type: mcq
+    origin: redige
+    prompt: Le volume d'une boule de rayon r est…
+    choices:
+      - 4 × π × r²
+      - π × r³
+      - 4/3 × π × r³
+    answer: 2
+    explanation: La seconde formule est l'aire.
+  - id: maths3e.la-sphere-et-les-volumes.q3
+    type: numeric
+    origin: redige
+    prompt: Si on double le rayon d'une boule, le volume est multiplié par…
+    answer: 8
+    explanation: 2³.
+  - id: maths3e.la-sphere-et-les-volumes.q4
+    type: tf
+    origin: redige
+    prompt: Le volume d'un cône est le tiers de celui du cylindre correspondant.
+    answer: true
+    explanation: Même base, même hauteur.
+  - id: maths3e.la-sphere-et-les-volumes.q5
+    type: numeric
+    origin: redige
+    prompt: Volume d'un cylindre de base 20 cm² et de hauteur 5 cm, en cm³ ?
+    answer: 100
+    unit: cm³
+    explanation: 20 × 5.
+exercises:
+  - id: maths3e.la-sphere-et-les-volumes.ex1
+    title: Le ballon
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Un ballon a un rayon de 3 cm. On prend π ≈ 3,14.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète, arrondi à l'unité.
+        language: phrase
+        code: |
+          Aire de la sphère ≈ {{1}} cm²
+          Volume de la boule ≈ {{2}} cm³
+        blanks:
+          - answers:
+              - "113"
+          - answers:
+              - "113"
+    solution: |
+      $4 \times 3{,}14 \times 9 = 113{,}04$ et $\dfrac43 \times 3{,}14 \times 27 = 113{,}04$.

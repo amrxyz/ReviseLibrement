@@ -1,0 +1,100 @@
+id: sestle.l-action-publique-pour-l
+subject: sestle
+title: L'action publique pour l'environnement
+abstract: Instruments et obstacles.
+order: 10
+part: Chapitre 10
+objectives:
+  - Comparer taxe, quotas et réglementation.
+sections:
+  - id: la-construction-d-un-probleme
+    title: La construction d'un problème
+    kind: notion
+    body: |
+      Scientifiques, ONG, médias et entreprises pèsent sur l'agenda politique.
+  - id: les-instruments
+    title: Les instruments
+    kind: formule
+    body: |
+      **Réglementation** (normes, interdictions), **taxe**, **marché de quotas**, subventions.
+  - id: le-marche-de-quotas
+    title: Le marché de quotas
+    kind: formule
+    body: |
+      Un plafond d'émissions, des droits échangeables : le prix du carbone s'ajuste.
+  - id: les-obstacles
+    title: Les obstacles
+    kind: notion
+    body: |
+      **Passager clandestin** entre États, intérêts divergents, inégalités face au coût.
+  - id: la-cooperation
+    title: La coopération
+    kind: notion
+    body: |
+      Accord de **Paris** (2015), système européen d'échange de quotas.
+questions:
+  - id: sestle.l-action-publique-pour-l.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qui fixe le prix dans un marché de quotas ?
+    choices:
+      - L'offre et la demande de droits, sous un plafond
+      - Un tirage au sort
+      - Chaque consommateur seul
+    answer: 0
+    explanation: La quantité totale est limitée.
+  - id: sestle.l-action-publique-pour-l.q2
+    type: mcq
+    origin: redige
+    prompt: Une norme interdisant un produit polluant relève de…
+    choices:
+      - la taxe
+      - la réglementation
+      - le marché
+    answer: 1
+    explanation: Instrument contraignant.
+  - id: sestle.l-action-publique-pour-l.q3
+    type: mcq
+    origin: redige
+    prompt: L'accord de Paris porte sur…
+    choices:
+      - le commerce du vin
+      - la pêche seulement
+      - le climat
+    answer: 2
+    explanation: "2015."
+  - id: sestle.l-action-publique-pour-l.q4
+    type: tf
+    origin: redige
+    prompt: Une taxe carbone peut peser davantage sur certains ménages modestes.
+    answer: true
+    explanation: D'où des mesures d'accompagnement.
+  - id: sestle.l-action-publique-pour-l.q5
+    type: tf
+    origin: redige
+    prompt: Un État qui ne fait aucun effort ne profite jamais de ceux des autres.
+    answer: false
+    explanation: C'est le problème du passager clandestin.
+exercises:
+  - id: sestle.l-action-publique-pour-l.ex1
+    title: Les instruments
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Payer pour chaque tonne émise au tarif fixé
+            right: Taxe
+          - left: Acheter des droits d'émission
+            right: Marché de quotas
+          - left: Interdire les ampoules trop gourmandes
+            right: Norme
+          - left: Aider à isoler son logement
+            right: Subvention
+    solution: |
+      Quatre leviers publics.

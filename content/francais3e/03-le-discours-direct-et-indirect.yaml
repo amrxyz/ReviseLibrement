@@ -1,0 +1,107 @@
+id: francais3e.le-discours-direct-et-indirect
+subject: francais3e
+title: Le discours direct et indirect
+abstract: Rapporter des paroles.
+order: 3
+part: Chapitre 3
+objectives:
+  - Passer du discours direct au discours indirect.
+sections:
+  - id: discours-direct
+    title: Discours direct
+    kind: formule
+    body: |
+      Les paroles sont citées telles quelles, entre guillemets : *Elle dit : « Je viendrai demain. »*
+  - id: discours-indirect
+    title: Discours indirect
+    kind: formule
+    body: |
+      Elles sont intégrées à la phrase par une subordonnée : *Elle dit qu'elle viendra le lendemain.*
+  - id: la-concordance-au-passe
+    title: La concordance au passé
+    kind: formule
+    body: |
+      Après un verbe au passé : présent → **imparfait** ; passé composé → **plus-que-parfait** ; futur → **conditionnel**.
+  - id: ce-qui-change
+    title: Ce qui change
+    kind: notion
+    body: |
+      Pronoms (*je → elle*), repères (*aujourd'hui → ce jour-là*, *demain → le lendemain*, *hier → la veille*).
+  - id: l-indirect-libre
+    title: L'indirect libre
+    kind: notion
+    body: |
+      Les paroles se fondent dans le récit, sans verbe introducteur ni *que* : *Il ferait beau, c'était sûr.*
+questions:
+  - id: francais3e.le-discours-direct-et-indirect.q1
+    type: mcq
+    origin: redige
+    prompt: "« Il dit : \"Je pars.\" » au passé : Il dit qu'il…"
+    choices:
+      - part demain
+      - partait
+      - partira
+    answer: 1
+    explanation: Présent → imparfait après un verbe introducteur au passé.
+  - id: francais3e.le-discours-direct-et-indirect.q2
+    type: mcq
+    origin: redige
+    prompt: "« Elle annonça : \"Je reviendrai.\" » devient : Elle annonça qu'elle…"
+    choices:
+      - reviendra
+      - revenait
+      - reviendrait
+    answer: 2
+    explanation: Futur → conditionnel.
+  - id: francais3e.le-discours-direct-et-indirect.q3
+    type: mcq
+    origin: redige
+    prompt: Au discours indirect, « hier » devient souvent…
+    choices:
+      - la veille
+      - le lendemain
+      - demain
+    answer: 0
+    explanation: Le repère change.
+  - id: francais3e.le-discours-direct-et-indirect.q4
+    type: mcq
+    origin: redige
+    prompt: "Une question directe « Viens-tu ? » devient : Il demande…"
+    choices:
+      - que je viens.
+      - si je viens.
+      - est-ce que viens-tu.
+    answer: 1
+    explanation: "Interrogation totale : « si »."
+  - id: francais3e.le-discours-direct-et-indirect.q5
+    type: tf
+    origin: redige
+    prompt: Au discours indirect, on garde les guillemets.
+    answer: false
+    explanation: Les paroles sont intégrées à la phrase.
+exercises:
+  - id: francais3e.le-discours-direct-et-indirect.ex1
+    title: Transformer
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète au discours indirect.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          « J'ai fini. » → Il expliqua qu'il {{1}}.
+          « Nous gagnerons. » → Elles affirmèrent qu'elles {{2}}.
+          « Je suis malade. » → Il répondit qu'il {{3}} malade.
+        blanks:
+          - answers:
+              - avait fini
+          - answers:
+              - gagneraient
+          - answers:
+              - était
+    solution: |
+      avait fini, gagneraient, était.

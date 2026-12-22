@@ -1,0 +1,103 @@
+id: maths3e.equations-et-inequations
+subject: maths3e
+title: Équations et inéquations
+abstract: Équation produit, carrés et inégalités.
+order: 5
+part: Chapitre 5
+objectives:
+  - Résoudre une équation produit nul et x² = a.
+  - Résoudre une inéquation du premier degré.
+sections:
+  - id: produit-nul
+    title: Produit nul
+    kind: formule
+    body: |
+      Un produit est nul si et seulement si l'un de ses facteurs est nul.
+  - id: x-a
+    title: x² = a
+    kind: formule
+    body: |
+      Si $a > 0$ : deux solutions, $\sqrt{a}$ et $-\sqrt{a}$. Si $a = 0$ : une. Si $a < 0$ : aucune.
+  - id: inequations
+    title: Inéquations
+    kind: formule
+    body: |
+      On résout comme une équation, mais si l'on **multiplie ou divise par un nombre négatif**, on **change le sens**.
+  - id: exemple
+    title: Exemple
+    kind: exemple
+    body: |
+      $-2x < 6$ donne $x > -3$.
+questions:
+  - id: maths3e.equations-et-inequations.q1
+    type: mcq
+    origin: redige
+    prompt: "Solutions de (x − 3)(x + 5) = 0 :"
+    choices:
+      - −3 et 5
+      - 3 et 5
+      - 3 et −5
+    answer: 2
+    explanation: Chaque facteur s'annule.
+  - id: maths3e.equations-et-inequations.q2
+    type: mcq
+    origin: redige
+    prompt: "Solutions de x² = 25 :"
+    choices:
+      - 5 et −5
+      - 5 seulement
+      - 12,5
+    answer: 0
+    explanation: Ne pas oublier le négatif.
+  - id: maths3e.equations-et-inequations.q3
+    type: mcq
+    origin: redige
+    prompt: "Solution de 3x + 1 > 10 :"
+    choices:
+      - x < 3
+      - x > 3
+      - x > 9
+    answer: 1
+    explanation: 3x > 9.
+  - id: maths3e.equations-et-inequations.q4
+    type: tf
+    origin: redige
+    prompt: En divisant une inéquation par −2, on change son sens.
+    answer: true
+    explanation: Règle essentielle.
+  - id: maths3e.equations-et-inequations.q5
+    type: mcq
+    origin: redige
+    prompt: Combien de solutions a x² = −4 ?
+    choices:
+      - aucune
+      - une
+      - deux
+    answer: 0
+    explanation: Un carré n'est jamais négatif.
+exercises:
+  - id: maths3e.equations-et-inequations.ex1
+    title: Résoudre
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Résous les deux équations.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          (2x − 8)(x + 1) = 0 : la solution positive est {{1}} et la négative {{2}}.
+          x² = 81 : la solution positive est {{3}}.
+        blanks:
+          - answers:
+              - "4"
+          - answers:
+              - "-1"
+              - −1
+          - answers:
+              - "9"
+    solution: |
+      $2x - 8 = 0$ donne 4 ; $x + 1 = 0$ donne −1 ; et $\sqrt{81} = 9$.

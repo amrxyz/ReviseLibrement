@@ -1,0 +1,115 @@
+id: anglaistle.espace-prive-et-espace-public
+subject: anglaistle
+title: Espace privé et espace public
+abstract: Ce qui relève de soi et ce qui relève de tous.
+order: 4
+part: Chapitre 4
+objectives:
+  - Débattre de la frontière entre privé et public.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Vie privée et réseaux, rôle des femmes, prise de parole, occupation de la rue.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *privacy, public sphere, household, surveillance, to disclose, to speak out, rights, gender roles*.
+  - id: opposer
+    title: Opposer
+    kind: formule
+    body: |
+      *whereas, while, on the contrary, conversely*.
+  - id: conceder
+    title: Concéder
+    kind: formule
+    body: |
+      *although, even though, despite / in spite of + nom ou -ing*.
+  - id: argumenter
+    title: Argumenter
+    kind: methode
+    body: |
+      *Admittedly… yet… / This raises the question of…*
+questions:
+  - id: anglaistle.espace-prive-et-espace-public.q1
+    type: mcq
+    origin: redige
+    prompt: "« Prendre la parole publiquement pour dénoncer » :"
+    choices:
+      - to speak in
+      - to talk over
+      - to speak out
+    answer: 2
+    explanation: Oser dire.
+  - id: anglaistle.espace-prive-et-espace-public.q2
+    type: mcq
+    origin: redige
+    prompt: ___ the cameras, people still feel unsafe.
+    choices:
+      - Despite
+      - Although
+      - Even
+    answer: 0
+    explanation: Suivi d'un nom.
+  - id: anglaistle.espace-prive-et-espace-public.q3
+    type: mcq
+    origin: redige
+    prompt: "« La vie privée » :"
+    choices:
+      - privation
+      - privacy
+      - privilege only
+    answer: 1
+    explanation: "Privation : manque."
+  - id: anglaistle.espace-prive-et-espace-public.q4
+    type: tf
+    origin: redige
+    prompt: « Although » est suivi d'une proposition avec un verbe.
+    answer: true
+    explanation: « Although it rains ».
+  - id: anglaistle.espace-prive-et-espace-public.q5
+    type: mcq
+    origin: redige
+    prompt: « To disclose » signifie…
+    choices:
+      - divulguer
+      - enfermer
+      - découvrir par hasard
+    answer: 0
+    explanation: Rendre public.
+exercises:
+  - id: anglaistle.espace-prive-et-espace-public.ex1
+    title: Concéder
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          {{1}} she was shy, she spoke at the meeting.
+          In spite {{2}} the rain, the march went on.
+          Some share everything online, {{3}} others stay discreet.
+        blanks:
+          - answers:
+              - Although
+            options:
+              - Although
+              - Despite
+              - In spite
+          - answers:
+              - of
+          - answers:
+              - whereas
+            options:
+              - whereas
+              - despite
+              - because of
+    solution: |
+      Although, of, whereas.

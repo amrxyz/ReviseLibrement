@@ -1,0 +1,74 @@
+id: snt2de.le-web
+subject: snt2de
+title: Le Web
+abstract: Pages, liens et protocole HTTP.
+order: 2
+part: Chapitre 2
+objectives:
+  - Distinguer Web et Internet.
+sections:
+  - id: web-et-internet
+    title: Web et Internet
+    kind: notion
+    body: |
+      **Internet** est le réseau mondial de machines ; le **Web** est un service qui fonctionne dessus, fait de pages reliées par des liens. Le Web naît au CERN, avec **Tim Berners-Lee**, vers 1989-1991.
+  - id: les-briques
+    title: Les briques
+    kind: notion
+    body: |
+      **URL** (adresse), **HTTP / HTTPS** (protocole), **HTML** (contenu), **CSS** (présentation).
+  - id: vie-privee
+    title: Vie privée
+    kind: piege
+    body: |
+      Les **cookies** peuvent servir à suivre la navigation ; HTTPS chiffre l'échange mais ne garantit pas que le site est honnête.
+questions:
+  - id: snt2de.le-web.q1
+    type: mcq
+    origin: redige
+    prompt: Quel langage décrit le contenu d'une page ?
+    choices:
+      - HTML
+      - HTTP
+      - URL
+    answer: 0
+    explanation: HTTP transporte, HTML décrit.
+  - id: snt2de.le-web.q2
+    type: tf
+    origin: redige
+    prompt: Le Web et Internet désignent exactement la même chose.
+    answer: false
+    explanation: Le Web est un service d'Internet.
+  - id: snt2de.le-web.q3
+    type: mcq
+    origin: redige
+    prompt: Que garantit HTTPS ?
+    choices:
+      - Que le site est sérieux
+      - Que la page est rapide
+      - Que l'échange est chiffré
+    answer: 2
+    explanation: Un site frauduleux peut aussi utiliser HTTPS.
+exercises:
+  - id: snt2de.le-web.ex1
+    title: Les briques du Web
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: URL
+            right: Adresse d'une ressource
+          - left: HTTP
+            right: Protocole d'échange
+          - left: HTML
+            right: Contenu de la page
+          - left: CSS
+            right: Mise en forme
+    solution: |
+      URL, HTTP, HTML, CSS.

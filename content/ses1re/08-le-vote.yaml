@@ -1,0 +1,100 @@
+id: ses1re.le-vote
+subject: ses1re
+title: Le vote
+abstract: Participation, abstention et déterminants.
+order: 8
+part: Chapitre 8
+objectives:
+  - Expliquer les comportements électoraux.
+sections:
+  - id: participer
+    title: Participer
+    kind: formule
+    body: |
+      Le **taux de participation** se calcule sur les inscrits : $\dfrac{\text{votants}}{\text{inscrits}} \times 100$.
+  - id: l-abstention
+    title: L'abstention
+    kind: notion
+    body: |
+      Elle progresse ; souvent intermittente ; liée à l'âge, au diplôme, à l'intégration sociale et à l'intérêt pour la politique.
+  - id: la-mal-inscription
+    title: La mal-inscription
+    kind: notion
+    body: |
+      Être inscrit ailleurs que là où l'on vit.
+  - id: les-determinants
+    title: Les déterminants
+    kind: notion
+    body: |
+      Variables **lourdes** (milieu social, religion, patrimoine) et **conjoncturelles** (campagne, enjeux, candidats).
+  - id: la-volatilite
+    title: La volatilité
+    kind: notion
+    body: |
+      Changer de vote d'une élection à l'autre.
+questions:
+  - id: ses1re.le-vote.q1
+    type: mcq
+    origin: redige
+    prompt: Le taux d'abstention se calcule par rapport…
+    choices:
+      - à toute la population
+      - aux inscrits
+      - aux seuls votants
+    answer: 1
+    explanation: Les non-inscrits ne sont pas comptés.
+  - id: ses1re.le-vote.q2
+    type: mcq
+    origin: redige
+    prompt: L'abstention est plus forte en moyenne chez…
+    choices:
+      - les plus diplômés
+      - les personnes très politisées
+      - les plus jeunes
+    answer: 2
+    explanation: Intégration et intérêt jouent.
+  - id: ses1re.le-vote.q3
+    type: mcq
+    origin: redige
+    prompt: La volatilité électorale désigne…
+    choices:
+      - les changements de choix entre scrutins
+      - le vote par avion
+      - l'inscription obligatoire
+    answer: 0
+    explanation: Ou entre vote et abstention.
+  - id: ses1re.le-vote.q4
+    type: tf
+    origin: redige
+    prompt: La mal-inscription peut favoriser l'abstention.
+    answer: true
+    explanation: Voter devient plus coûteux.
+  - id: ses1re.le-vote.q5
+    type: tf
+    origin: redige
+    prompt: Le milieu social n'a aucun lien avec le vote.
+    answer: false
+    explanation: Il reste un déterminant.
+exercises:
+  - id: ses1re.le-vote.ex1
+    title: La participation
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Une commune compte 2 000 inscrits et 1 300 votants.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Participation : {{1}} %
+          Abstention : {{2}} %
+        blanks:
+          - answers:
+              - "65"
+          - answers:
+              - "35"
+    solution: |
+      $1300 / 2000 = 65\,\%$.

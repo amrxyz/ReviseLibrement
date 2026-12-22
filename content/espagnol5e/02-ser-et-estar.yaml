@@ -1,0 +1,112 @@
+id: espagnol5e.ser-et-estar
+subject: espagnol5e
+title: Ser et estar
+abstract: Deux verbes pour dire « être ».
+order: 2
+part: Chapitre 2
+objectives:
+  - Conjuguer ser et estar.
+  - Choisir entre les deux.
+sections:
+  - id: ser
+    title: Ser
+    kind: formule
+    body: |
+      soy, eres, es, somos, sois, son : identité, origine, métier, caractéristique.
+  - id: estar
+    title: Estar
+    kind: formule
+    body: |
+      estoy, estás, está, estamos, estáis, están : **lieu** et **état passager**.
+  - id: comparer
+    title: Comparer
+    kind: exemple
+    body: |
+      *Es simpático* (c'est son caractère). *Está cansado* (en ce moment).
+  - id: le-lieu
+    title: Le lieu
+    kind: piege
+    body: |
+      Pour dire où se trouve quelqu'un ou quelque chose : **estar**. *Madrid está en España.*
+questions:
+  - id: espagnol5e.ser-et-estar.q1
+    type: mcq
+    origin: redige
+    prompt: Madrid ___ en España.
+    choices:
+      - es
+      - está
+      - son
+    answer: 1
+    explanation: Localisation.
+  - id: espagnol5e.ser-et-estar.q2
+    type: mcq
+    origin: redige
+    prompt: Mi madre ___ médica.
+    choices:
+      - está
+      - estás
+      - es
+    answer: 2
+    explanation: Métier.
+  - id: espagnol5e.ser-et-estar.q3
+    type: mcq
+    origin: redige
+    prompt: Hoy yo ___ muy cansado.
+    choices:
+      - estoy
+      - soy
+      - está
+    answer: 0
+    explanation: État passager.
+  - id: espagnol5e.ser-et-estar.q4
+    type: mcq
+    origin: redige
+    prompt: Nosotros ___ franceses.
+    choices:
+      - estamos
+      - somos
+      - sois
+    answer: 1
+    explanation: Nationalité.
+  - id: espagnol5e.ser-et-estar.q5
+    type: tf
+    origin: redige
+    prompt: « Estar » sert à dire la profession.
+    answer: false
+    explanation: C'est « ser ».
+exercises:
+  - id: espagnol5e.ser-et-estar.ex1
+    title: Ser ou estar
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          El libro {{1}} en la mesa.
+          Pablo {{2}} de Perú.
+          Las niñas {{3}} enfermas hoy.
+        blanks:
+          - answers:
+              - está
+            options:
+              - está
+              - es
+          - answers:
+              - es
+            options:
+              - es
+              - está
+          - answers:
+              - están
+            options:
+              - están
+              - son
+    solution: |
+      está (lieu), es (origine), están (état).

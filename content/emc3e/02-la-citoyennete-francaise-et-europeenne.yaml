@@ -1,0 +1,92 @@
+id: emc3e.la-citoyennete-francaise-et-europeenne
+subject: emc3e
+title: La citoyenneté française et européenne
+abstract: Des droits et des devoirs à deux échelles.
+order: 2
+part: Chapitre 2
+objectives:
+  - Distinguer les droits des deux citoyennetés.
+sections:
+  - id: la-nationalite
+    title: La nationalité
+    kind: formule
+    body: |
+      Elle s'acquiert par **filiation**, par la naissance et la résidence en France sous conditions, par **naturalisation** ou par mariage sous conditions.
+  - id: la-citoyennete-francaise
+    title: La citoyenneté française
+    kind: formule
+    body: |
+      Droits **civils**, **politiques** (voter, être élu) et **sociaux** ; devoirs : respecter la loi, payer l'impôt, participer à la défense.
+  - id: la-citoyennete-europeenne
+    title: La citoyenneté européenne
+    kind: formule
+    body: |
+      Créée par le traité de **Maastricht** : elle complète la citoyenneté nationale. Circuler et s'installer dans l'Union, voter aux élections **municipales et européennes** dans le pays où l'on réside, protection consulaire.
+questions:
+  - id: emc3e.la-citoyennete-francaise-et-europeenne.q1
+    type: mcq
+    origin: redige
+    prompt: À quel traité doit-on la citoyenneté européenne ?
+    choices:
+      - Rome
+      - Lisbonne uniquement
+      - Maastricht
+    answer: 2
+    explanation: "1992."
+  - id: emc3e.la-citoyennete-francaise-et-europeenne.q2
+    type: mcq
+    origin: redige
+    prompt: Un Italien résidant en France peut voter aux élections…
+    choices:
+      - municipales et européennes
+      - présidentielles
+      - législatives
+    answer: 0
+    explanation: Pas aux scrutins nationaux.
+  - id: emc3e.la-citoyennete-francaise-et-europeenne.q3
+    type: tf
+    origin: redige
+    prompt: La citoyenneté européenne remplace la citoyenneté nationale.
+    answer: false
+    explanation: Elle s'y ajoute.
+  - id: emc3e.la-citoyennete-francaise-et-europeenne.q4
+    type: mcq
+    origin: redige
+    prompt: Devenir français à sa demande, par décision de l'État, c'est…
+    choices:
+      - la filiation
+      - la mutation
+      - la naturalisation
+    answer: 2
+    explanation: Sous conditions.
+  - id: emc3e.la-citoyennete-francaise-et-europeenne.q5
+    type: mcq
+    origin: redige
+    prompt: Lequel est un devoir du citoyen ?
+    choices:
+      - Payer ses impôts
+      - Voter pour un parti précis
+      - Être député
+    answer: 0
+    explanation: Il finance la collectivité.
+exercises:
+  - id: emc3e.la-citoyennete-francaise-et-europeenne.ex1
+    title: Les droits
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Voter à la présidentielle
+            right: Citoyenneté française
+          - left: S'installer dans un autre pays de l'Union
+            right: Citoyenneté européenne
+          - left: Liberté d'expression
+            right: Droit de chacun, citoyen ou non
+    solution: |
+      Tous les droits ne sont pas réservés aux citoyens.

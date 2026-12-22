@@ -1,0 +1,111 @@
+id: anglaistle.citoyennete-et-mondes-virtuels
+subject: anglaistle
+title: Citoyenneté et mondes virtuels
+abstract: Agir et s'informer en ligne.
+order: 8
+part: Chapitre 8
+objectives:
+  - Discuter des droits et des devoirs numériques.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Militantisme en ligne, identité numérique, cyberharcèlement, intelligence artificielle.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *online, digital footprint, to troll, cyberbullying, to sign a petition, data, avatar, screen time*.
+  - id: conseiller
+    title: Conseiller
+    kind: formule
+    body: |
+      *You should… / People ought to… / It is essential that…*
+  - id: hypothese
+    title: Hypothèse
+    kind: formule
+    body: |
+      *If platforms were more transparent, users would trust them more.*
+  - id: peser
+    title: Peser
+    kind: methode
+    body: |
+      Avantages, risques, solutions.
+questions:
+  - id: anglaistle.citoyennete-et-mondes-virtuels.q1
+    type: mcq
+    origin: redige
+    prompt: "« L'empreinte numérique » :"
+    choices:
+      - digital fingerprint only
+      - screen print
+      - digital footprint
+    answer: 2
+    explanation: Les traces laissées en ligne.
+  - id: anglaistle.citoyennete-et-mondes-virtuels.q2
+    type: mcq
+    origin: redige
+    prompt: "« Le harcèlement en ligne » :"
+    choices:
+      - cyberbullying
+      - cyberbuilding
+      - cyberbuying
+    answer: 0
+    explanation: "To bully : harceler."
+  - id: anglaistle.citoyennete-et-mondes-virtuels.q3
+    type: mcq
+    origin: redige
+    prompt: If users ___ more careful, fewer scams would work.
+    choices:
+      - are
+      - were
+      - will be
+    answer: 1
+    explanation: Irréel du présent.
+  - id: anglaistle.citoyennete-et-mondes-virtuels.q4
+    type: tf
+    origin: redige
+    prompt: « Screen time » désigne le temps passé devant un écran.
+    answer: true
+    explanation: Terme courant.
+  - id: anglaistle.citoyennete-et-mondes-virtuels.q5
+    type: mcq
+    origin: redige
+    prompt: We ought ___ our data.
+    choices:
+      - to protect
+      - protect
+      - protecting
+    answer: 0
+    explanation: ought to + base.
+exercises:
+  - id: anglaistle.citoyennete-et-mondes-virtuels.ex1
+    title: Conseils
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 7
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          You {{1}} check the source before sharing.
+          If the law {{2}} clearer, companies would follow it.
+          It is essential to {{3}} personal data.
+        blanks:
+          - answers:
+              - should
+          - answers:
+              - were
+            options:
+              - were
+              - is
+              - will be
+          - answers:
+              - protect
+    solution: |
+      should, were, protect.

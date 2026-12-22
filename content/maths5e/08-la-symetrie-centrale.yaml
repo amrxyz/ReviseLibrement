@@ -1,0 +1,87 @@
+id: maths5e.la-symetrie-centrale
+subject: maths5e
+title: La symétrie centrale
+abstract: Le demi-tour autour d'un point.
+order: 8
+part: Chapitre 8
+objectives:
+  - Construire le symétrique d'un point par rapport à un point.
+sections:
+  - id: l-idee
+    title: L'idée
+    kind: notion
+    body: |
+      La symétrie de centre O fait faire à une figure un **demi-tour** autour de O.
+  - id: le-symetrique
+    title: Le symétrique
+    kind: formule
+    body: |
+      A' est le symétrique de A par rapport à O si **O est le milieu de [AA']**.
+  - id: les-conservations
+    title: Les conservations
+    kind: formule
+    body: |
+      Longueurs, angles, aires, alignement. Le symétrique d'une droite est une droite **parallèle**.
+  - id: centre-de-symetrie
+    title: Centre de symétrie
+    kind: notion
+    body: |
+      Le parallélogramme en a un : le point d'intersection de ses diagonales.
+questions:
+  - id: maths5e.la-symetrie-centrale.q1
+    type: mcq
+    origin: redige
+    prompt: Si A' est le symétrique de A par rapport à O, alors O est…
+    choices:
+      - un sommet
+      - le milieu de [AA']
+      - le symétrique de A
+    answer: 1
+    explanation: Définition.
+  - id: maths5e.la-symetrie-centrale.q2
+    type: numeric
+    origin: redige
+    prompt: OA = 3 cm. Quelle est la longueur AA', en cm ?
+    answer: 6
+    unit: cm
+    explanation: 2 × 3.
+  - id: maths5e.la-symetrie-centrale.q3
+    type: tf
+    origin: redige
+    prompt: La symétrie centrale conserve les longueurs.
+    answer: true
+    explanation: Comme la symétrie axiale.
+  - id: maths5e.la-symetrie-centrale.q4
+    type: mcq
+    origin: redige
+    prompt: Laquelle de ces figures a un centre de symétrie ?
+    choices:
+      - Le triangle équilatéral
+      - Le parallélogramme
+      - Le trapèze quelconque
+    answer: 1
+    explanation: Ses diagonales se coupent en ce centre.
+  - id: maths5e.la-symetrie-centrale.q5
+    type: tf
+    origin: redige
+    prompt: Le symétrique d'une droite par symétrie centrale lui est perpendiculaire.
+    answer: false
+    explanation: Il lui est parallèle.
+exercises:
+  - id: maths5e.la-symetrie-centrale.ex1
+    title: Construire
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets la construction du symétrique de A par rapport à O dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Tracer la demi-droite [AO)
+          - Reporter la longueur OA de l'autre côté de O
+          - Nommer A' le point obtenu
+    solution: |
+      Ainsi O est bien le milieu de [AA'].

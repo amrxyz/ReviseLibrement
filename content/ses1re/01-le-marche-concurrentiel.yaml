@@ -1,0 +1,100 @@
+id: ses1re.le-marche-concurrentiel
+subject: ses1re
+title: Le marché concurrentiel
+abstract: Offre, demande et prix d'équilibre.
+order: 1
+part: Chapitre 1
+objectives:
+  - Trouver un équilibre et analyser un déplacement.
+sections:
+  - id: la-concurrence-parfaite
+    title: La concurrence parfaite
+    kind: formule
+    body: |
+      Nombreux acheteurs et vendeurs, produit homogène, libre entrée, information parfaite.
+  - id: les-courbes
+    title: Les courbes
+    kind: formule
+    body: |
+      La **demande** décroît avec le prix, l'**offre** croît ; l'équilibre est à leur intersection.
+  - id: deplacements
+    title: Déplacements
+    kind: formule
+    body: |
+      Un changement de revenu, de goûts ou de coûts **déplace** une courbe.
+  - id: une-taxe
+    title: Une taxe
+    kind: formule
+    body: |
+      Elle augmente le prix payé, réduit les quantités échangées.
+  - id: les-surplus
+    title: Les surplus
+    kind: formule
+    body: |
+      **Surplus** du consommateur et du producteur : les gains à l'échange, maximisés à l'équilibre.
+questions:
+  - id: ses1re.le-marche-concurrentiel.q1
+    type: mcq
+    origin: redige
+    prompt: Sur un marché concurrentiel, les entreprises sont…
+    choices:
+      - fixatrices de prix
+      - absentes
+      - preneuses de prix
+    answer: 2
+    explanation: Aucune n'influence seule le prix.
+  - id: ses1re.le-marche-concurrentiel.q2
+    type: mcq
+    origin: redige
+    prompt: Une hausse des coûts de production déplace l'offre…
+    choices:
+      - vers la gauche
+      - vers la droite
+      - sans effet
+    answer: 0
+    explanation: Moins d'offre à chaque prix.
+  - id: ses1re.le-marche-concurrentiel.q3
+    type: numeric
+    origin: redige
+    prompt: "Demande : 100 − 2p. Offre : 3p. Prix d'équilibre ?"
+    answer: 20
+    explanation: 100 − 2p = 3p.
+  - id: ses1re.le-marche-concurrentiel.q4
+    type: tf
+    origin: redige
+    prompt: Une taxe sur un produit tend à réduire la quantité échangée.
+    answer: true
+    explanation: Le prix payé augmente.
+  - id: ses1re.le-marche-concurrentiel.q5
+    type: mcq
+    origin: redige
+    prompt: Le surplus du consommateur est…
+    choices:
+      - la différence entre ce qu'il était prêt à payer et le prix payé
+      - son salaire
+      - la taxe
+    answer: 0
+    explanation: Gain à l'échange.
+exercises:
+  - id: ses1re.le-marche-concurrentiel.ex1
+    title: L'équilibre
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: "Demande : 120 − 4p. Offre : 2p."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Prix d'équilibre : {{1}}
+          Quantité échangée : {{2}}
+        blanks:
+          - answers:
+              - "20"
+          - answers:
+              - "40"
+    solution: |
+      $120 - 4p = 2p$ donne $p = 20$, puis $q = 40$.

@@ -1,0 +1,98 @@
+id: physique2de.les-solutions
+subject: physique2de
+title: Les solutions
+abstract: Concentration en masse, dilution et dosage.
+order: 4
+part: Chapitre 4
+objectives:
+  - Calculer une concentration et un volume à prélever.
+sections:
+  - id: concentration-en-masse
+    title: Concentration en masse
+    kind: formule
+    body: |
+      $$C_m = \dfrac{m_{soluté}}{V_{solution}}$$ en g/L.
+  - id: la-dilution
+    title: La dilution
+    kind: formule
+    body: |
+      La quantité de soluté se conserve : $C_{mère} \times V_{mère} = C_{fille} \times V_{fille}$.
+  - id: facteur-de-dilution
+    title: Facteur de dilution
+    kind: formule
+    body: |
+      $F = \dfrac{C_{mère}}{C_{fille}}$.
+  - id: la-verrerie
+    title: La verrerie
+    kind: notion
+    body: |
+      **Fiole jaugée** et **pipette jaugée** pour la précision.
+  - id: gamme-etalon
+    title: Gamme étalon
+    kind: methode
+    body: |
+      On compare une solution inconnue à des solutions de concentrations connues.
+questions:
+  - id: physique2de.les-solutions.q1
+    type: numeric
+    origin: redige
+    prompt: "5 g de sel dans 250 mL : concentration en g/L ?"
+    answer: 20
+    unit: g/L
+    explanation: 5 ÷ 0,25.
+  - id: physique2de.les-solutions.q2
+    type: mcq
+    origin: redige
+    prompt: Quel récipient sert à préparer une solution de volume précis ?
+    choices:
+      - Le bécher
+      - L'erlenmeyer
+      - La fiole jaugée
+    answer: 2
+    explanation: Le bécher est peu précis.
+  - id: physique2de.les-solutions.q3
+    type: numeric
+    origin: redige
+    prompt: "On dilue 10 fois une solution à 30 g/L : concentration obtenue ?"
+    answer: 3
+    unit: g/L
+    explanation: 30 ÷ 10.
+  - id: physique2de.les-solutions.q4
+    type: tf
+    origin: redige
+    prompt: Lors d'une dilution, la masse de soluté prélevée se conserve.
+    answer: true
+    explanation: Seul le volume change.
+  - id: physique2de.les-solutions.q5
+    type: mcq
+    origin: redige
+    prompt: Le facteur de dilution est…
+    choices:
+      - inférieur à 1
+      - nul
+      - supérieur à 1
+    answer: 2
+    explanation: La solution mère est plus concentrée.
+exercises:
+  - id: physique2de.les-solutions.ex1
+    title: La dilution
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: On veut 100 mL de solution à 2 g/L à partir d'une solution mère à 20 g/L.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Facteur de dilution : {{1}}
+          Volume de solution mère à prélever : {{2}} mL
+        blanks:
+          - answers:
+              - "10"
+          - answers:
+              - "10"
+    solution: |
+      $F = 20/2 = 10$ et $V = 100/10 = 10$ mL.

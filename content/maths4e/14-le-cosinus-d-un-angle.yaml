@@ -1,0 +1,94 @@
+id: maths4e.le-cosinus-d-un-angle
+subject: maths4e
+title: Le cosinus d'un angle aigu
+abstract: Relier un angle et des longueurs dans un triangle rectangle.
+order: 14
+part: Chapitre 14
+objectives:
+  - Calculer une longueur ou un angle avec le cosinus.
+sections:
+  - id: definition
+    title: Définition
+    kind: formule
+    body: |
+      Dans un triangle rectangle :
+      $$\cos(\text{angle}) = \dfrac{\text{côté adjacent}}{\text{hypoténuse}}$$
+  - id: propriete
+    title: Propriété
+    kind: notion
+    body: |
+      Le cosinus d'un angle aigu est compris entre 0 et 1.
+  - id: longueurs
+    title: Longueurs
+    kind: methode
+    body: |
+      Côté adjacent = hypoténuse × cos ; hypoténuse = côté adjacent ÷ cos.
+  - id: angle
+    title: Angle
+    kind: methode
+    body: |
+      La touche $\cos^{-1}$ (ou arccos) donne l'angle ; calculatrice en degrés.
+questions:
+  - id: maths4e.le-cosinus-d-un-angle.q1
+    type: mcq
+    origin: redige
+    prompt: cos 60° =
+    choices:
+      - "1"
+      - "60"
+      - 0,5
+    answer: 2
+    explanation: Valeur remarquable.
+  - id: maths4e.le-cosinus-d-un-angle.q2
+    type: tf
+    origin: redige
+    prompt: Le cosinus peut dépasser 1.
+    answer: false
+    explanation: L'adjacent est plus court que l'hypoténuse.
+  - id: maths4e.le-cosinus-d-un-angle.q3
+    type: numeric
+    origin: redige
+    prompt: "Hypoténuse 10 cm, angle 60° : côté adjacent en cm ?"
+    answer: 5
+    unit: cm
+    explanation: 10 × 0,5.
+  - id: maths4e.le-cosinus-d-un-angle.q4
+    type: mcq
+    origin: redige
+    prompt: Le côté adjacent à un angle aigu est…
+    choices:
+      - l'hypoténuse
+      - le côté opposé
+      - le côté de l'angle qui n'est pas l'hypoténuse
+    answer: 2
+    explanation: Il touche l'angle.
+  - id: maths4e.le-cosinus-d-un-angle.q5
+    type: mcq
+    origin: redige
+    prompt: L'hypoténuse est…
+    choices:
+      - le plus grand côté, face à l'angle droit
+      - un côté de l'angle droit
+      - la hauteur
+    answer: 0
+    explanation: Toujours la plus longue.
+exercises:
+  - id: maths4e.le-cosinus-d-un-angle.ex1
+    title: La rampe
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Une rampe de 8 m fait un angle de 60° avec le sol.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Longueur au sol : {{1}} m
+        blanks:
+          - answers:
+              - "4"
+    solution: |
+      $8 \times \cos 60° = 4$ m.

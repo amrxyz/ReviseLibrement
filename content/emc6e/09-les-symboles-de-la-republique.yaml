@@ -1,0 +1,94 @@
+id: emc6e.les-symboles-de-la-republique
+subject: emc6e
+title: Les symboles de la République
+abstract: Le drapeau, l'hymne, la devise et Marianne.
+order: 9
+part: Chapitre 9
+objectives:
+  - Citer et expliquer les symboles de la République.
+sections:
+  - id: les-symboles
+    title: Les symboles
+    kind: formule
+    body: |
+      - Le **drapeau** bleu, blanc, rouge.
+      - L'**hymne** : *La Marseillaise*, composée en 1792 par Rouget de Lisle.
+      - La **devise** : Liberté, Égalité, Fraternité.
+      - **Marianne**, figure de la République.
+      - La **fête nationale** du 14 juillet (fixée en 1880).
+  - id: la-constitution
+    title: La Constitution
+    kind: notion
+    body: |
+      L'article 2 de la Constitution de 1958 cite l'emblème, l'hymne et la devise.
+  - id: le-14-juillet
+    title: Le 14 juillet
+    kind: notion
+    body: |
+      Il rappelle la prise de la Bastille (**1789**) et la fête de la Fédération (**1790**).
+questions:
+  - id: emc6e.les-symboles-de-la-republique.q1
+    type: mcq
+    origin: redige
+    prompt: Quel est l'hymne national ?
+    choices:
+      - Le Chant du départ
+      - L'Ode à la joie
+      - La Marseillaise
+    answer: 2
+    explanation: L'Ode à la joie est l'hymne européen.
+  - id: emc6e.les-symboles-de-la-republique.q2
+    type: mcq
+    origin: redige
+    prompt: Qui est Marianne ?
+    choices:
+      - La figure qui représente la République
+      - Une reine de France
+      - La première présidente
+    answer: 0
+    explanation: On voit son buste dans les mairies.
+  - id: emc6e.les-symboles-de-la-republique.q3
+    type: mcq
+    origin: redige
+    prompt: La fête nationale est le…
+    choices:
+      - 11 novembre
+      - 14 juillet
+      - 1er mai
+    answer: 1
+    explanation: Loi de 1880.
+  - id: emc6e.les-symboles-de-la-republique.q4
+    type: tf
+    origin: redige
+    prompt: La devise est « Liberté, Égalité, Fraternité ».
+    answer: true
+    explanation: Elle figure sur les bâtiments publics.
+  - id: emc6e.les-symboles-de-la-republique.q5
+    type: numeric
+    origin: redige
+    prompt: En quelle année La Marseillaise est-elle composée ?
+    answer: 1792
+    explanation: Pendant la Révolution.
+exercises:
+  - id: emc6e.les-symboles-de-la-republique.ex1
+    title: Associe
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Relie chaque symbole à sa description.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Drapeau tricolore
+            right: Emblème national
+          - left: La Marseillaise
+            right: Hymne
+          - left: Marianne
+            right: Figure féminine de la République
+          - left: 14 juillet
+            right: Fête nationale
+    solution: |
+      Quatre symboles à reconnaître.

@@ -1,0 +1,101 @@
+id: histgeo1re.la-premiere-guerre-mondiale
+subject: histgeo1re
+title: La Première Guerre mondiale
+abstract: Une guerre totale et la fin des empires (1914-1918).
+order: 4
+part: Chapitre 4
+objectives:
+  - Caractériser la guerre totale.
+sections:
+  - id: le-declenchement
+    title: Le déclenchement
+    kind: notion
+    body: |
+      Attentat de **Sarajevo** (28 juin 1914) et jeu des alliances : Triple-Entente contre Triple-Alliance.
+  - id: les-phases
+    title: Les phases
+    kind: notion
+    body: |
+      Guerre de mouvement, puis de **position** (tranchées) ; **Verdun** et la Somme (1916) ; 1917 : entrée en guerre des États-Unis et révolutions russes ; **armistice** le 11 novembre 1918.
+  - id: une-guerre-totale
+    title: Une guerre totale
+    kind: notion
+    body: |
+      Mobilisation économique, femmes au travail, propagande, violences contre les civils ; **génocide des Arméniens** (1915).
+  - id: les-traites
+    title: Les traités
+    kind: notion
+    body: |
+      **Versailles** (1919) ; disparition des empires allemand, austro-hongrois, ottoman et russe ; création de la **Société des Nations**.
+  - id: le-bilan
+    title: Le bilan
+    kind: notion
+    body: |
+      Près de 10 millions de soldats morts.
+questions:
+  - id: histgeo1re.la-premiere-guerre-mondiale.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle grande bataille de 1916 symbolise la guerre pour la France ?
+    choices:
+      - Verdun
+      - Marignan
+      - Waterloo
+    answer: 0
+    explanation: Dix mois de combats.
+  - id: histgeo1re.la-premiere-guerre-mondiale.q2
+    type: mcq
+    origin: redige
+    prompt: Quel génocide est commis à partir de 1915 dans l'Empire ottoman ?
+    choices:
+      - Celui des Tutsi
+      - Celui des Arméniens
+      - La Shoah
+    answer: 1
+    explanation: Déportations et massacres.
+  - id: histgeo1re.la-premiere-guerre-mondiale.q3
+    type: mcq
+    origin: redige
+    prompt: Quand l'armistice est-il signé ?
+    choices:
+      - Le 8 mai 1945
+      - Le 28 juin 1919
+      - Le 11 novembre 1918
+    answer: 2
+    explanation: Le traité de Versailles suit en 1919.
+  - id: histgeo1re.la-premiere-guerre-mondiale.q4
+    type: tf
+    origin: redige
+    prompt: La guerre totale mobilise aussi les civils et l'économie.
+    answer: true
+    explanation: L'arrière soutient le front.
+  - id: histgeo1re.la-premiere-guerre-mondiale.q5
+    type: mcq
+    origin: redige
+    prompt: Quelle organisation internationale naît après la guerre ?
+    choices:
+      - L'ONU
+      - La Société des Nations
+      - L'OTAN
+    answer: 1
+    explanation: Pour maintenir la paix.
+exercises:
+  - id: histgeo1re.la-premiere-guerre-mondiale.ex1
+    title: La frise
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Range.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Du plus ancien au plus récent.
+        items:
+          - Attentat de Sarajevo
+          - Bataille de Verdun
+          - Entrée en guerre des États-Unis
+          - Armistice
+          - Traité de Versailles
+    solution: |
+      1914, 1916, 1917, 1918, 1919.

@@ -1,0 +1,99 @@
+id: svt4e.la-puberte-et-la-reproduction
+subject: svt4e
+title: La puberté et la reproduction humaine
+abstract: Les transformations du corps et la fécondation.
+order: 3
+part: Chapitre 3
+objectives:
+  - Décrire le fonctionnement des appareils reproducteurs.
+sections:
+  - id: la-puberte
+    title: La puberté
+    kind: notion
+    body: |
+      Sous l'action d'**hormones**, le corps change et les organes reproducteurs deviennent fonctionnels.
+  - id: chez-l-homme
+    title: Chez l'homme
+    kind: notion
+    body: |
+      Les **testicules** produisent des **spermatozoïdes** en continu à partir de la puberté.
+  - id: chez-la-femme
+    title: Chez la femme
+    kind: notion
+    body: |
+      Les **ovaires** libèrent un **ovule** par cycle (environ 28 jours, avec des variations). Sans fécondation, la muqueuse de l'utérus est éliminée : ce sont les **règles**.
+  - id: la-fecondation
+    title: La fécondation
+    kind: notion
+    body: |
+      Elle a lieu dans une **trompe**. La cellule-œuf devient un embryon qui s'implante dans l'**utérus** (**nidation**). La grossesse dure environ 9 mois.
+questions:
+  - id: svt4e.la-puberte-et-la-reproduction.q1
+    type: mcq
+    origin: redige
+    prompt: Où sont produits les spermatozoïdes ?
+    choices:
+      - Dans la vessie
+      - Dans les testicules
+      - Dans les ovaires
+    answer: 1
+    explanation: À partir de la puberté.
+  - id: svt4e.la-puberte-et-la-reproduction.q2
+    type: mcq
+    origin: redige
+    prompt: Où a lieu la fécondation ?
+    choices:
+      - Dans l'estomac
+      - Dans l'ovaire seulement
+      - Dans la trompe
+    answer: 2
+    explanation: Avant la nidation.
+  - id: svt4e.la-puberte-et-la-reproduction.q3
+    type: mcq
+    origin: redige
+    prompt: Que sont les règles ?
+    choices:
+      - L'élimination de la muqueuse de l'utérus
+      - Une infection
+      - La libération d'un spermatozoïde
+    answer: 0
+    explanation: Elles surviennent sans grossesse.
+  - id: svt4e.la-puberte-et-la-reproduction.q4
+    type: tf
+    origin: redige
+    prompt: Le cycle féminin dure exactement 28 jours chez toutes les femmes.
+    answer: false
+    explanation: Il varie.
+  - id: svt4e.la-puberte-et-la-reproduction.q5
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce que la nidation ?
+    choices:
+      - La production d'un ovule
+      - La naissance
+      - L'implantation de l'embryon dans l'utérus
+    answer: 2
+    explanation: Une étape du début de grossesse.
+exercises:
+  - id: svt4e.la-puberte-et-la-reproduction.ex1
+    title: Les organes
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Ovaire
+            right: Produit les ovules
+          - left: Testicule
+            right: Produit les spermatozoïdes
+          - left: Utérus
+            right: Accueille l'embryon
+          - left: Trompe
+            right: Lieu de la fécondation
+    solution: |
+      Chaque organe a son rôle.

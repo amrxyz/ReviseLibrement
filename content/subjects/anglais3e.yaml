@@ -1,0 +1,15 @@
+id: anglais3e
+name: Anglais 3e
+short: Anglais 3e
+code: ANG3
+level: 3e
+order: 304
+color: "#3d8fb0"
+summary: Passif, conditionnel et argumentation.
+topics:
+  - La voix passive
+  - If et les conditionnelles
+  - Le discours indirect
+  - Les pronoms relatifs
+  - Exprimer son opinion
+  - Lieux et formes du pouvoir

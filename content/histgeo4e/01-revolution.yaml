@@ -1,0 +1,77 @@
+id: histgeo4e.revolution
+subject: histgeo4e
+title: "La Révolution française (1789-1799)"
+abstract: "De la réunion des États généraux au coup d'État de Bonaparte."
+order: 1
+part: "Chapitre 1"
+objectives:
+  - "Placer les grandes dates sur une frise."
+  - "Expliquer ce que change l'été 1789."
+  - "Distinguer monarchie constitutionnelle et république."
+sections:
+  - id: annee-1789
+    title: "1789 : la fin de la monarchie absolue"
+    body: |
+      - **5 mai** : ouverture des États généraux à Versailles.
+      - **20 juin** : serment du Jeu de paume ; les députés promettent de donner une constitution à la France.
+      - **14 juillet** : prise de la Bastille.
+      - **4 août** : abolition des privilèges.
+      - **26 août** : Déclaration des droits de l'homme et du citoyen.
+  - id: monarchie-republique
+    title: "De la monarchie à la république"
+    body: |
+      En **1791**, une constitution fait de la France une **monarchie constitutionnelle** : le roi gouverne avec des limites fixées par la loi.
+
+      La guerre commence en avril **1792**. Le **10 août 1792**, la monarchie tombe ; la **République** est proclamée en septembre. Louis XVI est exécuté le **21 janvier 1793**.
+  - id: terreur-fin
+    title: "La Terreur et la fin de la Révolution"
+    body: |
+      En **1793-1794**, pendant la **Terreur**, le gouvernement révolutionnaire suspend des libertés et fait exécuter ses opposants. Robespierre tombe en **juillet 1794**.
+
+      Le **9 novembre 1799** (18 brumaire), le général **Bonaparte** prend le pouvoir par un coup d'État.
+  - id: reperes
+    title: "Les quatre dates à savoir"
+    kind: formule
+    body: |
+      **1789** (Bastille, Déclaration des droits) · **1792** (République) · **1793** (mort du roi) · **1799** (coup d'État de Bonaparte).
+questions:
+  - id: histgeo4e.revolution.q1
+    type: mcq
+    origin: redige
+    prompt: "Quand les privilèges sont-ils abolis ?"
+    choices: ["Le 14 juillet 1789", "Le 4 août 1789", "Le 21 janvier 1793"]
+    answer: 1
+    explanation: "L'Assemblée abolit les privilèges dans la nuit du 4 août 1789."
+  - id: histgeo4e.revolution.q2
+    type: tf
+    origin: redige
+    prompt: "La Constitution de 1791 établit une république."
+    answer: false
+    explanation: "Elle établit une monarchie constitutionnelle ; la République vient en 1792."
+  - id: histgeo4e.revolution.q3
+    type: cloze
+    origin: redige
+    prompt: "En 1799, le général ___ prend le pouvoir."
+    answers: ["Bonaparte", "Napoléon Bonaparte"]
+    explanation: "C'est le coup d'État du 18 brumaire."
+exercises:
+  - id: histgeo4e.revolution.ex1
+    title: "La frise chronologique"
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: "Range les événements de la Révolution du plus ancien au plus récent."
+    tasks:
+      - id: frise
+        type: order
+        prompt: "Du plus ancien au plus récent."
+        items:
+          - "Ouverture des États généraux"
+          - "Prise de la Bastille"
+          - "Déclaration des droits de l'homme et du citoyen"
+          - "Proclamation de la République"
+          - "Exécution de Louis XVI"
+          - "Coup d'État de Bonaparte"
+    solution: |
+      5 mai 1789, 14 juillet 1789, 26 août 1789, septembre 1792, 21 janvier 1793, 9 novembre 1799.

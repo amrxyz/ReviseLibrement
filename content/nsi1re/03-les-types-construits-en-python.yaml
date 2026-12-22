@@ -1,0 +1,105 @@
+id: nsi1re.les-types-construits-en-python
+subject: nsi1re
+title: Les types construits en Python
+abstract: Tuples, listes et dictionnaires.
+order: 3
+part: Chapitre 3
+objectives:
+  - Choisir et manipuler une structure.
+sections:
+  - id: le-tuple
+    title: Le tuple
+    kind: formule
+    body: |
+      Immuable : `p = (3, 5)` ; `p[0]` vaut 3.
+  - id: la-liste
+    title: La liste
+    kind: formule
+    body: |
+      Modifiable : `t = [1, 2, 3]` ; `t.append(4)` ; `len(t)`.
+  - id: par-comprehension
+    title: Par compréhension
+    kind: formule
+    body: |
+      ```python
+      carres = [x * x for x in range(5)]
+      ```
+  - id: le-dictionnaire
+    title: Le dictionnaire
+    kind: formule
+    body: |
+      Des paires **clé : valeur** : `d = {'nom': 'Ana', 'age': 16}` ; `d.keys()`, `d.items()`.
+  - id: la-copie
+    title: La copie
+    kind: piege
+    body: |
+      `b = a` ne copie pas une liste : les deux noms désignent le même objet.
+questions:
+  - id: nsi1re.les-types-construits-en-python.q1
+    type: mcq
+    origin: redige
+    prompt: Lequel est immuable ?
+    choices:
+      - La liste
+      - Le tuple
+      - Le dictionnaire
+    answer: 1
+    explanation: On ne modifie pas ses éléments.
+  - id: nsi1re.les-types-construits-en-python.q2
+    type: mcq
+    origin: redige
+    prompt: Que vaut [x * x for x in range(4)] ?
+    choices:
+      - "[1, 4, 9, 16]"
+      - "[0, 1, 2, 3]"
+      - "[0, 1, 4, 9]"
+    answer: 2
+    explanation: x de 0 à 3.
+  - id: nsi1re.les-types-construits-en-python.q3
+    type: mcq
+    origin: redige
+    prompt: "Comment accéder à l'âge dans d = {'age': 16} ?"
+    choices:
+      - d['age']
+      - d[0]
+      - d.age
+    answer: 0
+    explanation: Par la clé.
+  - id: nsi1re.les-types-construits-en-python.q4
+    type: tf
+    origin: redige
+    prompt: Après a = [1], b = a, b.append(2), la liste a vaut [1, 2].
+    answer: true
+    explanation: Même objet.
+  - id: nsi1re.les-types-construits-en-python.q5
+    type: numeric
+    origin: redige
+    prompt: Que vaut len([4, 5, 6]) ?
+    answer: 3
+    explanation: Trois éléments.
+exercises:
+  - id: nsi1re.les-types-construits-en-python.ex1
+    title: La liste
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: "On exécute : t = [2, 4] ; t.append(6) ; t[0] = 10."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          t[0] vaut {{1}}
+          len(t) vaut {{2}}
+          La somme des éléments vaut {{3}}
+        blanks:
+          - answers:
+              - "10"
+          - answers:
+              - "3"
+          - answers:
+              - "20"
+    solution: |
+      La liste devient [10, 4, 6].

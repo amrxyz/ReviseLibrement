@@ -1,0 +1,120 @@
+/* Page Matières : une tuile carrée par enseignement, dans la couleur de sa matière.
+   La teinte ne vient que de `--h` (voir .subj dans tokens.css) : quinze matières
+   gardent la même clarté et la même saturation, seule la couleur change. */
+
+.subject-meta { margin-top: var(--s-2); }
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Les paliers suivent la largeur de la fenêtre ; la page est plafonnée à --content-w,
+   donc au-delà de 1100 px les tuiles restent autour de 360 px de côté. */
+@media (min-width: 700px) { .subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .subject-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.subject-grid > li { display: flex; min-width: 0; }
+
+.subject-tile {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto auto auto auto 1fr auto;
+  gap: var(--s-3);
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  min-height: 200px;
+  padding: 16px 18px 16px 21px;
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-lg);
+  box-shadow: 0 1px 0 var(--glass-line) inset;
+  text-decoration: none;
+  transition: background-color var(--dur-1), border-color var(--dur-1), box-shadow var(--dur-1), transform var(--dur-1) var(--ease-out);
+}
+/* Lavis de la matière : la couleur se voit sans jamais passer sous le texte. */
+.subject-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(155deg, var(--subject-wash, transparent), transparent 58%);
+  opacity: 0.62;
+  pointer-events: none;
+}
+/* Le filet de gauche : la couleur de la matière, lisible même en noir et blanc. */
+.subject-tile__rail {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: linear-gradient(var(--subject), color-mix(in oklab, var(--subject) 25%, transparent));
+}
+.subject-tile > * { min-width: 0; }
+.subject-tile:hover {
+  background: var(--glass-strong);
+  border-color: color-mix(in oklab, var(--subject) 45%, var(--glass-edge));
+  box-shadow: 0 1px 0 var(--glass-line) inset, 0 20px 36px -24px var(--subject-glow, transparent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.subject-tile:focus-visible { outline: 2px solid var(--subject); outline-offset: 2px; }
+
+.subject-tile__head { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.subject-tile__coef { font-size: var(--t-sm); white-space: nowrap; }
+.subject-tile__name { display: grid; gap: 1px; line-height: 1.25; }
+.subject-tile__name strong { font-size: var(--t-md); font-weight: 650; letter-spacing: -0.01em; }
+.subject-tile__name .faint { font-size: var(--t-sm); }
+.subject-tile__meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; font-size: var(--t-sm); }
+.subject-tile__gauge { display: flex; align-items: center; gap: 10px; }
+.subject-tile__pct { min-width: 46px; text-align: right; font-size: var(--t-sm); }
+/* Le milieu de la tuile porte le détail utile : sans lui, un carré vide de 360 px ne dit rien. */
+.subject-tile__progress { display: grid; align-content: end; gap: 8px; }
+.subject-tile__line {
+  display: grid;
+  grid-template-columns: minmax(76px, auto) minmax(34px, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  font-size: var(--t-xs);
+}
+.subject-tile__bar {
+  display: block;
+  height: 6px;
+  overflow: hidden;
+  background: var(--glass-well);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-pill);
+}
+.subject-tile__bar > span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, color-mix(in oklab, var(--subject) 55%, transparent), var(--subject));
+  box-shadow: 0 0 10px -3px var(--subject-glow, transparent);
+}
+.subject-tile__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  align-self: end;
+  gap: 6px 10px;
+  font-size: var(--t-xs);
+}
+.subject-tile__due { display: inline-flex; align-items: center; gap: 5px; font-weight: 650; color: var(--red); white-space: nowrap; }
+.subject-tile__due .icon { width: 14px; height: 14px; }
+
+/* Matière sans contenu publié : présente (c'est l'état réel) mais en retrait,
+   pour que les tuiles qui portent du travail restent les premières à lire. */
+.subject-tile--empty { background: var(--glass-well); }
+.subject-tile--empty::before { opacity: 0.24; }
+.subject-tile--empty .subject-tile__rail { background: color-mix(in oklab, var(--subject) 45%, transparent); }
+.subject-tile--empty .subject-tile__name strong { font-weight: 560; color: var(--ink-2); }
+.subject-tile--empty .subject-tag { opacity: 0.75; }
+.subject-tile--empty:hover { border-color: var(--rule-strong); }
+
+/* Sous 380 px, un carré deviendrait plus court que son contenu : la tuile reprend sa hauteur naturelle. */
+@media (max-width: 380px) { .subject-tile { aspect-ratio: auto; min-height: 0; } }

@@ -1,0 +1,73 @@
+id: enscitle.le-futur-des-energies
+subject: enscitle
+title: Le futur des énergies
+abstract: Besoins, conversions et impacts.
+order: 2
+part: Chapitre 2
+objectives:
+  - Calculer une énergie et un rendement.
+sections:
+  - id: energie-et-puissance
+    title: Énergie et puissance
+    kind: formule
+    body: |
+      $$E = P \times \Delta t$$
+
+      Avec $P$ en kW et $\Delta t$ en heures, $E$ est en kWh.
+  - id: rendement
+    title: Rendement
+    kind: formule
+    body: |
+      $$\eta = \dfrac{\text{énergie utile}}{\text{énergie reçue}} \leq 1$$
+  - id: les-enjeux
+    title: Les enjeux
+    kind: notion
+    body: |
+      La combustion des énergies fossiles rejette du CO₂, principal facteur du réchauffement actuel. Chaque source a des avantages et des limites (intermittence, déchets, matériaux).
+questions:
+  - id: enscitle.le-futur-des-energies.q1
+    type: numeric
+    origin: redige
+    prompt: Énergie d'un appareil de 2 kW pendant 3 h (en kWh) ?
+    answer: 6
+    unit: kWh
+    explanation: 2 × 3 = 6.
+  - id: enscitle.le-futur-des-energies.q2
+    type: tf
+    origin: redige
+    prompt: Un rendement peut dépasser 100 %.
+    answer: false
+    explanation: Pour une conversion, l'énergie utile ne dépasse pas l'énergie reçue.
+  - id: enscitle.le-futur-des-energies.q3
+    type: mcq
+    origin: redige
+    prompt: Laquelle est une source renouvelable ?
+    choices:
+      - Le charbon
+      - Le gaz naturel
+      - L'éolien
+    answer: 2
+    explanation: Le vent se renouvelle.
+exercises:
+  - id: enscitle.le-futur-des-energies.ex1
+    title: Le panneau solaire
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Un panneau reçoit une puissance lumineuse de 2 000 W et fournit 400 W électriques.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          rendement = {{1}} %
+          énergie fournie en 5 h = {{2}} kWh
+        blanks:
+          - answers:
+              - "20"
+          - answers:
+              - "2"
+    solution: |
+      $400/2000 = 0{,}2$ ; $0{,}4 \text{ kW} \times 5 \text{ h} = 2$ kWh.

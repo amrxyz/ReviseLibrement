@@ -1,0 +1,104 @@
+id: ses1re.les-defaillances-du-marche
+subject: ses1re
+title: Les défaillances du marché
+abstract: Externalités, biens collectifs et asymétries d'information.
+order: 2
+part: Chapitre 2
+objectives:
+  - Identifier une défaillance et une réponse publique.
+sections:
+  - id: les-externalites
+    title: Les externalités
+    kind: formule
+    body: |
+      Effet sur autrui sans contrepartie marchande : **négative** (pollution) ou **positive** (vaccination).
+  - id: les-biens-collectifs
+    title: Les biens collectifs
+    kind: formule
+    body: |
+      **Non rivaux** et **non excluables** (éclairage public) : risque de **passager clandestin**.
+  - id: les-biens-communs
+    title: Les biens communs
+    kind: formule
+    body: |
+      Rivaux mais non excluables (poissons en mer) : risque de surexploitation.
+  - id: asymetries-d-information
+    title: Asymétries d'information
+    kind: formule
+    body: |
+      **Antisélection** (avant le contrat) ; **aléa moral** (après).
+  - id: les-reponses
+    title: Les réponses
+    kind: notion
+    body: |
+      Taxes, subventions, normes, marchés de quotas, production publique, labels.
+questions:
+  - id: ses1re.les-defaillances-du-marche.q1
+    type: mcq
+    origin: redige
+    prompt: La pollution d'une usine est…
+    choices:
+      - un bien collectif
+      - une externalité négative
+      - une externalité positive
+    answer: 1
+    explanation: Un coût supporté par d'autres.
+  - id: ses1re.les-defaillances-du-marche.q2
+    type: mcq
+    origin: redige
+    prompt: L'éclairage public est un bien…
+    choices:
+      - rival et excluable
+      - rival et non excluable
+      - non rival et non excluable
+    answer: 2
+    explanation: Bien collectif pur.
+  - id: ses1re.les-defaillances-du-marche.q3
+    type: mcq
+    origin: redige
+    prompt: Un assuré devenu moins prudent illustre…
+    choices:
+      - l'aléa moral
+      - l'antisélection
+      - la concurrence parfaite
+    answer: 0
+    explanation: Comportement après le contrat.
+  - id: ses1re.les-defaillances-du-marche.q4
+    type: tf
+    origin: redige
+    prompt: La surpêche concerne un bien commun.
+    answer: true
+    explanation: Rival et difficile à réserver.
+  - id: ses1re.les-defaillances-du-marche.q5
+    type: mcq
+    origin: redige
+    prompt: Un instrument pour corriger une externalité négative est…
+    choices:
+      - une subvention à la pollution
+      - la suppression de toute règle
+      - une taxe
+    answer: 2
+    explanation: Elle fait payer le coût.
+exercises:
+  - id: ses1re.les-defaillances-du-marche.ex1
+    title: Les situations
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Vacciner protège aussi les autres
+            right: Externalité positive
+          - left: Le vendeur d'une voiture d'occasion en sait plus que l'acheteur
+            right: Asymétrie d'information
+          - left: Profiter d'un feu d'artifice sans payer
+            right: Passager clandestin
+          - left: Vider une zone de pêche
+            right: Surexploitation d'un bien commun
+    solution: |
+      Quatre défaillances classiques.

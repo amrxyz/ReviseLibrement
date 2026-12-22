@@ -1,0 +1,102 @@
+id: francais6e.creer-et-recreer-le-monde
+subject: francais6e
+title: Créer et recréer le monde
+abstract: Les récits de création et la manière dont ils expliquent le monde.
+order: 8
+part: Chapitre 8
+objectives:
+  - Comparer des récits de création.
+  - Comprendre qu'un même sujet est raconté différemment selon les cultures.
+sections:
+  - id: les-recits-de-creation
+    title: Les récits de création
+    kind: notion
+    body: |
+      Ils racontent l'**origine** du monde, des êtres humains ou d'un phénomène. Ils expriment des croyances et des questions ; ce ne sont pas des explications scientifiques.
+  - id: des-exemples
+    title: Des exemples
+    kind: exemple
+    body: |
+      - La **Genèse**, dans la Bible : le monde est créé en six jours, puis vient un jour de repos.
+      - Les **Métamorphoses** d'Ovide : le monde naît du **chaos**.
+      - En Grèce, **Prométhée** façonne les humains et leur apporte le feu.
+  - id: les-reperer
+    title: Les repérer
+    kind: methode
+    body: |
+      Un temps très ancien (*au commencement*), des **êtres surnaturels**, une transformation : du désordre à l'ordre.
+  - id: recreer-par-les-mots
+    title: Recréer par les mots
+    kind: notion
+    body: |
+      Les poètes et les romanciers reprennent ces récits et les transforment : c'est une **réécriture**.
+questions:
+  - id: francais6e.creer-et-recreer-le-monde.q1
+    type: mcq
+    origin: redige
+    prompt: Dans la mythologie grecque, qui apporte le feu aux humains ?
+    choices:
+      - Héraclès
+      - Prométhée
+      - Apollon
+    answer: 1
+    explanation: Zeus le punit pour cela.
+  - id: francais6e.creer-et-recreer-le-monde.q2
+    type: mcq
+    origin: redige
+    prompt: De quoi naît le monde au début des Métamorphoses d'Ovide ?
+    choices:
+      - D'un œuf d'or
+      - D'un volcan
+      - Du chaos
+    answer: 2
+    explanation: Une masse confuse et sans forme.
+  - id: francais6e.creer-et-recreer-le-monde.q3
+    type: mcq
+    origin: redige
+    prompt: En combien de jours la Genèse raconte-t-elle la création, avant le repos ?
+    choices:
+      - "6"
+      - "3"
+      - "10"
+    answer: 0
+    explanation: Le septième jour est celui du repos.
+  - id: francais6e.creer-et-recreer-le-monde.q4
+    type: tf
+    origin: redige
+    prompt: Un récit de création est une démonstration scientifique.
+    answer: false
+    explanation: C'est un récit de croyances.
+  - id: francais6e.creer-et-recreer-le-monde.q5
+    type: mcq
+    origin: redige
+    prompt: Reprendre un mythe en le transformant s'appelle…
+    choices:
+      - une citation
+      - un résumé
+      - une réécriture
+    answer: 2
+    explanation: L'auteur en propose sa version.
+exercises:
+  - id: francais6e.creer-et-recreer-le-monde.ex1
+    title: Qui raconte quoi ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Genèse
+            right: Création en six jours
+          - left: Métamorphoses d'Ovide
+            right: Un monde sorti du chaos
+          - left: Mythe de Prométhée
+            right: Le don du feu
+          - left: Mythe de Pandore
+            right: La jarre ouverte d'où sortent les maux
+    solution: |
+      Ces quatre récits disent chacun quelque chose de l'origine du monde ou de la condition humaine.

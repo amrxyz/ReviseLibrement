@@ -1,0 +1,101 @@
+id: philotle.methode-de-la-dissertation-de
+subject: philotle
+title: Méthode de la dissertation de philosophie
+abstract: Problématiser et répondre par une argumentation.
+order: 18
+part: Chapitre 18
+objectives:
+  - Analyser un sujet et construire un plan.
+sections:
+  - id: analyser-le-sujet
+    title: Analyser le sujet
+    kind: methode
+    body: |
+      Définir chaque terme, repérer les **présupposés** et la forme de la question (*peut-on*, *faut-il*, *suffit-il*).
+  - id: problematiser
+    title: Problématiser
+    kind: methode
+    body: |
+      Montrer que deux réponses sont défendables : c'est la **tension** à résoudre.
+  - id: le-plan
+    title: Le plan
+    kind: methode
+    body: |
+      Des parties qui progressent, chacune avec des arguments, des **exemples** et des références, liées par des **transitions**.
+  - id: l-introduction
+    title: L'introduction
+    kind: formule
+    body: |
+      Amorce, définitions, problème, annonce du plan.
+  - id: la-conclusion
+    title: La conclusion
+    kind: formule
+    body: |
+      Une réponse claire, sans idée nouvelle essentielle.
+  - id: les-pieges
+    title: Les pièges
+    kind: piege
+    body: |
+      Réciter un cours, juxtaposer des opinions, oublier le sujet.
+questions:
+  - id: philotle.methode-de-la-dissertation-de.q1
+    type: mcq
+    origin: redige
+    prompt: « Peut-on » peut signifier…
+    choices:
+      - seulement la capacité physique
+      - a-t-on la capacité, ou a-t-on le droit
+      - seulement la politesse
+    answer: 1
+    explanation: Les deux sens se discutent.
+  - id: philotle.methode-de-la-dissertation-de.q2
+    type: mcq
+    origin: redige
+    prompt: La problématique est…
+    choices:
+      - la liste des auteurs
+      - la conclusion
+      - le problème que le sujet soulève
+    answer: 2
+    explanation: Le cœur du devoir.
+  - id: philotle.methode-de-la-dissertation-de.q3
+    type: mcq
+    origin: redige
+    prompt: Une transition sert à…
+    choices:
+      - montrer pourquoi on passe à la partie suivante
+      - répéter l'introduction
+      - citer sans expliquer
+    answer: 0
+    explanation: Elle fait progresser.
+  - id: philotle.methode-de-la-dissertation-de.q4
+    type: tf
+    origin: redige
+    prompt: Une citation remplace un argument.
+    answer: false
+    explanation: Elle doit être expliquée et discutée.
+  - id: philotle.methode-de-la-dissertation-de.q5
+    type: tf
+    origin: redige
+    prompt: La conclusion doit répondre à la question posée.
+    answer: true
+    explanation: Nettement.
+exercises:
+  - id: philotle.methode-de-la-dissertation-de.ex1
+    title: L'introduction
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Les moments d'une introduction.
+        items:
+          - Amorce par un exemple ou une opinion courante
+          - Définition des termes du sujet
+          - Formulation du problème
+          - Annonce du plan
+    solution: |
+      Du concret au plan.

@@ -1,0 +1,104 @@
+id: anglaistle.fictions-et-realites
+subject: anglaistle
+title: Fictions et réalités
+abstract: Ce que la fiction dit du réel.
+order: 6
+part: Chapitre 6
+objectives:
+  - Parler d'un récit et de son rapport à la réalité.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Utopies et dystopies, héros, mythes, science-fiction, information trompeuse.
+  - id: le-vocabulaire
+    title: Le vocabulaire
+    kind: formule
+    body: |
+      *plot, character, narrator, setting, dystopia, to portray, to be set in, to blur the line*.
+  - id: raconter-un-livre
+    title: Raconter un livre
+    kind: formule
+    body: |
+      On utilise le **présent** : *The story follows a young woman who…*
+  - id: comparer-au-reel
+    title: Comparer au réel
+    kind: formule
+    body: |
+      *It echoes… / It mirrors… / It serves as a warning against…*
+  - id: des-reperes
+    title: Des repères
+    kind: notion
+    body: |
+      Orwell, *Nineteen Eighty-Four* ; Huxley, *Brave New World*.
+questions:
+  - id: anglaistle.fictions-et-realites.q1
+    type: mcq
+    origin: redige
+    prompt: "« L'intrigue » :"
+    choices:
+      - the plan of the city
+      - the plot
+      - the setting only
+    answer: 1
+    explanation: "Setting : cadre."
+  - id: anglaistle.fictions-et-realites.q2
+    type: mcq
+    origin: redige
+    prompt: The novel ___ set in London.
+    choices:
+      - has
+      - does
+      - is
+    answer: 2
+    explanation: be set in.
+  - id: anglaistle.fictions-et-realites.q3
+    type: mcq
+    origin: redige
+    prompt: A society that looks perfect but turns out to be oppressive is a…
+    choices:
+      - dystopia
+      - utopia that works
+      - biography
+    answer: 0
+    explanation: Contre-utopie.
+  - id: anglaistle.fictions-et-realites.q4
+    type: tf
+    origin: redige
+    prompt: Pour résumer un roman, on emploie souvent le présent.
+    answer: true
+    explanation: Présent de narration.
+  - id: anglaistle.fictions-et-realites.q5
+    type: mcq
+    origin: redige
+    prompt: Who wrote "Nineteen Eighty-Four"?
+    choices:
+      - Aldous Huxley
+      - Charles Dickens
+      - George Orwell
+    answer: 2
+    explanation: "1949."
+exercises:
+  - id: anglaistle.fictions-et-realites.ex1
+    title: Le lexique
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: plot
+            right: intrigue
+          - left: character
+            right: personnage
+          - left: setting
+            right: cadre
+          - left: to blur the line
+            right: brouiller la frontière
+    solution: |
+      Les mots du récit.

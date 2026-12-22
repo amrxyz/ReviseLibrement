@@ -1,0 +1,100 @@
+id: histgeo6e.le-monde-des-cites-grecques
+subject: histgeo6e
+title: Le monde des cités grecques
+abstract: Des cités indépendantes unies par une culture commune.
+order: 4
+part: Chapitre 4
+objectives:
+  - Définir une cité.
+  - Citer ce qui unit les Grecs.
+sections:
+  - id: la-cite
+    title: La cité
+    kind: notion
+    body: |
+      À partir du **VIIIe siècle avant notre ère**, les Grecs vivent en **cités** (*polis*) : une ville, sa campagne, ses citoyens, ses lois. Athènes, Sparte et Corinthe sont des cités indépendantes, parfois en guerre.
+  - id: une-culture-commune
+    title: Une culture commune
+    kind: notion
+    body: |
+      La **langue**, les **dieux** (Zeus, Athéna, Apollon…), les poèmes d'**Homère** (*Iliade* et *Odyssée*) et les sanctuaires comme **Delphes** et **Olympie**, où ont lieu les Jeux olympiques (date traditionnelle des premiers : 776 avant notre ère).
+  - id: athenes
+    title: Athènes
+    kind: notion
+    body: |
+      Au **Ve siècle** avant notre ère, les citoyens votent à l'assemblée, l'**Ecclésia** : c'est la **démocratie**. Femmes, étrangers (**métèques**) et esclaves ne votent pas.
+  - id: des-colonies
+    title: Des colonies
+    kind: notion
+    body: |
+      Des Grecs fondent des cités autour de la Méditerranée, comme **Massalia** (Marseille) vers 600 avant notre ère.
+questions:
+  - id: histgeo6e.le-monde-des-cites-grecques.q1
+    type: mcq
+    origin: redige
+    prompt: Qu'est-ce qu'une cité grecque ?
+    choices:
+      - Un simple quartier
+      - L'ensemble de la Grèce
+      - Un État formé d'une ville et de sa campagne
+    answer: 2
+    explanation: Chaque cité a ses lois.
+  - id: histgeo6e.le-monde-des-cites-grecques.q2
+    type: mcq
+    origin: redige
+    prompt: À qui attribue-t-on l'Iliade et l'Odyssée ?
+    choices:
+      - Homère
+      - Virgile
+      - Ovide
+    answer: 0
+    explanation: Des poèmes fondateurs.
+  - id: histgeo6e.le-monde-des-cites-grecques.q3
+    type: mcq
+    origin: redige
+    prompt: Quelle ville est fondée par des Grecs de Phocée ?
+    choices:
+      - Rome
+      - Marseille
+      - Paris
+    answer: 1
+    explanation: Massalia.
+  - id: histgeo6e.le-monde-des-cites-grecques.q4
+    type: tf
+    origin: redige
+    prompt: Tous les habitants d'Athènes pouvaient voter.
+    answer: false
+    explanation: Seuls les citoyens, des hommes adultes.
+  - id: histgeo6e.le-monde-des-cites-grecques.q5
+    type: mcq
+    origin: redige
+    prompt: Où se déroulent les Jeux olympiques antiques ?
+    choices:
+      - À Olympie
+      - À Sparte
+      - À Delphes
+    answer: 0
+    explanation: En l'honneur de Zeus.
+exercises:
+  - id: histgeo6e.le-monde-des-cites-grecques.ex1
+    title: Qui peut voter à Athènes ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe chaque personne à sa situation.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Un Athénien adulte fils d'Athéniens
+            right: Citoyen qui vote
+          - left: Une Athénienne
+            right: Exclue du vote
+          - left: Un métèque
+            right: Étranger libre sans droit de vote
+          - left: Un esclave
+            right: Sans liberté ni droits politiques
+    solution: |
+      La démocratie athénienne ne concerne qu'une minorité d'habitants.

@@ -1,0 +1,99 @@
+id: physique1re.ondes-mecaniques
+subject: physique1re
+title: Ondes mécaniques
+abstract: Propagation, retard et longueur d'onde.
+order: 7
+part: Chapitre 7
+objectives:
+  - Calculer un retard, une période, une longueur d'onde.
+sections:
+  - id: une-onde
+    title: Une onde
+    kind: formule
+    body: |
+      La propagation d'une perturbation avec transport d'énergie, **sans transport de matière**.
+  - id: celerite-et-retard
+    title: Célérité et retard
+    kind: formule
+    body: |
+      $$v = \dfrac{d}{\tau}$$
+  - id: ondes-periodiques
+    title: Ondes périodiques
+    kind: formule
+    body: |
+      **Période** $T$ (temporelle), **longueur d'onde** $\lambda$ (spatiale) : $\lambda = v\,T = \dfrac{v}{f}$.
+  - id: transversale-ou-longitudinale
+    title: Transversale ou longitudinale
+    kind: notion
+    body: |
+      Corde (perpendiculaire à la propagation) ou son (parallèle).
+  - id: exemples
+    title: Exemples
+    kind: notion
+    body: |
+      Houle, ondes sismiques, son.
+questions:
+  - id: physique1re.ondes-mecaniques.q1
+    type: numeric
+    origin: redige
+    prompt: "Une onde parcourt 12 m en 3 s : célérité ?"
+    answer: 4
+    unit: m/s
+    explanation: 12 ÷ 3.
+  - id: physique1re.ondes-mecaniques.q2
+    type: tf
+    origin: redige
+    prompt: Une onde mécanique transporte de la matière sur de grandes distances.
+    answer: false
+    explanation: Elle transporte de l'énergie.
+  - id: physique1re.ondes-mecaniques.q3
+    type: numeric
+    origin: redige
+    prompt: "v = 340 m/s et f = 170 Hz : longueur d'onde en m ?"
+    answer: 2
+    unit: m
+    explanation: v ÷ f.
+  - id: physique1re.ondes-mecaniques.q4
+    type: mcq
+    origin: redige
+    prompt: Le son dans l'air est une onde…
+    choices:
+      - transversale
+      - électromagnétique
+      - longitudinale
+    answer: 2
+    explanation: Compressions et dilatations.
+  - id: physique1re.ondes-mecaniques.q5
+    type: mcq
+    origin: redige
+    prompt: Le son se propage-t-il dans le vide ?
+    choices:
+      - Non, il lui faut un milieu matériel
+      - Oui, plus vite
+      - Oui, à la vitesse de la lumière
+    answer: 0
+    explanation: Onde mécanique.
+exercises:
+  - id: physique1re.ondes-mecaniques.ex1
+    title: La houle
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Des vagues de période 8 s se propagent à 12 m/s.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Longueur d'onde : {{1}} m
+          Fréquence : {{2}} Hz
+        blanks:
+          - answers:
+              - "96"
+          - answers:
+              - 0,125
+              - "0.125"
+    solution: |
+      $\lambda = 12 \times 8 = 96$ m et $f = 1/8$ Hz.

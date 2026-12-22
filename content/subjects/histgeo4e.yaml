@@ -1,0 +1,19 @@
+id: histgeo4e
+name: Histoire-géographie 4e
+short: Histoire-géo 4e
+code: HG4
+level: 4e
+order: 202
+color: "#c0605a"
+summary: Le XVIIIe siècle, la Révolution et le XIXe siècle.
+topics:
+  - La Révolution française (1789-1799)
+  - Bourgeoisies marchandes, négoces et traites négrières
+  - L'Europe des Lumières
+  - L'Europe de la « révolution industrielle »
+  - Conquêtes et sociétés coloniales
+  - La Troisième République
+  - Conditions féminines au XIXe siècle
+  - L'urbanisation du monde
+  - Les mobilités humaines
+  - La mondialisation des échanges

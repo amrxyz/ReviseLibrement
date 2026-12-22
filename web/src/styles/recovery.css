@@ -1,0 +1,44 @@
+/* Code de récupération : montré une fois, à garder */
+.recovery { display: grid; gap: var(--s-4); }
+.recovery__lead { line-height: 1.55; }
+.recovery__code {
+  padding: var(--s-4) var(--s-3);
+  text-align: center;
+  border-radius: var(--r-lg);
+  border: 1.5px dashed var(--blue);
+  background: color-mix(in oklch, var(--blue) 8%, var(--surface, transparent));
+}
+.recovery__code code {
+  display: block;
+  font-size: clamp(1.05rem, 4.6vw, 1.45rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  user-select: all;
+  word-break: break-all;
+}
+.recovery__actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.recovery__confirm { display: flex; align-items: flex-start; gap: var(--s-2); cursor: pointer; line-height: 1.4; }
+.recovery__confirm input { margin-top: 0.2em; accent-color: var(--blue); width: 1.1rem; height: 1.1rem; flex: none; }
+.auth__links { display: flex; justify-content: center; }
+.auth__links button { background: none; border: 0; padding: 0; color: var(--blue); cursor: pointer; font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.auth__back { justify-self: start; }
+
+/* Notifications (Réglages) */
+.notif__prefs { display: grid; gap: var(--s-3); border: 0; padding: 0; margin: 0; min-width: 0; }
+.field-legend { font-weight: 650; margin-bottom: var(--s-2); padding: 0; }
+.notif__row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--s-3); cursor: pointer; line-height: 1.35; }
+.notif__row input[type='checkbox'] { width: 1.15rem; height: 1.15rem; accent-color: var(--blue); }
+.notif__row small { display: block; }
+.notif__hour { width: auto; min-width: 5.5rem; }
+.notif__title { font-size: var(--t-base); margin: var(--s-2) 0; }
+.notif__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.notif__list li { border: 1px solid var(--glass-edge); border-radius: var(--r-md); }
+.notif__list a { display: grid; gap: 2px; padding: 10px 12px; color: inherit; text-decoration: none; }
+.notif__list a span { color: var(--ink-2); font-size: var(--t-sm); }
+.notif__item--new { border-color: var(--blue) !important; background: color-mix(in oklch, var(--blue) 7%, transparent); }
+
+/* Invitation aux notifications (inscription, accueil) */
+.notifprompt { display: grid; gap: var(--s-3); }
+.notifprompt__lead { font-size: var(--t-md, 1.05rem); line-height: 1.45; }
+.notifprompt__list { margin: 0; padding-left: 1.2rem; display: grid; gap: 6px; color: var(--ink-2); line-height: 1.4; }
+.notifnudge { margin-bottom: var(--s-4); }

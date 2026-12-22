@@ -1,0 +1,72 @@
+id: techno5e.le-besoin-et-la-fonction
+subject: techno5e
+title: Le besoin et la fonction d'un objet
+abstract: Pourquoi un objet existe et à quoi il sert.
+order: 1
+part: Chapitre 1
+objectives:
+  - Exprimer le besoin et la fonction d'usage.
+sections:
+  - id: le-besoin
+    title: Le besoin
+    kind: notion
+    body: |
+      Un objet technique est conçu pour répondre à un **besoin** de l'utilisateur.
+  - id: les-fonctions
+    title: Les fonctions
+    kind: notion
+    body: |
+      La **fonction d'usage** dit à quoi l'objet sert (un vélo : se déplacer). La **fonction d'estime** concerne le goût : couleur, forme, marque.
+  - id: le-cahier-des-charges
+    title: Le cahier des charges
+    kind: methode
+    body: |
+      Il liste les **fonctions** attendues et les **contraintes** (coût, sécurité, environnement) avec des critères mesurables.
+questions:
+  - id: techno5e.le-besoin-et-la-fonction.q1
+    type: mcq
+    origin: redige
+    prompt: Quelle est la fonction d'usage d'une lampe ?
+    choices:
+      - Éclairer
+      - Être jolie
+      - Être bon marché
+    answer: 0
+    explanation: C'est ce à quoi elle sert.
+  - id: techno5e.le-besoin-et-la-fonction.q2
+    type: mcq
+    origin: redige
+    prompt: La couleur d'un objet relève surtout de…
+    choices:
+      - la fonction d'usage
+      - la fonction d'estime
+      - la chaîne d'énergie
+    answer: 1
+    explanation: Elle tient au goût.
+  - id: techno5e.le-besoin-et-la-fonction.q3
+    type: tf
+    origin: redige
+    prompt: Un cahier des charges liste les contraintes à respecter.
+    answer: true
+    explanation: Avec les fonctions attendues.
+exercises:
+  - id: techno5e.le-besoin-et-la-fonction.ex1
+    title: La trottinette
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 4
+    statement: Classe chaque élément.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Usage, estime ou contrainte ?
+        pairs:
+          - left: Se déplacer
+            right: Fonction d'usage
+          - left: Avoir une couleur à la mode
+            right: Fonction d'estime
+          - left: Coûter moins de 100 €
+            right: Contrainte
+    solution: |
+      Usage : se déplacer. Estime : la couleur. Contrainte : le prix.

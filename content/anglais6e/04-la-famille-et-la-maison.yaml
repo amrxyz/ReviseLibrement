@@ -1,0 +1,120 @@
+id: anglais6e.la-famille-et-la-maison
+subject: anglais6e
+title: La famille et la maison
+abstract: Parler de sa famille et situer des objets.
+order: 4
+part: Chapitre 4
+objectives:
+  - Nommer les membres de la famille et les pièces.
+  - Utiliser there is / there are et les prépositions de lieu.
+sections:
+  - id: la-famille
+    title: La famille
+    kind: formule
+    body: |
+      *mother, father, parents, brother, sister, grandmother, grandfather, aunt, uncle, cousin.*
+  - id: la-maison
+    title: La maison
+    kind: formule
+    body: |
+      *kitchen, bedroom, bathroom, living room, garden.*
+  - id: there-is-there-are
+    title: There is / there are
+    kind: formule
+    body: |
+      *There **is** a bed. There **are** two chairs.*
+  - id: situer
+    title: Situer
+    kind: formule
+    body: |
+      *in* (dans), *on* (sur), *under* (sous), *next to* (à côté de), *behind* (derrière).
+  - id: le-possessif
+    title: Le possessif
+    kind: formule
+    body: |
+      **'s** : *Tom's sister* = la sœur de Tom. *my, your, his (à lui), her (à elle), our, their.*
+questions:
+  - id: anglais6e.la-famille-et-la-maison.q1
+    type: mcq
+    origin: redige
+    prompt: My mother's brother is my…
+    choices:
+      - aunt
+      - cousin
+      - uncle
+    answer: 2
+    explanation: "Uncle : oncle."
+  - id: anglais6e.la-famille-et-la-maison.q2
+    type: mcq
+    origin: redige
+    prompt: There ___ three books on the desk.
+    choices:
+      - are
+      - is
+      - am
+    answer: 0
+    explanation: Pluriel.
+  - id: anglais6e.la-famille-et-la-maison.q3
+    type: mcq
+    origin: redige
+    prompt: The cat is ___ the table (sous).
+    choices:
+      - on
+      - under
+      - next to
+    answer: 1
+    explanation: "Under : sous."
+  - id: anglais6e.la-famille-et-la-maison.q4
+    type: mcq
+    origin: redige
+    prompt: "« La sœur de Tom » :"
+    choices:
+      - sister's Tom
+      - the Tom sister
+      - Tom's sister
+    answer: 2
+    explanation: Le possesseur d'abord.
+  - id: anglais6e.la-famille-et-la-maison.q5
+    type: tf
+    origin: redige
+    prompt: « his » s'emploie pour un possesseur féminin.
+    answer: false
+    explanation: Pour elle, on dit her.
+exercises:
+  - id: anglais6e.la-famille-et-la-maison.ex1
+    title: Dans la chambre
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Complète.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          There {{1}} a lamp on the desk.
+          There {{2}} two posters on the wall.
+          This is Emma. {{3}} room is small.
+        blanks:
+          - answers:
+              - is
+            options:
+              - is
+              - are
+              - am
+          - answers:
+              - are
+            options:
+              - is
+              - are
+              - be
+          - answers:
+              - Her
+            options:
+              - Her
+              - His
+              - Their
+    solution: |
+      is ; are ; Her.

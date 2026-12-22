@@ -1,0 +1,102 @@
+id: svt3e.le-changement-climatique
+subject: svt3e
+title: Le changement climatique
+abstract: Causes, effets et réponses.
+order: 6
+part: Chapitre 6
+objectives:
+  - Relier les gaz à effet de serre au réchauffement.
+sections:
+  - id: l-effet-de-serre
+    title: L'effet de serre
+    kind: formule
+    body: |
+      Des gaz (vapeur d'eau, **dioxyde de carbone**, **méthane**…) retiennent une partie de la chaleur. Les activités humaines augmentent leur quantité.
+  - id: les-causes
+    title: Les causes
+    kind: notion
+    body: |
+      Combustion de charbon, pétrole et gaz ; déforestation ; élevage.
+  - id: les-effets
+    title: Les effets
+    kind: notion
+    body: |
+      Vagues de chaleur, fonte des glaces, montée du niveau de la mer, événements extrêmes, déplacement d'espèces.
+  - id: agir
+    title: Agir
+    kind: formule
+    body: |
+      **Atténuer** (moins émettre) et **s'adapter**.
+  - id: meteo-et-climat
+    title: Météo et climat
+    kind: piege
+    body: |
+      Un jour froid ne contredit pas une tendance sur des décennies.
+questions:
+  - id: svt3e.le-changement-climatique.q1
+    type: mcq
+    origin: redige
+    prompt: Lequel est un gaz à effet de serre ?
+    choices:
+      - Le diazote
+      - Le méthane
+      - L'argon
+    answer: 1
+    explanation: Comme le dioxyde de carbone.
+  - id: svt3e.le-changement-climatique.q2
+    type: mcq
+    origin: redige
+    prompt: Une cause de la montée du niveau de la mer est…
+    choices:
+      - la pluie d'été
+      - les marées seulement
+      - la fonte des glaces continentales
+    answer: 2
+    explanation: Et la dilatation de l'eau qui se réchauffe.
+  - id: svt3e.le-changement-climatique.q3
+    type: mcq
+    origin: redige
+    prompt: Isoler un logement pour moins chauffer, c'est…
+    choices:
+      - atténuer
+      - ignorer
+      - augmenter les émissions
+    answer: 0
+    explanation: Moins d'énergie consommée.
+  - id: svt3e.le-changement-climatique.q4
+    type: tf
+    origin: redige
+    prompt: La fonte de la banquise flottante fait à elle seule beaucoup monter la mer.
+    answer: false
+    explanation: La glace flottante occupe déjà sa place.
+  - id: svt3e.le-changement-climatique.q5
+    type: mcq
+    origin: redige
+    prompt: Les forêts…
+    choices:
+      - ne jouent aucun rôle
+      - créent du pétrole en un an
+      - stockent du carbone
+    answer: 2
+    explanation: D'où l'effet de la déforestation.
+exercises:
+  - id: svt3e.le-changement-climatique.ex1
+    title: Atténuer ou s'adapter ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Développer les transports en commun
+            right: Atténuation
+          - left: Végétaliser une cour contre la chaleur
+            right: Adaptation
+          - left: Surélever une digue
+            right: Adaptation au niveau marin
+    solution: |
+      On agit sur les causes et sur les effets.

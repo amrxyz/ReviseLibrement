@@ -1,0 +1,97 @@
+id: svt2de.l-erosion-et-les-paysages
+subject: svt2de
+title: L'érosion et les paysages
+abstract: Altération, transport et sédimentation.
+order: 5
+part: Chapitre 5
+objectives:
+  - Expliquer l'évolution d'un paysage.
+sections:
+  - id: les-etapes
+    title: Les étapes
+    kind: formule
+    body: |
+      **Altération** (chimique et physique des roches), **érosion** (enlèvement), **transport**, **sédimentation**.
+  - id: les-agents
+    title: Les agents
+    kind: formule
+    body: |
+      Eau, glace, vent, variations de température, êtres vivants.
+  - id: la-taille-des-grains
+    title: La taille des grains
+    kind: formule
+    body: |
+      Plus le courant est fort, plus les particules transportées peuvent être grosses.
+  - id: les-roches-sedimentaires
+    title: Les roches sédimentaires
+    kind: notion
+    body: |
+      Les dépôts, tassés et cimentés, forment des roches.
+  - id: l-etre-humain
+    title: L'être humain
+    kind: notion
+    body: |
+      Sable, granulats ; risques (glissements, recul du littoral).
+questions:
+  - id: svt2de.l-erosion-et-les-paysages.q1
+    type: mcq
+    origin: redige
+    prompt: Le dépôt des particules transportées s'appelle…
+    choices:
+      - l'altération
+      - la fusion
+      - la sédimentation
+    answer: 2
+    explanation: Quand l'énergie du transport diminue.
+  - id: svt2de.l-erosion-et-les-paysages.q2
+    type: mcq
+    origin: redige
+    prompt: Un courant très fort peut transporter…
+    choices:
+      - des galets
+      - uniquement des argiles
+      - rien
+    answer: 0
+    explanation: Plus d'énergie.
+  - id: svt2de.l-erosion-et-les-paysages.q3
+    type: mcq
+    origin: redige
+    prompt: La transformation chimique d'une roche au contact de l'eau est…
+    choices:
+      - la sédimentation
+      - l'altération
+      - la nidation
+    answer: 1
+    explanation: Elle fragilise la roche.
+  - id: svt2de.l-erosion-et-les-paysages.q4
+    type: tf
+    origin: redige
+    prompt: Les plantes peuvent protéger les sols contre l'érosion.
+    answer: true
+    explanation: Les racines retiennent la terre.
+  - id: svt2de.l-erosion-et-les-paysages.q5
+    type: tf
+    origin: redige
+    prompt: Un paysage ne change jamais à l'échelle des temps géologiques.
+    answer: false
+    explanation: Il évolue en permanence.
+exercises:
+  - id: svt2de.l-erosion-et-les-paysages.ex1
+    title: Le trajet d'un grain
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - La roche est altérée
+          - Des fragments sont arrachés
+          - L'eau les transporte
+          - Ils se déposent
+          - Ils se consolident en roche
+    solution: |
+      Altération, érosion, transport, sédimentation, consolidation.

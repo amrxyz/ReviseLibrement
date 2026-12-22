@@ -1,0 +1,100 @@
+id: philotle.le-langage
+subject: philotle
+title: Le langage
+abstract: Signes, pensée et pouvoir des mots.
+order: 17
+part: Chapitre 17
+objectives:
+  - Distinguer langage, langue et parole.
+sections:
+  - id: les-distinctions
+    title: Les distinctions
+    kind: formule
+    body: |
+      **Langage** : faculté ; **langue** : système propre à une communauté ; **parole** : usage individuel.
+  - id: saussure
+    title: Saussure
+    kind: notion
+    body: |
+      Le signe unit un **signifiant** (image acoustique) et un **signifié** (concept) ; leur lien est **arbitraire**.
+  - id: le-propre-de-l-homme
+    title: Le propre de l'homme
+    kind: notion
+    body: |
+      **Descartes** : même un sourd-muet invente des signes, les animaux ne composent pas de discours. **Benveniste** : la danse des abeilles est un code, sans dialogue.
+  - id: pensee-et-mots
+    title: Pensée et mots
+    kind: notion
+    body: |
+      **Hegel** : c'est dans les mots que nous pensons ; **Bergson** : les mots, généraux, manquent le singulier.
+  - id: agir
+    title: Agir
+    kind: notion
+    body: |
+      Certaines paroles sont **performatives** (Austin).
+questions:
+  - id: philotle.le-langage.q1
+    type: mcq
+    origin: redige
+    prompt: Le système de signes propre à une communauté est…
+    choices:
+      - le langage
+      - la langue
+      - la parole
+    answer: 1
+    explanation: Le français, l'arabe…
+  - id: philotle.le-langage.q2
+    type: mcq
+    origin: redige
+    prompt: Selon Saussure, le lien entre signifiant et signifié est…
+    choices:
+      - naturel
+      - divin
+      - arbitraire
+    answer: 2
+    explanation: Les langues nomment différemment.
+  - id: philotle.le-langage.q3
+    type: mcq
+    origin: redige
+    prompt: Qui souligne que les mots généraux manquent le singulier ?
+    choices:
+      - Bergson
+      - Saussure
+      - Weber
+    answer: 0
+    explanation: Le Rire, L'Évolution créatrice.
+  - id: philotle.le-langage.q4
+    type: tf
+    origin: redige
+    prompt: La parole est l'usage individuel de la langue.
+    answer: true
+    explanation: Distinction de Saussure.
+  - id: philotle.le-langage.q5
+    type: tf
+    origin: redige
+    prompt: Pour Benveniste, les abeilles dialoguent comme les humains.
+    answer: false
+    explanation: Le message n'appelle pas de réponse.
+exercises:
+  - id: philotle.le-langage.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Faculté de communiquer par signes
+            right: Langage
+          - left: Système d'une communauté
+            right: Langue
+          - left: Acte individuel
+            right: Parole
+          - left: « Je te baptise »
+            right: Énoncé performatif
+    solution: |
+      Le vocabulaire de la linguistique.

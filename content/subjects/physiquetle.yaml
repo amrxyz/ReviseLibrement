@@ -1,0 +1,21 @@
+id: physiquetle
+name: Physique-chimie Tle (spécialité)
+short: Physique-chimie Tle
+code: PCT
+level: Tle
+order: 608
+color: "#d08a3c"
+summary: Cinétique, mouvement, énergie et ondes.
+topics:
+  - Acides et bases
+  - La cinétique chimique
+  - L'évolution spontanée
+  - La chimie de synthèse
+  - Mouvement et lois de Newton
+  - Mouvement dans un champ uniforme
+  - La thermodynamique
+  - Ondes et signaux
+  - La radioactivité
+  - La mécanique des fluides
+  - La lunette astronomique et les photons
+  - Le condensateur et le circuit RC

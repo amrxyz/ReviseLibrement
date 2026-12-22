@@ -1,0 +1,105 @@
+id: histgeo6e.le-monde-habite
+subject: histgeo6e
+title: Le monde habité
+abstract: La répartition des humains sur la Terre.
+order: 12
+part: Chapitre 12
+objectives:
+  - Situer les grands foyers de peuplement.
+  - Expliquer une répartition inégale.
+sections:
+  - id: combien-sommes-nous
+    title: Combien sommes-nous ?
+    kind: notion
+    body: |
+      La Terre compte plus de **8 milliards** d'habitants (seuil franchi en 2022).
+  - id: les-trois-grands-foyers
+    title: Les trois grands foyers
+    kind: notion
+    body: |
+      **Asie de l'Est** (est de la Chine, Japon), **Asie du Sud** (Inde, Pakistan, Bangladesh) et **Europe**.
+  - id: les-deserts-humains
+    title: Les déserts humains
+    kind: notion
+    body: |
+      Régions très froides, très sèches, très hautes, ou forêts denses.
+  - id: expliquer
+    title: Expliquer
+    kind: methode
+    body: |
+      Le milieu (climat, relief, eau) joue un rôle, mais aussi l'**histoire**, l'économie et les migrations.
+  - id: l-urbanisation
+    title: L'urbanisation
+    kind: notion
+    body: |
+      Plus de la moitié de l'humanité vit désormais en ville.
+questions:
+  - id: histgeo6e.le-monde-habite.q1
+    type: mcq
+    origin: redige
+    prompt: Lequel est un grand foyer de peuplement ?
+    choices:
+      - Le Sahara
+      - L'Asie du Sud
+      - L'Antarctique
+    answer: 1
+    explanation: L'Inde et ses voisins.
+  - id: histgeo6e.le-monde-habite.q2
+    type: mcq
+    origin: redige
+    prompt: Combien d'habitants compte la Terre environ ?
+    choices:
+      - 80 millions
+      - 800 milliards
+      - Plus de 8 milliards
+    answer: 2
+    explanation: Un peu plus de 8 milliards.
+  - id: histgeo6e.le-monde-habite.q3
+    type: tf
+    origin: redige
+    prompt: Le climat explique à lui seul la répartition des humains.
+    answer: false
+    explanation: L'histoire et l'économie comptent aussi.
+  - id: histgeo6e.le-monde-habite.q4
+    type: mcq
+    origin: redige
+    prompt: L'Antarctique est…
+    choices:
+      - très densément peuplé
+      - presque sans habitants permanents
+      - une métropole
+    answer: 1
+    explanation: Seuls des scientifiques y séjournent.
+  - id: histgeo6e.le-monde-habite.q5
+    type: mcq
+    origin: redige
+    prompt: Les humains se concentrent souvent…
+    choices:
+      - au sommet des plus hautes montagnes
+      - dans les glaces
+      - près des côtes et des grands fleuves
+    answer: 2
+    explanation: L'eau et les échanges attirent.
+exercises:
+  - id: histgeo6e.le-monde-habite.ex1
+    title: Foyer ou vide ?
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Plaine du Gange
+            right: Foyer de peuplement
+          - left: Sahara
+            right: Espace très peu peuplé
+          - left: Est de la Chine
+            right: Très fortes densités
+          - left: Groenland
+            right: Population très faible
+    solution: |
+      La répartition des humains est très inégale.

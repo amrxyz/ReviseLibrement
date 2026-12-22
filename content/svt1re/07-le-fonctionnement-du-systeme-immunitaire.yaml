@@ -1,0 +1,97 @@
+id: svt1re.le-fonctionnement-du-systeme-immunitaire
+subject: svt1re
+title: Le fonctionnement du système immunitaire
+abstract: Immunité innée, adaptative et vaccination.
+order: 7
+part: Chapitre 7
+objectives:
+  - Ordonner les étapes d'une réponse immunitaire.
+sections:
+  - id: l-immunite-innee
+    title: L'immunité innée
+    kind: formule
+    body: |
+      Immédiate, non spécifique : barrières, **inflammation**, **phagocytose**.
+  - id: l-immunite-adaptative
+    title: L'immunité adaptative
+    kind: formule
+    body: |
+      Spécifique : **lymphocytes B** (anticorps), **lymphocytes T** (CD4 coordonnent, CD8 donnent des cytotoxiques).
+  - id: la-memoire
+    title: La mémoire
+    kind: formule
+    body: |
+      Des cellules mémoire rendent la réponse suivante plus rapide et plus forte.
+  - id: la-vaccination
+    title: La vaccination
+    kind: formule
+    body: |
+      Elle prépare cette mémoire sans la maladie ; **immunité de groupe**.
+  - id: des-defaillances
+    title: Des défaillances
+    kind: notion
+    body: |
+      Le **VIH** vise les lymphocytes T CD4.
+questions:
+  - id: svt1re.le-fonctionnement-du-systeme-immunitaire.q1
+    type: mcq
+    origin: redige
+    prompt: La phagocytose relève de l'immunité…
+    choices:
+      - innée
+      - uniquement adaptative
+      - végétale
+    answer: 0
+    explanation: Macrophages, neutrophiles.
+  - id: svt1re.le-fonctionnement-du-systeme-immunitaire.q2
+    type: mcq
+    origin: redige
+    prompt: Qui produit les anticorps ?
+    choices:
+      - Les globules rouges
+      - Les plasmocytes issus des lymphocytes B
+      - Les neurones
+    answer: 1
+    explanation: Sécrétion massive.
+  - id: svt1re.le-fonctionnement-du-systeme-immunitaire.q3
+    type: mcq
+    origin: redige
+    prompt: Le VIH détruit principalement…
+    choices:
+      - les hématies
+      - les cellules musculaires
+      - les lymphocytes T CD4
+    answer: 2
+    explanation: Les coordinateurs.
+  - id: svt1re.le-fonctionnement-du-systeme-immunitaire.q4
+    type: tf
+    origin: redige
+    prompt: La seconde rencontre avec un antigène déclenche une réponse plus rapide.
+    answer: true
+    explanation: Mémoire immunitaire.
+  - id: svt1re.le-fonctionnement-du-systeme-immunitaire.q5
+    type: tf
+    origin: redige
+    prompt: Un vaccin protège seulement celui qui le reçoit, jamais les autres.
+    answer: false
+    explanation: Il peut freiner la transmission.
+exercises:
+  - id: svt1re.le-fonctionnement-du-systeme-immunitaire.ex1
+    title: La réponse
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 7
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Entrée d'un microorganisme
+          - Réaction inflammatoire et phagocytose
+          - Présentation de l'antigène aux lymphocytes
+          - Multiplication des lymphocytes spécifiques
+          - Production d'anticorps et mise en mémoire
+    solution: |
+      L'immunité innée déclenche l'immunité adaptative.

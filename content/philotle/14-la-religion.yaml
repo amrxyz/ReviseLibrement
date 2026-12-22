@@ -1,0 +1,100 @@
+id: philotle.la-religion
+subject: philotle
+title: La religion
+abstract: Croyance, sacré et lien social.
+order: 14
+part: Chapitre 14
+objectives:
+  - Distinguer foi, croyance et savoir.
+sections:
+  - id: une-definition
+    title: Une définition
+    kind: formule
+    body: |
+      Des croyances et des pratiques relatives au **sacré**, qui unissent une communauté.
+  - id: durkheim
+    title: Durkheim
+    kind: notion
+    body: |
+      La distinction du **sacré** et du **profane** ; la religion renforce la cohésion.
+  - id: critiques
+    title: Critiques
+    kind: notion
+    body: |
+      **Marx** : « l'opium du peuple » ; **Freud** : une illusion issue du désir de protection ; **Nietzsche** : « Dieu est mort ».
+  - id: foi-et-raison
+    title: Foi et raison
+    kind: notion
+    body: |
+      **Thomas d'Aquin** les accorde ; **Pascal** propose un **pari** ; **Kant** fait de la foi un postulat de la morale.
+  - id: croire-et-savoir
+    title: Croire et savoir
+    kind: piege
+    body: |
+      La foi est une adhésion, pas une démonstration.
+questions:
+  - id: philotle.la-religion.q1
+    type: mcq
+    origin: redige
+    prompt: Qui qualifie la religion d'« opium du peuple » ?
+    choices:
+      - Marx
+      - Durkheim
+      - Pascal
+    answer: 0
+    explanation: Elle console et endort.
+  - id: philotle.la-religion.q2
+    type: mcq
+    origin: redige
+    prompt: Durkheim oppose le sacré au…
+    choices:
+      - rationnel
+      - profane
+      - légal
+    answer: 1
+    explanation: Les formes élémentaires de la vie religieuse.
+  - id: philotle.la-religion.q3
+    type: mcq
+    origin: redige
+    prompt: L'argument du « pari » est de…
+    choices:
+      - Freud
+      - Hume
+      - Pascal
+    answer: 2
+    explanation: Miser sur l'existence de Dieu.
+  - id: philotle.la-religion.q4
+    type: tf
+    origin: redige
+    prompt: La foi est identique à une démonstration mathématique.
+    answer: false
+    explanation: Elle relève d'une adhésion.
+  - id: philotle.la-religion.q5
+    type: tf
+    origin: redige
+    prompt: Une religion comporte souvent des rites collectifs.
+    answer: true
+    explanation: Dimension sociale.
+exercises:
+  - id: philotle.la-religion.ex1
+    title: Les thèses
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Ciment de la société
+            right: Durkheim
+          - left: Illusion née d'un désir
+            right: Freud
+          - left: Opium du peuple
+            right: Marx
+          - left: Pari sur l'infini
+            right: Pascal
+    solution: |
+      Comprendre et critiquer le fait religieux.

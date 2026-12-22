@@ -1,0 +1,97 @@
+id: svt1re.la-replication-de-l-adn
+subject: svt1re
+title: La réplication de l'ADN et les mitoses
+abstract: Copier l'information génétique et la transmettre.
+order: 1
+part: Chapitre 1
+objectives:
+  - Décrire le cycle cellulaire.
+sections:
+  - id: l-adn
+    title: L'ADN
+    kind: formule
+    body: |
+      Une **double hélice** de nucléotides : A s'apparie avec T, C avec G.
+  - id: la-replication
+    title: La réplication
+    kind: formule
+    body: |
+      Pendant la phase **S**, chaque brin sert de matrice : réplication **semi-conservative**, grâce à l'**ADN polymérase**.
+  - id: le-cycle
+    title: Le cycle
+    kind: formule
+    body: |
+      Interphase (G1, S, G2) puis **mitose** : prophase, métaphase, anaphase, télophase.
+  - id: le-resultat
+    title: Le résultat
+    kind: formule
+    body: |
+      Deux cellules filles génétiquement identiques à la cellule mère.
+  - id: la-pcr
+    title: La PCR
+    kind: notion
+    body: |
+      Elle amplifie l'ADN au laboratoire.
+questions:
+  - id: svt1re.la-replication-de-l-adn.q1
+    type: mcq
+    origin: redige
+    prompt: Avec quelle base l'adénine s'apparie-t-elle dans l'ADN ?
+    choices:
+      - La thymine
+      - La cytosine
+      - La guanine
+    answer: 0
+    explanation: Complémentarité.
+  - id: svt1re.la-replication-de-l-adn.q2
+    type: mcq
+    origin: redige
+    prompt: Pendant quelle phase l'ADN est-il répliqué ?
+    choices:
+      - La métaphase
+      - La phase S
+      - La télophase
+    answer: 1
+    explanation: Avant la mitose.
+  - id: svt1re.la-replication-de-l-adn.q3
+    type: mcq
+    origin: redige
+    prompt: À quelle étape les chromatides se séparent-elles ?
+    choices:
+      - La prophase
+      - La phase G1
+      - L'anaphase
+    answer: 2
+    explanation: Elles migrent vers les pôles.
+  - id: svt1re.la-replication-de-l-adn.q4
+    type: tf
+    origin: redige
+    prompt: La réplication est semi-conservative.
+    answer: true
+    explanation: Chaque molécule garde un brin ancien.
+  - id: svt1re.la-replication-de-l-adn.q5
+    type: tf
+    origin: redige
+    prompt: La mitose produit des cellules génétiquement différentes.
+    answer: false
+    explanation: Elles sont identiques, sauf mutation.
+exercises:
+  - id: svt1re.la-replication-de-l-adn.ex1
+    title: La mitose
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Réplication de l'ADN
+          - Condensation des chromosomes en prophase
+          - Alignement en métaphase
+          - Séparation des chromatides en anaphase
+          - Formation de deux noyaux en télophase
+    solution: |
+      Copier, puis répartir.

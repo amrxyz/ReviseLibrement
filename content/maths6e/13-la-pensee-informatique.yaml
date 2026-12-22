@@ -1,0 +1,93 @@
+id: maths6e.la-pensee-informatique
+subject: maths6e
+title: La pensée informatique
+abstract: Suites d'instructions et boucles.
+order: 13
+part: Chapitre 13
+objectives:
+  - Suivre et écrire un programme simple.
+  - Utiliser une répétition.
+sections:
+  - id: l-algorithme
+    title: L'algorithme
+    kind: notion
+    body: |
+      C'est une suite d'**instructions** précises, exécutées dans l'ordre, pour obtenir un résultat.
+  - id: la-boucle
+    title: La boucle
+    kind: notion
+    body: |
+      « **Répéter 4 fois** » évite de réécrire quatre fois les mêmes instructions.
+  - id: tracer-un-carre
+    title: Tracer un carré
+    kind: exemple
+    body: |
+      Répéter 4 fois : avancer de 50, puis tourner de 90°.
+  - id: tester
+    title: Tester
+    kind: methode
+    body: |
+      On exécute le programme pas à pas, comme la machine, et on corrige les erreurs (on **débogue**).
+questions:
+  - id: maths6e.la-pensee-informatique.q1
+    type: numeric
+    origin: redige
+    prompt: Pour tracer un carré, de combien de degrés tourne-t-on à chaque coin ?
+    answer: 90
+    unit: °
+    explanation: Un quart de tour.
+  - id: maths6e.la-pensee-informatique.q2
+    type: mcq
+    origin: redige
+    prompt: L'ordre des instructions…
+    choices:
+      - n'a jamais d'importance
+      - peut changer le résultat
+      - est choisi par la machine
+    answer: 1
+    explanation: La machine les suit dans l'ordre.
+  - id: maths6e.la-pensee-informatique.q3
+    type: numeric
+    origin: redige
+    prompt: "« Répéter 5 fois : avancer de 20 ». Quelle distance totale ?"
+    answer: 100
+    explanation: 5 × 20.
+  - id: maths6e.la-pensee-informatique.q4
+    type: tf
+    origin: redige
+    prompt: Une boucle sert à répéter des instructions.
+    answer: true
+    explanation: C'est son rôle.
+  - id: maths6e.la-pensee-informatique.q5
+    type: mcq
+    origin: redige
+    prompt: Chercher et corriger les erreurs d'un programme, c'est…
+    choices:
+      - compiler
+      - déboguer
+      - dessiner
+    answer: 1
+    explanation: Un « bug » est une erreur.
+exercises:
+  - id: maths6e.la-pensee-informatique.ex1
+    title: Le programme du nombre
+    origin: redige
+    trust: calcul
+    difficulty: 1
+    minutes: 6
+    statement: "Programme : choisir 7, ajouter 3, puis répéter 2 fois « multiplier par 2 »."
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Après l'ajout : {{1}}
+          Résultat final : {{2}}
+        blanks:
+          - answers:
+              - "10"
+          - answers:
+              - "40"
+    solution: |
+      $7 + 3 = 10$, puis $10 \times 2 = 20$ et $20 \times 2 = 40$.

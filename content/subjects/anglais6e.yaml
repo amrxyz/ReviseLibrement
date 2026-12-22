@@ -1,0 +1,17 @@
+id: anglais6e
+name: Anglais 6e
+short: Anglais 6e
+code: ANG6
+level: 6e
+order: 4
+color: "#3d8fb0"
+summary: Se présenter, comprendre et parler du quotidien.
+topics:
+  - Be et have got
+  - Le présent simple
+  - Se présenter
+  - La famille et la maison
+  - Can et can't
+  - Les questions en Wh-
+  - L'heure et la routine quotidienne
+  - Le présent en be + -ing

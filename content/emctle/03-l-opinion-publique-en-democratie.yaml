@@ -1,0 +1,100 @@
+id: emctle.l-opinion-publique-en-democratie
+subject: emctle
+title: L'opinion publique en démocratie
+abstract: Sondages, pétitions et manifestations.
+order: 3
+part: Chapitre 3
+objectives:
+  - Analyser comment l'opinion s'exprime.
+sections:
+  - id: des-canaux
+    title: Des canaux
+    kind: notion
+    body: |
+      Élections, **sondages**, pétitions, manifestations, médias et réseaux.
+  - id: la-constitution
+    title: La Constitution
+    kind: formule
+    body: |
+      Article 11 : référendum, y compris d'initiative partagée.
+  - id: la-manifestation
+    title: La manifestation
+    kind: formule
+    body: |
+      Une liberté encadrée : déclaration préalable pour les rassemblements sur la voie publique.
+  - id: les-limites-des-sondages
+    title: Les limites des sondages
+    kind: piege
+    body: |
+      Échantillon, marge d'erreur, formulation.
+  - id: des-enjeux
+    title: Des enjeux
+    kind: notion
+    body: |
+      La science dans le débat public (climat, santé).
+questions:
+  - id: emctle.l-opinion-publique-en-democratie.q1
+    type: mcq
+    origin: redige
+    prompt: Manifester sur la voie publique suppose en principe…
+    choices:
+      - une autorisation du Parlement
+      - une déclaration préalable
+      - rien du tout dans tous les cas
+    answer: 1
+    explanation: Pour préserver l'ordre public.
+  - id: emctle.l-opinion-publique-en-democratie.q2
+    type: mcq
+    origin: redige
+    prompt: Quel article prévoit le référendum d'initiative partagée ?
+    choices:
+      - L'article 4
+      - L'article 2
+      - L'article 11
+    answer: 2
+    explanation: Depuis la révision de 2008.
+  - id: emctle.l-opinion-publique-en-democratie.q3
+    type: mcq
+    origin: redige
+    prompt: Une pétition est…
+    choices:
+      - une demande adressée à une autorité par plusieurs personnes
+      - un impôt
+      - un jugement
+    answer: 0
+    explanation: Moyen d'expression.
+  - id: emctle.l-opinion-publique-en-democratie.q4
+    type: tf
+    origin: redige
+    prompt: Un sondage mesure l'opinion avec une incertitude.
+    answer: true
+    explanation: Marge d'erreur.
+  - id: emctle.l-opinion-publique-en-democratie.q5
+    type: tf
+    origin: redige
+    prompt: L'opinion publique ne s'exprime que lors des élections.
+    answer: false
+    explanation: Elle a d'autres canaux.
+exercises:
+  - id: emctle.l-opinion-publique-en-democratie.ex1
+    title: Les modes d'expression
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Voter oui ou non à un texte
+            right: Référendum
+          - left: Défiler avec des banderoles
+            right: Manifestation
+          - left: Recueillir des signatures
+            right: Pétition
+          - left: Interroger un échantillon
+            right: Sondage
+    solution: |
+      Des voies différentes pour se faire entendre.

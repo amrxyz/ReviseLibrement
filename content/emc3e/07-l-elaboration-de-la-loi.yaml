@@ -1,0 +1,102 @@
+id: emc3e.l-elaboration-de-la-loi
+subject: emc3e
+title: L'élaboration de la loi
+abstract: Le trajet d'un texte jusqu'au Journal officiel.
+order: 7
+part: Chapitre 7
+objectives:
+  - Suivre les étapes du vote d'une loi.
+sections:
+  - id: qui-propose
+    title: Qui propose ?
+    kind: formule
+    body: |
+      Le Premier ministre : **projet de loi**. Les parlementaires : **proposition de loi**.
+  - id: le-debat
+    title: Le débat
+    kind: formule
+    body: |
+      Examen en **commission**, puis en séance ; des **amendements** modifient le texte.
+  - id: la-navette
+    title: La navette
+    kind: formule
+    body: |
+      Le texte va de l'**Assemblée nationale** au **Sénat** jusqu'à un accord ; en cas de désaccord, l'Assemblée peut avoir le dernier mot.
+  - id: la-fin
+    title: La fin
+    kind: notion
+    body: |
+      Saisine éventuelle du Conseil constitutionnel, **promulgation** par le président, publication au **Journal officiel**.
+  - id: au-brevet
+    title: Au brevet
+    kind: methode
+    body: |
+      Citer les acteurs et l'ordre des étapes.
+questions:
+  - id: emc3e.l-elaboration-de-la-loi.q1
+    type: mcq
+    origin: redige
+    prompt: Un texte proposé par le Gouvernement est…
+    choices:
+      - une proposition de loi
+      - un projet de loi
+      - un décret
+    answer: 1
+    explanation: La proposition vient d'un parlementaire.
+  - id: emc3e.l-elaboration-de-la-loi.q2
+    type: mcq
+    origin: redige
+    prompt: Qui promulgue la loi ?
+    choices:
+      - Le maire
+      - Le préfet
+      - Le président de la République
+    answer: 2
+    explanation: Après son adoption.
+  - id: emc3e.l-elaboration-de-la-loi.q3
+    type: mcq
+    origin: redige
+    prompt: Modifier un texte pendant le débat, c'est déposer…
+    choices:
+      - un amendement
+      - un référendum
+      - une motion de sport
+    answer: 0
+    explanation: Un changement proposé.
+  - id: emc3e.l-elaboration-de-la-loi.q4
+    type: tf
+    origin: redige
+    prompt: Le Sénat participe au vote des lois.
+    answer: true
+    explanation: Avec l'Assemblée nationale.
+  - id: emc3e.l-elaboration-de-la-loi.q5
+    type: mcq
+    origin: redige
+    prompt: Où la loi est-elle publiée pour s'appliquer ?
+    choices:
+      - Dans un roman
+      - Sur une affiche de cinéma
+      - Au Journal officiel
+    answer: 2
+    explanation: Nul n'est censé ignorer la loi.
+exercises:
+  - id: emc3e.l-elaboration-de-la-loi.ex1
+    title: Le trajet de la loi
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Remets dans l'ordre.
+    tasks:
+      - id: t1
+        type: order
+        prompt: Dans l'ordre.
+        items:
+          - Dépôt d'un projet ou d'une proposition de loi
+          - Examen en commission
+          - Débat et navette entre les deux assemblées
+          - Adoption du texte
+          - Promulgation par le président
+          - Publication au Journal officiel
+    solution: |
+      De l'initiative à l'application.

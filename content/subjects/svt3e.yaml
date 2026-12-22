@@ -1,0 +1,16 @@
+id: svt3e
+name: Sciences de la vie et de la Terre 3e
+short: SVT 3e
+code: SVT3
+level: 3e
+order: 307
+color: "#5c9e4a"
+summary: Génétique, évolution, santé et planète.
+topics:
+  - L'information génétique
+  - La diversité génétique et la reproduction sexuée
+  - L'évolution des espèces
+  - L'immunité et la vaccination
+  - La contraception
+  - Le changement climatique
+  - L'exploitation des ressources

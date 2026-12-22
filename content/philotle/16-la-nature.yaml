@@ -1,0 +1,103 @@
+id: philotle.la-nature
+subject: philotle
+title: La nature
+abstract: Ce qui est donné, face à ce que l'homme produit.
+order: 16
+part: Chapitre 16
+objectives:
+  - Problématiser l'opposition nature et culture.
+sections:
+  - id: les-sens
+    title: Les sens
+    kind: formule
+    body: |
+      L'ensemble du monde physique ; l'**essence** d'un être ; ce qui n'est pas produit par l'homme.
+  - id: les-grecs
+    title: Les Grecs
+    kind: notion
+    body: |
+      La **physis** : ce qui a en soi le principe de son mouvement.
+  - id: rousseau
+    title: Rousseau
+    kind: notion
+    body: |
+      L'**état de nature** est une hypothèse pour penser ce que la société a transformé.
+  - id: levi-strauss
+    title: Lévi-Strauss
+    kind: notion
+    body: |
+      Ce qui est universel relève de la nature, ce qui relève d'une règle de la culture ; la prohibition de l'inceste tient des deux.
+  - id: l-ecologie
+    title: L'écologie
+    kind: notion
+    body: |
+      La nature a-t-elle une valeur en elle-même, au-delà de son utilité ?
+  - id: l-appel-a-la-nature
+    title: L'appel à la nature
+    kind: piege
+    body: |
+      « Naturel » ne veut pas dire « bon ».
+questions:
+  - id: philotle.la-nature.q1
+    type: mcq
+    origin: redige
+    prompt: Chez Rousseau, l'état de nature est surtout…
+    choices:
+      - une hypothèse de réflexion
+      - une période datée par les archéologues
+      - un parc protégé
+    answer: 0
+    explanation: Il le dit lui-même.
+  - id: philotle.la-nature.q2
+    type: mcq
+    origin: redige
+    prompt: Selon Lévi-Strauss, la prohibition de l'inceste…
+    choices:
+      - n'existe que dans une société
+      - tient à la fois de la nature et de la culture
+      - est purement biologique
+    answer: 1
+    explanation: Règle universelle.
+  - id: philotle.la-nature.q3
+    type: mcq
+    origin: redige
+    prompt: « C'est naturel, donc c'est bon » est…
+    choices:
+      - une démonstration
+      - une loi physique
+      - un raisonnement fautif
+    answer: 2
+    explanation: Le poison aussi est naturel.
+  - id: philotle.la-nature.q4
+    type: tf
+    origin: redige
+    prompt: La culture désigne ce qui est transmis par apprentissage.
+    answer: true
+    explanation: Langues, techniques, mœurs.
+  - id: philotle.la-nature.q5
+    type: tf
+    origin: redige
+    prompt: La nature, au sens d'essence, désigne ce qu'est une chose.
+    answer: true
+    explanation: La « nature » du triangle.
+exercises:
+  - id: philotle.la-nature.ex1
+    title: Nature ou culture
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Respirer
+            right: Nature
+          - left: Parler le japonais
+            right: Culture
+          - left: Manger à heures fixes avec des couverts
+            right: Besoin naturel mis en forme par la culture
+    solution: |
+      Les deux sont souvent mêlées.

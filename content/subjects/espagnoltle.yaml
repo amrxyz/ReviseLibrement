@@ -1,0 +1,17 @@
+id: espagnoltle
+name: Espagnol Tle
+short: Espagnol Tle
+code: ESPT
+level: Tle
+order: 605
+color: "#c98a2b"
+summary: Nuancer son propos et analyser.
+topics:
+  - La concordance des temps
+  - Les subordonnées de condition
+  - Les tournures d'insistance
+  - Fictions et réalités
+  - Espace privé et espace public
+  - Citoyenneté et mondes virtuels
+  - Territoire et mémoire
+  - Enjeux et formes de la communication

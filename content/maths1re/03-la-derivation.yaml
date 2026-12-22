@@ -1,0 +1,110 @@
+id: maths1re.la-derivation
+subject: maths1re
+title: La dérivation
+abstract: Nombre dérivé, tangente et formules.
+order: 3
+part: Chapitre 3
+objectives:
+  - Calculer une dérivée.
+  - Écrire l'équation d'une tangente.
+sections:
+  - id: le-nombre-derive
+    title: Le nombre dérivé
+    kind: formule
+    body: |
+      $$f'(a) = \lim_{h \to 0} \dfrac{f(a+h) - f(a)}{h}$$ C'est la **pente de la tangente** en $a$.
+  - id: la-tangente
+    title: La tangente
+    kind: formule
+    body: |
+      $$y = f(a) + f'(a)(x - a)$$
+  - id: derivees-usuelles
+    title: Dérivées usuelles
+    kind: formule
+    body: |
+      $x^n \to n x^{n-1}$ ; $\dfrac1x \to -\dfrac1{x^2}$ ; $\sqrt{x} \to \dfrac{1}{2\sqrt{x}}$ (pour $x > 0$).
+  - id: operations
+    title: Opérations
+    kind: formule
+    body: |
+      $(u+v)' = u' + v'$ ; $(uv)' = u'v + uv'$ ; $\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}$ ; $g(ax+b)' = a\,g'(ax+b)$.
+  - id: approximation-affine
+    title: Approximation affine
+    kind: notion
+    body: |
+      Pour $h$ petit, $f(a+h) \approx f(a) + f'(a)h$.
+  - id: la-racine-carree
+    title: La racine carrée
+    kind: piege
+    body: |
+      Elle n'est pas dérivable en 0.
+questions:
+  - id: maths1re.la-derivation.q1
+    type: mcq
+    origin: redige
+    prompt: "Dérivée de x³ :"
+    choices:
+      - x²
+      - 3x²
+      - 3x
+    answer: 1
+    explanation: n xⁿ⁻¹.
+  - id: maths1re.la-derivation.q2
+    type: mcq
+    origin: redige
+    prompt: "Dérivée de 5x − 7 :"
+    choices:
+      - −7
+      - 5x
+      - "5"
+    answer: 2
+    explanation: Pente de la droite.
+  - id: maths1re.la-derivation.q3
+    type: mcq
+    origin: redige
+    prompt: "Dérivée de (2x + 1)² :"
+    choices:
+      - 4(2x + 1)
+      - 2(2x + 1)
+      - (2x)²
+    answer: 0
+    explanation: a × g′(ax + b).
+  - id: maths1re.la-derivation.q4
+    type: numeric
+    origin: redige
+    prompt: f(x) = x². Pente de la tangente en x = 3 ?
+    answer: 6
+    explanation: f′(3) = 2 × 3.
+  - id: maths1re.la-derivation.q5
+    type: tf
+    origin: redige
+    prompt: (uv)′ = u′v′.
+    answer: false
+    explanation: (uv)′ = u′v + uv′.
+exercises:
+  - id: maths1re.la-derivation.ex1
+    title: Une tangente
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: f(x) = x² + 1, au point d'abscisse 2.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          f(2) = {{1}}
+          f′(2) = {{2}}
+          Tangente : y = 4x + {{3}}
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "4"
+          - answers:
+              - "-3"
+              - −3
+    solution: |
+      $y = 5 + 4(x - 2) = 4x - 3$.

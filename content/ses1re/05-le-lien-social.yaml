@@ -1,0 +1,100 @@
+id: ses1re.le-lien-social
+subject: ses1re
+title: Le lien social
+abstract: La solidarité et ses fragilités.
+order: 5
+part: Chapitre 5
+objectives:
+  - Distinguer les formes de solidarité.
+sections:
+  - id: durkheim
+    title: Durkheim
+    kind: formule
+    body: |
+      **Solidarité mécanique** : fondée sur la ressemblance ; **solidarité organique** : fondée sur la complémentarité liée à la division du travail.
+  - id: les-instances
+    title: Les instances
+    kind: notion
+    body: |
+      Famille, école, travail, groupes de pairs, associations.
+  - id: sociabilite
+    title: Sociabilité
+    kind: formule
+    body: |
+      L'ensemble des relations qu'un individu entretient.
+  - id: des-fragilites
+    title: Des fragilités
+    kind: notion
+    body: |
+      Chômage, précarité, **isolement** ; on parle de disqualification sociale (Serge Paugam).
+  - id: la-protection-sociale
+    title: La protection sociale
+    kind: notion
+    body: |
+      Elle contribue à l'intégration.
+questions:
+  - id: ses1re.le-lien-social.q1
+    type: mcq
+    origin: redige
+    prompt: Selon Durkheim, la division du travail crée une solidarité…
+    choices:
+      - mécanique
+      - commerciale uniquement
+      - organique
+    answer: 2
+    explanation: Par complémentarité.
+  - id: ses1re.le-lien-social.q2
+    type: mcq
+    origin: redige
+    prompt: La solidarité mécanique repose sur…
+    choices:
+      - la ressemblance entre les individus
+      - la spécialisation
+      - le prix
+    answer: 0
+    explanation: Sociétés traditionnelles chez Durkheim.
+  - id: ses1re.le-lien-social.q3
+    type: mcq
+    origin: redige
+    prompt: La sociabilité désigne…
+    choices:
+      - le prix d'un bien
+      - les relations qu'entretient un individu
+      - un mode de scrutin
+    answer: 1
+    explanation: Famille, amis, voisins.
+  - id: ses1re.le-lien-social.q4
+    type: tf
+    origin: redige
+    prompt: Le travail est un facteur d'intégration sociale.
+    answer: true
+    explanation: Revenu, statut, relations.
+  - id: ses1re.le-lien-social.q5
+    type: tf
+    origin: redige
+    prompt: Le chômage durable n'a aucun effet sur le lien social.
+    answer: false
+    explanation: Il fragilise les relations.
+exercises:
+  - id: ses1re.le-lien-social.ex1
+    title: Les notions
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Ressemblance
+            right: Solidarité mécanique
+          - left: Complémentarité
+            right: Solidarité organique
+          - left: Perte des liens
+            right: Isolement
+          - left: Cotisations et prestations
+            right: Protection sociale
+    solution: |
+      Le vocabulaire du lien social.

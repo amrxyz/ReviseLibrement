@@ -1,0 +1,106 @@
+id: maths2de.les-fonctions-de-reference
+subject: maths2de
+title: Les fonctions de référence
+abstract: Carré, inverse et valeur absolue.
+order: 6
+part: Chapitre 6
+objectives:
+  - Connaître leurs courbes et leurs variations.
+  - Déterminer un ensemble de définition.
+sections:
+  - id: la-fonction-carre
+    title: La fonction carré
+    kind: formule
+    body: |
+      $x \mapsto x^2$, définie sur ℝ : **parabole** ; décroissante sur $]-\infty;0]$, croissante sur $[0;+\infty[$.
+  - id: la-fonction-inverse
+    title: La fonction inverse
+    kind: formule
+    body: |
+      $x \mapsto \dfrac1x$, définie pour $x \neq 0$ : **hyperbole** ; décroissante sur $]-\infty;0[$ et sur $]0;+\infty[$.
+  - id: la-valeur-absolue
+    title: La valeur absolue
+    kind: formule
+    body: |
+      $x \mapsto |x|$ : courbe en **V** ; décroissante puis croissante, minimum 0 en 0.
+  - id: comparer
+    title: Comparer
+    kind: methode
+    body: |
+      Sur les positifs, le carré conserve l'ordre ; sur les négatifs, il l'inverse.
+  - id: attention
+    title: Attention
+    kind: piege
+    body: |
+      La fonction inverse n'est pas décroissante sur ℝ privé de 0 d'un seul tenant.
+questions:
+  - id: maths2de.les-fonctions-de-reference.q1
+    type: mcq
+    origin: redige
+    prompt: La courbe de la fonction carré est…
+    choices:
+      - une droite
+      - une hyperbole
+      - une parabole
+    answer: 2
+    explanation: En forme de U.
+  - id: maths2de.les-fonctions-de-reference.q2
+    type: mcq
+    origin: redige
+    prompt: La fonction inverse n'est pas définie en…
+    choices:
+      - "0"
+      - "1"
+      - −1
+    answer: 0
+    explanation: On ne divise pas par 0.
+  - id: maths2de.les-fonctions-de-reference.q3
+    type: numeric
+    origin: redige
+    prompt: Valeur absolue de −8 ?
+    answer: 8
+    explanation: Distance à zéro.
+  - id: maths2de.les-fonctions-de-reference.q4
+    type: mcq
+    origin: redige
+    prompt: Si 2 < x < 3, alors x² est compris entre…
+    choices:
+      - 2 et 3
+      - 4 et 6
+      - 4 et 9
+    answer: 2
+    explanation: La fonction carré est croissante sur les positifs.
+  - id: maths2de.les-fonctions-de-reference.q5
+    type: tf
+    origin: redige
+    prompt: La fonction carré est croissante sur ℝ tout entier.
+    answer: false
+    explanation: Elle décroît sur les négatifs.
+exercises:
+  - id: maths2de.les-fonctions-de-reference.ex1
+    title: Antécédents
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Résous les équations.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          x² = 49 : les solutions sont {{1}} et {{2}}.
+          1/x = 4 : x = {{3}}
+        blanks:
+          - answers:
+              - "7"
+          - answers:
+              - "-7"
+              - −7
+          - answers:
+              - 0,25
+              - "0.25"
+              - 1/4
+    solution: |
+      $7^2 = (-7)^2 = 49$ et $\dfrac{1}{0{,}25} = 4$.

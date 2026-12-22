@@ -1,0 +1,93 @@
+id: maths6e.droites-segments-et-cercles
+subject: maths6e
+title: Droites, segments et cercles
+abstract: Les objets de base de la géométrie.
+order: 5
+part: Chapitre 5
+objectives:
+  - Utiliser les notations.
+  - Définir le cercle, le disque et la médiatrice.
+sections:
+  - id: les-notations
+    title: Les notations
+    kind: notion
+    body: |
+      (AB) est la **droite** passant par A et B, illimitée des deux côtés ; [AB) la **demi-droite** d'origine A ; [AB] le **segment** ; AB sa longueur.
+  - id: perpendiculaires-et-paralleles
+    title: Perpendiculaires et parallèles
+    kind: notion
+    body: |
+      Deux droites **perpendiculaires** se coupent en formant un angle droit. Deux droites **parallèles** ne sont pas sécantes.
+  - id: le-cercle-et-le-disque
+    title: Le cercle et le disque
+    kind: formule
+    body: |
+      Le **cercle** de centre O et de rayon r est l'ensemble des points situés **à la distance r** de O. Le **disque** contient les points à une distance **inférieure ou égale** à r. Le **diamètre** mesure $2r$. Une **corde** joint deux points du cercle.
+  - id: la-mediatrice
+    title: La médiatrice
+    kind: formule
+    body: |
+      La médiatrice d'un segment est la droite **perpendiculaire** à ce segment en son **milieu**. Ses points sont à égale distance des deux extrémités.
+questions:
+  - id: maths6e.droites-segments-et-cercles.q1
+    type: mcq
+    origin: redige
+    prompt: Que désigne [AB] ?
+    choices:
+      - La droite passant par A et B
+      - Le segment d'extrémités A et B
+      - La longueur AB
+    answer: 1
+    explanation: Les deux crochets ferment le segment.
+  - id: maths6e.droites-segments-et-cercles.q2
+    type: numeric
+    origin: redige
+    prompt: Le rayon d'un cercle est 3,5 cm. Quel est son diamètre, en cm ?
+    answer: 7
+    unit: cm
+    explanation: Le double du rayon.
+  - id: maths6e.droites-segments-et-cercles.q3
+    type: tf
+    origin: redige
+    prompt: Le centre d'un cercle appartient au cercle.
+    answer: false
+    explanation: Il est à la distance 0 du centre, pas r ; il appartient au disque.
+  - id: maths6e.droites-segments-et-cercles.q4
+    type: mcq
+    origin: redige
+    prompt: Un point de la médiatrice de [AB] est…
+    choices:
+      - forcément le milieu de [AB]
+      - à égale distance de A et de B
+      - plus proche de A
+    answer: 1
+    explanation: C'est la propriété de la médiatrice.
+  - id: maths6e.droites-segments-et-cercles.q5
+    type: tf
+    origin: redige
+    prompt: Une droite a une longueur que l'on peut mesurer.
+    answer: false
+    explanation: Elle est illimitée.
+exercises:
+  - id: maths6e.droites-segments-et-cercles.ex1
+    title: Le bon mot
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe chaque notation ou mot à sa définition.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: (AB)
+            right: Droite illimitée des deux côtés
+          - left: "[AB)"
+            right: Demi-droite d'origine A
+          - left: Corde
+            right: Segment joignant deux points du cercle
+          - left: Rayon
+            right: Segment joignant le centre à un point du cercle
+    solution: |
+      Droite, demi-droite, corde et rayon.

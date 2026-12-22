@@ -1,0 +1,101 @@
+id: physique2de.mouvement-et-vitesse
+subject: physique2de
+title: Mouvement et vitesse
+abstract: Référentiel, trajectoire et vecteur vitesse.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire un mouvement avec un vecteur vitesse.
+sections:
+  - id: le-referentiel
+    title: Le référentiel
+    kind: formule
+    body: |
+      Le mouvement dépend du référentiel choisi.
+  - id: vitesse-moyenne
+    title: Vitesse moyenne
+    kind: formule
+    body: |
+      $$v = \dfrac{d}{\Delta t}$$
+  - id: le-vecteur-vitesse
+    title: Le vecteur vitesse
+    kind: formule
+    body: |
+      **Direction** : tangente à la trajectoire ; **sens** : celui du mouvement ; **norme** : la vitesse.
+  - id: classification
+    title: Classification
+    kind: formule
+    body: |
+      Rectiligne ou circulaire ; **uniforme**, accéléré ou ralenti.
+  - id: representer
+    title: Représenter
+    kind: notion
+    body: |
+      Sur une chronophotographie, les écarts entre points renseignent sur la vitesse.
+questions:
+  - id: physique2de.mouvement-et-vitesse.q1
+    type: mcq
+    origin: redige
+    prompt: Des points de plus en plus espacés (même intervalle de temps) indiquent un mouvement…
+    choices:
+      - accéléré
+      - ralenti
+      - uniforme
+    answer: 0
+    explanation: La distance augmente.
+  - id: physique2de.mouvement-et-vitesse.q2
+    type: mcq
+    origin: redige
+    prompt: Le vecteur vitesse est… à la trajectoire.
+    choices:
+      - perpendiculaire
+      - tangent
+      - sans lien
+    answer: 1
+    explanation: Sa direction.
+  - id: physique2de.mouvement-et-vitesse.q3
+    type: numeric
+    origin: redige
+    prompt: "300 m en 20 s : vitesse en m/s ?"
+    answer: 15
+    unit: m/s
+    explanation: 300 ÷ 20.
+  - id: physique2de.mouvement-et-vitesse.q4
+    type: tf
+    origin: redige
+    prompt: Dans un mouvement circulaire uniforme, le vecteur vitesse change de direction.
+    answer: true
+    explanation: Sa norme reste constante.
+  - id: physique2de.mouvement-et-vitesse.q5
+    type: mcq
+    origin: redige
+    prompt: Dans le référentiel du train, un passager assis est…
+    choices:
+      - en mouvement rapide
+      - immobile
+      - en chute
+    answer: 1
+    explanation: Il ne bouge pas par rapport au train.
+exercises:
+  - id: physique2de.mouvement-et-vitesse.ex1
+    title: Convertir
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Un coureur parcourt 100 m en 10 s.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Vitesse : {{1}} m/s
+          Soit {{2}} km/h
+        blanks:
+          - answers:
+              - "10"
+          - answers:
+              - "36"
+    solution: |
+      $100 / 10 = 10$ m/s, puis $\times 3{,}6$.

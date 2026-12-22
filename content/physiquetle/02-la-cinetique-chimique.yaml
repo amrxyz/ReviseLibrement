@@ -1,0 +1,103 @@
+id: physiquetle.la-cinetique-chimique
+subject: physiquetle
+title: La cinétique chimique
+abstract: Suivre et modéliser la vitesse d'une réaction.
+order: 2
+part: Chapitre 2
+objectives:
+  - Déterminer un temps de demi-réaction.
+sections:
+  - id: des-facteurs
+    title: Des facteurs
+    kind: formule
+    body: |
+      **Température**, **concentration** des réactifs, **catalyseur**, surface de contact.
+  - id: vitesse-volumique
+    title: Vitesse volumique
+    kind: formule
+    body: |
+      Vitesse de disparition : $v = -\dfrac{d[A]}{dt}$.
+  - id: temps-de-demi-reaction
+    title: Temps de demi-réaction
+    kind: formule
+    body: |
+      Durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale.
+  - id: ordre-1
+    title: Ordre 1
+    kind: formule
+    body: |
+      $v = k[A]$, d'où $[A](t) = [A]_0\,e^{-kt}$ et $t_{1/2} = \dfrac{\ln 2}{k}$.
+  - id: le-mecanisme
+    title: Le mécanisme
+    kind: notion
+    body: |
+      Une suite d'actes élémentaires ; un catalyseur ouvre un autre chemin et se retrouve à la fin.
+questions:
+  - id: physiquetle.la-cinetique-chimique.q1
+    type: mcq
+    origin: redige
+    prompt: Un catalyseur…
+    choices:
+      - déplace l'état final
+      - est un réactif en excès
+      - accélère la réaction sans être consommé au bilan
+    answer: 2
+    explanation: Il se régénère.
+  - id: physiquetle.la-cinetique-chimique.q2
+    type: mcq
+    origin: redige
+    prompt: Augmenter la température, en général…
+    choices:
+      - accélère la réaction
+      - la ralentit
+      - n'a aucun effet
+    answer: 0
+    explanation: Chocs plus efficaces.
+  - id: physiquetle.la-cinetique-chimique.q3
+    type: mcq
+    origin: redige
+    prompt: Pour un ordre 1, le temps de demi-réaction…
+    choices:
+      - double si on double la concentration
+      - ne dépend pas de la concentration initiale
+      - est nul
+    answer: 1
+    explanation: ln 2 / k.
+  - id: physiquetle.la-cinetique-chimique.q4
+    type: numeric
+    origin: redige
+    prompt: "[A]₀ = 0,8 mol/L, ordre 1. Concentration après deux demi-vies, en mol/L ?"
+    answer: 0.2
+    unit: mol/L
+    explanation: 0,8 ÷ 4.
+  - id: physiquetle.la-cinetique-chimique.q5
+    type: tf
+    origin: redige
+    prompt: Le catalyseur modifie la composition à l'équilibre.
+    answer: false
+    explanation: Seulement la vitesse.
+exercises:
+  - id: physiquetle.la-cinetique-chimique.ex1
+    title: La demi-vie
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 8
+    statement: Réaction d'ordre 1 avec t½ = 10 min et [A]₀ = 1,6 mol/L.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          [A] à 10 min : {{1}} mol/L
+          [A] à 30 min : {{2}} mol/L
+        blanks:
+          - answers:
+              - 0,8
+              - "0.8"
+          - answers:
+              - 0,2
+              - "0.2"
+    solution: |
+      La concentration est divisée par 2 toutes les 10 minutes.

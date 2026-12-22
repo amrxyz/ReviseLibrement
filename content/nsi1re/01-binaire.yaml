@@ -1,0 +1,85 @@
+id: nsi1re.binaire
+subject: nsi1re
+title: "Représenter les entiers : binaire et hexadécimal"
+abstract: "Passer d'une base à une autre et savoir combien de valeurs tiennent sur n bits."
+order: 1
+part: "Chapitre 1"
+objectives:
+  - "Convertir entre les bases 2, 10 et 16."
+  - "Savoir combien d'entiers positifs on code sur n bits."
+sections:
+  - id: binaire
+    title: "La base 2"
+    body: |
+      En binaire, chaque position vaut une puissance de 2 :
+
+      $$1101_2 = 1 \times 8 + 1 \times 4 + 0 \times 2 + 1 \times 1 = 13$$
+
+      ```python
+      int("1101", 2)   # 13
+      bin(13)          # '0b1101'
+      ```
+  - id: vers-binaire
+    title: "Du décimal vers le binaire"
+    kind: methode
+    body: |
+      On divise par 2 jusqu'à obtenir un quotient nul, puis on lit les **restes de bas en haut**.
+  - id: hexa
+    title: "La base 16"
+    body: |
+      Les chiffres sont 0 à 9 puis A à F (10 à 15). Un chiffre hexadécimal représente exactement **4 bits** : $1111_2 = F_{16}$.
+  - id: capacite
+    title: "Combien de valeurs sur n bits ?"
+    kind: formule
+    body: |
+      Sur $n$ bits on code $2^n$ entiers positifs, de $0$ à $2^n - 1$. Sur un octet (8 bits) : de 0 à 255.
+questions:
+  - id: nsi1re.binaire.q1
+    type: numeric
+    origin: redige
+    prompt: "Que vaut $101101_2$ en base 10 ?"
+    answer: 45
+    tolerance: 0
+    explanation: "32 + 8 + 4 + 1 = 45."
+  - id: nsi1re.binaire.q2
+    type: mcq
+    origin: redige
+    prompt: "Comment s'écrit 255 en hexadécimal ?"
+    choices: ["EE", "FF", "100"]
+    answer: 1
+    explanation: "255 = 15 × 16 + 15."
+  - id: nsi1re.binaire.q3
+    type: numeric
+    origin: redige
+    prompt: "Quel est le plus grand entier positif codable sur 10 bits ?"
+    answer: 1023
+    tolerance: 0
+    explanation: "2¹⁰ − 1 = 1023."
+exercises:
+  - id: nsi1re.binaire.ex1
+    title: "Écrire la conversion en Python"
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 10
+    statement: "Complète la fonction qui renvoie l'écriture binaire d'un entier strictement positif."
+    tasks:
+      - id: code
+        type: fill
+        prompt: "Complète le code."
+        language: python
+        code: |
+          def binaire(n):
+              resultat = ""
+              while n > {{1}}:
+                  resultat = str(n {{2}} 2) + resultat
+                  n = n {{3}} 2
+              return resultat
+        blanks:
+          - answers: ["0"]
+          - answers: ["%"]
+            options: ["%", "//", "/"]
+          - answers: ["//"]
+            options: ["%", "//", "/"]
+    solution: |
+      On ajoute à gauche le reste `n % 2`, puis on continue avec le quotient `n // 2` tant que `n > 0`.

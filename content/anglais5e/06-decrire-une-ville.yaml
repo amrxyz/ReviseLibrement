@@ -1,0 +1,99 @@
+id: anglais5e.decrire-une-ville
+subject: anglais5e
+title: Décrire une ville
+abstract: Lieux, directions et adjectifs.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire une ville et indiquer un chemin.
+sections:
+  - id: les-lieux
+    title: Les lieux
+    kind: formule
+    body: |
+      *station, library, museum, church, hospital, supermarket, park, bridge.*
+  - id: situer
+    title: Situer
+    kind: formule
+    body: |
+      *next to, opposite, between, in front of, near, far from.*
+  - id: indiquer-le-chemin
+    title: Indiquer le chemin
+    kind: formule
+    body: |
+      *Go straight on. Turn left. Turn right. Take the second street.*
+  - id: decrire
+    title: Décrire
+    kind: notion
+    body: |
+      *There is a big park. The town is quiet, lively, modern, old.*
+questions:
+  - id: anglais5e.decrire-une-ville.q1
+    type: mcq
+    origin: redige
+    prompt: "« En face de » :"
+    choices:
+      - between
+      - behind
+      - opposite
+    answer: 2
+    explanation: "Behind : derrière."
+  - id: anglais5e.decrire-une-ville.q2
+    type: mcq
+    origin: redige
+    prompt: "« Tournez à gauche » :"
+    choices:
+      - Turn left.
+      - Turn right.
+      - Go back.
+    answer: 0
+    explanation: "Right : droite."
+  - id: anglais5e.decrire-une-ville.q3
+    type: mcq
+    origin: redige
+    prompt: Where can you borrow books?
+    choices:
+      - At the station
+      - At the library
+      - At the hospital
+    answer: 1
+    explanation: "Library : bibliothèque."
+  - id: anglais5e.decrire-une-ville.q4
+    type: tf
+    origin: redige
+    prompt: « bookshop » et « library » désignent le même lieu.
+    answer: false
+    explanation: On achète dans l'un, on emprunte dans l'autre.
+  - id: anglais5e.decrire-une-ville.q5
+    type: mcq
+    origin: redige
+    prompt: The bank is ___ the school and the park.
+    choices:
+      - between
+      - opposite of
+      - next
+    answer: 0
+    explanation: Entre deux lieux.
+exercises:
+  - id: anglais5e.decrire-une-ville.ex1
+    title: Les lieux
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: station
+            right: gare
+          - left: library
+            right: bibliothèque
+          - left: bridge
+            right: pont
+          - left: straight on
+            right: tout droit
+    solution: |
+      Quatre mots pour se repérer en ville.

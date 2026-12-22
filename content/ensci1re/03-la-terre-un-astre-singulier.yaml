@@ -1,0 +1,101 @@
+id: ensci1re.la-terre-un-astre-singulier
+subject: ensci1re
+title: La Terre, un astre singulier
+abstract: Forme, taille, âge et place dans l'Univers.
+order: 3
+part: Chapitre 3
+objectives:
+  - Connaître des méthodes de mesure et de datation.
+sections:
+  - id: la-rotondite
+    title: La rotondité
+    kind: notion
+    body: |
+      **Ératosthène**, au IIIe siècle av. J.-C., estime la circonférence de la Terre à partir d'ombres à deux endroits.
+  - id: la-mesure
+    title: La mesure
+    kind: formule
+    body: |
+      Circonférence ≈ **40 000 km** ; on repère un point par **latitude** et **longitude**.
+  - id: l-age-de-la-terre
+    title: L'âge de la Terre
+    kind: notion
+    body: |
+      Longues controverses ; la **radiochronologie** donne environ **4,57 milliards d'années**.
+  - id: les-mouvements
+    title: Les mouvements
+    kind: formule
+    body: |
+      La Terre tourne sur elle-même et autour du Soleil (modèle héliocentrique).
+  - id: la-lune
+    title: La Lune
+    kind: notion
+    body: |
+      Ses **phases** dépendent des positions relatives Soleil-Terre-Lune.
+questions:
+  - id: ensci1re.la-terre-un-astre-singulier.q1
+    type: mcq
+    origin: redige
+    prompt: Qui a estimé la circonférence terrestre avec des ombres ?
+    choices:
+      - Newton
+      - Buffon
+      - Ératosthène
+    answer: 2
+    explanation: À Alexandrie et Syène.
+  - id: ensci1re.la-terre-un-astre-singulier.q2
+    type: mcq
+    origin: redige
+    prompt: L'âge de la Terre est d'environ…
+    choices:
+      - 4,57 milliards d'années
+      - 6 000 ans
+      - 13,8 milliards d'années
+    answer: 0
+    explanation: "13,8 milliards : l'Univers."
+  - id: ensci1re.la-terre-un-astre-singulier.q3
+    type: numeric
+    origin: redige
+    prompt: Circonférence approximative de la Terre, en milliers de km ?
+    answer: 40
+    explanation: Environ 40 000 km.
+  - id: ensci1re.la-terre-un-astre-singulier.q4
+    type: tf
+    origin: redige
+    prompt: Les phases de la Lune sont dues à l'ombre de la Terre.
+    answer: false
+    explanation: Elles viennent de la partie éclairée visible.
+  - id: ensci1re.la-terre-un-astre-singulier.q5
+    type: mcq
+    origin: redige
+    prompt: La méthode de datation utilisant la désintégration des noyaux est…
+    choices:
+      - la radiochronologie
+      - la chromatographie
+      - la triangulation
+    answer: 0
+    explanation: Horloge naturelle.
+exercises:
+  - id: ensci1re.la-terre-un-astre-singulier.ex1
+    title: Ératosthène
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 9
+    statement: Deux villes sont séparées de 800 km sur un même méridien. La différence d'angle des rayons solaires est de 7,2°.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          7,2° représente 1/{{1}} de 360°.
+          La circonférence vaut 800 × 50 = {{2}} km.
+        blanks:
+          - answers:
+              - "50"
+          - answers:
+              - "40000"
+              - 40 000
+    solution: |
+      $360 / 7{,}2 = 50$.

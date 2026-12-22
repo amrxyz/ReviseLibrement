@@ -1,0 +1,97 @@
+id: snt2de.la-photographie-numerique
+subject: snt2de
+title: La photographie numérique
+abstract: Des photosites aux pixels.
+order: 7
+part: Chapitre 7
+objectives:
+  - Comprendre la formation et le codage d'une image.
+sections:
+  - id: le-capteur
+    title: Le capteur
+    kind: formule
+    body: |
+      Des **photosites** convertissent la lumière en signal électrique ; des filtres rouge, vert, bleu.
+  - id: le-pixel
+    title: Le pixel
+    kind: formule
+    body: |
+      Une couleur codée par trois valeurs **RVB**, de 0 à 255 chacune.
+  - id: la-definition
+    title: La définition
+    kind: formule
+    body: |
+      Nombre total de pixels : largeur × hauteur.
+  - id: le-poids
+    title: Le poids
+    kind: formule
+    body: |
+      Sans compression : 3 octets par pixel. La **compression** (JPEG) réduit la taille.
+  - id: traitements-et-metadonnees
+    title: Traitements et métadonnées
+    kind: notion
+    body: |
+      Algorithmes (mise au point, réduction du bruit) ; EXIF : date, appareil, parfois lieu.
+questions:
+  - id: snt2de.la-photographie-numerique.q1
+    type: numeric
+    origin: redige
+    prompt: Combien de pixels a une image de 1 000 × 500 ?
+    answer: 500000
+    explanation: Largeur × hauteur.
+  - id: snt2de.la-photographie-numerique.q2
+    type: mcq
+    origin: redige
+    prompt: Le code RVB (255, 0, 0) correspond au…
+    choices:
+      - vert
+      - noir
+      - rouge
+    answer: 2
+    explanation: Rouge au maximum.
+  - id: snt2de.la-photographie-numerique.q3
+    type: mcq
+    origin: redige
+    prompt: (0, 0, 0) correspond au…
+    choices:
+      - noir
+      - blanc
+      - gris clair
+    answer: 0
+    explanation: Aucune lumière.
+  - id: snt2de.la-photographie-numerique.q4
+    type: tf
+    origin: redige
+    prompt: La compression JPEG peut perdre de l'information.
+    answer: true
+    explanation: C'est une compression avec pertes.
+  - id: snt2de.la-photographie-numerique.q5
+    type: numeric
+    origin: redige
+    prompt: Nombre d'octets sans compression pour 100 pixels en RVB ?
+    answer: 300
+    explanation: 3 par pixel.
+exercises:
+  - id: snt2de.la-photographie-numerique.ex1
+    title: Le poids
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 7
+    statement: Une image de 2 000 × 1 000 pixels, sans compression, à 3 octets par pixel.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Nombre de pixels : {{1}}
+          Poids : {{2}} millions d'octets
+        blanks:
+          - answers:
+              - "2000000"
+              - 2 000 000
+          - answers:
+              - "6"
+    solution: |
+      $2000 \times 1000 = 2\,000\,000$ pixels, soit 6 millions d'octets.

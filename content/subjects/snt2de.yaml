@@ -1,0 +1,16 @@
+id: snt2de
+name: Sciences numériques et technologie 2de
+short: SNT 2de
+code: SNT2
+level: 2de
+order: 411
+color: "#2e8b9a"
+summary: Le numérique et ses effets sur la société.
+topics:
+  - Internet
+  - Le Web
+  - Les réseaux sociaux
+  - Les données structurées
+  - Localisation et cartographie
+  - Informatique embarquée et objets connectés
+  - La photographie numérique

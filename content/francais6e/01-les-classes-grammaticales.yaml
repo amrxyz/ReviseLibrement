@@ -1,0 +1,106 @@
+id: francais6e.les-classes-grammaticales
+subject: francais6e
+title: Les classes grammaticales
+abstract: "Reconnaître la nature d'un mot : variable ou invariable."
+order: 1
+part: Chapitre 1
+objectives:
+  - Identifier la classe grammaticale d'un mot.
+  - Distinguer les mots variables des mots invariables.
+sections:
+  - id: les-mots-variables
+    title: Les mots variables
+    kind: notion
+    body: |
+      Leur forme peut changer (genre, nombre, temps, personne).
+      - **Nom** : désigne un être, une chose, une idée (*chien, Lyon, courage*).
+      - **Déterminant** : précède le nom (*le, une, ce, mon, trois*).
+      - **Adjectif** : précise le nom (*petit, rouge*).
+      - **Pronom** : remplace un nom ou désigne une personne (*il, elle, nous, celui-ci*).
+      - **Verbe** : exprime une action ou un état ; il se conjugue (*courir, être*).
+  - id: les-mots-invariables
+    title: Les mots invariables
+    kind: notion
+    body: |
+      - **Adverbe** : modifie un verbe, un adjectif ou un autre adverbe (*vite, très, hier*).
+      - **Préposition** : introduit un complément (*à, de, dans, pour, sans*).
+      - **Conjonction** : relie des mots ou des propositions (*mais, ou, et, donc, or, ni, car* ; *que, quand, parce que*).
+      - **Interjection** : exprime une émotion (*oh !, aïe !*).
+  - id: trouver-la-classe-d-un
+    title: Trouver la classe d'un mot
+    kind: methode
+    body: |
+      On essaie de le **remplacer** par un mot dont on connaît la classe : dans *ce chien*, on peut dire *le chien*, donc *ce* est un déterminant.
+  - id: la-classe-et-la-fonction
+    title: La classe et la fonction
+    kind: piege
+    body: |
+      La **classe** (nature) d'un mot ne change pas avec la phrase ; sa **fonction** (sujet, complément…) dépend de la phrase. Attention aux homonymes : *la ferme* (nom) et *il ferme* (verbe).
+questions:
+  - id: francais6e.les-classes-grammaticales.q1
+    type: mcq
+    origin: redige
+    prompt: Dans « Le chat dort beaucoup », « beaucoup » est…
+    choices:
+      - un adjectif
+      - un déterminant
+      - un adverbe
+    answer: 2
+    explanation: Il modifie le verbe et ne change jamais de forme.
+  - id: francais6e.les-classes-grammaticales.q2
+    type: mcq
+    origin: redige
+    prompt: Dans « Nous partons sans toi », « sans » est…
+    choices:
+      - une préposition
+      - une conjonction
+      - un pronom
+    answer: 0
+    explanation: Elle introduit le complément « toi ».
+  - id: francais6e.les-classes-grammaticales.q3
+    type: mcq
+    origin: redige
+    prompt: Dans « Elle me regarde », « me » est…
+    choices:
+      - un déterminant
+      - un pronom
+      - un adverbe
+    answer: 1
+    explanation: Il désigne la personne qui est regardée.
+  - id: francais6e.les-classes-grammaticales.q4
+    type: tf
+    origin: redige
+    prompt: L'adjectif est un mot variable.
+    answer: true
+    explanation: Il s'accorde en genre et en nombre.
+  - id: francais6e.les-classes-grammaticales.q5
+    type: numeric
+    origin: redige
+    prompt: Combien de verbes conjugués dans « Il rit, chante et danse » ?
+    answer: 3
+    explanation: Rit, chante, danse.
+exercises:
+  - id: francais6e.les-classes-grammaticales.ex1
+    title: Nature des mots
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 6
+    statement: Dans la phrase « Ma petite sœur court très vite », associe chaque mot à sa classe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Ma
+            right: Déterminant
+          - left: petite
+            right: Adjectif
+          - left: sœur
+            right: Nom
+          - left: court
+            right: Verbe
+          - left: très
+            right: Adverbe
+    solution: |
+      *Ma* : déterminant ; *petite* : adjectif ; *sœur* : nom ; *court* : verbe ; *très* (et *vite*) : adverbes.

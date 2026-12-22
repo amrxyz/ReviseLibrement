@@ -1,0 +1,9 @@
+{
+  // Projet Pages « reviselibre » → https://exemple.pages.dev (sans sous-domaine de compte).
+  "name": "reviselibre",
+  "pages_build_output_dir": "../../web/dist-pages",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // La base vit dans le Worker « reviselibre-api » (wrangler.jsonc à la racine) ; Pages s'y branche.
+  "durable_objects": { "bindings": [{ "name": "APP", "class_name": "ReviseDB", "script_name": "reviselibre-api" }] }
+}

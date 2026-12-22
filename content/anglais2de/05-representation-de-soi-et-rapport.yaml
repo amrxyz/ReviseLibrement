@@ -1,0 +1,104 @@
+id: anglais2de.representation-de-soi-et-rapport
+subject: anglais2de
+title: Représentation de soi et rapport à autrui
+abstract: Identité, image et regard des autres.
+order: 5
+part: Chapitre 5
+objectives:
+  - Parler de soi et de son image en anglais.
+sections:
+  - id: l-axe
+    title: L'axe
+    kind: notion
+    body: |
+      Comment on se présente, et comment les autres nous voient : autoportraits, réseaux sociaux, mode, amitié.
+  - id: decrire-un-caractere
+    title: Décrire un caractère
+    kind: formule
+    body: |
+      *outgoing, shy, reliable, selfish, generous, open-minded, stubborn*.
+  - id: parler-d-apparence-et-d
+    title: Parler d'apparence et d'image
+    kind: formule
+    body: |
+      *look like, look + adjective, seem, pretend, peer pressure, self-image*.
+  - id: comparer
+    title: Comparer
+    kind: formule
+    body: |
+      *unlike, whereas, in contrast, as… as*.
+  - id: commenter-une-image
+    title: Commenter une image
+    kind: methode
+    body: |
+      *The picture shows… In the foreground… It suggests that…*
+questions:
+  - id: anglais2de.representation-de-soi-et-rapport.q1
+    type: mcq
+    origin: redige
+    prompt: "« Une personne fiable » : a ___ person."
+    choices:
+      - selfish
+      - shy
+      - reliable
+    answer: 2
+    explanation: Sur qui on peut compter.
+  - id: anglais2de.representation-de-soi-et-rapport.q2
+    type: mcq
+    origin: redige
+    prompt: "« Timide » :"
+    choices:
+      - shy
+      - outgoing
+      - stubborn
+    answer: 0
+    explanation: "Outgoing : sociable."
+  - id: anglais2de.representation-de-soi-et-rapport.q3
+    type: mcq
+    origin: redige
+    prompt: « Peer pressure » désigne…
+    choices:
+      - la pression de l'air
+      - la pression du groupe
+      - une opinion écrite
+    answer: 1
+    explanation: Exercée par les pairs.
+  - id: anglais2de.representation-de-soi-et-rapport.q4
+    type: tf
+    origin: redige
+    prompt: « He looks like happy » est correct.
+    answer: false
+    explanation: « He looks happy » ou « He looks like his father ».
+  - id: anglais2de.representation-de-soi-et-rapport.q5
+    type: mcq
+    origin: redige
+    prompt: "« Au premier plan » :"
+    choices:
+      - in the foreground
+      - in the background
+      - at the bottom line
+    answer: 0
+    explanation: "Background : arrière-plan."
+exercises:
+  - id: anglais2de.representation-de-soi-et-rapport.ex1
+    title: Les adjectifs
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: outgoing
+            right: sociable
+          - left: selfish
+            right: égoïste
+          - left: stubborn
+            right: têtu
+          - left: open-minded
+            right: ouvert d'esprit
+    solution: |
+      Des mots pour faire un portrait.

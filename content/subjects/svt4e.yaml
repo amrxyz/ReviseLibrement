@@ -1,0 +1,15 @@
+id: svt4e
+name: Sciences de la vie et de la Terre 4e
+short: SVT 4e
+code: SVT4
+level: 4e
+order: 207
+color: "#5c9e4a"
+summary: Terre active, organisme et santé.
+topics:
+  - La tectonique des plaques
+  - Le système nerveux
+  - La puberté et la reproduction humaine
+  - Le système immunitaire
+  - L'évolution des êtres vivants
+  - Les risques naturels

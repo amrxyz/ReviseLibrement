@@ -1,0 +1,95 @@
+id: physique3e.l-energie-cinetique
+subject: physique3e
+title: L'énergie cinétique
+abstract: L'énergie du mouvement.
+order: 4
+part: Chapitre 4
+objectives:
+  - Calculer une énergie cinétique.
+  - Décrire les conversions lors d'une chute.
+sections:
+  - id: la-formule
+    title: La formule
+    kind: formule
+    body: |
+      $$E_c = \dfrac{1}{2} m v^2$$
+      m en kg, v en m/s, énergie en joules.
+  - id: le-role-de-la-vitesse
+    title: Le rôle de la vitesse
+    kind: notion
+    body: |
+      Si la vitesse double, l'énergie cinétique est **multipliée par 4**.
+  - id: energie-de-position-et-mecanique
+    title: Énergie de position et mécanique
+    kind: formule
+    body: |
+      Un objet en hauteur a une énergie de position ; **énergie mécanique = position + cinétique**. Lors d'une chute sans frottements, l'une se convertit en l'autre.
+  - id: freinage
+    title: Freinage
+    kind: notion
+    body: |
+      L'énergie cinétique se transforme en chaleur dans les freins.
+questions:
+  - id: physique3e.l-energie-cinetique.q1
+    type: numeric
+    origin: redige
+    prompt: m = 2 kg et v = 3 m/s. Énergie cinétique en joules ?
+    answer: 9
+    unit: J
+    explanation: 0,5 × 2 × 9.
+  - id: physique3e.l-energie-cinetique.q2
+    type: numeric
+    origin: redige
+    prompt: Si la vitesse est multipliée par 3, l'énergie cinétique est multipliée par…
+    answer: 9
+    explanation: Au carré.
+  - id: physique3e.l-energie-cinetique.q3
+    type: mcq
+    origin: redige
+    prompt: Au cours d'une chute, l'énergie de position se convertit surtout en…
+    choices:
+      - énergie nucléaire
+      - énergie cinétique
+      - masse
+    answer: 1
+    explanation: L'objet accélère.
+  - id: physique3e.l-energie-cinetique.q4
+    type: tf
+    origin: redige
+    prompt: Un objet immobile a une énergie cinétique nulle.
+    answer: true
+    explanation: v = 0.
+  - id: physique3e.l-energie-cinetique.q5
+    type: mcq
+    origin: redige
+    prompt: Dans la formule, la vitesse s'exprime en…
+    choices:
+      - m/s
+      - km/h
+      - cm/min
+    answer: 0
+    explanation: Pour obtenir des joules.
+exercises:
+  - id: physique3e.l-energie-cinetique.ex1
+    title: La voiture
+    origin: redige
+    trust: calcul
+    difficulty: 3
+    minutes: 8
+    statement: Une voiture de 1 000 kg roule à 72 km/h.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Vitesse : {{1}} m/s
+          Énergie cinétique : {{2}} J
+        blanks:
+          - answers:
+              - "20"
+          - answers:
+              - "200000"
+              - 200 000
+    solution: |
+      $72 \div 3{,}6 = 20$ m/s ; $0{,}5 \times 1000 \times 20^2 = 200\,000$ J.

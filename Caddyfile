@@ -1,0 +1,19 @@
+# Caddyfile — HTTPS automatique devant l'application.
+# Le domaine vient de .env (SITE_ADDRESS). Rien d'autre à écrire : Caddy demande le
+# certificat, le renouvelle et redirige le HTTP vers HTTPS.
+
+{$SITE_ADDRESS} {
+	encode zstd gzip
+
+	# Les PDF des enseignants sont servis par l'application (connexion obligatoire) :
+	# il ne faut donc surtout pas de cache public devant.
+	reverse_proxy revise:4000 {
+		header_up X-Forwarded-Proto {scheme}
+	}
+
+	log {
+		output stderr
+		# Un journal de bord minimal : ni cookie, ni corps de requête.
+		format console
+	}
+}

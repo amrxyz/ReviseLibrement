@@ -1,0 +1,104 @@
+id: hggsp1re.les-relations-entre-etats-et
+subject: hggsp1re
+title: Les relations entre États et religions
+abstract: Pouvoir politique et autorité religieuse.
+order: 5
+part: Chapitre 5
+objectives:
+  - Comparer des modèles de relation.
+sections:
+  - id: des-modeles
+    title: Des modèles
+    kind: formule
+    body: |
+      Religion d'État, concordat, **séparation**, théocratie, sécularisation.
+  - id: des-heritages
+    title: Des héritages
+    kind: notion
+    body: |
+      Le **césaropapisme** byzantin ; le calife, successeur du Prophète ; la querelle entre pape et empereur au Moyen Âge.
+  - id: la-laicite-en-france
+    title: La laïcité en France
+    kind: notion
+    body: |
+      Loi de **1905**.
+  - id: les-etats-unis
+    title: Les États-Unis
+    kind: notion
+    body: |
+      Premier amendement : pas de religion établie, liberté de culte ; la religion reste très présente dans la vie publique.
+  - id: aujourd-hui
+    title: Aujourd'hui
+    kind: notion
+    body: |
+      L'Inde, État séculier traversé de tensions religieuses.
+questions:
+  - id: hggsp1re.les-relations-entre-etats-et.q1
+    type: mcq
+    origin: redige
+    prompt: Que désigne la sécularisation ?
+    choices:
+      - Le recul de l'emprise religieuse sur la société
+      - La création d'une théocratie
+      - Un concordat
+    answer: 0
+    explanation: Processus social.
+  - id: hggsp1re.les-relations-entre-etats-et.q2
+    type: mcq
+    origin: redige
+    prompt: Quel texte américain interdit une religion établie ?
+    choices:
+      - Le Code civil
+      - Le premier amendement
+      - La Magna Carta
+    answer: 1
+    explanation: De la Constitution des États-Unis.
+  - id: hggsp1re.les-relations-entre-etats-et.q3
+    type: mcq
+    origin: redige
+    prompt: Un concordat est…
+    choices:
+      - une guerre de religion
+      - une taxe
+      - un accord entre un État et le Saint-Siège
+    answer: 2
+    explanation: Comme celui de 1801 en France.
+  - id: hggsp1re.les-relations-entre-etats-et.q4
+    type: tf
+    origin: redige
+    prompt: La loi de 1905 sépare les Églises et l'État.
+    answer: true
+    explanation: Sauf régimes particuliers.
+  - id: hggsp1re.les-relations-entre-etats-et.q5
+    type: mcq
+    origin: redige
+    prompt: Un régime où l'autorité religieuse exerce le pouvoir politique est…
+    choices:
+      - une démocratie directe
+      - une théocratie
+      - une séparation
+    answer: 1
+    explanation: Le religieux gouverne.
+exercises:
+  - id: hggsp1re.les-relations-entre-etats-et.ex1
+    title: Les modèles
+    origin: redige
+    trust: non_verifie
+    difficulty: 2
+    minutes: 6
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: France depuis 1905
+            right: Séparation
+          - left: Angleterre avec une Église officielle
+            right: Religion d'État
+          - left: Accord de 1801 entre Bonaparte et le pape
+            right: Concordat
+          - left: Empereur byzantin dirigeant aussi l'Église
+            right: Césaropapisme
+    solution: |
+      Des relations très diverses.

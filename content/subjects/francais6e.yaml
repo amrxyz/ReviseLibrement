@@ -1,0 +1,19 @@
+id: francais6e
+name: Français 6e
+short: Français 6e
+code: FR6
+level: 6e
+order: 0
+color: "#b478be"
+summary: Lire, écrire, grammaire et conjugaison.
+topics:
+  - Les classes grammaticales
+  - Le présent de l'indicatif
+  - Les temps du passé
+  - Le groupe nominal et ses accords
+  - "Sujet et verbe : l'accord"
+  - Rencontrer des monstres
+  - Partir à l'aventure
+  - Créer et recréer le monde
+  - Chanter et enchanter le monde
+  - "Se masquer, jouer, déjouer : ruses en action"

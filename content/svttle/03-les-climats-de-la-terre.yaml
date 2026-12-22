@@ -1,0 +1,96 @@
+id: svttle.les-climats-de-la-terre
+subject: svttle
+title: Les climats de la Terre
+abstract: Comprendre le passé pour éclairer l'avenir.
+order: 3
+part: Chapitre 3
+objectives:
+  - Relier indices, causes et réchauffement actuel.
+sections:
+  - id: les-indices
+    title: Les indices
+    kind: formule
+    body: |
+      Bulles d'air des **glaces**, **δ18O**, pollens, sédiments, traces de glaciers.
+  - id: le-quaternaire
+    title: Le Quaternaire
+    kind: formule
+    body: |
+      Des cycles glaciaires et interglaciaires liés aux **paramètres orbitaux** (Milankovitch), amplifiés par l'albédo et le CO₂.
+  - id: les-temps-anciens
+    title: Les temps anciens
+    kind: notion
+    body: |
+      Le volcanisme, l'altération des roches, le piégeage du carbone et la position des continents modifient le CO₂ sur des millions d'années.
+  - id: aujourd-hui
+    title: Aujourd'hui
+    kind: formule
+    body: |
+      Réchauffement rapide dû surtout aux émissions humaines de **gaz à effet de serre**.
+  - id: les-reponses
+    title: Les réponses
+    kind: notion
+    body: |
+      Atténuer et s'adapter.
+questions:
+  - id: svttle.les-climats-de-la-terre.q1
+    type: mcq
+    origin: redige
+    prompt: Que renferment les bulles des carottes de glace ?
+    choices:
+      - Du pétrole
+      - Des fossiles de dinosaures
+      - De l'air ancien
+    answer: 2
+    explanation: Teneur en CO₂ du passé.
+  - id: svttle.les-climats-de-la-terre.q2
+    type: mcq
+    origin: redige
+    prompt: Les cycles de Milankovitch concernent…
+    choices:
+      - l'orbite et l'axe de la Terre
+      - les séismes
+      - la mitose
+    answer: 0
+    explanation: Ils modulent l'insolation.
+  - id: svttle.les-climats-de-la-terre.q3
+    type: mcq
+    origin: redige
+    prompt: Plus de glace signifie un albédo…
+    choices:
+      - plus faible
+      - plus élevé
+      - nul
+    answer: 1
+    explanation: Rétroaction amplificatrice.
+  - id: svttle.les-climats-de-la-terre.q4
+    type: tf
+    origin: redige
+    prompt: Le réchauffement actuel est principalement d'origine humaine.
+    answer: true
+    explanation: Conclusion du GIEC.
+  - id: svttle.les-climats-de-la-terre.q5
+    type: tf
+    origin: redige
+    prompt: Le climat de la Terre n'avait jamais varié avant l'industrie.
+    answer: false
+    explanation: Il a beaucoup varié, plus lentement.
+exercises:
+  - id: svttle.les-climats-de-la-terre.ex1
+    title: Les rétroactions
+    origin: redige
+    trust: non_verifie
+    difficulty: 3
+    minutes: 7
+    statement: Remets dans l'ordre la boucle.
+    tasks:
+      - id: t1
+        type: order
+        prompt: À partir d'un léger refroidissement.
+        items:
+          - L'insolation d'été diminue
+          - Les calottes de glace s'étendent
+          - La surface réfléchit davantage le rayonnement
+          - Le refroidissement s'accentue
+    solution: |
+      Une rétroaction qui amplifie le changement initial.

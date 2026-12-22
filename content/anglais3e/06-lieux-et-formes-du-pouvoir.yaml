@@ -1,0 +1,99 @@
+id: anglais3e.lieux-et-formes-du-pouvoir
+subject: anglais3e
+title: Lieux et formes du pouvoir
+abstract: Institutions, rois, élections et contre-pouvoirs.
+order: 6
+part: Chapitre 6
+objectives:
+  - Parler du pouvoir dans les pays anglophones.
+sections:
+  - id: le-royaume-uni
+    title: Le Royaume-Uni
+    kind: notion
+    body: |
+      Une **monarchie parlementaire** : le roi règne, le **Prime Minister** gouverne ; le **Parliament** siège à Westminster (House of Commons, House of Lords).
+  - id: les-etats-unis
+    title: Les États-Unis
+    kind: notion
+    body: |
+      Une république fédérale : le **President** à la **White House**, le **Congress** au **Capitol** (Senate et House of Representatives), la **Supreme Court**.
+  - id: les-contre-pouvoirs
+    title: Les contre-pouvoirs
+    kind: notion
+    body: |
+      Presse libre, justice, manifestations.
+  - id: des-figures
+    title: Des figures
+    kind: exemple
+    body: |
+      **Martin Luther King** et le mouvement des droits civiques ; **Nelson Mandela** contre l'apartheid ; les **suffragettes**.
+questions:
+  - id: anglais3e.lieux-et-formes-du-pouvoir.q1
+    type: mcq
+    origin: redige
+    prompt: Who runs the government in the UK?
+    choices:
+      - The King
+      - The Prime Minister
+      - The Mayor of London
+    answer: 1
+    explanation: Le monarque a un rôle surtout symbolique.
+  - id: anglais3e.lieux-et-formes-du-pouvoir.q2
+    type: mcq
+    origin: redige
+    prompt: Where does the US Congress meet?
+    choices:
+      - Westminster
+      - Buckingham Palace
+      - The Capitol
+    answer: 2
+    explanation: À Washington.
+  - id: anglais3e.lieux-et-formes-du-pouvoir.q3
+    type: mcq
+    origin: redige
+    prompt: Who fought against apartheid?
+    choices:
+      - Nelson Mandela
+      - Winston Churchill
+      - Queen Victoria
+    answer: 0
+    explanation: En Afrique du Sud.
+  - id: anglais3e.lieux-et-formes-du-pouvoir.q4
+    type: mcq
+    origin: redige
+    prompt: The suffragettes campaigned for…
+    choices:
+      - free cars
+      - women's right to vote
+      - a new king
+    answer: 1
+    explanation: Au début du XXe siècle.
+  - id: anglais3e.lieux-et-formes-du-pouvoir.q5
+    type: tf
+    origin: redige
+    prompt: The British Parliament has two houses.
+    answer: true
+    explanation: Commons and Lords.
+exercises:
+  - id: anglais3e.lieux-et-formes-du-pouvoir.ex1
+    title: Places of power
+    origin: redige
+    trust: non_verifie
+    difficulty: 1
+    minutes: 5
+    statement: Associe.
+    tasks:
+      - id: t1
+        type: match
+        prompt: Relie.
+        pairs:
+          - left: Buckingham Palace
+            right: The monarch
+          - left: 10 Downing Street
+            right: The Prime Minister
+          - left: The White House
+            right: The US President
+          - left: The Capitol
+            right: The US Congress
+    solution: |
+      Quatre lieux à connaître.

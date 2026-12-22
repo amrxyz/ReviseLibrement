@@ -1,0 +1,99 @@
+id: physique5e.le-mouvement
+subject: physique5e
+title: Le mouvement
+abstract: Trajectoire, vitesse et point de vue.
+order: 6
+part: Chapitre 6
+objectives:
+  - Décrire un mouvement.
+  - Calculer et convertir une vitesse.
+sections:
+  - id: le-referentiel
+    title: Le référentiel
+    kind: notion
+    body: |
+      On décrit un mouvement **par rapport** à un objet de référence.
+  - id: la-trajectoire
+    title: La trajectoire
+    kind: notion
+    body: |
+      Rectiligne, circulaire ou curviligne.
+  - id: la-vitesse
+    title: La vitesse
+    kind: formule
+    body: |
+      $$v = \dfrac{d}{t}$$
+  - id: convertir
+    title: Convertir
+    kind: formule
+    body: |
+      $1\ m/s = 3{,}6\ km/h$.
+  - id: evolution
+    title: Évolution
+    kind: notion
+    body: |
+      Accéléré, ralenti ou uniforme.
+questions:
+  - id: physique5e.le-mouvement.q1
+    type: numeric
+    origin: redige
+    prompt: "Une voiture parcourt 150 km en 2 h : vitesse en km/h ?"
+    answer: 75
+    unit: km/h
+    explanation: 150 ÷ 2.
+  - id: physique5e.le-mouvement.q2
+    type: numeric
+    origin: redige
+    prompt: 10 m/s en km/h ?
+    answer: 36
+    unit: km/h
+    explanation: 10 × 3,6.
+  - id: physique5e.le-mouvement.q3
+    type: tf
+    origin: redige
+    prompt: Un mouvement dépend de l'objet de référence choisi.
+    answer: true
+    explanation: Immobile dans le train, mobile vu du quai.
+  - id: physique5e.le-mouvement.q4
+    type: mcq
+    origin: redige
+    prompt: Une voiture qui freine a un mouvement…
+    choices:
+      - accéléré
+      - uniforme
+      - ralenti
+    answer: 2
+    explanation: Sa vitesse diminue.
+  - id: physique5e.le-mouvement.q5
+    type: mcq
+    origin: redige
+    prompt: La valve d'une roue, vue depuis le centre de la roue, décrit…
+    choices:
+      - un cercle
+      - une droite
+      - rien
+    answer: 0
+    explanation: Trajectoire circulaire.
+exercises:
+  - id: physique5e.le-mouvement.ex1
+    title: Le marathon
+    origin: redige
+    trust: calcul
+    difficulty: 2
+    minutes: 6
+    statement: Une coureuse parcourt 3 000 m en 600 s.
+    tasks:
+      - id: t1
+        type: fill
+        prompt: Complète.
+        language: phrase
+        code: |
+          Vitesse : {{1}} m/s
+          Soit {{2}} km/h
+        blanks:
+          - answers:
+              - "5"
+          - answers:
+              - "18"
+    solution: |
+      $3000 \div 600 = 5$ m/s, puis $5 \times 3{,}6 = 18$ km/h.
