@@ -29,6 +29,7 @@ import './styles/guide.css';
 import './styles/agent.css';
 import './styles/grades.css';
 import './styles/deepfocus.css';
+import './styles/carnets.css';
 import './styles/express.css';
 
 import { StrictMode } from 'react';

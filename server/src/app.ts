@@ -16,6 +16,7 @@ import { auth } from './routes/auth.ts';
 import { content } from './routes/content.ts';
 import { express } from './routes/express.ts';
 import { board } from './routes/leaderboard.ts';
+import { carnets } from './routes/carnets.ts';
 import { notifications } from './routes/notifications.ts';
 import { papers } from './routes/papers.ts';
 import { planning } from './routes/planning.ts';
@@ -87,6 +88,7 @@ export function buildApp(): Hono<AppEnv> {
   api.route('/', notifications);
   api.route('/', ai);
   api.route('/', assistant);
+  api.route('/', carnets);
   api.route('/', mcpAccess);
   api.route('/', admin);
   api.notFound((c) => c.json({ error: 'not_found', message: 'Route inconnue.' }, 404));

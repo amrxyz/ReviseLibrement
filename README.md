@@ -1,6 +1,6 @@
 # ReviseLibre
 
-Plateforme de révision gratuite pour le collège et le lycée : fiches de cours, QCM, exercices qui se corrigent seuls, contrôles blancs, répétition espacée, planning et suivi de progression. Chacun l'héberge où il veut, pour un usage non commercial.
+Plateforme de révision gratuite pour le collège et le lycée : fiches de cours, QCM, exercices qui se corrigent seuls, contrôles blancs, répétition espacée, planning, suivi de progression et carnets manuscrits. Chacun l'héberge où il veut, pour un usage non commercial.
 
 > **Projet indépendant, non officiel.** Les contenus d'exemple ont été écrits par une IA (Claude, d'Anthropic) et **n'ont pas été relus par un enseignant**. Relis-les avant de t'en servir avec des élèves.
 
@@ -11,6 +11,20 @@ Plateforme de révision gratuite pour le collège et le lycée : fiches de cours
 | ![Les matières de quatrième](docs/captures/matieres.png) | ![La fiche sur le théorème de Pythagore](docs/captures/cours.png) |
 | **Un QCM expliqué** | **Un exercice corrigé tout seul** |
 | ![Une question de QCM avec sa correction](docs/captures/qcm.png) | ![Un exercice à trous noté 100 %](docs/captures/exercice.png) |
+
+## Carnets manuscrits
+
+Écris à la main dans le site, au stylet, au doigt ou à la souris, comme dans un cahier.
+
+![Un carnet ouvert : le théorème de Pythagore écrit à la main avec un triangle, des couleurs et un surligneur](docs/captures/carnets.png)
+
+- Carnets, dossiers, modèles de pages, stylos, surligneur, gomme, lasso, formes, tableaux, texte, images, annuler et rétablir.
+- Annoter un PDF, exporter en PDF, sauvegarder dans un fichier `.carnets` et le restaurer.
+- **Les notes restent sur tes appareils** : le site ne les reçoit pas et ne les enregistre pas.
+- **Synchronisation directe** entre deux appareils du même compte : ouvre « Carnets » sur les deux, sur le même Wi-Fi, touche « Synchroniser », puis « Accepter » sur les deux. Le serveur sert seulement à les mettre en relation.
+- **Depuis une tablette** : mets `HOST=0.0.0.0` dans `.env`, relance, puis ouvre `http://adresse-IP-de-ton-ordinateur:4000`. Les appareils du même réseau atteignent alors la page de connexion.
+
+Bon à savoir : les notes sont rangées par adresse de site (changer d'adresse donne un rangement vide : passe par une sauvegarde), et un navigateur peut effacer des données s'il manque de place, alors sauvegarde de temps en temps. Essayé dans Chrome avec un stylet et un doigt simulés, pas encore sur une vraie tablette.
 
 ## Créer ta plateforme avec tes cours
 

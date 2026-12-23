@@ -1,5 +1,5 @@
-import { lazy } from 'react';
-import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { lazy, Suspense } from 'react';
+import { Link, Navigate, Outlet, Route, Routes, useLocation } from 'react-router-dom';
 import { useAuth } from './auth';
 import { Shell } from './components/Shell';
 import { Spinner } from './components/ui';
@@ -9,6 +9,8 @@ import { Login } from './pages/Login';
 /* Chaque écran est un fichier à part, chargé à la première visite (et gardé en cache par le service worker). */
 const AboutPage = lazy(() => import('./pages/About').then((m) => ({ default: m.AboutPage })));
 const ProgrammesPage = lazy(() => import('./pages/Programmes').then((m) => ({ default: m.ProgrammesPage })));
+const CarnetsPage = lazy(() => import('./pages/Carnets').then((m) => ({ default: m.CarnetsPage })));
+const CarnetEditorPage = lazy(() => import('./pages/CarnetEditor').then((m) => ({ default: m.CarnetEditorPage })));
 const AdminPage = lazy(() => import('./pages/Admin').then((m) => ({ default: m.AdminPage })));
 const ChapterPage = lazy(() => import('./pages/Chapter').then((m) => ({ default: m.ChapterPage })));
 const ConnectPage = lazy(() => import('./pages/Connect').then((m) => ({ default: m.ConnectPage })));
@@ -42,12 +44,14 @@ const UmlNotionPage = lazy(() => import('./pages/UmlWorkshop').then((m) => ({ de
 const UmlPatternPage = lazy(() => import('./pages/UmlPattern').then((m) => ({ default: m.UmlPatternPage })));
 const SubjectsPage = lazy(() => import('./pages/Subjects').then((m) => ({ default: m.SubjectsPage })));
 
-function RequireAuth({ admin }: { admin?: boolean }) {
+/** `bare` : sans la coque (dock, assistante), pour un écran qui prend toute la place. */
+function RequireAuth({ admin, bare }: { admin?: boolean; bare?: boolean }) {
   const { user, loading } = useAuth();
   const location = useLocation();
   if (loading) return <div className="page"><Spinner label="Connexion…" /></div>;
   if (!user) return <Navigate to="/connexion" replace state={{ from: location.pathname + location.search }} />;
   if (admin && user.role !== 'admin') return <Navigate to="/" replace />;
+  if (bare) return <Suspense fallback={<div className="page"><Spinner /></div>}><Outlet /></Suspense>;
   return <Shell />;
 }
 
@@ -73,6 +77,7 @@ export function App() {
         <Route path="aujourdhui" element={<Navigate to="/planning" replace />} />
         <Route path="matieres" element={<SubjectsPage />} />
         <Route path="classement" element={<LeaderboardPage />} />
+        <Route path="carnets" element={<CarnetsPage />} />
         <Route path="moyenne" element={<GradesPage />} />
 
         {/* Tout ce qui touche à une matière (ses onglets comme ses fiches, exercices, sujets et QCM) vit dans la même
@@ -119,6 +124,9 @@ export function App() {
         <Route path="programmes" element={<ProgrammesPage />} />
         <Route path="autoriser" element={<AuthorizePage />} />
         <Route path="a-propos" element={<AboutPage />} />
+      </Route>
+      <Route element={<RequireAuth bare />}>
+        <Route path="carnets/:id" element={<CarnetEditorPage />} />
       </Route>
       <Route element={<RequireAuth admin />}>
         <Route path="admin" element={<AdminPage />} />

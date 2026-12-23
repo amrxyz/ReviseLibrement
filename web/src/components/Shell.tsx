@@ -210,6 +210,7 @@ export function Shell() {
     { to: '/', label: 'Relevé', icon: 'plot', end: true },
     { to: '/planning', label: 'Planning', icon: 'calendar' },
     { to: '/matieres', label: 'Matières', icon: 'subjects' },
+    { to: '/carnets', label: 'Carnets', icon: 'notebook' },
     { to: '/classement', label: 'Classement', icon: 'users' }
   ];
   const secondary: Item[] = [

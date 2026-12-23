@@ -18,7 +18,11 @@ const SPECS: Spec[] = [
   { host: '.dock', item: '.dock__item', selected: "[aria-current='page'], [aria-expanded='true']" },
   { host: '.segmented', item: 'button', selected: "[aria-selected='true'], [aria-pressed='true'], [aria-checked='true']" },
   { host: '.tabs', item: 'button', selected: "[aria-selected='true']" },
-  { host: '.shub__tabs', item: '.shub__tab', selected: "[aria-current='page']" }
+  { host: '.shub__tabs', item: '.shub__tab', selected: "[aria-current='page']" },
+  // Carnets : la même bulle suit l'outil, l'épaisseur et la couleur choisis.
+  { host: '.nb-tools', item: '.nb-tool', selected: "[aria-pressed='true']" },
+  { host: '.nb-widths', item: '.nb-tool', selected: "[aria-pressed='true']" },
+  { host: '.nb-options .nb-swatches', item: '.nb-swatch', selected: "[aria-pressed='true']" }
 ];
 
 const reduced = (): boolean => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -120,7 +124,7 @@ function scan(): void {
   }
 }
 
-const PRESS = '.btn, .dock__item, .segmented button, .tabs button, .shub__tab, .panel__link, .identity__btn, .chip-link, .task-choice, .choice';
+const PRESS = '.btn, .dock__item, .segmented button, .tabs button, .shub__tab, .panel__link, .identity__btn, .chip-link, .task-choice, .choice, .nb-tool, .nb-swatch';
 
 function ripple(e: PointerEvent): void {
   if (reduced() || e.button > 0) return;
